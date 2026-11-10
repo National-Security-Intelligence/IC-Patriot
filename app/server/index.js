@@ -1,5 +1,6 @@
 import { AppError, generate, validateOutput } from "./model.js";
 import { retrieve } from "./retrieval.js";
+import { RESEARCH_TOPICS, runResearch } from "./research.js";
 
 const now = () => new Date().toISOString();
 const id = () => crypto.randomUUID();
@@ -102,7 +103,7 @@ async function locked(db, reportId, fn) {
   }
 }
 
-export function createApp(model = generate) {
+export function createApp(model = generate, researcher = runResearch) {
   return {
     async fetch(request, env) {
       let response;
@@ -125,7 +126,7 @@ export function createApp(model = generate) {
           !request.headers.get("Content-Type")?.startsWith("application/json")
         )
           throw new AppError(415, "Use application/json.");
-        response = await route(request, env, url, model);
+        response = await route(request, env, url, model, researcher);
       } catch (error) {
         response = json(
           {
@@ -153,10 +154,35 @@ export function createApp(model = generate) {
   };
 }
 
-async function route(request, env, url, model) {
+async function route(request, env, url, model, researcher) {
   const db = env.DB;
   const path = url.pathname;
   const method = request.method;
+  if (path === "/api/research" && method === "GET")
+    return json({
+      topics: Object.entries(RESEARCH_TOPICS).map(([id, topic]) => ({
+        id,
+        title: topic.title,
+      })),
+      scope: "public documentation standards only",
+    });
+  if (path === "/api/research" && method === "POST") {
+    const input = await body(request);
+    if (
+      Object.keys(input).some((k) => k !== "topic") ||
+      !Object.hasOwn(RESEARCH_TOPICS, input.topic)
+    )
+      throw new AppError(
+        400,
+        "Choose a listed topic. Personal profiles, report data, arbitrary queries, and URLs are not accepted by this research route.",
+      );
+    return json(
+      await researcher(
+        { GROQ_API_KEY: env.GROQ_API_KEY, GROQ_MODEL: env.GROQ_MODEL },
+        input.topic,
+      ),
+    );
+  }
   if (path === "/api/health" && method === "GET") {
     const count = await db.prepare("SELECT COUNT(*) AS n FROM sources").first();
     return json({

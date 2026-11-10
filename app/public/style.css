@@ -1,4 +1,63 @@
 @import url("/fonts.css");
+.topbar a {
+  color: #185b4b;
+  text-decoration: none;
+  font-size: 12px;
+}
+.research-workspace {
+  max-width: 1400px;
+  margin: auto;
+}
+.research-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 24px;
+  padding: 0 38px 38px;
+  align-items: start;
+}
+.research-content {
+  padding: 28px;
+}
+.research-content h2 {
+  font-size: 16px;
+  margin: 24px 0 12px;
+}
+.research-content select {
+  margin: 0 10px 12px 0;
+}
+.research-prose,
+.research-content li {
+  font-size: 13px;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.research-content li {
+  margin-bottom: 10px;
+}
+.research-content hr {
+  border: 0;
+  border-top: 1px solid #dfe6e1;
+  margin: 25px 0;
+}
+#research-status {
+  font-size: 12px;
+  color: #6b7d76;
+  line-height: 1.8;
+}
+@media (max-width: 800px) {
+  .research-grid {
+    display: block;
+    padding: 0 12px 20px;
+  }
+  .research-grid .context-panel {
+    display: block;
+    margin-top: 20px;
+  }
+  .research-content {
+    padding: 20px;
+  }
+}
 :root {
   font-family:
     Inter,

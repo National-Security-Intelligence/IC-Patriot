@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>IC Patriot · Research standards</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script type="module" src="/research.js"></script>
+  </head>
+  <body>
+    <main class="research-workspace">
+      <header class="topbar">
+        <a href="/">← Report workspace</a
+        ><span class="local-tag">PUBLIC DOCUMENT RESEARCH</span>
+      </header>
+      <section class="report-heading">
+        <div>
+          <div class="eyebrow">SEPARATE RESEARCH CONTEXT</div>
+          <h1>Ask better questions.</h1>
+          <p>
+            Research interviewing, source evaluation, and report writing using
+            published standards.
+          </p>
+        </div>
+      </section>
+      <div id="notice" role="alert" hidden></div>
+      <div class="research-grid">
+        <section class="primary-panel research-content">
+          <form id="research-form">
+            <label for="research-topic">Research topic</label
+            ><select id="research-topic" required></select
+            ><button id="run-research" class="primary" type="submit">
+              Research official sources
+            </button>
+          </form>
+          <p class="panel-description">
+            This route receives a selected topic, not your report history or
+            personal profile. It attempts to check the Justice Manual’s
+            introduction live, using a labeled dated snapshot if unavailable,
+            and consults attributed summaries of ICD 203 and the DIA style
+            manual.
+          </p>
+          <p id="research-status" role="status">Choose a topic to begin.</p>
+          <section id="research-result" hidden>
+            <p
+              id="research-warning"
+              role="status"
+              class="panel-description"
+            ></p>
+            <span class="badge">Unreviewed research</span>
+            <h2>Findings</h2>
+            <div id="research-summary" class="research-prose"></div>
+            <h2>Suggested interview questions</h2>
+            <ol id="research-questions"></ol>
+            <h2>Limitations</h2>
+            <div id="research-limitations" class="research-prose"></div>
+            <button id="research-export" class="secondary" type="button">
+              Export research record ↓
+            </button>
+            <hr />
+            <h2>Send a proposal for review</h2>
+            <p class="panel-description">
+              Add the suggested questions to a report’s feedback queue. This
+              creates a pending proposal; it does not approve guidance or change
+              the report.
+            </p>
+            <label for="target-report">Destination report</label
+            ><select id="target-report"></select
+            ><button id="propose-research" class="secondary" type="button">
+              Propose report-local guidance
+            </button>
+          </section>
+        </section>
+        <aside class="context-panel">
+          <section class="context-section">
+            <h2>Source record</h2>
+            <p class="panel-description">
+              Live retrieval and curated summaries are labeled separately.
+              Reference material does not establish facts about a person or
+              authorize legal action.
+            </p>
+            <div id="research-sources">
+              <p class="empty-note">Source details appear with each result.</p>
+            </div>
+          </section>
+        </aside>
+      </div>
+    </main>
+  </body>
+</html>

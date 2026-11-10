@@ -37,6 +37,20 @@ The complete current interview and current draft are supplied on each request. A
 
 The candidate DIA OCR corpus remains excluded from live retrieval because its review flags are unresolved. Uploaded evidence, semantic search, query rewriting/reranking, PDF/Word export, and independent evaluation of retrieval quality are future milestones.
 
+## Interview guide and separate research route
+
+The interview now uses eight adaptive topics: purpose, direct observation versus hearsay, time/place, source provenance, reliability, alternative explanations, uncertainty, and review. It asks one main unanswered question at a time and accepts unknown/declined answers. A reported victim role is recorded as an allegation rather than confirmation that a crime occurred.
+
+Open `/research.html` for the separate GPT-OSS research interface. `POST /api/research` accepts only a fixed topic ID (`interview`, `sources`, `writing`, or `scope`). It receives no report history, personal profile, or feedback database. Extra fields and arbitrary queries/URLs are rejected. No OSINT binaries, people-search integrations, or general shell access are installed.
+
+The researcher attempts to retrieve the official DOJ Justice Manual introduction. It records the URL, timestamp, and source hash. If retrieval is unavailable, a visible warning identifies the dated repository snapshot and says current changes were not verified. The bundled fallback is derived from `data/corpora/justice-manual/documents/jm-1-1000-introduction.json`; preserve its provenance when updating it. A live check during development received HTTP 403 from DOJ in the Worker runtime.
+
+The researcher also receives short attributed summaries of ICD 203 (section D.6.e, PDF pages 4–6) and the DIA style manual (printed pages 97 and 112). These selected writing passages were checked against the original PDF text; the full candidate OCR corpus remains excluded and unapproved. These sources support documentation practices, not legal authority or proof about any person.
+
+Research output starts unreviewed and can be exported with its source record. An explicit UI action proposes the suggested questions as pending, report-local feedback; approval still occurs in the report workspace. Research results never automatically change report facts or become approved guidance.
+
+Personal profile import is not implemented. The participant's chosen sources and specific fields must be established before adding an import path; no personal information was searched for during this change.
+
 ## Storage and deployment
 
 The local database persists under `.wrangler/state/` and is ignored by Git. Do not delete that directory to clear a build cache: it contains report data. Use JSON exports for portable records. The seed command replaces only public reference rows, not interviews or feedback.

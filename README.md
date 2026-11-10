@@ -16,6 +16,8 @@ npm run dev
 
 Open **http://127.0.0.1:8791**. Create a report, interview the assistant, inspect retrieved passages, and generate a draft. Save corrections with a reviewer name and reason. Proposed feedback must be approved before retrieval can use it; reusable guidance requires an explicit confirmation and can be revoked. Reviewer names are self-declared in this single-operator prototype.
 
+Use **Research standards** in the header for a separate GPT-OSS research route. It researches fixed documentation topics using public references, shows live-versus-snapshot provenance, and can submit suggested questions to a report's pending feedback queue. It does not receive report histories or personal profiles.
+
 `npm run setup` migrates and indexes the local database; rerunning it refreshes public reference passages without changing reports or feedback. Local records live in ignored `.wrangler/state/`. Export records from the app to preserve their interviews, revisions, source snapshots, and review decisions.
 
 See the [application guide](docs/APP.md) for behavior, limits, testing, and the future deployment path. The Worker currently rejects non-loopback hosts; this is not a deployed or multi-user application.
