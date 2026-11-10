@@ -1,0 +1,185 @@
+.timeline-workspace {
+  max-width: 1400px;
+  margin: auto;
+}
+.timeline-workspace .report-heading h1 {
+  font-size: clamp(28px, 4vw, 40px);
+}
+.timeline-workspace .report-heading p {
+  font-size: 17px;
+  line-height: 1.7;
+  color: #506354;
+}
+.timeline-controls {
+  display: flex;
+  gap: 16px;
+  align-items: end;
+  flex-wrap: wrap;
+  padding: 0 38px;
+}
+.timeline-controls > div {
+  flex: 1;
+  min-width: 210px;
+}
+.timeline-controls select {
+  width: 100%;
+  font-size: 16px;
+}
+.timeline-explainer {
+  margin: 22px 38px;
+  max-width: 85ch;
+  line-height: 1.7;
+  color: #506354;
+  font-size: 14px;
+}
+.timeline-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: 24px;
+  padding: 0 38px 38px;
+  align-items: start;
+}
+.timeline-editor,
+.timeline-record {
+  padding: 26px;
+}
+.timeline-editor-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.timeline-editor-heading h2 {
+  font-size: 20px;
+  margin: 0 0 14px;
+}
+#save-status {
+  font-size: 12px;
+  color: #506354;
+}
+#event-form h3 {
+  font-size: 23px;
+  line-height: 1.5;
+  font-weight: 500;
+  margin: 22px 0 12px;
+}
+#event-form p,
+.timeline-help {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #506354;
+}
+#event-form textarea,
+#event-form select,
+#event-form input:not([type="checkbox"]) {
+  width: 100%;
+  font-size: 18px;
+  line-height: 1.8;
+}
+#event-form label,
+.timeline-controls label {
+  font-size: 15px;
+  color: #304a3a;
+  line-height: 1.7;
+}
+.timeline-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+  justify-content: space-between;
+}
+.timeline-actions button {
+  font-size: 16px;
+  min-height: 46px;
+}
+.text-button {
+  background: none;
+  border: 0;
+  text-decoration: underline;
+  color: #506354;
+  padding: 15px 0 0;
+  font-size: 14px;
+}
+.timeline-entry {
+  border-top: 1px solid var(--line);
+  padding: 22px 0;
+}
+.timeline-entry h3 {
+  font-size: 18px;
+  margin: 0 0 10px;
+}
+.timeline-entry p,
+#event-preview p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.85;
+  font-size: 17px;
+  max-width: 65ch;
+}
+.timeline-entry h4,
+#event-preview h4 {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #506354;
+  margin: 18px 0 4px;
+}
+.timeline-entry small {
+  display: block;
+  font-size: 12px;
+  line-height: 1.8;
+  color: #506354;
+  margin: 12px 0;
+}
+.timeline-entry details {
+  margin-top: 15px;
+}
+.timeline-entry summary {
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1.8;
+}
+.timeline-version {
+  border-left: 2px solid #cad9ca;
+  padding-left: 14px;
+  margin: 16px 0;
+}
+#event-preview {
+  border: 1px solid var(--line);
+  background: #f8faf6;
+  border-radius: 8px;
+  padding: 18px;
+}
+.larger-text #event-form p,
+.larger-text .timeline-help,
+.larger-text .timeline-entry p,
+.larger-text #event-preview p,
+.larger-text #event-form textarea {
+  font-size: 21px;
+}
+.timeline-workspace button:focus-visible,
+.timeline-workspace a:focus-visible,
+.timeline-workspace summary:focus-visible {
+  outline: 3px solid #367951;
+  outline-offset: 3px;
+}
+@media (max-width: 850px) {
+  .timeline-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 640px) {
+  .timeline-grid {
+    padding: 0 12px 22px;
+  }
+  .timeline-controls {
+    padding: 0 18px;
+  }
+  .timeline-explainer {
+    margin: 20px 18px;
+  }
+  .timeline-editor,
+  .timeline-record {
+    padding: 20px;
+  }
+}

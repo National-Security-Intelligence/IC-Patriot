@@ -18,6 +18,20 @@ The browser calls the local Worker; the Worker sends the current report context 
 6. Mark the saved draft reviewed. New interview turns or draft changes reset the status to draft. Review means a human reviewed the text; it is not legal authorization.
 7. Export a JSON record containing the report, interview, draft revisions, feedback decisions, and source provenance.
 
+## Personal timeline
+
+Open `/timeline.html` to keep a personal chronology within one report. Five short steps capture an account, a full/partial/unknown date, optional supporting-record descriptions, optional interpretations/questions, and a review before saving. Short notes and spelling errors are welcome; a larger-text toggle supports reading preferences. No personal account is pre-populated.
+
+Entries sort by the supplied date, with unknown dates last. Month/year-only and approximate dates retain their uncertainty. A date such as `2021-04` is never silently converted to April 1. The order of entries with partial dates is a presentation aid, not a claim about their exact sequence.
+
+Corrections append a version with a required reason. Earlier wording remains available in the entry history. Stale updates are rejected. New-entry retries with the same event ID and content do not create duplicates. The form warns before discarding unsaved input or switching reports. It does not autosave unfinished entries.
+
+`GET/POST /api/reports/:id/timeline` lists or creates entries; `PATCH /api/reports/:id/timeline/:eventId` appends a correction using the current revision. The report's JSON export includes current entries and all versions. The timeline page exports a plain-text chronology of the latest versions. Supporting-record descriptions do not upload or validate the underlying files.
+
+Timeline entries remain outside model prompts, retrieval, shared feedback, and the report draft. Saving a timeline entry does not alter the draft's review status. The existing interview can still help with writing when the participant deliberately submits text there. Interview instructions now explicitly accept rough notes, keep questions short, preserve uncertainty, and avoid adding identities, motives, or causal links. Prompt instructions are not a guarantee of model behavior; generated wording still needs review.
+
+Apply migration `0002_timeline.sql` with `npm run db:migrate` before running this version. Local data remains under ignored `.wrangler/state/`; it is not encrypted by this feature. Production authentication and security remain deferred.
+
 ## Feedback lifecycle
 
 Feedback always begins as `pending`. A person can approve or reject it. Approved feedback can later be revoked; rejected/revoked entries remain in the audit history. To change rejected guidance, submit a new proposal.

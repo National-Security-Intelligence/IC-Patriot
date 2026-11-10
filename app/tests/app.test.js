@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { DatabaseSync } from "node:sqlite";
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import { createApp } from "../server/index.js";
 import {
   AppError,
@@ -14,12 +14,11 @@ import { retrieve, matchQuery } from "../server/retrieval.js";
 // Exercise the real SQL and route code against SQLite, with only inference replaced.
 function database() {
   const sqlite = new DatabaseSync(":memory:");
-  sqlite.exec(
-    readFileSync(
-      new URL("../migrations/0001_reports.sql", import.meta.url),
-      "utf8",
-    ),
-  );
+  const migrationDir = new URL("../migrations/", import.meta.url);
+  for (const name of readdirSync(migrationDir)
+    .filter((name) => name.endsWith(".sql"))
+    .sort())
+    sqlite.exec(readFileSync(new URL(name, migrationDir), "utf8"));
   function prepare(sql) {
     let args = [];
     const statement = {
@@ -152,6 +151,141 @@ async function fixture(t, model) {
   }
   return { db, calls, app, env, request, report, turn, propose, decide };
 }
+
+const timelineEntry = (overrides = {}) => ({
+  event_id: crypto.randomUUID(),
+  date_precision: "month",
+  event_date: "2021-04",
+  approximate: true,
+  account: "I remember attending a training appointment.",
+  records: "Calendar entry; original kept locally.",
+  interpretation: "I need to check the exact date.",
+  ...overrides,
+});
+
+test("timeline versions remain report-local and never enter model or retrieval context", async (t) => {
+  const f = await fixture(t),
+    a = await f.report("Timeline A"),
+    b = await f.report("Timeline B");
+  const entry = timelineEntry({ account: "PRIVATE_TIMELINE_SENTINEL" });
+  assert.equal(
+    (await f.request(`/api/reports/${a}/timeline`, "POST", entry)).status,
+    201,
+  );
+  assert.equal(
+    (await f.request(`/api/reports/${a}/timeline`, "POST", entry)).data.entries
+      .length,
+    1,
+  );
+  assert.deepEqual(
+    (await f.request(`/api/reports/${b}/timeline`)).data.entries,
+    [],
+  );
+  assert.equal(
+    (
+      await f.request(`/api/reports/${b}/timeline/${entry.event_id}`, "PATCH", {
+        ...entry,
+        revision: 1,
+        correction_note: "Attempted cross-report correction",
+      })
+    ).status,
+    404,
+  );
+  await f.turn(a, "Help me write clearly.");
+  await f.turn(b, "Help me write clearly.");
+  assert.ok(!JSON.stringify(f.calls).includes("PRIVATE_TIMELINE_SENTINEL"));
+  const exportA = (await f.request(`/api/reports/${a}/export`)).data;
+  assert.equal(exportA.timeline.entries[0].account, entry.account);
+  assert.ok(
+    !JSON.stringify(
+      (await f.request(`/api/reports/${b}/export`)).data,
+    ).includes("PRIVATE_TIMELINE_SENTINEL"),
+  );
+});
+
+test("timeline corrections preserve originals, reject stale writes and respect report leases", async (t) => {
+  const f = await fixture(t),
+    a = await f.report("Correction test");
+  const entry = timelineEntry();
+  await f.request(`/api/reports/${a}/timeline`, "POST", entry);
+  const correction = {
+    ...entry,
+    account: "I remember an appointment, but the month is uncertain.",
+    revision: 1,
+    correction_note: "Corrected my recollection.",
+  };
+  const path = `/api/reports/${a}/timeline/${entry.event_id}`;
+  assert.equal(
+    (await f.request(path, "PATCH", { ...correction, correction_note: "" }))
+      .status,
+    400,
+  );
+  const result = await f.request(path, "PATCH", correction);
+  assert.equal(result.status, 200);
+  assert.equal(result.data.entries[0].revision, 2);
+  assert.equal(result.data.versions[0].account, entry.account);
+  assert.equal(
+    result.data.versions[1].correction_note,
+    correction.correction_note,
+  );
+  assert.equal((await f.request(path, "PATCH", correction)).status, 409);
+  assert.equal(
+    (await f.request(`/api/reports/${a}/timeline`, "POST", entry)).status,
+    409,
+  );
+  await f.db
+    .prepare("UPDATE reports SET lock_token=?,lock_until=? WHERE id=?")
+    .bind("active-test-lease", new Date(Date.now() + 60000).toISOString(), a)
+    .run();
+  assert.equal(
+    (await f.request(path, "PATCH", { ...correction, revision: 2 })).status,
+    409,
+  );
+  assert.equal(
+    (await f.request(`/api/reports/${a}/timeline`)).data.versions.length,
+    2,
+  );
+});
+
+test("timeline retains partial dates, sorts unknown last, and rejects invented calendar dates", async (t) => {
+  const f = await fixture(t),
+    a = await f.report("Dates test");
+  const path = `/api/reports/${a}/timeline`;
+  for (const overrides of [
+    { date_precision: "day", event_date: "2021-02-29" },
+    { date_precision: "day", event_date: "2024-04-31" },
+    { event_date: "2021-13" },
+    { date_precision: "year", event_date: "0000" },
+    { date_precision: "unknown", event_date: "2021-04" },
+    { date_precision: "unknown", event_date: "", approximate: true },
+    { date_precision: "month", event_date: "April 2021" },
+    { account: "" },
+    { records: "x".repeat(8001) },
+  ])
+    assert.equal(
+      (await f.request(path, "POST", timelineEntry(overrides))).status,
+      400,
+    );
+  assert.equal((await f.request(path)).data.versions.length, 0);
+  for (const overrides of [
+    { date_precision: "unknown", event_date: "", approximate: false },
+    { date_precision: "day", event_date: "2024-02-29", approximate: false },
+    { date_precision: "month", event_date: "2021-04" },
+    { date_precision: "year", event_date: "2020" },
+  ])
+    assert.equal(
+      (await f.request(path, "POST", timelineEntry(overrides))).status,
+      201,
+    );
+  const entries = (await f.request(path)).data.entries;
+  assert.deepEqual(
+    entries.map((e) => e.event_date),
+    ["2020", "2021-04", "2024-02-29", ""],
+  );
+  assert.equal(entries[1].date_precision, "month");
+  assert.equal(entries[1].approximate, 1);
+  assert.equal((await f.request("/api/reports/missing/timeline")).status, 404);
+});
 
 test("reports have independent histories, drafts and exports", async (t) => {
   const f = await fixture(t),

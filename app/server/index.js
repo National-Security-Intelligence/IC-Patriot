@@ -1,6 +1,7 @@
 import { AppError, generate, validateOutput } from "./model.js";
 import { retrieve } from "./retrieval.js";
 import { RESEARCH_TOPICS, runResearch } from "./research.js";
+import { timelineDetail, saveEntry } from "./timeline.js";
 
 const now = () => new Date().toISOString();
 const id = () => crypto.randomUUID();
@@ -75,6 +76,7 @@ async function detail(db, reportId) {
       sources: JSON.parse(r.sources),
     })),
     review_events: events.results,
+    timeline: await timelineDetail(db, reportId),
   };
 }
 async function locked(db, reportId, fn) {
@@ -211,6 +213,24 @@ async function route(request, env, url, model, researcher) {
       .bind(reportId, text(input.title, "Title", 120), timestamp, timestamp)
       .run();
     return json(await detail(db, reportId), 201);
+  }
+  const timelineRoute = path.match(
+    /^\/api\/reports\/([a-zA-Z0-9-]+)\/timeline(?:\/([a-zA-Z0-9-]+))?$/,
+  );
+  if (timelineRoute) {
+    const [, reportId, eventId] = timelineRoute;
+    await getReport(db, reportId);
+    if (method === "GET" && !eventId)
+      return json(await timelineDetail(db, reportId));
+    if ((method === "POST" && !eventId) || (method === "PATCH" && eventId)) {
+      const input = await body(request);
+      await locked(db, reportId, () => saveEntry(db, reportId, input, eventId));
+      return json(
+        await timelineDetail(db, reportId),
+        method === "POST" ? 201 : 200,
+      );
+    }
+    throw new AppError(405, "Method not allowed.");
   }
   const reportRoute = path.match(
     /^\/api\/reports\/([a-zA-Z0-9-]+)(?:\/(turn|draft|review|feedback|export))?$/,
