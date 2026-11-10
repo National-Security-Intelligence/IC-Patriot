@@ -1,16 +1,16 @@
-# Proposed architecture
+# Application architecture
 
-This is a design, not a description of deployed services.
+The first implementation runs locally using Wrangler, a Cloudflare Worker, and D1-compatible SQLite. No production services have been deployed. See [the application guide](APP.md).
 
 ```mermaid
 flowchart LR
   UI[Browser workspace] --> API[Cloudflare Workers API]
-  API --> AI[Workers AI: GPT-OSS-120B]
-  API --> Records[D1: structured records and review state]
-  API --> Files[R2: documents and source snapshots]
-  API --> Search[Vectorize: retrieval index]
-  Search --> Sources[Versioned source passages]
-  API --> Export[Document rendering and export]
+  API --> AI[Groq: GPT-OSS-120B]
+  API --> Records[D1 / local SQLite: report-scoped records]
+  API --> Search[FTS5: ranked reference retrieval]
+  Search --> Sources[Justice Manual passages with provenance]
+  Search --> Feedback[Human-approved feedback]
+  API --> Export[JSON record export]
 ```
 
 ## OpenCowork integration
@@ -23,7 +23,7 @@ The inspected reference revision is recorded in [upstream metadata](../reference
 
 - Route inference through a server-side Worker; browser clients do not receive provider credentials.
 - Keep a model-provider boundary so serving compatibility can be tested independently of the interface.
-- Treat custom GPT-OSS-120B LoRA support as an integration check. The current Cloudflare model catalog confirms the base model; documented adapter upload workflows do not by themselves prove compatibility with a particular trained adapter.
+- The current provider is Groq GPT-OSS-120B with strict JSON-schema output. Model responses are validated before saving; streaming and LoRA are not implemented.
 - Retrieve source passages with citations, source type, document/section identifiers, and version metadata.
 - Keep policies, statutes, regulations, decisions, and user-supplied evidence in distinct source categories.
 - Treat retrieved text and uploaded documents as data, not instructions for tools or permissions.
@@ -32,16 +32,20 @@ The inspected reference revision is recorded in [upstream metadata](../reference
 
 Proposed entities: workspace, incident, interview session, statement, source attachment, extracted fact, research citation, draft revision, template version, reviewer decision, and export event.
 
-Every substantive assertion should retain its provenance. Store direct observation, reported information, interpretation, contradictory evidence, and unknowns distinctly. The workflow supports documentation and human review; it does not autonomously classify people as terrorists or authorize legal action.
+Implemented tables are reports, messages, revisions, feedback, review events, source passages, and FTS indexes. Every query for interview history and draft state is scoped to one report ID. Report-local approved feedback is filtered by that same ID. Shared feedback requires explicit human approval and remains separate from public source evidence. Historical responses retain snapshots of their sources and feedback, so later revocation does not erase provenance.
+
+Every substantive assertion should retain its provenance. The model is instructed to distinguish direct observation, reported information, interpretation, contradictory evidence, and unknowns. Human reviewers check that attribution. The workflow does not autonomously classify people as terrorists or authorize legal action.
+
+Report mutations use a report-specific lease, and draft/feedback writes use revision checks. Successful turns save both messages in one transaction; inference failure leaves no partial turn. The browser retains a request ID for retry deduplication. This is context isolation for a single local operator, not an authentication or multi-tenant boundary.
 
 ## Document templates
 
-The template engine controls layout, letterheads, fields, versioning, draft status, and reviewer/signature fields. Forms and reports require workflow-specific field validation and visual checks. An exported draft is not an issued court instrument.
+Future template work will control layout, letterheads, fields, versioning, draft status, and reviewer/signature fields. Forms and reports require workflow-specific field validation and visual checks. The current export is a JSON record. An exported draft is not an issued court instrument.
 
 ## References
 
 - [OpenCowork](https://github.com/OpenCoworkAI/open-cowork)
-- [Workers AI GPT-OSS-120B](https://developers.cloudflare.com/workers-ai/models/gpt-oss-120b/)
+- [Groq GPT-OSS-120B](https://console.groq.com/docs/model/openai/gpt-oss-120b)
 - [Workers AI LoRA adapters](https://developers.cloudflare.com/workers-ai/features/fine-tunes/loras/)
 - [Workers static assets](https://developers.cloudflare.com/workers/static-assets/)
 - [Vectorize](https://developers.cloudflare.com/vectorize/)

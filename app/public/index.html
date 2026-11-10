@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>IC Patriot · Report workspace</title>
+    <meta
+      name="description"
+      content="Source-cited interviews, separate reports, and human-reviewed feedback."
+    />
+    <link rel="stylesheet" href="/style.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <div class="workspace">
+      <aside class="sidebar">
+        <a class="brand" href="/" aria-label="IC Patriot home"
+          ><span class="brand-mark">P</span
+          ><span>IC PATRIOT<small>RESEARCH WORKSPACE</small></span></a
+        >
+        <button id="new-report" class="new-report">＋ New report</button>
+        <div class="section-label">
+          YOUR REPORTS <span id="report-count">0</span>
+        </div>
+        <nav id="report-list" aria-label="Reports"></nav>
+        <div class="sidebar-bottom">
+          <span class="status-dot"></span> Local workspace
+          <p>Each report keeps its own interview, draft, and review history.</p>
+          <span class="version">PROTOTYPE / 0.1</span>
+        </div>
+      </aside>
+      <main>
+        <header class="topbar">
+          <span>Workspace <span class="slash">/</span> Reports</span
+          ><span class="local-tag">LOCAL · SINGLE OPERATOR</span>
+        </header>
+        <div id="notice" role="alert" hidden></div>
+        <section class="report-heading">
+          <div>
+            <div class="eyebrow">SOURCE-CITED DOCUMENTATION</div>
+            <h1 id="report-title">A clear record starts here.</h1>
+            <p id="report-subtitle">
+              Create a report to begin a focused interview.
+            </p>
+          </div>
+          <div class="heading-actions">
+            <span id="report-status" class="badge" hidden>Draft</span
+            ><button id="export" class="secondary" disabled>
+              Export record ↓
+            </button>
+          </div>
+        </section>
+        <div class="content-grid">
+          <section class="primary-panel">
+            <div class="tabs" role="tablist" aria-label="Report views">
+              <button
+                role="tab"
+                id="chat-tab"
+                aria-controls="chat-view"
+                aria-selected="true"
+              >
+                Interview</button
+              ><button
+                role="tab"
+                id="draft-tab"
+                aria-controls="draft-view"
+                aria-selected="false"
+              >
+                Report draft <span id="revision-tag"></span></button
+              ><span class="model-label"
+                >GPT-OSS 120B <span>via Groq</span></span
+              >
+            </div>
+            <div id="chat-view" role="tabpanel" aria-labelledby="chat-tab">
+              <div id="messages" aria-live="polite"></div>
+              <form id="chat-form" class="composer">
+                <label class="sr-only" for="message">Your message</label
+                ><textarea
+                  id="message"
+                  rows="3"
+                  maxlength="8000"
+                  placeholder="Describe an observation, ask a question, or clarify a detail…"
+                  disabled
+                ></textarea>
+                <div class="composer-bottom">
+                  <span id="generation-status" role="status"
+                    >Your interview stays with this report.</span
+                  ><button id="send" type="submit" class="primary" disabled>
+                    Send ↑
+                  </button>
+                </div>
+              </form>
+              <p class="footnote">
+                References support policy research. Interview statements retain
+                their attribution.
+              </p>
+            </div>
+            <div
+              id="draft-view"
+              role="tabpanel"
+              aria-labelledby="draft-tab"
+              hidden
+            >
+              <div class="draft-toolbar">
+                <span id="draft-state">No draft yet</span
+                ><button id="generate-draft" class="primary" disabled>
+                  Generate draft
+                </button>
+              </div>
+              <label class="sr-only" for="draft-editor"
+                >Editable report draft</label
+              ><textarea
+                id="draft-editor"
+                placeholder="Your draft will appear here. Generate it from the interview, then review and correct it."
+                disabled
+              ></textarea>
+              <div class="draft-actions">
+                <button id="save-draft" class="secondary" disabled>
+                  Save correction</button
+                ><button id="review-draft" class="primary" disabled>
+                  Mark reviewed
+                </button>
+              </div>
+              <details class="history-panel">
+                <summary>Revision & review history</summary>
+                <div id="revision-history"></div>
+              </details>
+            </div>
+          </section>
+          <aside class="context-panel">
+            <section class="context-section">
+              <div class="panel-heading">
+                <h2>Reference context</h2>
+                <span id="source-count" class="count">0</span>
+              </div>
+              <p class="panel-description">
+                Passages retrieved for the selected response.
+              </p>
+              <div id="sources">
+                <p class="empty-note">
+                  References will appear as you ask questions.
+                </p>
+              </div>
+              <div id="applied-feedback"></div>
+            </section>
+            <section class="context-section">
+              <div class="panel-heading">
+                <h2>Feedback & review</h2>
+                <span id="pending-count" class="count">0</span>
+              </div>
+              <p class="panel-description">
+                Propose a correction or a reusable lesson. Only approved
+                feedback enters future context.
+              </p>
+              <form id="feedback-form">
+                <label for="feedback-scope">Apply to</label
+                ><select id="feedback-scope">
+                  <option value="report">This report only</option>
+                  <option value="shared">
+                    Reusable writing / interview guidance
+                  </option></select
+                ><label for="feedback-text">Proposed feedback</label
+                ><textarea
+                  id="feedback-text"
+                  rows="3"
+                  maxlength="2000"
+                  placeholder="For example: ask for the observation date before drafting."
+                  required
+                ></textarea
+                ><label for="feedback-reason">Why this helps</label
+                ><input
+                  id="feedback-reason"
+                  maxlength="2000"
+                  placeholder="Explain the correction or improvement"
+                  required
+                /><button
+                  id="propose-feedback"
+                  class="secondary full-width"
+                  type="submit"
+                  disabled
+                >
+                  Add to review queue
+                </button>
+              </form>
+              <div id="feedback-list"></div>
+            </section>
+            <div class="library-status">
+              <span class="status-dot"></span
+              ><span id="library-status">Connecting to reference library…</span>
+            </div>
+          </aside>
+        </div>
+      </main>
+    </div>
+    <dialog id="create-dialog">
+      <form id="create-form">
+        <div class="eyebrow">A FRESH START</div>
+        <h2>Create a report</h2>
+        <p>A separate interview, draft, and review history.</p>
+        <label for="new-title">Report title</label
+        ><input
+          id="new-title"
+          maxlength="120"
+          placeholder="e.g. Fictional equipment incident"
+          required
+        />
+        <div class="dialog-actions">
+          <button type="button" data-close="create-dialog" class="secondary">
+            Cancel</button
+          ><button class="primary" type="submit">Create report</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="review-dialog">
+      <form id="review-form">
+        <div class="eyebrow">HUMAN REVIEW</div>
+        <h2 id="review-title">Review</h2>
+        <p id="review-description"></p>
+        <label for="reviewer">Reviewer name</label
+        ><input id="reviewer" maxlength="100" required /><label
+          for="review-note"
+          >Decision / correction note</label
+        ><textarea
+          id="review-note"
+          rows="3"
+          maxlength="2000"
+          required
+        ></textarea
+        ><label id="shared-confirm-label" class="checkbox-label" hidden
+          ><input type="checkbox" id="shared-confirm" />This is reusable
+          guidance, with no report-specific facts or personal
+          information.</label
+        >
+        <p class="small-note">
+          Reviewer names are self-declared in this local prototype.
+        </p>
+        <div class="dialog-actions">
+          <button type="button" data-close="review-dialog" class="secondary">
+            Cancel</button
+          ><button id="confirm-review" class="primary" type="submit">
+            Confirm
+          </button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>

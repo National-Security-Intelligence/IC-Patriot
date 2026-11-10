@@ -2,7 +2,23 @@
 
 Source-cited incident documentation, policy research, and human-reviewed report drafting.
 
-**Status: research foundation.** The source-processing tools and reference corpora are available. The browser application, interview workflow, agency templates, retrieval service, and LoRA adapter are planned; they have not been deployed.
+**Status: working local prototype.** A browser chatbot uses Groq GPT-OSS-120B, ranked full-text retrieval over 1,718 Justice Manual passages, separate report histories, versioned drafts, and human-reviewed feedback. Production hosting, authentication, semantic retrieval, agency templates, and LoRA training remain future work.
+
+## Run the chatbot
+
+Use Node.js 24 or newer. Keep `GROQ_API_KEY` in the ignored root `.env` file; Wrangler loads it for local development.
+
+```sh
+npm ci
+npm run setup
+npm run dev
+```
+
+Open **http://127.0.0.1:8791**. Create a report, interview the assistant, inspect retrieved passages, and generate a draft. Save corrections with a reviewer name and reason. Proposed feedback must be approved before retrieval can use it; reusable guidance requires an explicit confirmation and can be revoked. Reviewer names are self-declared in this single-operator prototype.
+
+`npm run setup` migrates and indexes the local database; rerunning it refreshes public reference passages without changing reports or feedback. Local records live in ignored `.wrangler/state/`. Export records from the app to preserve their interviews, revisions, source snapshots, and review decisions.
+
+See the [application guide](docs/APP.md) for behavior, limits, testing, and the future deployment path. The Worker currently rejects non-loopback hosts; this is not a deployed or multi-user application.
 
 ## Start here
 
@@ -20,12 +36,16 @@ Source-cited incident documentation, policy research, and human-reviewed report 
 | Manual training corpus | 233 nonblank manual-page records | Review required; no records approved for training |
 | DOJ Justice Manual | 134 index-linked chapters; 1,718 retrieval chunks | Public-source snapshot with section references, source URLs, HTML, and SHA-256 hashes |
 
-The Justice Manual is DOJ policy guidance, not a complete collection of national-security statutes, regulations, or court decisions. The snapshot is not a deployed retrieval index. See [data limitations](docs/DATA_SOURCES.md).
+The Justice Manual is DOJ policy guidance, not a complete collection of national-security statutes, regulations, or court decisions. The snapshot is indexed locally for full-text retrieval; it is not a hosted vector index. See [data limitations](docs/DATA_SOURCES.md).
 
 ## Repository layout
 
 ```text
 scripts/                         Extraction, collection, audit, and validation tools
+app/server/                      Worker API, Groq inference, and ranked retrieval
+app/public/                      Browser report workspace
+app/migrations/                  D1/SQLite schema
+app/tests/                       Isolation and review workflow tests
 docs/                            Architecture, roadmap, and provenance
 data/sources/dia-style-manual/    Original PDFs, retained unchanged
 data/corpora/dia-style-manual/    Current text, page records, and review queue
@@ -64,9 +84,15 @@ Rebuild exports from existing page records, without model calls:
 
 Other processing commands and their effects are documented in [data sources](docs/DATA_SOURCES.md).
 
+## Local credentials
+
+`GROQ_API_KEY` is configured locally in the ignored `.env` file. Keep credential values out of tracked files, logs, and browser code. `.env` variants (except a placeholder-only `.env.example`) and Wrangler `.dev.vars` files are ignored by Git.
+
+When the application Worker is configured, provision `GROQ_API_KEY` as a Cloudflare Worker secret and read it only in server-side code. It has not yet been provisioned for this project; do not put its value in Wrangler configuration or plain-text variables.
+
 ## Product direction
 
-The first milestone is one fictional incident: a neutral chatbot interview, inspectable evidence and source references, a draft report, and explicit human review. The proposed browser interface adapts suitable OpenCowork components to Cloudflare. GPT-OSS-120B is the intended model; custom adapter compatibility and the training environment remain to be verified.
+The first implementation supports a fictional incident interview, inspectable references, draft revisions, and human review using Groq GPT-OSS-120B. The browser interface is original code; OpenCowork integration remains planned. Model weights do not change when feedback is approved: approved guidance enters retrieval context. LoRA is a separate future experiment.
 
 The application will keep allegations, direct observations, source-supported facts, and unknowns distinct. Agency profiles and letterhead templates are planned features and do not represent agency endorsement or operational authorization.
 

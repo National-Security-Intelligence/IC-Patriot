@@ -1,0 +1,22 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ic-patriot",
+  "main": "app/server/index.js",
+  "compatibility_date": "2026-11-09",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./app/public",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ic-patriot-local",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "app/migrations",
+    },
+  ],
+  "vars": { "GROQ_MODEL": "openai/gpt-oss-120b" },
+}
