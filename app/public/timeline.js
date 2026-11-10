@@ -111,10 +111,10 @@ function dateLabel(entry) {
 }
 function appendAccount(target, entry) {
   for (const [label, text] of [
-    ["Your account", entry.account],
-    ["Supporting-record notes", entry.records || "None added."],
+    ["Reported event", entry.account],
+    ["Source references", entry.records || "None added."],
     [
-      "Interpretations and open questions",
+      "Analysis and unresolved questions",
       entry.interpretation || "None added.",
     ],
   ]) {
@@ -180,7 +180,7 @@ function render() {
     card.append(
       make(
         "small",
-        `Personal account · version ${entry.revision} · saved ${new Date(entry.saved_at).toLocaleString()}`,
+        `Reported statement · version ${entry.revision} · saved ${new Date(entry.saved_at).toLocaleString()}`,
       ),
     );
     const edit = make("button", "Correct this entry", "secondary");
@@ -327,7 +327,8 @@ $("export-timeline").onclick = () =>
     const title = $("timeline-report").selectedOptions[0].textContent;
     const lines = [
       title,
-      "PERSONAL TIMELINE — reported accounts; not independently verified",
+      "REPORT CHRONOLOGY — DRAFT FOR REVIEW",
+      "Statements are supplied by the reporting person. Source references and analysis require review; inclusion does not establish independent verification.",
       "Partial dates do not establish an exact sequence. Unknown dates appear last.",
       `Exported: ${new Date().toISOString()}`,
       "",
@@ -336,11 +337,11 @@ $("export-timeline").onclick = () =>
       lines.push(
         dateLabel(entry),
         `Entry ${entry.event_id} · version ${entry.revision}`,
-        "Your account:",
+        "Reported event:",
         entry.account,
-        "Supporting-record notes:",
+        "Source references:",
         entry.records || "None added.",
-        "Interpretations and open questions:",
+        "Analysis and unresolved questions:",
         entry.interpretation || "None added.",
         `Saved: ${entry.saved_at}`,
         "",
@@ -354,7 +355,7 @@ $("export-timeline").onclick = () =>
     );
     const link = make("a", "");
     link.href = url;
-    link.download = `personal-timeline-${reportId}.txt`;
+    link.download = `report-chronology-${reportId}.txt`;
     link.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
     data = latest;

@@ -18,9 +18,9 @@ The browser calls the local Worker; the Worker sends the current report context 
 6. Mark the saved draft reviewed. New interview turns or draft changes reset the status to draft. Review means a human reviewed the text; it is not legal authorization.
 7. Export a JSON record containing the report, interview, draft revisions, feedback decisions, and source provenance.
 
-## Personal timeline
+## Report chronology
 
-Open `/timeline.html` to keep a personal chronology within one report. Five short steps capture an account, a full/partial/unknown date, optional supporting-record descriptions, optional interpretations/questions, and a review before saving. Short notes and spelling errors are welcome; a larger-text toggle supports reading preferences. No personal account is pre-populated.
+Open `/timeline.html` to keep a source-attributed chronology within one report. Five short steps capture an account, a full/partial/unknown date, optional supporting-record descriptions, optional interpretations/questions, and a review before saving. Short notes and spelling errors are welcome; a larger-text toggle supports reading preferences. No personal account is pre-populated. The interface and text export use report terminology: reported event, source references, and analysis/unresolved questions. This supports a chronology section for a report the participant intends to submit; it does not imply agency endorsement, establish the truth of an allegation, or submit anything to an agency.
 
 Entries sort by the supplied date, with unknown dates last. Month/year-only and approximate dates retain their uncertainty. A date such as `2021-04` is never silently converted to April 1. The order of entries with partial dates is a presentation aid, not a claim about their exact sequence.
 

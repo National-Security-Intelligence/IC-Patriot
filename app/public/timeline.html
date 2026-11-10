@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>IC Patriot · Personal timeline</title>
+    <title>IC Patriot · Report chronology</title>
     <link rel="stylesheet" href="/style.css" />
     <link rel="stylesheet" href="/timeline.css" />
     <script type="module" src="/timeline.js"></script>
@@ -12,13 +12,15 @@
     <main class="timeline-workspace">
       <header class="topbar">
         <a href="/">← Report workspace</a>
-        <span class="local-tag">PERSONAL RECORD · LOCAL STORAGE</span>
+        <span class="local-tag">REPORT CHRONOLOGY · DRAFT</span>
       </header>
       <section class="report-heading">
         <div>
-          <div class="eyebrow">ONE MEMORY AT A TIME</div>
-          <h1>Your account, at your pace.</h1>
-          <p>Start anywhere. Short notes and imperfect spelling are welcome.</p>
+          <div class="eyebrow">EVENTS · SOURCES · ANALYSIS</div>
+          <h1>A clear chronology for your report.</h1>
+          <p>
+            Record specific events, dates, and sources. Short notes are welcome.
+          </p>
         </div>
         <button id="reading-toggle" class="secondary" aria-pressed="false">
           Larger text
@@ -30,15 +32,16 @@
           <label for="timeline-report">Keep this timeline with</label
           ><select id="timeline-report"></select>
         </div>
-        <button id="new-timeline" class="secondary">New personal record</button>
+        <button id="new-timeline" class="secondary">New report</button>
         <button id="export-timeline" class="secondary">
-          Export readable timeline ↓
+          Export report chronology ↓
         </button>
       </section>
       <p class="timeline-explainer">
-        These are your notes. Saving them does not verify an event. They stay
-        out of AI prompts and shared guidance. Supporting-record descriptions
-        are references, not uploaded files.
+        Attribute each statement to an observation, a source, or an assessment.
+        Source references require review; saving an entry does not verify it.
+        Entries stay local and outside AI prompts. Referenced files are not
+        uploaded.
       </p>
       <div class="timeline-grid">
         <section class="primary-panel timeline-editor">
@@ -49,29 +52,30 @@
           <p id="step-progress" class="eyebrow" role="status"></p>
           <form id="event-form" novalidate>
             <section data-step="0">
-              <h3 tabindex="-1">What do you remember happening?</h3>
+              <h3 tabindex="-1">What event are you reporting?</h3>
               <p>
-                You can describe just one moment. Separate what you experienced
-                from what someone told you.
+                Describe specific actions and what you directly observed.
+                Attribute secondhand information to its source. Put explanations
+                or suspected motives in the separate analysis field.
               </p>
-              <label for="event-account">Your account</label>
+              <label for="event-account">Reported event</label>
               <textarea
                 id="event-account"
                 rows="7"
                 maxlength="8000"
-                placeholder="I remember…"
+                placeholder="I observed… / According to the record…"
                 required
               ></textarea>
               <p class="timeline-help">
-                You can use your device’s dictation to enter text. Take a break
-                whenever you need.
+                Use short notes or your device’s dictation. You can correct the
+                wording before saving.
               </p>
             </section>
             <section data-step="1" hidden>
               <h3 tabindex="-1">When did this happen?</h3>
               <p>
-                Choose only the detail you remember. You do not need an exact
-                date.
+                Use the date supported by your recollection or source. If it is
+                approximate or unknown, record that explicitly.
               </p>
               <label for="date-precision"
                 >How much of the date do you know?</label
@@ -98,12 +102,14 @@
               </div>
             </section>
             <section data-step="2" hidden>
-              <h3 tabindex="-1">Is there a record you want to reference?</h3>
+              <h3 tabindex="-1">What source supports this entry?</h3>
               <p>
-                Optional. Name a message, document, photo, or earlier report.
-                Note its date and where you keep the original.
+                Name a message, document, photo, or earlier report, if
+                available. Include its date, reference ID, and where you keep
+                the original. State which detail it supports and what it does
+                not establish.
               </p>
-              <label for="event-records">Supporting-record notes</label>
+              <label for="event-records">Source references</label>
               <textarea
                 id="event-records"
                 rows="6"
@@ -118,11 +124,12 @@
             <section data-step="3" hidden>
               <h3 tabindex="-1">What is uncertain or needs checking?</h3>
               <p>
-                Optional. Put your interpretations, questions, and possible
-                explanations here, separate from your recollection.
+                Keep assessments, possible explanations, and information gaps
+                separate from the reported event. Note any conflicting
+                information.
               </p>
               <label for="event-interpretation"
-                >Interpretations and open questions</label
+                >Analysis and unresolved questions</label
               >
               <textarea
                 id="event-interpretation"
@@ -132,10 +139,11 @@
               ></textarea>
             </section>
             <section data-step="4" hidden>
-              <h3 tabindex="-1">Does this reflect what you meant?</h3>
+              <h3 tabindex="-1">Are the wording and sources accurate?</h3>
               <p>
-                Check the wording. Go back to make a change, or save it and
-                return later.
+                Check dates and attribution. Does each statement match what you
+                observed or what its source actually says? Keep uncertain
+                details qualified. You can save now and correct the entry later.
               </p>
               <div id="event-preview"></div>
               <div id="correction-fields" hidden>
@@ -171,7 +179,7 @@
           aria-labelledby="timeline-title"
         >
           <div class="timeline-editor-heading">
-            <h2 id="timeline-title">Your chronology</h2>
+            <h2 id="timeline-title">Chronology of reported events</h2>
             <span id="entry-count" class="count">0</span>
           </div>
           <p class="timeline-help">
@@ -184,18 +192,18 @@
     </main>
     <dialog id="timeline-create-dialog">
       <form id="timeline-create-form">
-        <h2>New personal record</h2>
+        <h2>New report</h2>
         <label for="timeline-title-input">Title</label
         ><input
           id="timeline-title-input"
           maxlength="120"
-          placeholder="My experiences since April 2021"
+          placeholder="Report chronology — April 2021 onward"
           required
         />
         <div class="dialog-actions">
           <button id="close-create" class="secondary" type="button">
             Cancel</button
-          ><button class="primary" type="submit">Create record</button>
+          ><button class="primary" type="submit">Create report</button>
         </div>
       </form>
     </dialog>
