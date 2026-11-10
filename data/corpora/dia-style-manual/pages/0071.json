@@ -1,0 +1,54 @@
+{
+  "pdf_page": 71,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single centered epigraph block on otherwise blank page; header top left, footer text bottom left.",
+  "text": "[ILLEGIBLE]\n\nSocial Security is a government program;\nsocial security might refer to whether you have\na date Friday night.\n\n—Bill Walsh, Yes, I Could Care Less: How to Be a\nLanguage Snob Without Being a Jerk\n\n[ILLEGIBLE]",
+  "word_count": 37,
+  "review_required": true,
+  "review_flags": [
+    "illegible_text"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 34,
+      "token_recall": 1.0,
+      "token_precision": 0.918918918918919,
+      "missing_tokens": {}
+    },
+    "tesseract": {
+      "word_count": 36,
+      "token_recall": 0.9444444444444444,
+      "token_precision": 0.918918918918919,
+      "missing_tokens": {
+        "ww": 1,
+        "wall": 1
+      }
+    }
+  },
+  "embedded_ocr": "Social Security is a government program;\nsocial security might refer to whether you have\na date Friday night.\n\n                    -   Bill Walsh, Yes, / Could Care Less: How to Be a\n                          Language Snob Without Being a jerk",
+  "tesseract_ocr": "WW\n\nSocial Security is a government program;\nsocial security might refer to whether you have\na date Friday night.\n\n—Bill Walsh, Yes, | Could Care Less: How to Be a\nLanguage Snob Without Being a Jerk\n\nwall",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 816,
+    "total_tokens": 4143,
+    "prompt_tokens_details": {
+      "cached_tokens": 3200
+    },
+    "neurons": 94.22725677490234
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 83.38,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    70,
+    71,
+    72
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

@@ -1,0 +1,59 @@
+{
+  "pdf_page": 6,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "1. Top-right header: \"UNC ASSIFIED\"\n2. Top-left header: \"FOREWORD\"\n3. Main title: \"DIA Style Manual for Intelligence Production\"\n4. Body paragraph 1\n5. Body paragraph 2\n6. Body paragraph 3\n7. Body paragraph 4\n8. Boxed text: \"(b)(3) 10 USC 424\"\n9. Bottom-center page number: \"iii\"\n10. Bottom-right footer: \"UNC ASSIFIED\"",
+  "text": "FOREWORD\nUNC ASSIFIED\n\nDIA Style Manual for Intelligence Production\n\nDefense Intelligence producers are more than analysts; they are also professional writers. Despite various new media and technological developments, writing is still the principal medium through which the Agency conveys its information, ideas, and concerns to customers. If our written products are to have the impact and inspire the confidence they warrant, they need to be delivered in a well-crafted package.\n\nThis manual is the authoritative reference to help us create that package. It sets Agency standards for written intelligence production, minimizing the guesswork on capitalization, numbers, abbreviations, and other style points. Consequently, intelligence producers can focus on crafting effective arguments to support analytic judgments.\n\nThe DIA Style Manual for Intelligence Production has been in use for decades. The manual's executive agent, the Directorate for Analysis, refines the guidance as Intelligence Community standards develop and the language evolves. The U.S. Government Printing Office Style Manual served as the basis for most of the guidance in this manual, and other references provided additional direction, notably The Gregg Reference Manual.\n\nAs professional analysts, we focus every day on maintaining subject matter expertise, but communicating that expertise requires us to maintain excellent writing skills. DIA must convey a Defense Intelligence message that is concise, precise, and compelling. This manual is a key tool in our arsenal as we execute our mission and ensure we meet the highest possible standards.\n\n(b)(3) 10 USC 424\n\niii\nUNC ASSIFIED",
+  "word_count": 246,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 244,
+      "token_recall": 0.9795081967213115,
+      "token_precision": 0.9715447154471545,
+      "missing_tokens": {
+        "assll": 2,
+        "f": 1,
+        "i": 1,
+        "d": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 243,
+      "token_recall": 0.9835390946502057,
+      "token_precision": 0.9715447154471545,
+      "missing_tokens": {
+        "assif": 2,
+        "eid": 1,
+        "d": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC  ASSll-  f I)\n\nFOREWORD\n\n\n\n\n\n    DIA Style Manual for Intelligence Production\n\n        Defense Intelligence producers are more than analysts; they are also professional writers.\n         Despite various new media and technological developments, writing is still the principal\n       medium through which the Agency conveys its information, ideas, and concerns to\n         customers. If our written products are to have the impact and inspire the confidence they\n         warrant, they need to be delivered in a well-crafted package.\n\n         This manual is the authoritative reference to help us create that package. It sets Agency\n         standards for written intelligence production, minimizing the guesswork on capitalization.\n        numbers, abbreviations, and other style points. Consequently, intelligence producers can\n         focus on crafting effective arguments to support analytic judgments.\n\n       The DIA Style Manual for Intelligence Production has been in use for decades. The manual's\n         executive agent, the Directorate for Analysis, refines the guidance as Intelligence Community\n         standards develop and the language evolves. The U.S. Government Printing Office Style\n        Manual served as the basis for most of the guidance in this manual, and other references\n         provided additional direction, notably The Gregg Reference Manual.\n\n       As professional analysts, we focus every day on maintaining subject matter expertise, but\n        communicating that expertise requires us to maintain excellent writing skills. DIA must convey a\n        Defense Intelligence message that is concise, precise, and compelling. This manual is a key tool\n            in our arsenal as we execute our mission and ensure we meet the highest possible standards.\n\n\n\n\n\n                                                                                                                   iii                                UNC  ASSll- D",
+  "tesseract_ocr": "UNC ASSIF EID\nFOREWORD\n\nDIA Style Manual for Intelligence Production\n\nDefense Intelligence producers are more than analysts; they are also professional writers.\nDespite various new media and technological developments, writing is still the principal\nmedium through which the Agency conveys its information, ideas, and concerns to\ncustomers. If our written products are to have the impact and inspire the confidence they\nwarrant, they need to be delivered in a well-crafted package.\n\nThis manual is the authoritative reference to help us create that package. It sets Agency\nstandards for written intelligence production, minimizing the guesswork on capitalization,\nnumbers, abbreviations, and other style points. Consequently, intelligence producers can\nfocus on crafting effective arguments to support analytic judgments.\n\nThe DIA Style Manual for Intelligence Production has been in use for decades. The manual’s\nexecutive agent, the Directorate for Analysis, refines the guidance as Intelligence Community\nstandards develop and the language evolves. The U.S. Government Printing Office Style\nManual served as the basis for most of the guidance in this manual, and other references\nprovided additional direction, notably The Gregg Reference Manual.\n\nAs professional analysts, we focus every day on maintaining subject matter expertise, but\ncommunicating that expertise requires us to maintain excellent writing skills. DIA must convey a\nDefense Intelligence message that is concise, precise, and compelling. This manual is a key tool\nin our arsenal as we execute our mission and ensure we meet the highest possible standards.\n\niii UNC ASSIF!) D",
+  "layout_usage": {
+    "prompt_tokens": 1103,
+    "completion_tokens": 103,
+    "total_tokens": 1206,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "neurons": 41.31818389892578
+  },
+  "transcription_usage": {
+    "prompt_tokens": 1349,
+    "completion_tokens": 298,
+    "total_tokens": 1647,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 64.16836547851562
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 6.11,
+  "ocr_consensus_missing_tokens": {}
+}

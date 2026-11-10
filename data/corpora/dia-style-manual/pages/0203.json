@@ -1,0 +1,107 @@
+{
+  "pdf_page": 203,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header, footer, and chapter heading.",
+  "text": "UNC ASSIFIED\n\nCHAPTER 7\n\nmadam, mesdames\nmadcap\nmade-over (um)\nmade-up (um)\nmadras cloth\nmadrassa(s)\nmagneto (cf)\n    magneto-optics\n    rest one word\nmailbag\nmailbox\nmail-order (um)\nmainframe\nmainland\nmain line (literal)\n    mainline (nonliteral)\nmainmast\nmainsail\nmainsheet\nmainspring\nmainstay\nmainstream (nonliteral)\nmaintop\nmain yard\nmajor-domo\nmajor-leaguer\nmajor-minor\nmake-believe (adj, n)\nmakefast (n)\nmakeshift\nmakeup (adj, n)\nmake-work\nmaking up\nmal (cf)\n    all one word\nmalware\nmanageable\nmanager-director\nman-day\nmaneater\nmaneuver\nmanhandle\nmanhole\nman-hour\nmanic-depressive\nmanifold\nmanila envelope\nman in the street\nmankind\nmanmade (adj)\nman-of-war\n\nman-portable (um)\nmanpower\nmantel (shelf)\n    mantle (cloak)\nmany-colored (um)\nman-year\nmanyfold\nmany-sided (um)\nmapmaker\nmapreading\nmarijuana\nmarkdown (adj, n)\nmarketplace\nmarkoff (adj, n)\nmarkshot\nmarkup (adj, n)\nmarshaled, -ing\nmarshaler\nmartial law\nmarveled, -ing\nmarvelous\nMarxism\nmashup (adj, n)\nmason jar\nmass-casualty (um)\nmass-produce (v)\nmaster at arms\nmastermind\nmaster of ceremonies\nmaster's degree\nmasterstroke\nmasthead\nmatchhead\nmatchstick\nmatrix, matrices\nmatter-of-fact (adj)\nmaxi (pref)\n    all one word\nmaximum, maximums\nmaybe (adv)\nMay Day (1 May)\n    mayday (distress call)\nM-day\nmeager\nmealtime\nmean-spirited (um)\nmean time (astronomical)\n    meantime (meanwhile)\nmeanwhile\nmeasurable\nmeatpacking\n\nmecca (center of\n    interest, not the city)\nmechanico (cf)\n    all one word\nmedaled, -ing\nmedalist\nmedieval\nmedio (cf)\n    all one word\nmedium, media\nmedium and high\n    altitudes\nmedium- and\n    high-altitude (adj)\nmedium-to-high altitude (n)\nmedium- to high-\n    altitude (adj)\nmedium-sized (um)\nmeetingplace\nmega (cf)\n    megabyte\n    megadose\n    megaproject\n    all one word\nmegalo (cf)\n    all one word\nmeltdown (n, um)\nmeltwater\nmember-state (adj)\nmember state (n)\nmemento(s)\nmemorandum,\n    memorandums\nmerchant ship\nmeso (cf)\n    all one word\nmeshall\nmess kit\nmess-up (adj, n)\nmeta (pref)\n    metadata\n    metatag\n    all one word\nmetalammonium\nmetal-clad (um)\nmetal-coated (um)\nmetal-cutting (um)\nmetaled, -ing\nmetal-lined (um)\nmetalworker\nmetalworking\n\nUNC ASSIFIED\n\n190",
+  "word_count": 314,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 315,
+      "token_recall": 0.9555555555555556,
+      "token_precision": 0.9585987261146497,
+      "missing_tokens": {
+        "al": 3,
+        "uncl": 2,
+        "d": 2,
+        "assif": 1,
+        "lf": 1,
+        "auone": 1,
+        "messhall": 1,
+        "ahone": 1,
+        "i": 1,
+        "assiflf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 312,
+      "token_recall": 0.9807692307692307,
+      "token_precision": 0.9745222929936306,
+      "missing_tokens": {
+        "unclassified": 1,
+        "unci": 1,
+        "assififd": 1,
+        "i": 1,
+        "messhall": 1,
+        "messkit": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSIF lf D\n\n      CHAPTER 7\n\n\n              madam, mesdames              man-portable (um)             mecca (center of\n              madcap                     manpower                            interest, not the city)\n               made-over (um)                 mantel (shelf)                  mechanico (cf)\n               made-up (um)                     mantle (cloak)                      al/one word\n               madras cloth                    many-colored (um)              medaled. -ing\n                 madrassa(s)                    man-year                         medalist\n               magneto (cf)                    manyfold                        medieval\n                  magneto-optics                many-sided (um)               medio (cf)\n                        rest one word                mapmaker                                     all one word\n                 mailbag                        mapreading                   medium, media\n                mailbox                          marijuana                   medium and high\n                 mail-order (um)               markdown (adj, n)                    altitudes\n                mainframe                      marketplace                  medium- and\n                 mainland                        markoff (adj, n)                       high-altitude (adj)\n                main line (literal)                markshot                      medium-to-high altitude (n)\n                    mainline (nonliteral)           markup (adj, n)                medium- to high·\n               mainmast                        marshaled, -Ing                       altitude (adj)\n                   mainsail                         marshaler                      medium-sized (um)\n                mainsheet                         martial law                      meetingplace\n                 mainspring                       marveled, -ing                mega (cf)\n                 mainstay                       marvelous                      megabyte\n                mainstream (nonliteral)          Marxism                       megadose\n                maintop                     mashup (adj. n)                   megaproject\n               main yard                    mason jar                            al/one word\n               major-domo                     mass-casualty (um)              megalo (cf)\n                 major-leaguer                  mass-produce (v)                             all one word\n                major-minor                    master at arms                meltdown (n, um)\n                 make-believe (adj, n)             mastermind                    meltwater\n                makefast (n)                    master of ceremonies           member-state (adj)\n                 makeshift                        master's degree              member state (n)\n              makeup (adj, n)                  masterstroke                  memento(s)\n               make-work                    masthead                   memorandum.\n                making up                     matchhead                   memorandums\n                mal (cf)                           matchstick                     merchant ship\n                     al/one word                       matrix. matrices              meso (cf)\n               malware                           matter-of-fact (adj)                aUone word\n                manageable                    maxi (pref)                       messhall\n                 manager-director                aHone word                  mess kit\n               man-day                     maximum, maximums           mess-up (adj, n)\n               maneater                    maybe (adv)                   meta (pref)\n               maneuver                   May Day (I May)                 metadata\n               manhandle                     mayday (distress call)            metatag\n               manhole                     M-day                                           all one word\n               man-hour                    meager                     metalammonium\n                 manic-depressive                mealtime                         metal-clad (um)\n                  manifold                          mean-spirited (um)               metal-coated (um)\n                  manila envelope              mean time (astronomical)          metal-cutting (um)\n             man in the street                 meantime (meanwhile)          metaled, ·ing\n                mankind                       meanwhile                        metal-lined (um)\n             manmade (adj)                  measurable                    metalworker\n                man-of-war                     meatpacking                    metalworking\n\n\n\n\nUNCl ASSIFlf D                                         190",
+  "tesseract_ocr": "UNCLASSIFIED\n\nCHAPTER 7\n\nUNCI ASSIFIFD\n\nmadam, mesdames\nmadcap\nmade-over (um)\nmade-up (um)\nmadras cloth\nmadrassa(s)\nmagneto (cf)\nmagneto-optics\nrest one word\nmailbag\nmailbox\nmail-order (um)\nmainframe\nmainland\nmain line (literal)\nmainline (nonliteral)\nmainmast\nmainsail\nmainsheet\nmainspring\nmainstay\nmainstream (nonliteral)\nmaintop\nmain yard\nmajor-domo\nmajor-leaguer\nmajor-minor\nmake-believe (adj, n)\nmakefast (n)\nmakeshift\nmakeup (adj, n)\nmake-work\nmaking up\nmal (cf)\nall one word\nmalware\nmanageable\nmanager-director\nman-day\nmaneater\nmaneuver\nmanhandle\nmanhole\nman-hour\nmanic-depressive\nmanifold\nmanila envelope\nman in the street\nmankind\nmanmade (adj)\nman-of-war\n\nman-portable (um)\nmanpower\nmantel (shelf)\nmantle (cloak)\nmany-colored (um)\nman-year\nmanyfold\nmany-sided (um)\nmapmaker\nmapreading\nmarijuana\nmarkdown (adj, n)\nmarketplace\nmarkoff (adj, n)\nmarkshot\nmarkup (adj, n)\nmarshaled, -ing\nmarshaler\nmartial law\nmarveled, -ing\nmarvelous\nMarxism\nmashup (adj, n)\nmason jar\nmass-casualty (um)\nmass-produce (v)\nmaster at arms\nmastermind\nmaster of ceremonies\nmaster's degree\nmasterstroke\nmasthead\nmatchhead\nmatchstick\nmatrix, matrices\nmatter-of-fact (adj)\nmaxi (pref)\nall one word\nmaximum, maximums\nmaybe (adv)\nMay Day (i May)\nmayday (distress call)\nM-day\nmeager\nmealtime\nmean-spirited (um)\nmean time (astronomical)\nmeantime (meanwhile)\nmeanwhile\nmeasurable\n\nmeatpacking\n\n190\n\nmecca (center of\n\ninterest, not the city)\nmechanico (cf)\n\nall one word\nmedaled, -ing\nmedalist\nmedieval\nmedio (cf)\n\nall one word\nmedium, media\nmedium and high\n\naltitudes\nmedium- and\n\nhigh-altitude (adj)\nmedium-to-high altitude (n)\nmedium- to high-\n\naltitude (adj)\nmedium-sized (um)\nmeetingplace\nmega (cf)\n\nmegabyte\n\nmegadose\n\nmegaproject\n\nall one word\nmegalo (cf)\n\nall one word\nmeltdown (n, um)\nmeltwater\nmember-state (adj)\nmember state (n)\nmemento(s)\nmemorandum,\n\nmemorandums\nmerchant ship\nmeso (cf)\n\nall one word\nmesshall\nmesskit\nmess-up (adj, n)\nmeta (pref)\n\nmetadata\n\nmetatag\n\nall one word\nmetalammonium\nmetal-clad (um)\nmetal-coated (um)\nmetal-cutting (um)\nmetaled, -ing\nmetal-lined (um)\nmetalworker\nmetalworking",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2547,
+    "total_tokens": 5874,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 363.45928955078125
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 20.75,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    202,
+    203,
+    204
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "messhall": 1
+  },
+  "original_vision_text": "UNC ASSIFIED\n\nCHAPTER 7\n\nmadam, mesdames\nmadcap\nmade-over (um)\nmade-up (um)\nmadras cloth\nmadrassa(s)\nmagneto (cf)\n    magneto-optics\n    rest one word\nmailbag\nmailbox\nmail-order (um)\nmainframe\nmainland\nmain line (literal)\n    mainline (nonliteral)\nmainmast\nmainsail\nmainsheet\nmainspring\nmainstay\nmainstream (nonliteral)\nmaintop\nmain yard\nmajor-domo\nmajor-leaguer\nmajor-minor\nmake-believe (adj, n)\nmakefast (n)\nmakeshift\nmakeup (adj, n)\nmake-work\nmaking up\nmal (cf)\n    all one word\nmalware\nmanageable\nmanager-director\nman-day\nmaneater\nmaneuver\nmanhandle\nmanhole\nman-hour\nmanic-depressive\nmanifold\nmanila envelope\nman in the street\nmankind\nmanmade (adj)\nman-of-war\n\nman-portable (um)\nmanpower\nmantel (shelf)\n    mantle (cloak)\nmany-colored (um)\nman-year\nmanyfold\nmany-sided (um)\nmapmaker\nmapreading\nmarijuana\nmarkdown (adj, n)\nmarketplace\nmarkoff (adj, n)\nmarkshot\nmarkup (adj, n)\nmarshaled, -ing\nmarshaller\nmartial law\nmarveled, -ing\nmarvelous\nMarxism\nmashup (adj, n)\nmason jar\nmass-casualty (um)\nmass-produce (v)\nmaster at arms\nmastermind\nmaster of ceremonies\nmaster's degree\nmasterstroke\nmasthead\nmatchhead\nmatchstick\nmatrix, matrices\nmatter-of-fact (adj)\nmaxi (pref)\n    all one word\nmaximum, maximums\nmaybe (adv)\nMay Day (1 May)\n    mayday (distress call)\nM-day\nmeager\nmealtime\nmean-spirited (um)\nmean time (astronomical)\n    meantime (meanwhile)\nmeanwhile\nmeasurable\nmeatpacking\n\nmecca (center of\n    interest, not the city)\nmechanico (cf)\n    all one word\nmedaled, -ing\nmedalist\nmedieval\nmedio (cf)\n    all one word\nmedium, media\nmedium and high\n    altitudes\nmedium- and\n    high-altitude (adj)\nmedium-to-high altitude (n)\nmedium- to high-\n    altitude (adj)\nmedium-sized (um)\nmeetingplace\nmega (cf)\n    megabyte\n    megadose\n    megaproject\n    all one word\nmegalo (cf)\n    all one word\nmeltdown (n, um)\nmeltwater\nmember-state (adj)\nmember state (n)\nmemento(s)\nmemorandum,\n    memorandums\nmerchant ship\nmeso (cf)\n    all one word\nmeshall\nmesskit\nmess-up (adj, n)\nmeta (pref)\n    metadata\n    metatag\n    all one word\nmetalamonium\nmetal-clad (um)\nmetal-coated (um)\nmetal-cutting (um)\nmetaled, -ing\nmetal-lined (um)\nmetalworker\nmetalworking\n\nUNC ASSIFIED\n\n190",
+  "before_proofread_text": "UNC ASSIFIED\n\nCHAPTER 7\n\nmadam, mesdames\nmadcap\nmade-over (um)\nmade-up (um)\nmadras cloth\nmadrassa(s)\nmagneto (cf)\n    magneto-optics\n    rest one word\nmailbag\nmailbox\nmail-order (um)\nmainframe\nmainland\nmain line (literal)\n    mainline (nonliteral)\nmainmast\nmainsail\nmainsheet\nmainspring\nmainstay\nmainstream (nonliteral)\nmaintop\nmain yard\nmajor-domo\nmajor-leaguer\nmajor-minor\nmake-believe (adj, n)\nmakefast (n)\nmakeshift\nmakeup (adj, n)\nmake-work\nmaking up\nmal (cf)\n    all one word\nmalware\nmanageable\nmanager-director\nman-day\nmaneater\nmaneuver\nmanhandle\nmanhole\nman-hour\nmanic-depressive\nmanifold\nmanila envelope\nman in the street\nmankind\nmanmade (adj)\nman-of-war\n\nman-portable (um)\nmanpower\nmantel (shelf)\n    mantle (cloak)\nmany-colored (um)\nman-year\nmanyfold\nmany-sided (um)\nmapmaker\nmapreading\nmarijuana\nmarkdown (adj, n)\nmarketplace\nmarkoff (adj, n)\nmarkshot\nmarkup (adj, n)\nmarshaled, -ing\nmarshaller\nmartial law\nmarveled, -ing\nmarvelous\nMarxism\nmashup (adj, n)\nmason jar\nmass-casualty (um)\nmass-produce (v)\nmaster at arms\nmastermind\nmaster of ceremonies\nmaster's degree\nmasterstroke\nmasthead\nmatchhead\nmatchstick\nmatrix, matrices\nmatter-of-fact (adj)\nmaxi (pref)\n    all one word\nmaximum, maximums\nmaybe (adv)\nMay Day (1 May)\n    mayday (distress call)\nM-day\nmeager\nmealtime\nmean-spirited (um)\nmean time (astronomical)\n    meantime (meanwhile)\nmeanwhile\nmeasurable\nmeatpacking\n\nmecca (center of\n    interest, not the city)\nmechanico (cf)\n    all one word\nmedaled, -ing\nmedalist\nmedieval\nmedio (cf)\n    all one word\nmedium, media\nmedium and high\n    altitudes\nmedium- and\n    high-altitude (adj)\nmedium-to-high altitude (n)\nmedium- to high-\n    altitude (adj)\nmedium-sized (um)\nmeetingplace\nmega (cf)\n    megabyte\n    megadose\n    megaproject\n    all one word\nmegalo (cf)\n    all one word\nmeltdown (n, um)\nmeltwater\nmember-state (adj)\nmember state (n)\nmemento(s)\nmemorandum,\n    memorandums\nmerchant ship\nmeso (cf)\n    all one word\nmeshall\nmesskit\nmess-up (adj, n)\nmeta (pref)\n    metadata\n    metatag\n    all one word\nmetalamonium\nmetal-clad (um)\nmetal-coated (um)\nmetal-cutting (um)\nmetaled, -ing\nmetal-lined (um)\nmetalworker\nmetalworking\n\nUNC ASSIFIED\n\n190",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "marshaller",
+        "new": "marshaler",
+        "reason": "Image shows 'marshaler' with a single l"
+      },
+      {
+        "old": "messkit",
+        "new": "mess kit",
+        "reason": "Image shows two words 'mess kit'"
+      },
+      {
+        "old": "metalamonium",
+        "new": "metalammonium",
+        "reason": "Image shows 'metalammonium' with double m"
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8044,
+      "completion_tokens": 196,
+      "total_tokens": 8240,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "neurons": 233.9214630126953
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

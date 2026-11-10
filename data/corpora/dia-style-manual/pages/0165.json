@@ -1,0 +1,64 @@
+{
+  "pdf_page": 165,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with header, body text, and a long two-column indented example list; footer with page number.",
+  "text": "UNCI ASSIFI D\n\nCHAPTER 7\n\nLess frequently, cyber also may be joined by a hyphen to another word when the combined term is being used as a unit modifier—for example, cyber-related data. When in doubt, follow the current trend of joining the terms as a solid word.\n\nCompounds ending in the following usually are solid when the initial word has one syllable. (When the initial word has multiple syllables, the compound is less often solid: spaceborne, but satellite-borne, helicopter-borne.)\n\nboard (cardboard)\tperson (salesperson)\nboat (rowboat)\tpiece (fieldpiece)\nbook (textbook)\tplane (airplane)\nborne (bloodborne; foodborne;\tpower (airpower)\n  spaceborne; waterborne; but\tproof (blastproof)\n  tick-borne; vector-borne; food-,\troom (chartroom)\n  water-, and vector-borne)\tshop (toolshop)\nbound (landbound)\tsite (damsite)\nbox (gearbox)\tsmith (gunsmith)\nboy (lowboy)\tstone (lodestone)\ncraft (aircraft)\tstore (bookstore)\nfield (airfield)\ttight (airtight)\nfish (crawfish)\ttime (halftime)\ngirl (schoolgirl)\tward (homeward)\ngrower (foodgrower)\twater (bluewater; freshwater\nheaded (clearheaded)\t  [adjective]; groundwater; saltwater;\nhearted (halfhearted)\t  seawater; wastewater;\nholder (shareholder)\t  but drinking water; fresh water\nhouse (boathouse)\t  [noun]; surface water; well\nkeeper (beekeeper)\t  water [noun and adjective])\nkeeping (bookkeeping)\tway (seaway; waterway)\nland (farmland)\twide (worldwide)\nlight (moonlight)\twise (edgewise)\nlike (boxlike)\twoman (spokeswoman)\nline (pipeline)\twood (firewood)\nload (boatload)\twork (artwork)\nmaker (automaker)\tworker (pieceworker)\nmaking (cementmaking)\tworking (woodworking)\nman (airman)\tworm (ringworm)\nmate (teammate)\tworthy (seaworthy)\nmonger (scaremonger)\twriter (speechwriter)\nover (crossover)\twriting (checkwriting)\nowner (homeowner)\tyard (shipyard)\n\nWrite solid the compounds of any, every, no, or some with body, thing, or where. When one is the second element, write the compound as two words if it means a particular person or thing. Always write no one as two words to avoid mispronunciation.\n\nanybody\tnowhere\nanything\tsomeone\nbut: Anyone can be in charge, and any one of you can volunteer.\n\nUNCI ASSIFI D\t152",
+  "word_count": 298,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 299,
+      "token_recall": 0.9698996655518395,
+      "token_precision": 0.9731543624161074,
+      "missing_tokens": {
+        "uncl": 1,
+        "ass": 1,
+        "if": 1,
+        "frequendy": 1,
+        "tenn": 1,
+        "fannland": 1,
+        "ainnan": 1,
+        "assif": 1,
+        "lf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 294,
+      "token_recall": 0.9863945578231292,
+      "token_precision": 0.9731543624161074,
+      "missing_tokens": {
+        "assi": 1,
+        "tf": 1,
+        "unclassified": 1,
+        "gin": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASS    If  )\n\n      CHAPTER 7\n\n\n                  Less frequendy, cyber also may be joined by a hyphen to another word when the combined tenn is\n                 being used as a unit modifier-  for example. cyber-related data. When in doubt, follow the current\n                 trend of joining the terms as a solid word.\n\n             Compounds ending in the following usually are solid when the initial word has one syllable.\n             {When the initial word has multiple syllables, the compound is less often solid: spaceborne,\n                   but satellite-borne, helicopter-borne.)\n\n                   board (cardboard)                               person (salesperson)\n                   boat (rowboat)                                     piece (fieldpiece)\n                 book (textbook)                                   plane (airplane)\n                   borne (bloodborne: foodborne;                power (airpower)\n                      spaceborne; waterborne; but                   proof (blastproof)\n                         tick-borne: vector-borne; food-.              room (chartroom)\n                        water-, and vector-borne)                     shop (toolshop)\n                  bound (landbound}                                        site (damsite)\n                  box (gearbox)                                     smith (gunsmith)\n                  boy (lowboy)                                    stone (lodestone)\n                         craft (aircraft)                                      store (bookstore)\n                            field (airfield)                                              tight (airtight)\n                           fish ( crawfish)                                     time (halftime)\n                              girl (schoolgirl)                               ward (homeward}\n                  grower (foodgrower)                           water (bluewater; freshwater\n                   headed (clearheaded)                                               [adjective); groundwater: saltwater;\n                    hearted (halfhearted)                                  seawater; wastewater;\n                    holder (shareholder)                                    but drinking water; fresh water\n                   house (boathouse)                                             [noun); surface water; well\n                   keeper (beekeeper)                                 water [noun and adjective])\n                     keeping (bookkeeping)                        way (seaway; waterway)\n                      land (fannland)                                 wide (worldwide)\n                           light (moonlight)                                  wise (edgewise)\n                           like (boxlike)                            woman (spokeswoman)\n                          line (pipeline)                            wood (firewood)\n                     load (boatload)                             work (artwork)\n                  maker (automaker)                            worker (pieceworker)\n                   making ( cementmaking)                          working (woodworking)\n                man (ainnan)                           worm (ringworm)\n                  mate (teammate)                              worthy (seaworthy)\n                 monger (scaremonger)                             writer (speechwriter)\n                    over (crossover)                                      writing (checkwriting)\n                 owner (homeowner)                              yard (shipyard)\n               Write solid the compounds of any. every, no, or some with body, thing. or where. When one Is the second\n                 element. write the compound as two words if it means a particular person or thing. Always write no\n                 one as two words to avoid mispronunciation.\n                   anybody                              nowhere\n                      anything                             someone\n                           but: Anyone can be in charge, and any one of you can volunteer.\n\n\n\n\nUNCI ASSIF lf D                                          152",
+  "tesseract_ocr": "UNCI ASSI tf >\n\nCHAPTER 7\n\nUNCLASSIFIED\n\nLess frequently, cyber also may be joined by a hyphen to another word when the combined term is\nbeing used as a unit modifier—for example, cyber-related data. When in doubt, follow the current\n\ntrend of joining the terms as a solid word.\n\nCompounds ending in the following usually are solid when the initial word has one syllable.\n(When the initial word has multiple syllables, the compound is less often solid: spaceborne,\n\nbut satellite-borne, helicopter-borne.)\n\nboard (cardboard)\n\nboat (rowboat)\n\nbook (textbook)\n\nborne (bloodborne; foodborne;\nspaceborne; waterborne; but\ntick-borne; vector-borne; food-,\nwater-, and vector-borne)\n\nbound (landbound)\n\nbox (gearbox)\n\nboy (lowboy)\n\ncraft (aircraft)\n\nfield (airfield)\n\nfish (crawfish)\n\ngin (schoolgirl)\n\ngrower (foodgrower)\n\nheaded (clearheaded)\n\nhearted (halfhearted)\n\nholder (shareholder)\n\nhouse (boathouse)\n\nkeeper (beekeeper)\n\nkeeping (bookkeeping)\n\nland (farmland)\n\nlight (moonlight)\n\nlike (boxlike)\n\nline (pipeline)\n\nload (boatload)\n\nmaker (automaker)\n\nmaking (cementmaking)\n\nman (airman)\n\nmate (teammate)\n\nmonger (scaremonger)\n\nover (crossover)\n\nowner (homeowner)\n\nperson (salesperson)\n\npiece (fieldpiece)\n\nplane (airplane)\n\npower (airpower)\n\nproof (blastproof)\n\nroom (chartroom)\n\nshop (toolshop)\n\nsite (damsite)\n\nsmith (gunsmith)\n\nstone (lodestone)\n\nstore (bookstore)\n\ntight (airtight)\n\ntime (halftime)\n\nward (homeward)\n\nwater (bluewater; freshwater\n[adjective]; groundwater; saltwater;\n\nseawater; wastewater;\nbut drinking water; fresh water\n\n[noun]; surface water; well\nwater [noun and adjective])\nway (seaway; waterway)\nwide (worldwide)\nwise (edgewise)\nwoman (spokeswoman)\nwood (firewood)\nwork (artwork)\nworker (pieceworker)\nworking (woodworking)\nworm (ringworm)\nworthy (seaworthy)\nwriter (speechwriter)\nwriting (checkwriting)\nyard (shipyard)\n\nWrite solid the compounds of any, every, no, or some with body, thing, or where. When one is the second\nelement, write the compound as two words if it means a particular person or thing. Always write no\n\none as two words to avoid mispronunciation.\n\nnowhere\nsomeone\nbut: Anyone can be in charge, and any one of you can volunteer.\n\n152",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2009,
+    "total_tokens": 5336,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 303.0578308105469
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 25.29,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    163,
+    164,
+    165
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

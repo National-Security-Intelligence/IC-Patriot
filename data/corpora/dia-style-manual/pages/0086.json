@@ -1,0 +1,54 @@
+{
+  "pdf_page": 86,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Mostly blank page; small header at top right, centered chapter title, footer with page number and small text at bottom right.",
+  "text": "[ILLEGIBLE]\n\nCHAPTER 4: Numbers\n\n73\n[ILLEGIBLE]",
+  "word_count": 6,
+  "review_required": true,
+  "review_flags": [
+    "illegible_text"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 3,
+      "token_recall": 0.3333333333333333,
+      "token_precision": 0.16666666666666666,
+      "missing_tokens": {
+        "chapter4": 1,
+        "numben": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 4,
+      "token_recall": 1.0,
+      "token_precision": 0.6666666666666666,
+      "missing_tokens": {}
+    }
+  },
+  "embedded_ocr": "CHAPTER4: Numben\n\n\n\n\n\n73",
+  "tesseract_ocr": "73\n\nCHAPTER 4: Numbers",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 463,
+    "total_tokens": 3790,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 136.1138153076172
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 11.83,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    85,
+    86,
+    87
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

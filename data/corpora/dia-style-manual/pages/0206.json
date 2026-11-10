@@ -1,0 +1,85 @@
+{
+  "pdf_page": 206,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header, footer, and a vertical sidebar at right; left column first, then middle, then right, then sidebar.",
+  "text": "UNC ASSIFIED\n\nnewsphoto\nnewsprint\nnewsreader\nnewsreel\nnewssheet\nnewsstand\nnewsstory\nnewsweekly\nnewsworthy\nnewton\nnext-generation (adj)\nnext of kin\nnickel\nnickelplate\nnickel-plated (um)\nnickeltype\nnickname\nnightclub\nnight editor\nnight-fly (aviation) (v)\nnight-flying (um)\nnightlife\nnightlong (um)\nnight school\nnight shift\nnightstick\nnighttime\nnight-vision (um)\nnightworker\nnimbostratus\nninefold\nnine-lived (um)\nnitpick, -ing\nnitro (cf)\n    nitro-hydro-carbon\n    rest one word\nno-account (adj, n)\nnoble-minded (um)\nnoblesse oblige\nnobody\nno-confidence (um)\nno-fault (adj)\nno-first-use (um)\nno-fly zone (adj, n)\nno-go (adj, n)\nno-good (n, um)\nno-hitter (n)\nnoisemaker\nnoisemaking\n\nno man's land\nnom(s) de guerre\nnom(s) de plume\nnon (cf)\n    non-air-transportable\n    nonaligned\n    non-civil-service\n    noncommissioned\n    noncommunist\n    non-Communist Party\n    noncontrol\n    non-DIA (etc)\n    nondivisional\n    non-European (etc)\n    nonferrous\n    non-intelligence-related\n    nonlifelike\n    nonmilitary\n    nonMIRVed\n    non-missile-equipped\n    non-mission-capable\n    nonnegotiable\n    nonnuclear\n    non-nuclear-weapon state\n    non-nuclear-powered\n    non-nuclear-related\n    nonoceangoing\n    nonoil\n    non-oil-producing\n    nonoperational\n    non-party-member\n    non-rare-earth\n    non-scientific and technical\n    non-self-propelled\n    non-self-sustaining\n    non sequitur (etc)\n    nonstate\n    nonuse-of-force (adj)\n    non-U.S. NATO forces\n    as prefix, one word\nnonesuch\nnonetheless\nno-no\n    no-no's (plural)\nno-nonsense (adj)\nnoonday\nnorthbound\nnorth-central\nnortheast\nnortheastern\nnorth end\n\nnorthernmost\nnorthgoing\nnorth-northeast\nnorth-northwest\nnorth shore\nnorth-sider\nnorthward\nnorthwest\nnosecone\nnosedive\nnosedown (adj, n)\nnose-high (um)\nnosering\nnose tip\nnoseup (n, um)\nnosewheel\nno-show (adj, n)\nnotebook\nnote-taking (um)\nnote paper\nnoteworthy\nnotwithstanding\nnouveau riche,\n    nouveaux riches\nno-war/no-peace\nnowhere\nnuclear-armed (um)\nnuclear-capable (um)\nnuclear delivery (adj, n)\nnuclear-free zone\nnuclear power (adj, n)\nnuclear-powered (um)\nnuclear strike (adj, n)\nnuclear-warfighting (um)\nnuclear weapons (adj, n)\nnuclear-weapons-free zone\nnuclear weapon state\nnucleo (cf)\n    all one word\nnucleus, nuclei\nnumber-one (um) (etc)\n\nSpelling and\nCompounding\n\n193\n\nUNC ASSIFI D",
+  "word_count": 322,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 322,
+      "token_recall": 0.9813664596273292,
+      "token_precision": 0.9813664596273292,
+      "missing_tokens": {
+        "asslf": 1,
+        "j": 1,
+        "nose": 1,
+        "ring": 1,
+        "assl": 1,
+        "i": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 319,
+      "token_recall": 0.9937304075235109,
+      "token_precision": 0.984472049689441,
+      "missing_tokens": {
+        "nno": 1,
+        "assif": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSlf   J\n\n\n\n\nnewsphoto                   no man's land                  northernmost\nnewsprint                      nom(s) de guerre                northgoing\nnewsreader                    nom(s) de plume                 north-northeast\nnewsreel                     non (cf)                        north-northwest\nnewssheet                          non-air-transportable          north shore\nnewsstand                         nonaligned                      north-sider\nnewsstory                            non-civil-service              northward\nnewsweekly                     noncommissioned             northwest\nnewsworthy                    noncommunist               nosecone\nnewton                       non-Communist Party          nosedive\nnext-generation (adj)               noncontrol                 nosedown (adj, n)\nnext of kin                     non-DIA (etc)                  nose-high (um)\nnickel                                nondivisional                  nose ring\nnickelplate                      non-European (etc)            nose tip\nnickel-plated (um)                 nonferrous                  noseup (n, um)\nnickeltype                            non-intelligence-related        nosewheel\nnickname                              nonlifelike                  no-show (adj, n)\nnightclub                           nonmilitary                  notebook\nnight editor                    nonMIRVed                     note-taking (um)\nnight-fly (aviation) (v)               non-missile-equipped          note paper\nnight-flying (um)                    non-mission-capable           noteworthy\nnightlife                           nonnegotiable                  notwithstanding\nnightlong (um)                     nonnuclear                  nouveau riche,\nnight school                      non-nuclear-weapon state       nouveaux riches\nnight shift                        non-nuclear-powered          no-war/no-peace\nnightstick                           non-nuclear-related          nowhere\nnighttime                        nonoceangoing                nuclear-armed (um)\nnight-vision (um)                    nonoil                          nuclear-capable (um)\nnightworker                        non-oil-producing               nuclear delivery (adj, n)\nnimbostratus                      nonoperational                  nuclear-free zone\nninefold                        non-party-member             nuclear power (adj. n)\nnine-lived (um)                     non-rare-earth                nuclear-powered (um)\nnitpick, -ing                           non-scientific and technical      nuclear strike (adj, n)\nnitro (cf)                            non-self-propelled               nuclear-warfighting (um)\n  nitro-hydro-carbon                non-self-sustaining              nuclear weapons (adj, n)\n  rest one word                  non sequitur (etc)              nuclear-weapons-free zone\nno-account (adj, n)                 nonstate                       nuclear weapon state\nnoble-minded (um)                 nonuse-of-force (adj)           nucleo (cf)\nnoblesse oblige                    non-U.S. NATO forces                 all one word\nnobody                           as prefix, one word                nucleus, nuclei\nno-confidence (um)             nonesuch                     number-one (um) (etc)\nno-fault (adj)                     nonetheless\nno-first-use (um)               no-no\nno-fly zone (adj, n)                 no-no's (plural)\nno-go (adj. n)                   no-nonsense (adj)\nno-good (n, um)               noonday\nno-hitter (n)                   northbound\nnoisemaker                       north-central\nnoisemaking                     northeast\n                                northeastern\n                               north end\n\n\n\n\n                                        193                              UNC ASSl~I D",
+  "tesseract_ocr": "newsphoto\nnewsprint\nnewsreader\nnewsreel\nnewssheet\nnewsstand\nnewsstory\nnewsweekly\nnewsworthy\nnewton\nnext-generation (adj)\nnext of kin\nnickel\nnickelplate\nnickel-plated (um)\nnickeltype\nnickname\nnightclub\nnight editor\nnight-fly (aviation) (v)\nnight-flying (um)\nnightlife\nnightlong (um)\nnight school\nnight shift\nnightstick\nnighttime\nnight-vision (um)\nnightworker\nnimbostratus\nninefold\nnine-lived (um)\nnitpick, -ing\nnitro (cf)\nnitro-hydro-carbon\nrest one word\nno-account (adj, n)\nnoble-minded (um)\nnoblesse oblige\nnobody\nno-confidence (um)\nno-fault (adj)\nno-first-use (um)\nNno-fly zone (adj, n)\nno-go (adj, n)\nno-good (n, um)\nno-hitter (n)\nnoisemaker\nnoisemaking\n\nno man's land\n\nnom(s) de guerre\n\nnom(s) de plume\n\nnon (cf)\nnon-air-transportable\nnonaligned\nnon-civil-service\nnoncommissioned\nnoncommunist\nnon-Communist Party\nnoncontrol\nnon-DiA (etc)\nnondivisional\nnon-European (etc)\nnonferrous\nnon-intelligence-related\nnonlifelike\nnonmilitary\nnonMIRVed\nnon-missile-equipped\nnon-mission-capable\nnonnegotiable\nnonnuclear\nnon-nuclear-weapon state\nnon-nuclear-powered\nnon-nuclear-related\nnonoceangoing\nnonoil\nnon-oil-producing\nnonoperational\nnon-party-member\nnon-rare-earth\nnon-scientific and technical\nnon-self-propelled\nnon-self-sustaining\nnon sequitur (etc)\nnonstate\nnonuse-of-force (adj)\nnon-U.S. NATO forces\nas prefix, one word\n\nnonesuch\n\nnonetheless\n\nno-no\nno-no’s (plural)\n\nno-nonsense (adj)\n\nnoonday\n\nnorthbound\n\nnorth-central\n\nnortheast\n\nnortheastern\n\nnorth end\n\n193\n\nnorthernmost\nnorthgoing\nnorth-northeast\nnorth-northwest\nnorth shore\nnorth-sider\nnorthward\nnorthwest\nnosecone\nnosedive\nnosedown (adj, n)\nnose-high (um)\nnosering\nnose tip\nnoseup (n, um)\nnosewheel\nno-show (adj, n)\nnotebook\nnote-taking (um)\nnote paper\nnoteworthy\nnotwithstanding\nnouveau riche,\n\nnouveaux riches\nno-war/no-peace\nnowhere\nnuclear-armed (um)\nnuclear-capable (um)\nnuclear delivery (adj, n)\nnuclear-free zone\nnuclear power (adj, n)\nnuclear-powered (um)\nnuclear strike (adj, n)\nnuclear-warfighting (um)\nnuclear weapons (adj, n)\nnuclear-weapons-free zone\nnuclear weapon state\nnucleo (cf)\n\nall one word\nnucleus, nuclei\nnumber-one (um) (etc)\n\nUNC ASSIFi! >\n\nUNC ASSIF! D",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2448,
+    "total_tokens": 5775,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 350.94873046875
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 19.22,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    205,
+    206,
+    207
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNC ASSIFIED\n\nnewsphoto\nnewsprint\nnewsreader\nnewsreel\nnewssheet\nnewsstand\nnewsstory\nnewsweekly\nnewsworthy\nnewton\nnext-generation (adj)\nnext of kin\nnickel\nnickelplate\nnickel-plated (um)\nnickeltype\nnickname\nnightclub\nnight editor\nnight-fly (aviation) (v)\nnight-flying (um)\nnightlife\nnightlong (um)\nnight school\nnight shift\nnightstick\nnighttime\nnight-vision (um)\nnightworker\nnimbostratus\nninefold\nnine-lived (um)\nnitpick, -ing\nnitro (cf)\n    nitro-hydro-carbon\n    rest one word\nno-account (adj, n)\nnoble-minded (um)\nnoblesse oblige\nnobody\nno-confidence (um)\nno-fault (adj)\nno-first-use (um)\nno-fly zone (adj, n)\nno-go (adj, n)\nno-good (n, um)\nno-hitter (n)\nnoisemaker\nnoisemaking\n\nno man's land\nnom(s) de guerre\nnom(s) de plume\nnon (cf)\n    non-air-transportable\n    nonaligned\n    non-civil-service\n    noncommissioned\n    noncommunist\n    non-Communist Party\n    noncontrol\n    non-DIA (etc)\n    nondivisional\n    non-European (etc)\n    nonferrous\n    non-intelligence-related\n    nonlifelike\n    nonmilitary\n    nonMIRVed\n    non-missile-equipped\n    non-mission-capable\n    nonnegotiable\n    nonnuclear\n    non-nuclear-weapon state\n    non-nuclear-powered\n    non-nuclear-related\n    nonocean-going\n    nonoil\n    non-oil-producing\n    nonoperational\n    non-party-member\n    non-rare-earth\n    non-scientific and technical\n    non-self-propelled\n    non-self-sustaining\n    non sequitur (etc)\n    nonstate\n    nonuse-of-force (adj)\n    non-U.S. NATO forces\n    as prefix, one word\nnonesuch\nnonetheless\nno-no\n    no-no's (plural)\nno-nonsense (adj)\nnoonday\nnorthbound\nnorth-central\nnortheast\nnortheastern\nnorth end\n\nnorthernmost\nnorthgoing\nnorth-northeast\nnorth-northwest\nnorth shore\nnorth-sider\nnorthward\nnorthwest\nnosecone\nnosedive\nnosedown (adj, n)\nnose-high (um)\nnosering\nnose tip\nnoseup (n, um)\nnosewheel\nno-show (adj, n)\nnotebook\nnote-taking (um)\nnote paper\nnoteworthy\nnotwithstanding\nnouveau riche,\n    nouveaux riches\nno-war/no-peace\nnowhere\nnuclear-armed (um)\nnuclear-capable (um)\nnuclear delivery (adj, n)\nnuclear-free zone\nnuclear power (adj, n)\nnuclear-powered (um)\nnuclear strike (adj, n)\nnuclear-warfighting (um)\nnuclear weapons (adj, n)\nnuclear-weapons-free zone\nnuclear weapon state\nnucleo (cf)\n    all one word\nnucleus, nuclei\nnumber-one (um) (etc)\n\nSpelling and\nCompounding\n\n193\n\nUNC ASSIFI D",
+  "before_proofread_text": "UNC ASSIFIED\n\nnewsphoto\nnewsprint\nnewsreader\nnewsreel\nnewssheet\nnewsstand\nnewsstory\nnewsweekly\nnewsworthy\nnewton\nnext-generation (adj)\nnext of kin\nnickel\nnickelplate\nnickel-plated (um)\nnickeltype\nnickname\nnightclub\nnight editor\nnight-fly (aviation) (v)\nnight-flying (um)\nnightlife\nnightlong (um)\nnight school\nnight shift\nnightstick\nnighttime\nnight-vision (um)\nnightworker\nnimbostratus\nninefold\nnine-lived (um)\nnitpick, -ing\nnitro (cf)\n    nitro-hydro-carbon\n    rest one word\nno-account (adj, n)\nnoble-minded (um)\nnoblesse oblige\nnobody\nno-confidence (um)\nno-fault (adj)\nno-first-use (um)\nno-fly zone (adj, n)\nno-go (adj, n)\nno-good (n, um)\nno-hitter (n)\nnoisemaker\nnoisemaking\n\nno man's land\nnom(s) de guerre\nnom(s) de plume\nnon (cf)\n    non-air-transportable\n    nonaligned\n    non-civil-service\n    noncommissioned\n    noncommunist\n    non-Communist Party\n    noncontrol\n    non-DIA (etc)\n    nondivisional\n    non-European (etc)\n    nonferrous\n    non-intelligence-related\n    nonlifelike\n    nonmilitary\n    nonMIRVed\n    non-missile-equipped\n    non-mission-capable\n    nonnegotiable\n    nonnuclear\n    non-nuclear-weapon state\n    non-nuclear-powered\n    non-nuclear-related\n    nonocean-going\n    nonoil\n    non-oil-producing\n    nonoperational\n    non-party-member\n    non-rare-earth\n    non-scientific and technical\n    non-self-propelled\n    non-self-sustaining\n    non sequitur (etc)\n    nonstate\n    nonuse-of-force (adj)\n    non-U.S. NATO forces\n    as prefix, one word\nnonesuch\nnonetheless\nno-no\n    no-no's (plural)\nno-nonsense (adj)\nnoonday\nnorthbound\nnorth-central\nnortheast\nnortheastern\nnorth end\n\nnorthernmost\nnorthgoing\nnorth-northeast\nnorth-northwest\nnorth shore\nnorth-sider\nnorthward\nnorthwest\nnosecone\nnosedive\nnosedown (adj, n)\nnose-high (um)\nnosering\nnose tip\nnoseup (n, um)\nnosewheel\nno-show (adj, n)\nnotebook\nnote-taking (um)\nnote paper\nnoteworthy\nnotwithstanding\nnouveau riche,\n    nouveaux riches\nno-war/no-peace\nnowhere\nnuclear-armed (um)\nnuclear-capable (um)\nnuclear delivery (adj, n)\nnuclear-free zone\nnuclear power (adj, n)\nnuclear-powered (um)\nnuclear strike (adj, n)\nnuclear-warfighting (um)\nnuclear weapons (adj, n)\nnuclear-weapons-free zone\nnuclear weapon state\nnucleo (cf)\n    all one word\nnucleus, nuclei\nnumber-one (um) (etc)\n\nSpelling and\nCompounding\n\n193\n\nUNC ASSIFI D",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "nonocean-going",
+        "new": "nonoceangoing",
+        "reason": "The image shows 'nonoceangoing' as one word."
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8009,
+      "completion_tokens": 135,
+      "total_tokens": 8144,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "neurons": 226.3123779296875
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

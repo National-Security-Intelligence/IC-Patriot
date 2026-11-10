@@ -1,0 +1,84 @@
+{
+  "pdf_page": 129,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column word-substitution table with headers 'For' and 'Try'; page header 'CHAPTER 5' at top; classification markings at top-left and bottom-left; page number at bottom center.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 5\n\nFor\tTry\nlocated at\tin, at\nmajor breakthrough\tbreakthrough\nmake a decision\tdecide\nmake arrangements\tarrange\nmake preparations\tprepare\nmany in number\tmany\nmay possibly suggest\tsuggest\nmeet up with\tmeet\nmerge together\tmerge\nmore paramount\tparamount\nmore perfect\tperfect\nmost unique\tunique\nmultitude of\tmany\nnever before in the past\tnever before\nnew discovery\tdiscovery\nnew initiatives\tinitiatives\nnew recruits\trecruits\nof an indefinite nature\tindefinite\nof great importance\timportant\non a few occasions\toccasionally\non a regular basis\tconsistently, regularly\non a timely basis\tfast, quickly, rapidly\non condition that\tif\none of the last remaining\tone of the remaining\none of the purposes (reasons)\tone purpose (reason)\non the occasion of\twhen, for\non the part of\tby, for, among\nowing to the fact that\tbecause, since, hence\npare down\tpare\npassing phase\tphase\npenetrate into\tpenetrate\npersonal friend\tfriend\nplan ahead\tplan\nplan in advance\tplan\nplethora of\tmany\npressing for the imposition of a curfew\tpressing for a curfew\nprimarily focused on\tfocused on\nprior to\tbefore\nprominent and leading\tprominent\nprovided that\tif\nprovide support to\tsupport\nreason is because\treason is\nreason why\treason\nrecalled back\trecalled\nrecur again\trecur\n\nUNCLASSIFIED\n\n116",
+  "word_count": 202,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 205,
+      "token_recall": 0.9658536585365853,
+      "token_precision": 0.9801980198019802,
+      "missing_tokens": {
+        "uncl": 2,
+        "assi": 1,
+        "if": 1,
+        "s": 1,
+        "regularty": 1,
+        "assifif": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 204,
+      "token_recall": 0.9754901960784313,
+      "token_precision": 0.9851485148514851,
+      "missing_tokens": {
+        "unclassi": 1,
+        "if": 1,
+        "unci": 1,
+        "assifif": 1,
+        "fast": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSI  If  )\n\n     CHAPTER S\n\n\n                 For                               Try\n                      located at                                                 in, at\n                   major breakthrough                        breakthrough\n                 make a decision                            decide\n                 make arrangements                         arrange\n                 make preparations                         prepare\n                 many in number                       many\n                may possibly suggest                         suggest\n                 meet up with                          meet\n                  merge together                        merge\n                 more paramount                        paramount\n                 more perfect                                perfect\n                  most unique                              unique\n                     multitude of                         many\n                    never before In the past                    never before\n                new discovery                              discovery\n                new initiatives                                      initiatives\n                new recruits                                    recruits\n                    of an indefinite nature                           indefinite\n                    of great importance                        important\n                  on a few occasions                            occasionally\n                  on a regular basis                               consistently, regularty\n                  on a timely basis                                     fast, quickly, rapidly\n                  on condition that                                           if\n                 one of the last remaining                one of the remaining\n                  one of the purposes (reasons)             one purpose (reason)\n                  on the occasion of                       when, for\n                  on the part of                                   by, for, among\n                   owing to the fact that                       because, since, hence\n                    pare down                                pare\n                      passing phase                             phase\n                     penetrate into                              penetrate\n                     personal friend                                 friend\n                      plan ahead                                   plan\n                      plan in advance                              plan\n                      plethora of                          many\n                      pressing for the imposition of a curfew        pressing for a curfew\n                       primarily focused on                        focused on\n                      prior to                                   before\n                   prominent and leading                     prominent\n                     provided that                                                if\n                     provide support to                        support\n                     reason is because                          reason is\n                    reason why                                reason\n                        recalled back                                   recalled\n                      recur again                                  recur\n\n\n\nUNCl ASSIFIF )                                          116",
+  "tesseract_ocr": "UNCLASSI If >\n\nCHAPTER 5\n\nUNCI ASSIFIF >\n\nFor\nlocated at\n\nmajor breakthrough\nmake a decision\n\nmake arrangements\nmake preparations\nmany in number\n\nmay possibly suggest\nmeet up with\n\nmerge together\n\nmore paramount\nmore perfect\n\nmost unique\nmultitude of\n\nnever before in the past\nnew discovery\n\nnew initiatives\n\nnew recruits\n\nof an indefinite nature\nof great importance\non a few occasions\n\non a regular basis\n\non a timely basis\n\non condition that\n\none of the fast remaining\none of the purposes (reasons)\non the occasion of\n\non the part of\n\nowing to the fact that\npare down\n\npassing phase\npenetrate into\npersonal friend\n\nplan ahead\n\nplan in advance\nplethora of\n\npressing for the imposition of a curfew\nprimarily focused on\nprior to\n\nprominent and leading\nprovided that\n\nprovide support to\nreason is because\nreason why\n\nrecalled back\n\nrecur again\n\nTry\n\nin, at\n\nbreakthrough\ndecide\n\narrange\n\nprepare\n\nmany\n\nsuggest\n\nmeet\n\nmerge\n\nparamount\n\nperfect\n\nunique\n\nmany\n\nnever before\ndiscovery\n\ninitiatives\n\nrecruits\n\nindefinite\n\nimportant\noccasionally\nconsistently, regularly\nfast, quickly, rapidly\nif\none of the remaining\none purpose (reason)\nwhen, for\n\nby, for, among\nbecause, since, hence\npare\n\nphase\n\npenetrate\n\nfriend\n\nplan\n\nplan\n\nmany\n\npressing for a curfew\nfocused on\n\nbefore\n\nprominent\n\nif\n\nsupport\n\nreason is\n\nreason\n\nrecalled\n\nrecur\n\n116",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1326,
+    "total_tokens": 4653,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 230.25926208496094
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 18.54,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    127,
+    128,
+    129
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "assifif": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 6693,
+      "completion_tokens": 197,
+      "total_tokens": 6890,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 198.89564514160156
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

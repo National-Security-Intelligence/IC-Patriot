@@ -1,0 +1,102 @@
+{
+  "pdf_page": 56,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation-definition list with sidebar, header, and footer.",
+  "text": "UNCLASSIFIED\n\nMR\tmilitary region\nMRAP\tmine-resistant,\n\tambush-protected [vehicle]\nMRBM*\tmedium-range ballistic missile\nMRC\tmotorized rifle company\nMRD\tmotorized rifle division\nMRL\tmultiple rocket launcher\nMRR\tmotorized rifle regiment\nMRTT\tmultirole tanker transport\nms\tmillisecond(s)\nm/s\tmeter(s) per second\nMSB\tminesweeping boat\nMSC\tcoastal minesweeper\nMSCO\tcoastal minesweeper (old)\nMSD\tminesweeper, drone\nMSF\tfleet minesweeper (steel hull)\nMSH\tminehunter\nMSI\tinshore minesweeper\nMSIC\tMissile and Space\n\tIntelligence Center\nMSL\tmean sea level;\n\tminesweeping launch\nMSM\triver minesweeper\nMSP\tmoney service provider\nMSR\tmain supply route\nMSS\tspecialized minesweeper\nMSSC\tmedium SEAL/swimmer\n\tsupport craft\nMt\tmegaton(s)\nMTCR\tMissile Technology\n\tControl Regime\nMTI\tmoving target indicator\nMTU\tmaster terminal unit\nMTZ\tmotorized infantry\nMUSIS\tMultinational Space-Based\n\tImaging System\nM/V\tmerchant vessel\nMW*\tmegawatt(s)\nMW\tmine warfare\n\nMWe\tmegawatt(s) electrical\nMWIR\tmid-wavelength infrared\nMWL\tmean water level\nMWR\tmissile warning receiver\nMWt\tmegawatt(s) thermal\n\nN\nNA*\tnot applicable; not available\nNAC\tNorth Atlantic Council\nNAFTA\tNorth American\n\tFree Trade Agreement\nNAI\tnamed area of interest\nNAM\tNonaligned Movement\nNAMRU\tNaval Medical\n\tResearch Unit [U.S.]\nNAS*\tnaval air station\nNASA*\tNational Aeronautics\n\tand Space Administration\nNASIC\tNational Air and Space\n\tIntelligence Center\nNATO*\tNorth Atlantic\n\tTreaty Organization\nNAVAID\tnavigation aid\nNAVSAT\tnavigation satellite\nNBC\tnuclear, biological,\n\tand chemical\nNCA\tnational command authority;\n\tnuclear command authority\nNCIC\tNational\n\tCounterintelligence Center\nNCIS\tNaval Criminal\n\tInvestigative Service\nNCMI\tNational Center for Medical\n\tIntelligence [formerly\n\tAFMIC—Armed Forces Medical\n\tIntelligence Center]\nNCO*\tnoncommissioned officer\nNCOIC\tnoncommissioned\n\tofficer in charge\n\nAbbreviations\n\n43\tUNCLASSIFIED",
+  "word_count": 258,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 259,
+      "token_recall": 0.9111969111969112,
+      "token_precision": 0.9147286821705426,
+      "missing_tokens": {
+        "unc": 2,
+        "adantic": 2,
+        "assll": 1,
+        "1": 1,
+        "waming": 1,
+        "multiplemrl": 1,
+        "regimentmrr": 1,
+        "mrti": 1,
+        "multlrole": 1,
+        "mi": 1,
+        "nam": 1,
+        "ru": 1,
+        "chemicalmss": 1,
+        "nationalmt": 1,
+        "fo": 1,
+        "es": 1,
+        "lntelligenc": 1,
+        "e": 1,
+        "chargemw": 1,
+        "assl": 1,
+        "l": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 257,
+      "token_recall": 0.9649805447470817,
+      "token_precision": 0.9612403100775194,
+      "missing_tokens": {
+        "unc": 2,
+        "mwr": 1,
+        "adiantic": 1,
+        "us": 1,
+        "adantic": 1,
+        "assif": 1,
+        "2": 1,
+        "assifi": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSll 1  )\n\n\n\n\nMR                military region            MWe           megawatt(s) electrical\nMRAP            mine-resistant,             MWIR           mid-wavelength infrared\n                ambush-protected [vehicle]                            MWL         mean water level\nMRBM*         medium-range ballistic missile                           MWR             missile waming receiver\nMRC            motorized rifle company                               MWt            megawatt(s) thermal\nMRD           motorized rifle division\n                         rocket                   multipleMRL\n                                launcher    N                motorized                                      rifle regimentMRR\nMRTI            multlrole tanker transport        NA*            not applicable; not available\nms                millisecond( s)             NAC           North Adantic Council\nmi s             meter(s) per second           NAFTA        North American\n                                                                    Free Trade Agreement\nMSB            minesweeping boat\n                                         NAI           named area of interest\nMSC              coastal minesweeper\n                              NAM           Nonaligned Movement\nMSCO            coastal minesweeper (old)\n                              NAM RU        Naval Medical\nMSD            minesweeper, drone                                                                  Research Unit [U.S.]\nMSF               fleet minesweeper (steel hull)                                       NAS•             naval air station\nMSH            minehunter                                      NASA\"          National Aeronautics\nMSI              inshore minesweeper                             and Space Administration\nMSIC              Missile and Space              NASIC           National Air and Space\n                    Intelligence Center                                        Intelligence Center\nMSL          mean sea level;              NATO\"        North Adantic\n                minesweeping launch                               Treaty Organization\nMSM              river minesweeper            NAVAID         navigation aid\nMSP          money service provider         NAVSAT         navigation satellite\nMSR           main supply route           NBC              nuclear, biological,\n                                                              and chemicalMSS               specialized minesweeper\nMSSC         medium SEAL/ swimmer       NCA              national command authority;\n                                                                       nuclear command authority                 support craft\n                                     NCIC            NationalMt              megaton(s)\n                                                                         Counterintelligence Center\nMTCR             Missile Technology\n                                       NCIS           Naval Criminal                 Control Regime\n                                                                                Investigative Service\n MTI            moving target indicator\n                                   NCMI            National Center for Medical\nMTU           master terminal unit                                                                                    Intelligence [formerly\nMTZ            motorized Infantry                            AFMIC-Armed Fo~es Medical\n                                                                                                       lntelligenc;e Center] MUSIS            Multinational Space-Based\n                  Imaging System             NCO*          noncommissioned officer\n M/V           merchant vessel             NCOIC         noncommissioned\n                                                                                 officer in chargeMW..            megawatt(s)\nMW           mine warfare\n\n\n\n                                       43                              UNC ASSl~l   )",
+  "tesseract_ocr": "MR\nMRAP\n\nMRBM*\nMRC\nMRD\nMRL\nMRR\nMRTT\nms\nm/s\nMSB\nMSC\nMSCO\nMSD\nMSF\nMSH\nMSI\nMSIC\n\nMSL\n\nMSM\nMSP\nMSR\nMSS\nMSSC\n\nMt\nMTCR\n\nMTI\nMTU\nMTZ\nMUSIS\n\nM/V\nMwr\nMW\n\nmilitary region\nmine-resistant,\nambush-protected [vehicle]\n\nmedium-range ballistic missile\nmotorized rifle company\nmotorized rifle division\nmultiple rocket launcher\nmotorized rifle regiment\nmultirole tanker transport\nmillisecond(s)\n\nmeter(s) per second\nminesweeping boat\n\ncoastal minesweeper\n\ncoastal minesweeper (old)\nminesweeper, drone\n\nfleet minesweeper (steel hull)\nminehunter\n\ninshore minesweeper\n\nMissile and Space\nIntelligence Center\n\nmean sea level;\nminesweeping launch\n\nriver minesweeper\nmoney service provider\nmain supply route\nspecialized minesweeper\nmedium SEAL/swimmer\nsupport craft\n\nmegaton(s)\nMissile Technology\nControl Regime\n\nmoving target indicator\nmaster terminal unit\nmotorized infantry\n\nMultinational Space-Based\nImaging System\n\nmerchant vessel\nmegawatt(s)\n\nmine warfare\n\n43\n\nMWe\nMWIR\n\nMWL\nMWR\n\nMW\n\nNA*\nNAC\nNAFTA\n\nNAI\n\nNAMRU\n\nNAS*\nNASA*\n\nNASIC\n\nNATO*\n\nNAVAID\nNAVSAT\nNbc\n\nNCA\n\nNcic\n\nNCIS\n\nNCMI\n\nNCO*\nNCOIC\n\nmegawatt(s) electrical\nmid-wavelength infrared\nmean water level\nmissile warning receiver\n\nmegawatt(s) thermal\n\nnot applicable; not available\nNorth Adiantic Council\n\nNorth American\nFree Trade Agreement\n\nnamed area of interest\nNonaligned Movement\n\nNaval Medical\nResearch Unit (US.]\n\nnaval air station\n\nNational Aeronautics\nand Space Administration\n\nNational Air and Space\nIntelligence Center\n\nNorth Adantic\nTreaty Organization\nnavigation aid\nnavigation satellite\nnuclear, biological,\nand chemical\n\nnational command authority;\nnuclear command authority\n\nNational\nCounterintelligence Center\n\nNaval Criminal\nInvestigative Service\n\nNational Center for Medical\nIntelligence [formerly\nAFMIC—Armed Forces Medical\nIntelligence Center]\n\nnoncommissioned officer\n\nnoncommissioned\nofficer in charge\n\nUNC ASSIF! 2\n\nUNC ASSIFi >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1948,
+    "total_tokens": 5275,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 298.11383056640625
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 21.33,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    55,
+    56,
+    57
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "adantic": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 6710,
+      "completion_tokens": 57,
+      "total_tokens": 6767,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 184.0865478515625
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "pdf_page": 186,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header, footer, and a vertical sidebar on the right.",
+  "text": "UNC ASSIFI D\n\ndate stamp (n)\n   date-stamp (adj, v)\ndatum (rarely used), data\ndaughter-in-law\ndaybed\ndaybreak\nday care\ndaydream\nday-fly (aviation) (v)\nday-flying (um)\ndaylit\ndaylong\nday school\nday shift\ndaytime\nday-to-day (um)\ndayworker\nD-day\n   D-day plus 4\nde (pref)\n   deactivate\n   de-air\n   decentralize\n   deconflict\n   de energize\n   deescalate\n   degaussing\n   deice\n   de-ion\n   derail\n   rest one word\ndeadbeat (n)\ndeadrop (nonliteral)\ndead end\ndeadeye (n)\ndeadfall\ndeadhead\ndead heat\ndead-in-the-water (um)\ndeadline\ndead load\ndeadlock\ndeadweight (adj, n)\ndeadwood\ndeaf-mute\ndeathbed\ndeathblow\ndeathlike\ndeath rate\ndeathtrap\ndeathwatch\ndebacle\n\ndebarkation\ndebris\ndebt service\ndebut\ndecadelong\n   decades-long\ndecisionmakers\n   but policy and\n   decision makers\ndecisionmaking\ndeckhand\ndeep-cut (um)\ndeep-dive (um)\ndeep-felt (um)\ndeep-freeze (um, v)\ndeep-frying (um)\ndeepgoing\ndeep-laid (um)\ndeep-rooted (um)\ndeep-sea (adj)\ndeep-seated (um)\ndeep-set (um)\ndeep-space (adj)\ndeep-strike (um)\ndeep-underground (um)\ndeep-voiced (um)\ndeepwater (um)\nde facto\ndefense\ndefense-industrial\ndefuse\ndegrees Celsius\ndegrees Fahrenheit\ndehydr(o) (cf)\n   all one word\ndéjà vu\ndejure\ndémarche (n)\ndeliverer\ndemagogue\ndemarcation\ndemi (pref)\n   demi-Christian (etc)\n   demi-incognito\n   rest one word\ndemonstrator\ndenial-of-service (um)\ndenouement\ndependent\ndepot\ndepth charge\n\ndermato (cf)\n   all one word\ndescendant (adj, n)\ndesecrater\ndesert-bred (um)\ndesktop\ndétente\ndeter, -red, -ring\ndeterrence\ndeterrent\ndetractor\ndeutero (cf)\n   all one word\ndevelop, -ed, ing, -ment\ndeveloping-country (um)\ndevilry\ndevotee\ndewclaw\ndewlap\ndewpoint\ndextro (cf)\n   all one word\ndextrous\ndi (pref)\n   all one word\ndia (pref)\n   all one word\ndiagrammed, -ming\ndiagrammatic\ndialed, -ing\ndialog box\ndialogue (discussion)\ndial-up (adj, n)\ndiamondback\ndiamond-backed (um)\ndiamond-shaped (um)\ndiaphragm\ndiazo (cf)\n   diazo-oxide\n   rest one word\ndie-away (um)\ndieback\ndiecast (adj, v)\ndie-cut (adj, v)\ndiehard (adj, n)\ndiesel-driven (um)\ndiesel-electric\ndiesel engine\ndiesel-powered (um)\ndiffuser\ndike\ndimlit\n\nSpelling and\nCompounding\n\n173\nUNC ASSIFI D",
+  "word_count": 321,
+  "review_required": true,
+  "review_flags": [
+    "unapplied_proofread_suggestions",
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 317,
+      "token_recall": 0.9400630914826499,
+      "token_precision": 0.9283489096573209,
+      "missing_tokens": {
+        "a": 5,
+        "lone": 5,
+        "j": 1,
+        "detente": 1,
+        "anone": 1,
+        "deaddrop": 1,
+        "deja": 1,
+        "demarche": 1,
+        "die": 1,
+        "back": 1,
+        "dlecast": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 315,
+      "token_recall": 0.9873015873015873,
+      "token_precision": 0.9688473520249221,
+      "missing_tokens": {
+        "deenergize": 1,
+        "deaddrop": 1,
+        "déja": 1,
+        "assifif": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFI  J\n\n\n\ndate stamp (n)                   debarkation                   dermato (cf)\n  date-stamp (adj, v)              debris                                a/lone word\ndatum (rarely used). data         debt service                    descendant (adj, n)\ndaughter-in-law                 debut                           desecrater\ndaybed                         decadelong                      desert-bred (um)\ndaybreak                         decades-long                 desktop\nday care                         decisionmakers                  detente\ndaydream                         but policy and                    deter, -red, -ring\nday-fly (aviation) (v)                  decision makers                deterrence\nday-flying (um)                   decisionmaking                  deterrent\ndaylit                         deckhand                        detractor\ndaylong                        deep-cut (um)                  deutero (cf)\nday school                      deep-dive (um)                       a/lone word\nday shift                           deep-felt (um)                    develop. -ed. ing, -ment\ndaytime                         deep-freeze (um. v)               developing-country (um)\nday-to-day (um)                   deep-frying (um)                   devilry\ndayworker                      deepgoing                      devotee\nD-day                             deep-laid (um)                 dewclaw\n  D-day plus 4                  deep-rooted (um)              dewlap\nde (pref)                       deep-sea (adj)                  dewpoint\n  deactivate                     deep-seated (um)                dextro (cf)\n  de-air                         deep-set (um)                        a/lone word\n  decentralize                   deep-space (adj)                 dextrous\n  deconflict                       deep-strike (um)                      di (pref)\n  de energize                   deep-underground (um)             a/lone word\n  deescalate                     deep-voiced (um)                  dia (pref)\n  degaussing                   deepwater (um)                  aNone word\n  deice                       de facto                       diagrammed. -ming\n  de-ion                        defense                         diagrammatic\n  derail                             defense-industrial                   dialed, -ing\n  rest one word                    defuse                             dialog box\ndeadbeat (n)                     degrees Celsius                   dialogue (discussion)\ndeaddrop (nonliteral)            degrees Fahrenheit                dial-up (adj. n)\ndead end                        dehydr(o) (cf)                  diamondback\ndeadeye (n)                           a/lone word                   diamond-backed (um)\ndeadfall                           deJa vu                        diamond-shaped (um)\ndeadhead                        dejure                         diaphragm\ndead heat                     demarche (n)                     diazo (cf)\ndead-in-the-water (um)            deliverer                          diazo-oxide\ndeadline                     demagogue                              rest one word\ndead load                       demarcation                    die-away (um)\ndeadlock                      demi (pref)                        die back\ndeadweight (adj, n)                 demi-Christian (etc)             dlecast (adj, v)\ndeadwood                         demi-incognito                  die-cut (adj. v)\ndeaf-mute                               rest one word                    diehard (adj, n)\ndeathbed                      demonstrator                      diesel-driven (um)\ndeathblow                          denial-of-service (um)               diesel-electric\ndeathlike                     denouement                        diesel engine\ndeath rate                     dependent                      diesel-powered (um)\ndeathtrap                      depot                               diffuser\ndeathwatch                     depth charge                      dike\ndebacle                                                                   dimlit\n\n\n\n                                        173                              UNC ASSIFI   )",
+  "tesseract_ocr": "date stamp (n)\ndate-stamp (adj, v)\ndatum (rarely used), data\ndaughter-in-law\ndaybed\ndaybreak\nday care\ndaydream\nday-fly (aviation) (v)\nday-flying (um)\ndaylit\ndaylong\nday school\nday shift\ndaytime\nday-to-day (um)\ndayworker\nD-day\nD-day plus 4\nde (pref)\ndeactivate\nde-air\ndecentralize\ndeconflict\ndeenergize\ndeescalate\ndegaussing\ndeice\nde-ion\nderail\nrest one word\ndeadbeat (n)\ndeaddrop (nonliteral)\ndead end\ndeadeye (n)\ndeadfall\ndeadhead\ndead heat\ndead-in-the-water (um)\ndeadline\ndead load\ndeadlock\ndeadweight (adj, n)\ndeadwood\ndeaf-mute\ndeathbed\ndeathblow\ndeathlike\ndeath rate\ndeathtrap\ndeathwatch\ndebacle\n\ndebarkation\ndebris\ndebt service\ndebut\ndecadelong\ndecades-long\ndecisionmakers\nbut policy and\ndecision makers\ndecisionmaking\ndeckhand\ndeep-cut (um)\ndeep-dive (um)\ndeep-felt (um)\ndeep-freeze (um, v)\ndeep-frying (um)\ndeepgoing\ndeep-laid (um)\ndeep-rooted (um)\ndeep-sea (adj)\ndeep-seated (um)\ndeep-set (um)\ndeep-space (adj)\ndeep-strike (um)\ndeep-underground (um)\ndeep-voiced (um)\ndeepwater (um)\nde facto\ndefense\ndefense-industrial\ndefuse\ndegrees Celsius\ndegrees Fahrenheit\ndehydr(o) (cf)\nall one word\ndéja vu\ndejure\ndémarche (n)\ndeliverer\ndemagogue\ndemarcation\ndemi (pref)\ndemi-Christian (etc)\ndemi-incognito\nrest one word\ndemonstrator\ndenial-of-service (um)\ndenouement\ndependent\ndepot\ndepth charge\n\n173\n\ndermato (cf)\n\nall one word\ndescendant (adj, n)\ndesecrater\ndesert-bred (um)\ndesktop\ndétente\ndeter, -red, -ring\ndeterrence\ndeterrent\ndetractor\ndeutero (cf)\n\nall one word\ndevelop, -ed, ing, -ment\ndeveloping-country (um)\ndevilry\ndevotee\ndewclaw\ndewlap\ndewpoint\ndextro (cf)\n\nall one word\ndextrous\n\ndi (pref)\nall one word\n\ndia (pref)\nall one word\ndiagrammed, -ming\ndiagrammatic\ndialed, -ing\ndialog box\ndialogue (discussion)\ndial-up (adj, n)\ndiamondback\ndiamond-backed (um)\ndiamond-shaped (um)\ndiaphragm\ndiazo (cf)\ndiazo-oxide\nrest one word\ndie-away (um)\ndieback\ndiecast (adj, v)\ndie-cut (adj, v)\ndiehard (adj, n)\ndiesel-driven (um)\ndiesel-electric\ndiesel engine\ndiesel-powered (um)\ndiffuser\ndike\ndimlit\n\nUNC ASSIFIF >\n\nUNC ASSIFI >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2477,
+    "total_tokens": 5804,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 355.8229064941406
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 23.42,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    184,
+    185,
+    186
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "deaddrop": 1
+  },
+  "original_vision_text": "UNC ASSIFI D\n\ndate stamp (n)\n   date-stamp (adj, v)\ndatum (rarely used), data\ndaughter-in-law\ndaybed\ndaybreak\nday care\ndaydream\nday-fly (aviation) (v)\nday-flying (um)\ndaylit\ndaylong\nday school\nday shift\ndaytime\nday-to-day (um)\ndayworker\nD-day\n   D-day plus 4\nde (pref)\n   deactivate\n   de-air\n   decentralize\n   deconflict\n   deenergize\n   deescalate\n   degaussing\n   deice\n   de-ion\n   derail\n   rest one word\ndeadbeat (n)\ndeadrop (nonliteral)\ndead end\ndeadeye (n)\ndeadfall\ndeadhead\ndead heat\ndead-in-the-water (um)\ndeadline\ndead load\ndeadlock\ndeadweight (adj, n)\ndeadwood\ndeaf-mute\ndeathbed\ndeathblow\ndeathlike\ndeath rate\ndeathtrap\ndeathwatch\ndebacle\n\ndebarkation\ndebris\ndebt service\ndebut\ndecadelong\n   decades-long\ndecisionmakers\n   but policy and\n   decision makers\ndecisionmaking\ndeckhand\ndeep-cut (um)\ndeep-dive (um)\ndeep-felt (um)\ndeep-freeze (um, v)\ndeep-frying (um)\ndeepgoing\ndeep-laid (um)\ndeep-rooted (um)\ndeep-sea (adj)\ndeep-seated (um)\ndeep-set (um)\ndeep-space (adj)\ndeep-strike (um)\ndeep-underground (um)\ndeep-voiced (um)\ndeepwater (um)\nde facto\ndefense\ndefense-industrial\ndefuse\ndegrees Celsius\ndegrees Fahrenheit\ndehydr(o) (cf)\n   all one word\ndéjà vu\ndejure\ndémarche (n)\ndeliverer\ndemagogue\ndemarcation\ndemi (pref)\n   demi-Christian (etc)\n   demi-incognito\n   rest one word\ndemonstrator\ndenial-of-service (um)\ndenouement\ndependent\ndepot\ndepth charge\n\ndermato (cf)\n   all one word\ndescendant (adj, n)\ndesecrater\ndesert-bred (um)\ndesktop\ndétente\ndeter, -red, -ring\ndeterrence\ndeterrent\ndetractor\ndeutero (cf)\n   all one word\ndevelop, -ed, ing, -ment\ndeveloping-country (um)\ndevilry\ndevotee\ndewclaw\ndewlap\ndewpoint\ndextro (cf)\n   all one word\ndextrous\ndi (pref)\n   all one word\ndia (pref)\n   all one word\ndiagrammed, -ming\ndiagrammatic\ndialed, -ing\ndialog box\ndialogue (discussion)\ndial-up (adj, n)\ndiamondback\ndiamond-backed (um)\ndiamond-shaped (um)\ndiaphragm\ndiazo (cf)\n   diazo-oxide\n   rest one word\ndie-away (um)\ndieback\ndiecast (adj, v)\ndie-cut (adj, v)\ndiehard (adj, n)\ndiesel-driven (um)\ndiesel-electric\ndiesel engine\ndiesel-powered (um)\ndiffuser\ndike\ndimlit\n\nSpelling and\nCompounding\n\n173\nUNC ASSIFI D",
+  "before_proofread_text": "UNC ASSIFI D\n\ndate stamp (n)\n   date-stamp (adj, v)\ndatum (rarely used), data\ndaughter-in-law\ndaybed\ndaybreak\nday care\ndaydream\nday-fly (aviation) (v)\nday-flying (um)\ndaylit\ndaylong\nday school\nday shift\ndaytime\nday-to-day (um)\ndayworker\nD-day\n   D-day plus 4\nde (pref)\n   deactivate\n   de-air\n   decentralize\n   deconflict\n   deenergize\n   deescalate\n   degaussing\n   deice\n   de-ion\n   derail\n   rest one word\ndeadbeat (n)\ndeadrop (nonliteral)\ndead end\ndeadeye (n)\ndeadfall\ndeadhead\ndead heat\ndead-in-the-water (um)\ndeadline\ndead load\ndeadlock\ndeadweight (adj, n)\ndeadwood\ndeaf-mute\ndeathbed\ndeathblow\ndeathlike\ndeath rate\ndeathtrap\ndeathwatch\ndebacle\n\ndebarkation\ndebris\ndebt service\ndebut\ndecadelong\n   decades-long\ndecisionmakers\n   but policy and\n   decision makers\ndecisionmaking\ndeckhand\ndeep-cut (um)\ndeep-dive (um)\ndeep-felt (um)\ndeep-freeze (um, v)\ndeep-frying (um)\ndeepgoing\ndeep-laid (um)\ndeep-rooted (um)\ndeep-sea (adj)\ndeep-seated (um)\ndeep-set (um)\ndeep-space (adj)\ndeep-strike (um)\ndeep-underground (um)\ndeep-voiced (um)\ndeepwater (um)\nde facto\ndefense\ndefense-industrial\ndefuse\ndegrees Celsius\ndegrees Fahrenheit\ndehydr(o) (cf)\n   all one word\ndéjà vu\ndejure\ndémarche (n)\ndeliverer\ndemagogue\ndemarcation\ndemi (pref)\n   demi-Christian (etc)\n   demi-incognito\n   rest one word\ndemonstrator\ndenial-of-service (um)\ndenouement\ndependent\ndepot\ndepth charge\n\ndermato (cf)\n   all one word\ndescendant (adj, n)\ndesecrater\ndesert-bred (um)\ndesktop\ndétente\ndeter, -red, -ring\ndeterrence\ndeterrent\ndetractor\ndeutero (cf)\n   all one word\ndevelop, -ed, ing, -ment\ndeveloping-country (um)\ndevilry\ndevotee\ndewclaw\ndewlap\ndewpoint\ndextro (cf)\n   all one word\ndextrous\ndi (pref)\n   all one word\ndia (pref)\n   all one word\ndiagrammed, -ming\ndiagrammatic\ndialed, -ing\ndialog box\ndialogue (discussion)\ndial-up (adj, n)\ndiamondback\ndiamond-backed (um)\ndiamond-shaped (um)\ndiaphragm\ndiazo (cf)\n   diazo-oxide\n   rest one word\ndie-away (um)\ndieback\ndiecast (adj, v)\ndie-cut (adj, v)\ndiehard (adj, n)\ndiesel-driven (um)\ndiesel-electric\ndiesel engine\ndiesel-powered (um)\ndiffuser\ndike\ndimlit\n\nSpelling and\nCompounding\n\n173\nUNC ASSIFI D",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "deenergize",
+        "new": "de energize",
+        "reason": "The image shows a space between 'de' and 'energize'."
+      }
+    ],
+    "rejected": [
+      {
+        "old": "deaddrop (nonliteral)",
+        "new": "deaddrop (nonliteral)",
+        "reason": "The image shows 'deaddrop' as one word, matching the transcription."
+      }
+    ],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8167,
+      "completion_tokens": 452,
+      "total_tokens": 8619,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 266.9138488769531
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

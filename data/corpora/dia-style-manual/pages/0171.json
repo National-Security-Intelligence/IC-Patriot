@@ -1,0 +1,70 @@
+{
+  "pdf_page": 171,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with header, section heading, indented example lists, and a footer.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 7\n\n\tre-present (present again)\n\tun-ionized\n\tnon-civil-service position\n\tnon-scientific and technical intelligence\n\nUse a hyphen to join duplicated prefixes.\n\n\tcounter-countermeasures\t\tcounter-counternarcotics\n\tsub-subcommittee\t\tsub-subparagraph\n\nUse a hyphen to join a prefix or suffix in a compound with a capitalized word.\n\n\tanti-Castro\t\tAfrica-wide\n\tneo-Nazi\t\tLatin America-wide\n\tnon-U.S. NATO\t\tTruman-like\n\tpro-British\n\texceptions: nonMIRVed, unMIRVed\n\nA prefix (except un) normally forming a solid compound often is followed by a hyphen when joined with a two-word or hyphenated compound to form a unit modifier.\n\n\tanti-guided-missile\tbut\tantiballistic missile\n\tnon-missile-equipped\t\tsuperhigh-frequency\n\tnon-nuclear-powered\t\tultrahigh-frequency\n\tpost-target-tracking\t\tuncalled-for\n\tsemi-land-mobile\t\tunself-conscious\n\nHowever, do not insert a hyphen after a prefix joined to a solid compound.\n\n\tantigunrunning\t\tpostreentry\n\tnonlifelike\t\tsubmachinegun\n\tnonoceangoing\t\tultrarightwing\n\nNumerical Compounds\nUse a hyphen between the elements of compound numbers from 21 to 99 when they are spelled out. (In most contexts, the numbers in this range will be presented as numerals, not written out as words; see Chapter 4 for rules on writing numbers as words or numerals.)\n\n\ttwenty-one\t\tninety-nine\n\ttwenty-first\t\tone hundred twenty-one\n\tone thousand four hundred twenty-one\n\nUse a hyphen in an adjective compound with a numerical element first.\n\n\ttwo-sided question\t\t8-kg box\n\tthe Six-Day War\t\t18-year-old student\n\t.22-caliber cartridge\t\t10- to 20-year period\n\t500-km-range missile\n\nWhen an adjective numerical compound appears in a listing (such as a table) with the compound following but reading back to the word or words modified, use a hyphen in the compound and use the compound in its singular form.\n\n\tmotor, 3-phase, 60-cycle, 115-volt\n\tbelts: 2-inch, 1.25-inch, 0.25-inch\n\nUNCLASSIFIED\t\t158",
+  "word_count": 306,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 313,
+      "token_recall": 0.9552715654952076,
+      "token_precision": 0.9771241830065359,
+      "missing_tokens": {
+        "uncl": 2,
+        "i": 2,
+        "assll": 1,
+        "if": 1,
+        "d": 1,
+        "countemarcotics": 1,
+        "2": 1,
+        "1": 1,
+        "0": 1,
+        "15": 1,
+        "lnch": 1,
+        "assiflf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 309,
+      "token_recall": 0.9773462783171522,
+      "token_precision": 0.9869281045751634,
+      "missing_tokens": {
+        "unclassii": 1,
+        "fd": 1,
+        "uncl": 1,
+        "assifif": 1,
+        "3": 1,
+        "2": 1,
+        "5": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSll  If D\n\n      CHAPTER 7\n\n\n                     re-present (present again)\n                     un-ionized\n                       non-civil-service position\n                        non-scientific and technical intelligence\n\n              Use a hyphen to join duplicated prefixes.\n                    counter-countermeasures                   counter-countemarcotics\n                   sub-subcommittee                          sub-subparagraph\n\n              Use a hyphen to join a prefix or suffix in a compound with a capitalized word.\n                      anti-Castro                                  Africa-wide\n                    neo-Nazi                                        Latin America-wide\n                     non-U.S. NATO                            Truman-like\n                       pro-British\n                      exceptions: nonMIRVed, unMIRVed\n            A prefix (except un) normally forming a solid compound often is followed by a hyphen when joined\n                 with a two-word or hyphenated compound to form a unit modifier.\n\n                       anti-guided-missile                             but    antiballistic missile\n                     non-missile-equipped                              superhigh-frequency\n                    non-nuclear-powered                               ultrahigh-frequency\n                       post-target-tracking                                 uncalled-for\n                     semi-land-mobile                                   unself-conscious\n\n               However, do not insert a hyphen after a prefix joined to a solid compound.\n\n                     antigunrunning                              postreentry\n                        nonlifelike                                submachinegun\n                   nonoceangoing                                ultrarightwing\n              Numerical Compounds\n              Use a hyphen between the elements of compound numbers from 2 1 to 99 when they are spelled\n                   out. (In most contexts, the numbers in this range will be presented as numerals, not written out as\n                words; see Chapter 4 for rules on writing numbers as words or numerals.)\n\n                   twenty-one                                   ninety-nine\n                       twenty-first                            one hundred twenty-one\n                  one thousand four hundred twenty-one\n\n              Use a hyphen in an adjective compound with a numerical element first.\n\n                     two-sided question                         8-kg box\n                     the Six-Day War                              18-year-old student\n                       .22-caliber cartridge                                            I 0- to 20-year period\n                   500-km-range missile\n\n            When an adjective numerical compound appears in a listing (such as a table) with the compound\n                  following but reading back to the word or words modified, use a hyphen in the compound and use\n                 the compound in its singular form.\n                    motor, 3-phase, 60-cycle,  I 15-volt\n                          belts: 2-inch, 1.25-lnch, 0.25-inch\n\n\n\n\nUNCl ASSIFlf  )                                          158",
+  "tesseract_ocr": "UNCLASSII FD\n\nCHAPTER 7\n\nUNCL ASSIFIF 3\n\nre-present (present again)\n\nun-ionized\n\nnon-civil-service position\nnon-scientific and technical intelligence\n\nUse a hyphen to join duplicated prefixes.\n\ncounter-countermeasures counter-counternarcotics\nsub-subcommittee sub-subparagraph\n\nUse a hyphen to join a prefix or suffix in a compound with a capitalized word.\nanti-Castro Africa-wide\nneo-Nazi Latin America-wide\nnon-U.S. NATO Truman-like\npro-British\n\nexceptions: nonMIRVed, unMIRVed\n\nA prefix (except un) normally forming a solid compound often is followed by a hyphen when joined\nwith a two-word or hyphenated compound to form a unit modifier.\n\nanti-guided-missile but —antiballistic missile\nnon-missile-equipped superhigh-frequency\nnon-nuclear-powered ultrahigh-frequency\npost-target-tracking uncalled-for\nsemi-land-mobile unself-conscious\n\nHowever, do not insert a hyphen after a prefix joined to a solid compound.\n\nantigunrunning Postreentry\nnonlifelike submachinegun\nnonoceangoing ultrarightwing\n\nNumerical Compounds\n\nUse a hyphen between the elements of compound numbers from 2! to 99 when they are spelled\nout. (In most contexts, the numbers in this range will be presented as numerals, not written out as\nwords; see Chapter 4 for rules on writing numbers as words or numerals.)\n\ntwenty-one ninety-nine\ntwenty-first one hundred twenty-one\none thousand four hundred twenty-one\n\nUse a hyphen in an adjective compound with a numerical element first.\n\ntwo-sided question 8-kg box\nthe Six-Day War 18-year-old student\n.22-caliber cartridge 10- to 20-year period\n\n500-km-range missile\n\nWhen an adjective numerical compound appears in a listing (such as a table) with the compound\nfollowing but reading back to the word or words modified, use a hyphen in the compound and use\nthe compound in its singular form.\n\nmotor, 3-phase, 60-cycle, | | 5-volt\nbelts: 2-inch, 1.25-inch, 0.25-inch\n\n158",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1664,
+    "total_tokens": 4991,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 267.13201904296875
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 20.82,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    169,
+    170,
+    171
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

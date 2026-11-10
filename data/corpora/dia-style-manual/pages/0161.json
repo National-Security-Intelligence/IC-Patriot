@@ -1,0 +1,64 @@
+{
+  "pdf_page": 161,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single centered block quote with attribution; header top left, footer bottom left.",
+  "text": "UNCLASSIFIED\n\nIn large letters, [a dentist sign] gives this command:\nFear Free Dentistry. Maybe these dentists intend\nto scare people away from free dentistry. Probably,\nthough, they intend to advertise fear-free dentistry.\nThe hyphen changes it to dentistry that is free of fear.\n(How many customers do you think their omission\nscares away? Who would want someone that sloppy\ncoming at them with a drill?)\n\n—Mignon Fogarty, Grammar Girl's Quick and\nDirty Tips for Better Writing\n\nUNCLASSIFIED",
+  "word_count": 79,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 87,
+      "token_recall": 0.8735632183908046,
+      "token_precision": 0.9620253164556962,
+      "missing_tokens": {
+        "1": 2,
+        "wci": 1,
+        "a": 1,
+        "w": 1,
+        "ll": 1,
+        "fr01n": 1,
+        "l": 1,
+        "i": 1,
+        "ju": 1,
+        "as51": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 80,
+      "token_recall": 0.9625,
+      "token_precision": 0.9746835443037974,
+      "missing_tokens": {
+        "unclass": 1,
+        "jinclass": 1,
+        "ht": 1
+      }
+    }
+  },
+  "embedded_ocr": ",WCI A\\W ll   >\n\n\n\n\n\n                  In large letters, [a dentist sign] gives this command:\n                Fear Free Dentistry. Maybe these dentists intend\n                  to scare people away fr01n free dentistry. Probably,\n                though, they intend to advertise fear-free dentistry.\n              The hyphen changes it to dentistry that is free of fear.\n             (How many customers do you think their omission\n                  scares away? Who would want someone that sloppy\n              coming at them with a drill?)\n\n                                   -Mignon Fogarty, Grammar Girl's Quick and\n                                                                       Dirty Tips for Better Writing\n\n\n\n\n\nL· I JU AS51~   1  1   )",
+  "tesseract_ocr": "UNCLASS\n\nJINCLASS\n\nHT\n\nIn large letters, [a dentist sign] gives this command:\nFear Free Dentistry. Maybe these dentists intend\n\nto scare people away from free dentistry. Probably,\nthough, they intend to advertise fear-free dentistry.\nThe hyphen changes it to dentistry that is free of fear.\n(How many customers do you think their omission\nscares away? Who would want someone that sloppy\ncoming at them with a drill?)\n\n—Mignon Fogarty, Grammar Girl’s Quick and\nDirty Tips for Better Writing",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1052,
+    "total_tokens": 4379,
+    "prompt_tokens_details": {
+      "cached_tokens": 3200
+    },
+    "neurons": 119.97270965576172
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 374.47,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    160,
+    161,
+    162
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

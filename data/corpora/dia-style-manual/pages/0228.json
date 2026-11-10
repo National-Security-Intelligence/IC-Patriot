@@ -1,0 +1,87 @@
+{
+  "pdf_page": 228,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header and footer; sidebar tab on right edge.",
+  "text": "UNC ASSIFI D\n\nW\nwage earner\nwage-earning (um)\nwage scale\nwaistband\nwaistbelt\nwaistcoat\nwaist-deep (um)\nwaist-high (um)\nwait-and-see (adj)\nwaiting list\nwaiting period\nwaiting room\nwaitlist\nwake-up (adj, n)\nwalkaround (adj, n)\nwalkaway (adj, n)\nwalkie-talkie\nwalk-in (adj, n)\nwalk in (v)\nwalk-on (adj, n)\nwalk on (v)\nwalkout (adj, n)\nwalk out (v)\nwalkthrough (adj, n)\nwalkup (adj, n)\nwalk up (v)\nwalled-in (um)\nwalled-up (um)\nwall-like\nwallpaper\nwallplate\nwar-disabled (um)\nwardship\nwarfare\nwarfighting\nwar game (n)\nwar-game (adj, v)\nwargaming (n)\nwarhead\nwarhorse (nonliteral)\nwarlike\nwar-made (um)\nwarmaking\nwarmblooded\nwarmed-over (um)\nwarmonger\nwarmup (adj, n)\nwarm up (v)\nwarpath\nwar plan\nwarranter\n   warrantor (law)\nwarranty\nwarship\nwar-swept (um)\nwartime\nwar-torn\nwar-waging (um)\nwar-wearied (um)\nwar weariness\nwar-weary (um)\nwar-winning (um)\nwashbasin\nwashcloth\nwashdown (adj, n)\nwashed-out (um)\nwashed-up (um)\nwash-in (adj, n)\nwashoff (adj, n)\nwashout (adj, n)\nwash out (v)\nwashrag\nwashstand\nwashup (adj, n)\nwash up (v)\nwastebasket\nwastepaper\nwastewater\nwatchband\nwatchdog\nwatchlist\nwatchman\nwatchstander\nwatchtower\nwatchword\nwaterbag\nwater-bearing (um)\nwater body\nwaterborne\nwatercolor\nwater-colored (um)\nwater-cool (v)\nwater-cooled (um)\nwatercourse\nwatercraft\nwater-cut\nwaterdrop\nwaterfall\nwater-filled (um)\nwaterflood\nwaterflow\nwaterfog\nwater-free (um)\nwaterfront\nwatergate\nwaterhead\nwaterhole\nwater-laden (um)\nwater level\nwaterline\nwater-lined (um)\nwaterlog\nwaterlogged\nwater main\nwaterman\nwatermark (as on stationery)\n   but high water mark\nwaterpower\nwaterproof\nwaterproofing\nwater-rot (v)\nwater-sharing (um)\nwatershed\nwaterside\nwaterski\nwater-soak (v)\nwater-soaked (um)\nwater-soluble (um)\nwaterspout\nwaterstain\nwater table\nwatertight\nwaterwall\nwaterway\nwaterworks\nwatt-hour\nwattmeter\nwatt-second\nwave band\nwave-cut (um)\nwaveform\nwaveguide\nwave-lashed (um)\nwavelength\nwavemeter\nwave-on (adj, n)\nwaveoff (adj, n)\nwave-swept (um)\nwave-worn (um)\nwayback (adj, n)\nwayfarer\n\nSpelling and\nCompounding\n\n215\nUNC ASSIFI D",
+  "word_count": 314,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 290,
+      "token_recall": 0.8896551724137931,
+      "token_precision": 0.821656050955414,
+      "missing_tokens": {
+        "waterfogw": 1,
+        "waterfrontwage": 1,
+        "eamlng": 1,
+        "watergatewage": 1,
+        "waterheadwaistband": 1,
+        "waterholewaistbelt": 1,
+        "levelwaist": 1,
+        "waterlinewaist": 1,
+        "waterlogwaiting": 1,
+        "list": 1,
+        "waterloggedwaiting": 1,
+        "mainwaiting": 1,
+        "watermanwaltlist": 1,
+        "onwake": 1,
+        "markwalkaway": 1,
+        "waterproofwalk": 1,
+        "waterproofingwalk": 1,
+        "walkon": 1,
+        "watershedwalkout": 1,
+        "waterstainwall": 1,
+        "uke": 1,
+        "watch": 1,
+        "watertightwall": 1,
+        "plate": 1,
+        "waterwaywardship": 1,
+        "waterworkswarfare": 1,
+        "hourwarflghting": 1,
+        "wave": 1,
+        "nonllteral": 1,
+        "warmaklng": 1,
+        "meter": 1,
+        "j": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 307,
+      "token_recall": 0.9869706840390879,
+      "token_precision": 0.964968152866242,
+      "missing_tokens": {
+        "wali": 1,
+        "waliplate": 1,
+        "25": 1,
+        "assifif": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFI  )\n\n\n\n\n                               warranter                      waterfogw                            warrantor (law)                water-free (um)wage earner                               warranty                       waterfrontwage-eamlng (um)                               warship                        watergatewage scale                             war-swept (um)                waterheadwaistband                             wartime                       waterholewaistbelt                               war-torn                       water-laden (um)waistcoat                               war-waging (um)               water levelwaist-deep (um)                               war-wearied (um)                waterlinewaist-high (um)                           war weariness                    water-lined (um)wait-and-see (adj)                             war-weary (um)                 waterlogwaiting list                               war-winning (um)               waterloggedwaiting period                               washbasin                     water mainwaiting room                               washcloth                    watermanwaltlist                          washdown (adj, n)              watermark (as onwake-up (adj, n)                             washed-out (um)                    stationery)walkaround (adj, n)                             washed-up (um)                    but high water markwalkaway (adj, n)                                wash-in (adj, n)                waterpower\nwalkie-talkie                               washoff (adj, n)                 waterproofwalk-in (adj, n)                             washout (adj, n)                 waterproofingwalk in (v)                           wash out (v)                     water-rot (v)walk-on (adj, n)                             washrag                         water-sharing (um)\nwalkon(v)                              washstand                     watershedwalkout (adj, n)                           washup (adj, n)                  waterside\nwalkout (v)                            wash up (v)                      waterski\nwalkthrough (adj. n)                               wastebasket                    water-soak (v)\nwalkup (adj, n)                              wastepaper                    water-soaked (um)\nwalk up (v)                              wastewater                      water-soluble (um)\nwalled-in (um)                             watchband                     waterspout\nwalled-up (um)                             watchdog                        waterstainwall-Uke                             watch list                      water table\nwallpaper                           watchman                        watertightwall plate                               watchstander                   waterwall\nwar-disabled (um)                             watchtower                  waterwaywardship                            watchword                   waterworkswarfare                              waterbag                      watt-hourwarflghting                                water-bearing (um)             wattmeter\nwar game (n)                              water body                     watt-second\nwar-game (adj, v)                             waterborne                  wave band\nwargaming (n)                                watercolor                    wave-cut (um)\nwarhead                                water-colored (um)            waveform\nwarhorse (nonllteral)                                water-cool (v)                  waveguide\nwarlike                               water-cooled (um)              wave-lashed (um)\nwar-made (um)                               watercourse                    wavelength\nwarmaklng                                  watercraft                   wave meter\nwarmblooded                                water-cut                    wave-on (adj, n)\nwarmed-over (um)                             waterdrop                     waveoff (adj, n)\nwarmonger                                    waterfall                     wave-swept (um)\nwarmup (adj, n)                                     water-filled (um)               wave-worn (um)warm up (v)                                waterflood                   wayback (adj, n)\nwarpath                               waterflow                      wayfarer\nwar plan\n\n\n\n\n                                     215                              UNC ASSIFI  J",
+  "tesseract_ocr": "W\n\nwage earner\nwage-earning (um)\nwage scale\nwaistband\nwaistbelt\nwaistcoat\nwaist-deep (um)\nwaist-high (um)\nwait-and-see (adj)\nwaiting list\n\nwaiting period\nwaiting room\nwaitlist\n\nwake-up (adj, n)\nwalkaround (adj, n)\nwalkaway (adj, n)\nwalkie-talkie\nwalk-in (adj, n)\nwalk in (v)\n\nwalk-on (adj, n)\nwalk on (v)\nwalkout (adj, n)\nwalk out (v)\nwalkthrough (adj, n)\nwalkup (adj, n)\nwalk up (v)\nwalled-in (um)\nwalled-up (um)\nwali-like\n\nwallpaper\nwaliplate\nwar-disabled (um)\nwardship\n\nwarfare\nwarfighting\n\nwar game (n)\nwar-game (adj, v)\nwargaming (n)\nwarhead\nwarhorse (nonliteral)\nwarlike\n\nwar-made (um)\nwarmaking\nwarmblooded\nwarmed-over (um)\nwarmonger\nwarmup (adj, n)\nwarm up (v)\nwarpath\n\nwar plan\n\nwarranter\nwarrantor (law)\nwarranty\nwarship\nwar-swept (um)\nwartime\nwar-torn\nwar-waging (um)\nwar-wearied (um)\nwar weariness\nwar-weary (um)\nwar-winning (um)\nwashbasin\nwashcloth\nwashdown (adj, n)\nwashed-out (um)\nwashed-up (um)\nwash-in (adj, n)\nwashoff (adj, n)\nwashout (adj, n)\nwash out (v)\nwashrag\nwashstand\nwashup (adj, n)\nwash up (v)\nwastebasket\nwastepaper\nwastewater\nwatchband\nwatchdog\nwatchlist\nwatchman\nwatchstander\nwatchtower\n\nwater-bearing (um)\nwater body\nwaterborne\nwatercolor\nwater-colored (um)\nwater-cool (v)\nwater-cooled (um)\nwatercourse\nwatercraft\nwater-cut\nwaterdrop\nwaterfall\nwater-filled (um)\nwaterflood\nwaterflow\n\n25\n\nwaterfog\nwater-free (um)\nwaterfront\nwatergate\nwaterhead\nwaterhole\nwater-laden (um)\nwater level\nwaterline\nwater-lined (um)\nwaterlog\nwaterlogged\nwater main\nwaterman\nwatermark (as on\n\nstationery)\n\nbut high water mark\nwaterpower\nwaterproof\nwaterproofing\nwater-rot (v)\nwater-sharing (um)\nwatershed\nwaterside\nwaterski\nwater-soak (v)\nwater-soaked (um)\nwater-soluble (um)\nwaterspout\nwaterstain\nwater table\nwatertight\nwaterwall\nwaterway\nwaterworks\nwatt-hour\nwattmeter\nwatt-second\nwave band\nwave-cut (um)\nwaveform\nwaveguide\nwave-lashed (um)\nwavelength\nwavemeter\nwave-on (adj, n)\nwaveoff (adj, n)\nwave-swept (um)\nwave-worn (um)\nwayback (adj, n)\nwayfarer\n\nUNC ASSIFI\n\nUNC ASSIFIF >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2489,
+    "total_tokens": 5816,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 357.13201904296875
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 94.37,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    226,
+    227,
+    228
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

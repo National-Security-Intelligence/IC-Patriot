@@ -1,0 +1,66 @@
+{
+  "pdf_page": 79,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with a sidebar box on the right side of the first paragraph. Header at top left, footer at bottom left and page number at bottom center.",
+  "text": "UNCI ASSIFI D)\n\nCHAPTER 3\n\nreports from African embassies\nmembers of diplomatic missions\nthe U.S. Embassy Rome; the Embassy; the U.S. Consulate General Naples; the U.S. Consulate in\nNaples; the Consulate; the U.S. Mission; a spokesman for the Mission\n\nDIA-Specific Capitalization\nThis manual is consistent with the DIA\nCorrespondence Guide on initial capitalization for\nseveral terms used frequently in correspondence\nand in papers dealing with DIA structural issues\nrelated to analysis.\n\nThe Agency\nUse initial capitalization for Agency when it is a\nsubstitute for the \"Defense Intelligence Agency.\"\n\n• Use initial capitalization for Federal (as in \"Federal\nagencies\"), Government, and Nation for passages dealing with the United States only.\n• Capitalize Directorate, Office, and Center when discussing those specific DIA structural elements,\nbut use lowercase for generic senses. Do not capitalize division, branch, section, or team unless\nthey are part of the full name of an Agency element.\n• Use initial capitalization for Defense when referring to the U.S. Defense Intelligence Community:\n\"developments in Defense Intelligence\"; \"Defense initiatives\"; \"the Defense Intelligence Enterprise\";\n\"the Defense Intelligence Community.\"\n\nPolitical Parties and Philosophies\nParty Names\nCapitalize the full or shortened name of a political party, but not the word party standing alone.\n\nthe Chinese Communist Party; the CCP; the Communist Party; the party\nthe Italian Socialist Party; the Socialist Party; the party\n\nPhilosophies\nCapitalize words referring to members of organized parties, but use lowercase for words referring\nto political philosophies and their adherents.\n\na Socialist; a Communist; a Liberal; a Labourite; a Conservative; a Tory; a Christian\nSocialist [party members]\na British socialist belonging to the Labour Party\nEurocommunism; noncommunist countries; communist countries; anticommunist movement; a\nprocommunist organization; a communist party called the Socialist Unity Party\nliberal parties of Western Europe\nbut Christian Democrat, Christian Democracy, and Christian Democratic\n[The D is capitalized as well as the C to prevent confusing adherents of Christian Democracy with\nChristians who adhere to democracy.]\n\nReligious Terms\nCapitalize names of religions, specific religious bodies, and terms for religious adherents and their writings.\n\nChristianity\tJudaism\tthe Musa Qala Shura\nCatholicism\tTalmudic scholar\tbut shura members\nCatholic Church; the Church\tQuranic law\tAnsar al-Sunnah Sharia Council\nthe Bible; Biblical text\ta Muslim\tbut sharia law; sharia court;\na Protestant\tan Islamist\ta sharia council\n\nUNCI ASSIFI D)\n66",
+  "word_count": 383,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 385,
+      "token_recall": 0.9714285714285714,
+      "token_precision": 0.9765013054830287,
+      "missing_tokens": {
+        "unc": 1,
+        "ass": 1,
+        "if": 1,
+        "strucrural": 1,
+        "federol": 1,
+        "lv": 1,
+        "tsar": 1,
+        "lslamist": 1,
+        "assif": 1,
+        "ll": 1,
+        "i": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 382,
+      "token_recall": 0.9895287958115183,
+      "token_precision": 0.9869451697127938,
+      "missing_tokens": {
+        "unclass": 1,
+        "if": 1,
+        "assifie": 1,
+        "id": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC! ASS!   If  )\n\n      CHAPTER 3\n\n\n                     reports from African embassies\n                members of diplomatic missions\n                     the U.S. Embassy Rome; the Embassy; the U.S. Consulate General Naples; the U.S. Consulate in\n                         Naples; the Consulate; the U.S. Mission; a spokesman for the Mission\n\n                DIA-Specific Capitalization\n                  This manual is consistent with the DIA\n                  Correspondence Guide on initial capitalization for                                                     The Agency\n                    several terms used frequently in correspondence\n                                                            Use initial capitalization for Agency when it is a                and in papers dealing with DIA strucrural issues                                                                             substitute for the \"Defense Intelligence Agency.\"\n                    related to analysis.\n                      • Use initial capitalization for Federol (as in \"Federal\n                       agencies\"), Government, and Nation for passages dealing with the United States only.\n                       • Capitalize Directorate, Office, and Center when discussing those specific DIA structural elements,\n                  but use lowercase for generic senses. Do not capitalize division, branch, section, or team unless\n                   they are part of the full name of an Agency element.\n                       • Use initial capitalization for Defense when referring to the U.S. Defense Intelligence Community:\n                  \"developments in Defense Intelligence\"; .. Defense initiatives.. ; \"the Defense Intelligence Enterprise.. :\n                   \"the Defense Intelligence Community...\n\n              Political Parties and Philosophies\n                Party Names\n                  Capitalize the full or shortened name of a political party, but not the word party standing alone.\n                      the Chinese Communist Party; the CCP; the Communist Party; the party\n                     the Italian Socialist Party; the Socialist Party: the party\n\n                Philosophies\n                  Capitalize words referring to members of organized parties, but use lowercase for words referring\n                 to political philosophies and their adherents.\n                      a Socialist; a Communist; a Liberal; a Labourite; a Conservative; a Tory; a Christian\n                              Socialist [party members]\n                      a British socialist belonging to the Labour Party\n                  Eurocommunism; noncommunist countries; communist countries: anticommunist movement; a\n                      procommunist organization: a communist party called the Socialist Unity Party\n                          liberal parties of Western Europe\n                       but  Christian Democrat. Christian Democracy. and Christian Democratic\n                          [The D is capitalized as well as the C to prevent confusing adherents of Christian Democracy with\n                               Christians who adhere to democracy.)\n\n             Religious Terms\n                    Capitalize names of religions, specific religious bodies. and terms for religious adherents and their writings.\n                        Christianity                      Judaism                          the Musa Qala Shura\n                     Catholicism                      Talmudic scholar                   but  shura members\n                      Catholic Church; the Church      Quranic law                             lv'tsar al-Sunnah Sharia Council\n                      the Bible: Biblical text             a Muslim                           but  sharia law: sharia court;\n                      a Protestant                     an lslamist                             a sharia council\n\n\n\n\nUNCI ASSIF ll I)                                        66",
+  "tesseract_ocr": "UNCLASS! IF >\n\nCHAPTER 3\n\nUNCI ASSIFIE ID\n\nreports from African embassies\nmembers of diplomatic missions\n\nthe U.S, Embassy Rome; the Embassy; the U.S. Consulate General Naples; the U.S. Consulate in\nNaples; the Consulate; the U.S. Mission; a spokesman for the Mission\n\nDIA-Specific Capitalization\n\nThis manual is consistent with the DIA\nCorrespondence Guide on initial capitalization for\nseveral terms used frequently in correspondence\nand in papers dealing with DIA structural issues\nrelated to analysis.\n\n* Use initial capitalization for Federal (as in “Federal\nagencies”), Government, and Nation for passages dealing with the United States only.\n\n* Capitalize Directorate, Office, and Center when discussing those specific DIA structural elements,\nbut use lowercase for generic senses. Do not capitalize division, branch, section, or team unless\nthey are part of the full name of an Agency element.\n\n* Use initial capitalization for Defense when referring to the U.S. Defense Intelligence Community:\n“developments in Defense Intelligence”; “Defense initiatives”; “the Defense Intelligence Enterprise”;\n“the Defense Intelligence Community.”\n\nThe Agency\nUse initial capitalization for Agency when it is a\nsubstitute for the “Defense Intelligence Agency.”\n\nPolitical Parties and Philosophies\n\nParty Names\nCapitalize the full or shortened name of a political party, but not the word party standing alone.\n\nthe Chinese Communist Party; the CCP; the Communist Party; the party\nthe Italian Socialist Party, the Socialist Party; the party\n\nPhilosophies\nCapitalize words referring to members of organized parties, but use lowercase for words referring\nto political philosophies and their adherents.\n\na Socialist; a Communist; a Liberal; a Labourite; a Conservative; a Tory; a Christian\nSocialist [party members]\n\na British socialist belonging to the Labour Party\n\nEurocommunism; noncommunist countries; communist countries; anticommunist movement; a\nprocommunist organization; a communist party called the Socialist Unity Party\n\nliberal parties of Western Europe\n\nbut Christian Democrat, Christian Democracy, and Christian Democratic\n[The D is capitalized as well as the C to prevent confusing adherents of Christian Democracy with\nChristians who adhere to democracy.)\n\nReligious Terms\nCapitalize names of religions, specific religious bodies, and terms for religious adherents and their writings.\n\nChristianity Judaism the Musa Qala Shura\nCatholicism Talmudic scholar but shura members\nCatholic Church; the Church Quranic law Ansar al-Sunnah Sharia Council\nthe Bible: Biblical text a Muslim but sharia law; sharia court;\na Protestant an Islamist a sharia council\n\n66",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1773,
+    "total_tokens": 5100,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 279.0229187011719
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 18.47,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    79,
+    80,
+    81
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

@@ -1,0 +1,97 @@
+{
+  "pdf_page": 197,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Header top left and chapter title; three-column word list; footer bottom left and bottom center.",
+  "text": "UNCLASSIFIED\nCHAPTER 7\n\nhepta (cf)\n  all one word\nherculean task (etc)\nhereafter\nhereby\nherefrom\nherein\nhereof\nhereon\nhereto\nheretofore\nherewith\nherringbone\nhetero (cf)\n  all one word\nhexa (cf)\n  all one word\nH-hour\nhiccup\nhide-and-seek (adj, n)\nhideaway (adj, n)\nhidebound\nhideout (adj, n)\nhi-fi\nhigh-altitude (um)\nhighball\nhighborn\nhighbred\nhighbrow (nonliteral)\nhigh-caliber (um)\nhigh-class (um)\nhigh-density (um)\nhigh-energy (um)\nhigh-explosive (um)\nhigher-than-market (um) (etc)\nhigher-up (n)\nhighflier (n)\nhighflying (um)\nhigh frequency (n)\nhigh-frequency (um)\nhighhanded\nhigh-hat (v)\nhigh-intensity (um)\nhighlander\nhigh-level (um)\nhighlight (nonliteral)\nhigh-minded (um)\nhigh point\nhigh-power (um)\nhigh-precision (um)\nhigh-pressure (um, v)\n\nhigh-priced (um)\nhigh proof\nhigh protein (adj)\nhigh-quality (um)\nhigh-ranking (um)\nhigh-reaching (um)\nhigh-rise\nhighroad\nhigh school (adj, n)\nhigh seas\nhigh-speed (um)\nhigh-strung (um)\nhigh-tech (um)\nhigh-technology (um)\nhigh-tension (um)\nhigh-up (um)\nhigh-value (um)\nhigh water\nhigh water mark\nhijack\nhijacker\nhillside\nhilltop\nhill tribe\nhindcast\nhindleg\nhindmost\nhindrance\nhindquarter\nhindsight\nhipbone\nhip-hop (adj, n)\nhippo (cf)\n  all one word\nhipshot\nhisto (cf)\n  all one word\nhit-and-miss (adj)\nhit-and-run (adj)\nhitchhiker\nhit-or-miss (adj)\nHizballah\nhoarfrost\nhobbyhorse\nhocus-pocus\nhodgepodge\nhogback\nhognose (machine)\nhog-nosed (um)\nhog's-back (geology)\nhogshead\n\nhogsty\nhog-tie (v)\nhogwash\nholdall (adj, n)\nholdback (adj, n)\nhold-clear (adj, n)\nholddown (adj, n)\nholdfast (adj, n)\nholdoff (adj, n)\nholdout (adj, n)\nholdover (adj, n)\nhold time\nholdup\nholland cloth\nhollow-ground (um)\nholo (cf)\n  all one word\nhome-baked (um)\nhome base (n)\nhome-based (v)\nhomebody\nhomebred\nhomebrew\nhomebuilder\nhomebuilding\nhome buyer\nhomecoming\nhome-fed (um)\nhomefront\nhomegrown\nhomeland\nhomelife\nhomemade\nhomeo (cf)\n  all one word\nhomeowner\nhomepage\nhomeplate\nhome port (n)\nhome-port (v)\nhome rule\nhomesick\nhomespun\nhomestead\nhomestretch\nhometown\nhomeward\nhomo (cf)\n  all one word\nhomologue\nhoney-colored\n\nUNCLASSIFIED\n184",
+  "word_count": 327,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 334,
+      "token_recall": 0.9221556886227545,
+      "token_precision": 0.9418960244648318,
+      "missing_tokens": {
+        "a": 5,
+        "lone": 5,
+        "al": 2,
+        "home": 2,
+        "uncl": 1,
+        "ass": 1,
+        "ii": 1,
+        "d": 1,
+        "hind": 1,
+        "leg": 1,
+        "front": 1,
+        "life": 1,
+        "auone": 1,
+        "unci": 1,
+        "assif": 1,
+        "if": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 329,
+      "token_recall": 0.9878419452887538,
+      "token_precision": 0.9938837920489296,
+      "missing_tokens": {
+        "unclass": 1,
+        "ied": 1,
+        "unc": 1,
+        "assififid": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCL ASS!   II D\n\n      CHAPTER 7\n\n\n                hepta (cf)                          high-priced (um)                 hogsty\n                     a/lone word                      high proof                        hog-tie (v)\n                 herculean task (etc)               high protein (adj)              hogwash\n                 hereafter                           high-quality (um)                    holdall (adj, n)\n                hereby                            high-ranking (um)                holdback (adj, n)\n               herefrom                          high-reaching (um)                hold-clear (adj, n)\n                 herein                               high-rise                     holddown (adj. n)\n                hereof                          highroad                          holdfast (adj, n)\n               hereon                            high school (adj, n)                holdoff (adj, n)\n                hereto                            high seas                       holdout (adj, n)\n                 heretofore                       high-speed (um)                 holdover (adj, n)\n                herewith                          high-strung (um)                 hold time\n                herringbone                       high-tech (um)                  holdup\n                hetero (cf)                       high-technology (um)              holland cloth\n                     al/one word                       high-tension (um)                hollow-ground (um)\n               hexa (cf)                         high-up (um)                    holo (cf)\n                     a/lone word                       high-value (um)                      al/one word\n              H-hour                            high water                   home-baked (um)\n                 hiccup                            high water mark             home base (n)\n                 hide-and-seek (adj, n)               hijack                        home-based (v)\n                hideaway (adj, n)                    hijacker                    homebody\n               hidebound                              hillside                      homebred\n                hideout (adj. n)                       hilltop                     homebrew\n                       hi-fi                                             hill tribe                       homebuilder\n                   high-altitude (um)                 hindcast                        homebuilding\n                    highball                           hind leg                   home buyer\n                highborn                      hindmost                    homecoming\n                 highbred                        hindrance                     home-fed (um)\n               highbrow (nonliteral)             hindquarter                home front\n                   high-caliber (um)                   hindsight                   homegrown\n                   high-class (um)                  hipbone                      homeland\n                  high-density (um)                hip-hop (adj, n)              home life\n                 high-energy (um)                hippo (cf)                  homemade\n                  high-explosive (um)                  a/lone word                homeo (cf)\n                 higher-than-market (um) (etc)     hipshot                              a/lone word\n                 higher-up (n)                       histo (cf)                   homeowner\n                    highflier (n)                      aUone word                 homepage\n                    highflying (um)                     hit-and-miss (adj)               homeplate\n                  high frequency (n)                 hit-and-run (adj)             home port (n)\n                 high-frequency (um)                hitchhiker                    home-port (v)\n                highhanded                        hit-or-miss (adj)             home rule\n                  high-hat (v)                        Hizballah                      homesick\n                   high-intensity (um)                hoarfrost                    homespun\n                 highlander                     hobbyhorse                   homestead\n                   high-level (um)                  hocus-pocus                   homestretch\n                    highlight (nonliteral)             hodgepodge                 hometown\n                high-minded (um)               hogback                    homeward\n                  high point                     hognose (machine)           homo (cf)\n                high-power (um)                hog-nosed (um)                      a/lone word\n                  high-precision (um)               hog's-back (geology)            homologue\n                  high-pressure (um, v)            hogshead                       honey-colored\n\n\n\n\nUNCI ASSIF IF()                                          184",
+  "tesseract_ocr": "UNCLASS! IED\n\nCHAPTER 7\n\nUNC ASSIFIFID\n\nhepta (cf)\n\nall one word\nherculean task (etc)\nhereafter\nhereby\nherefrom\nherein\nhereof\nhereon\nhereto\nheretofore\nherewith\nherringbone\nhetero (cf)\n\nall one word\nhexa (cf)\n\nall one word\nH-hour\nhiccup\nhide-and-seek (adj, n)\nhideaway (adj, n)\nhidebound\nhideout (adj, n)\nhi-fi\nhigh-altitude (um)\nhighball\nhighborn\nhighbred\nhighbrow (nonliteral)\nhigh-caliber (um)\nhigh-class (um)\nhigh-density (um)\nhigh-energy (um)\nhigh-explosive (um)\nhigher-than-market (um) (etc)\nhigher-up (n)\nhighflier (n)\nhighflying (um)\nhigh frequency (n)\nhigh-frequency (um)\nhighhanded\nhigh-hat (v)\nhigh-intensity (um)\nhighlander\nhigh-level (um)\nhighlight (nonliteral)\nhigh-minded (um)\nhigh point\nhigh-power (um)\nhigh-precision (um)\nhigh-pressure (um, v)\n\nhigh-priced (um)\nhigh proof\nhigh protein (adj)\nhigh-quality (um)\nhigh-ranking (um)\nhigh-reaching (um)\nhigh-rise\nhighroad\nhigh school (adj, n)\nhigh seas\nhigh-speed (um)\nhigh-strung (um)\nhigh-tech (um)\nhigh-technology (um)\nhigh-tension (um)\nhigh-up (um)\nhigh-value (um)\nhigh water\nhigh water mark\nhijack\nhijacker\nhillside\nhilltop\nhill tribe\nhindcast\nhindleg\nhindmost\nhindrance\nhindquarter\nhindsight\nhipbone\nhip-hop (adj, n)\nhippo (cf)\n\nall one word\nhipshot\nhisto (cf)\n\nall one word\nhit-and-miss (adj)\nhit-and-run (adj)\nhitchhiker\nhit-or-miss (adj)\nHizballah\nhoarfrost\nhobbyhorse\nhocus-pocus\nhodgepodge\nhogback\nhognose (machine)\nhog-nosed (um)\nhog’s-back (geology)\nhogshead\n\nhogsty\nhog-tie (v)\nhogwash\nholdall (adj, n)\nholdback (adj, n)\nhold-clear (adj, n)\nholddown (adj, n)\nholdfast (adj, n)\nholdoff (adj, n)\nholdout (adj, n)\nholdover (adj, n)\nhold time\nholdup\nholland cloth\nhollow-ground (um)\nholo (cf)\n\nall one word\nhome-baked (um)\nhome base (n)\nhome-based (v)\nhomebody\nhomebred\nhomebrew\nhomebuilder\nhomebuilding\nhome buyer\nhomecoming\nhome-fed (um)\nhomefront\nhomegrown\nhomeland\nhomelife\nhomemade\nhomeo (cf)\n\nall one word\nhomeowner\nhomepage\nhomeplate\nhome port (n)\nhome-port (v)\nhome rule\nhomesick\nhomespun\nhomestead\nhomestretch\nhometown\nhomeward\nhomo (cf)\n\nall one word\nhomologue\nhoney-colored\n\n184",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2294,
+    "total_tokens": 5621,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 334.14874267578125
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.14,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    196,
+    197,
+    198
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNCLASSIFIED\nCHAPTER 7\n\nhepta (cf)\n  all one word\nherculean task (etc)\nhereafter\nhereby\nherefrom\nherein\nhereof\nhereon\nhereto\nheretofore\nherewith\nherringbone\nhetero (cf)\n  all one word\nhexa (cf)\n  all one word\nH-hour\nhiccup\nhide-and-seek (adj, n)\nhideaway (adj, n)\nhidebound\nhideout (adj, n)\nhi-fi\nhigh-altitude (um)\nhighball\nhighborn\nhighbred\nhighbrow (nonliteral)\nhigh-caliber (um)\nhigh-class (um)\nhigh-density (um)\nhigh-energy (um)\nhigh-explosive (um)\nhigher-than-market (um) (etc)\nhigher-up (n)\nhighflier (n)\nhighflying (um)\nhigh frequency (n)\nhigh-frequency (um)\nhighhanded\nhigh-hat (v)\nhigh-intensity (um)\nhighlander\nhigh-level (um)\nhighlight (nonliteral)\nhigh-minded (um)\nhigh point\nhigh-power (um)\nhigh-precision (um)\nhigh-pressure (um, v)\n\nhigh-priced (um)\nhigh proof\nhigh protein (adj)\nhigh-quality (um)\nhigh-ranking (um)\nhigh-reaching (um)\nhigh-rise\nhighroad\nhigh school (adj, n)\nhigh seas\nhigh-speed (um)\nhigh-strung (um)\nhigh-tech (um)\nhigh-technology (um)\nhigh-tension (um)\nhigh-up (um)\nhigh-value (um)\nhigh water\nhigh water mark\nhijack\nhijacker\nhillside\nhilltop\nhill tribe\nhindcast\nhindleg\nhindmost\nhindrance\nhindquarter\nhindsight\nhipbone\nhip-hop (adj, n)\nhippo (cf)\n  all one word\nhipshot\nhisto (cf)\n  all one word\nhit-and-miss (adj)\nhit-and-run (adj)\nhitchhiker\nhit-or-miss (adj)\nHizballah\nhoarfrost\nhobbyhorse\nhocus-pocus\nhodgepodge\nhogback\nhognose (machine)\nhog-nosed (um)\nhog's-back (geology)\nhogshead\n\nhogsty\nhog-tie (v)\nhogwash\nholdall (adj, n)\nholdback (adj, n)\nhold-clear (adj, n)\nholddown (adj, n)\nholdfast (adj, n)\nholdoff (adj, n)\nholdout (adj, n)\nholder (adj, n)\nhold time\nholdup\nholland cloth\nhollow-ground (um)\nholo (cf)\n  all one word\nhome-baked (um)\nhome base (n)\nhome-based (v)\nhomebody\nhomebred\nhomebrew\nhomebuilder\nhomebuilding\nhome buyer\nhomecoming\nhome-fed (um)\nhomefront\nhomegrown\nhomeland\nhomelife\nhomemade\nhomeo (cf)\n  all one word\nhomeowner\nhomepage\nhomeplate\nhome port (n)\nhome-port (v)\nhome rule\nhomesick\nhomespun\nhomestead\nhomestretch\nhometown\nhomeward\nhomo (cf)\n  all one word\nhomologue\nhoney-colored\n\nUNCLASSIFIED\n184",
+  "before_proofread_text": "UNCLASSIFIED\nCHAPTER 7\n\nhepta (cf)\n  all one word\nherculean task (etc)\nhereafter\nhereby\nherefrom\nherein\nhereof\nhereon\nhereto\nheretofore\nherewith\nherringbone\nhetero (cf)\n  all one word\nhexa (cf)\n  all one word\nH-hour\nhiccup\nhide-and-seek (adj, n)\nhideaway (adj, n)\nhidebound\nhideout (adj, n)\nhi-fi\nhigh-altitude (um)\nhighball\nhighborn\nhighbred\nhighbrow (nonliteral)\nhigh-caliber (um)\nhigh-class (um)\nhigh-density (um)\nhigh-energy (um)\nhigh-explosive (um)\nhigher-than-market (um) (etc)\nhigher-up (n)\nhighflier (n)\nhighflying (um)\nhigh frequency (n)\nhigh-frequency (um)\nhighhanded\nhigh-hat (v)\nhigh-intensity (um)\nhighlander\nhigh-level (um)\nhighlight (nonliteral)\nhigh-minded (um)\nhigh point\nhigh-power (um)\nhigh-precision (um)\nhigh-pressure (um, v)\n\nhigh-priced (um)\nhigh proof\nhigh protein (adj)\nhigh-quality (um)\nhigh-ranking (um)\nhigh-reaching (um)\nhigh-rise\nhighroad\nhigh school (adj, n)\nhigh seas\nhigh-speed (um)\nhigh-strung (um)\nhigh-tech (um)\nhigh-technology (um)\nhigh-tension (um)\nhigh-up (um)\nhigh-value (um)\nhigh water\nhigh water mark\nhijack\nhijacker\nhillside\nhilltop\nhill tribe\nhindcast\nhindleg\nhindmost\nhindrance\nhindquarter\nhindsight\nhipbone\nhip-hop (adj, n)\nhippo (cf)\n  all one word\nhipshot\nhisto (cf)\n  all one word\nhit-and-miss (adj)\nhit-and-run (adj)\nhitchhiker\nhit-or-miss (adj)\nHizballah\nhoarfrost\nhobbyhorse\nhocus-pocus\nhodgepodge\nhogback\nhognose (machine)\nhog-nosed (um)\nhog's-back (geology)\nhogshead\n\nhogsty\nhog-tie (v)\nhogwash\nholdall (adj, n)\nholdback (adj, n)\nhold-clear (adj, n)\nholddown (adj, n)\nholdfast (adj, n)\nholdoff (adj, n)\nholdout (adj, n)\nholder (adj, n)\nhold time\nholdup\nholland cloth\nhollow-ground (um)\nholo (cf)\n  all one word\nhome-baked (um)\nhome base (n)\nhome-based (v)\nhomebody\nhomebred\nhomebrew\nhomebuilder\nhomebuilding\nhome buyer\nhomecoming\nhome-fed (um)\nhomefront\nhomegrown\nhomeland\nhomelife\nhomemade\nhomeo (cf)\n  all one word\nhomeowner\nhomepage\nhomeplate\nhome port (n)\nhome-port (v)\nhome rule\nhomesick\nhomespun\nhomestead\nhomestretch\nhometown\nhomeward\nhomo (cf)\n  all one word\nhomologue\nhoney-colored\n\nUNCLASSIFIED\n184",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "holdout (adj, n)\nholder (adj, n)",
+        "new": "holdout (adj, n)\nholdover (adj, n)",
+        "reason": "Image shows 'holdover (adj, n)', not 'holder'."
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8009,
+      "completion_tokens": 291,
+      "total_tokens": 8300,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 245.0410919189453
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

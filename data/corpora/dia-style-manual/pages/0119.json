@@ -1,0 +1,73 @@
+{
+  "pdf_page": 119,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Reference page with a chapter header, a main left column of alphabetical usage entries, a light-blue sidebar box in the middle right, and footer text.",
+  "text": "UNC ASSIFI D\n\nCHAPTER 5\n\nnative. See endemic, indigenous, native.\n\nnear-, nearly. Use nearly rather than near- to modify most adjectives—for example, \"a nearly com-\nplete proposal\" rather than \"a near-complete proposal.\" An exception is near- in near-real-time—\"near-\nreal-time detection.\" Also see only.\n\nnear term. This expression is open to broad interpretation—does it mean days, weeks, months,\neven years? When possible, replace \"in the near term\" with more precise language, such as \"in the\nnext 3 to 6 months.\" See also long term, short term.\n\nneither ... nor. See either ... or, neither ... nor.\n\nnone. See all, any, half (and other fractions), more,\nmost, none, part, percent, percentage, some.\n\nnot only ... but also. [See tone box.]\n\nnouns as adjectives. Nouns used as adjec-\ntives (attributive nouns) are part of standard\nEnglish usage: for example, \"communications\nintelligence\" is preferable to the cumber-\nsome \"communicational intelligence.\" Normally you should not use a noun as an adjective when an\nadjectival form of the word is available—provided the two words mean the same thing. Often they\ndo not: clearly a \"cloud chamber\" differs from \"a cloudy chamber.\" In general, stringing a number of\nattributive nouns together is undesirable; for example, the string \"weapon system development and\nacquisition cost reductions\" should be broken up, becoming \"cost reductions from weapon system\ndevelopment and acquisition.\"\n\nnumber. When the precedes number, number takes a singular verb: \"The number of mistakes has\ndecreased.\" When a precedes number, number takes a plural verb: \"A number of mistakes result from\ncarelessness.\" See also amount, number.\n\nobsolete, obsolescent. Obsolete means \"no longer in use\"; obsolescent means \"becoming outdated\nor out of use.\" Thus, something obsolescent is becoming obsolete.\n\nobviously. See qualifiers.\n\noffload. Unload is preferable.\n\noff of, out of. Of generally is unnecessary when off or out is used in the sense of motion: \"jump off\nthe roof\" or \"jump out the window,\" but \"move out of the building.\"\n\nongoing. See continual, continuous, continued, ongoing.\n\nonload. Load is preferable.\n\nonly. Place only close to the word it limits, usually so it adjoins the word. Observe the change in\nmeaning when only is shifted within the following sentence:\n\nOnly the soldier fired the gun. [No one else fired it.]\nThe only soldier fired the gun. [No other soldiers were involved with this incident.]\nThe soldier only fired the gun. [He did nothing else with it or to it; for example, he did not load it.]\nThe soldier fired only the gun. [He fired nothing else.]\nThe soldier fired the only gun. [No other gun was associated with this incident.]\nThe soldier fired the gun only. [He fired nothing else.]\n\nThe most common placement problem—one almost all of us commit when we speak—is placing\nthe limiting word in front of a sentence's verb (as in the third sample above). Rarely do we actually\n\nParliamentarian\nThis is an expert on parliamentary rules and\nprocedures or a member of a parliament, though\n\"member of parliament\" is preferred for that\nsecond meaning.\n\nUNCI ASSIFI D\n\n106",
+  "word_count": 508,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 509,
+      "token_recall": 0.9685658153241651,
+      "token_precision": 0.9704724409448819,
+      "missing_tokens": {
+        "tenn": 2,
+        "i": 2,
+        "vero": 2,
+        "uncl": 1,
+        "assll": 1,
+        "11": 1,
+        "chapters": 1,
+        "oaions": 1,
+        "ni": 1,
+        "mber": 1,
+        "ldad": 1,
+        "ocher": 1,
+        "assiflf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 495,
+      "token_recall": 0.9818181818181818,
+      "token_precision": 0.9566929133858267,
+      "missing_tokens": {
+        "unclassh": 1,
+        "if": 1,
+        "assifieid": 1,
+        "ai": 1,
+        "bin": 1,
+        "bse": 1,
+        "oa": 1,
+        "es": 1,
+        "stg": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSll 11  )\n\n     CHAPTERS\n\n\n                 native. See endemic, indigenous. native.\n                near-, nearly. Use nearly rather than near- to modify most adjectives-for example, \"a nearly com-\n                  plete proposal\" rather than \"a near-complete proposal.\" An exception is near- in near-real-time-\"near-\n                  real-time detection.\" Also see only.\n              near term. This expression Is open to broad interpretation-does it mean days. weeks, months,\n               even years? When possible, replace \"in the near term\" with more precise language, such as \"in the\n                next 3 to 6 months.\" See also long tenn, short tenn.\n               neither ... nor. See either ... or, neither ... nor.\n               none. See all, any. half (and other (i'oaions), more,\n                    most. none, part. percent, percentage, some.             Parliamentarian\n                                                                           This Is an expert on parliamentary rules and              not only ... but also. [See tone box.]                                                                     procedures or a member of a parliament. though\n              nouns as adjectives. Nouns used as adjec-      \"member of parliament\" is preferred for that\n                    tives (attributive nouns) are part of standard          second meaning.\n                   English usage: for example, \"communications\n                    intelligence\" is preferable to the cumber-\n              some \"communicational intelligence.\" Normally you should not use a noun as an adjective when an\n                    adjectival form of the word is available-provided the two words mean the same thing. Often they\n              do not: clearly a \"cloud chamber\" differs from \"a cloudy chamber.· In general, stringing a number of\n                    attributive nouns together is undesirable: for example, the string \"weapon system development and\n                   acquisition cost reductions\" should be broken up, becoming \"cost reductions from weapon system\n               development and acquisition.\"\n             number. When the precedes number, number takes a singular verb: \"The number of mistakes has\n                 decreased.\" When a precedes ni.mber, number takes a plural vero: \"A number of mistakes result from\n                   carelessness.\" See also amount, number.\n               obsolete, obsolescent. Obsolete means \"no longer In use\": obsolescent means \"becoming outdated\n                or out of use.\" Thus, something obsolescent is becoming obsolete.\n                obviously. See qualifiers.\n                 offload. Unload is preferable.\n                 off of, out of. Of generally is unnecessary when off or out is used in the sense of motion: \"jump off\n                 the roof\" or \"jump out the window,\" but \"move out of the building.\"\n               ongoing. See continual, continuous, continued, ongoing.\n               onload. LDad is preferable.\n                 only. Place only close to the word It limits, usually so it adjoins the word. Observe the change in\n                meaning when only is shifted within the following sentence:\n                  Only the soldier fired the gun. (No one else fired it.]\n                 The only soldier fired the gun. [No other soldiers were involved with this incident.]\n                 The soldier only fired the gun. [He did nothing else with it or to it for example. he did not load it.)\n                 The soldier fired only the gun. [He fired nothing else.]\n                 The soldier fired the only gun. [No ocher gun was associated with this incident.]\n                 The soldier fired the gun only. [He fired nothing else.]\n\n              The most common placement problem-one almost all of us commit when we speak-is placing\n                 the limiting word in front of a sentence's vero (as in the third sample above). Rarely do we actually\n\n\n\n\nUNCI ASSIFlf I)                                          106",
+  "tesseract_ocr": "UNCLASSH IF >\n\nCHAPTER 5\n\nUNC! ASSIFIEID\n\nnative. See endemic, indigenous, native.\n\nnear-, nearly. Use nearly rather than near- to modify most adjectives—for example, “a nearly com-\nplete proposal” rather than “a near-complete proposal.” An exception is near- in near-real-time—“near-\nreal-time detection.” Also see only.\n\nnear term. This expression is open to broad interpretation—does it mean days, weeks, months,\neven years? When possible, replace “in the near term” with more precise language, such as “in the\nnext 3 to 6 months.” See also long term, short term.\n\nneither ... nor. See either ... or, neither ... nor.\nnone. See ai, any, half (and other fractions), more,\n\nmost, none, part, percent, percentage, some. Parliamentarian\n\nnot only ... but also. [See tone box.] bin bse oa es stg\nnouns as adjectives. Nouns used as adjec- “member of parliament” is preferred for that\ntives (attributive nouns) are part of standard second meaning.\n\nEnglish usage: for example, “communications\n\nintelligence” is preferable to the cumber-\n\nsome “communicational intelligence.” Normally you should not use a noun as an adjective when an\nadjectival form of the word is available—provided the two words mean the same thing. Often they\ndo not: clearly a “cloud chamber” differs from “a cloudy chamber,” In general, stringing a number of\nattributive nouns together is undesirable; for example, the string “weapon system development and\nacquisition cost reductions” should be broken up, becoming “cost reductions from weapon system\ndevelopment and acquisition.”\n\nnumber. When the precedes number, number takes a singular verb: “The number of mistakes has\ndecreased.” When a precedes number, number takes a plural verb: “A number of mistakes result from\ncarelessness.” See also amount, number.\n\nobsolete, obsolescent. Obsolete means “no longer in use”; obsolescent means “becoming outdated\nor out of use.” Thus, something obsolescent is becoming obsolete.\n\nobviously. See qualifiers.\noffload. Unload is preferable.\n\noff of, out of. Of generally is unnecessary when off or out is used in the sense of motion: “jump off\nthe roof” or “jump out the window,” but “move out of the building.”\n\nongoing. See continual, continuous, continued, ongoing.\nonload. Load is preferable.\n\nonly. Place only close to the word it limits, usually so it adjoins the word. Observe the change in\nmeaning when only is shifted within the following sentence:\n\nOnly the soldier fired the gun. [No one else fired it]\n\nThe only soldier fired the gun. [No other soldiers were involved with this incident.]\n\nThe soldier only fired the gun. [He did nothing else with it or to it; for example, he did not load it]\nThe soldier fired only the gun. [He fired nothing else.]\n\nThe soldier fired the only gun. [No other gun was associated with this incident.]\n\nThe soldier fired the gun only. [He fired nothing else.]\n\nThe most common placement problem—one almost all of us commit when we speak—is placing\nthe limiting word in front of a sentence’s verb (as in the third sample above). Rarely do we actually\n\n106",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2730,
+    "total_tokens": 6057,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 383.42291259765625
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 25.88,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    118,
+    119,
+    120
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

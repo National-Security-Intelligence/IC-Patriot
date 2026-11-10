@@ -1,0 +1,55 @@
+{
+  "pdf_page": 127,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column word-substitution table with headers 'For' and 'Try'; page header 'CHAPTER 5' at top; classification markings at top-left and bottom-left; page number at bottom center.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 5\n\nFor\tTry\ncomplete monopoly\tmonopoly\nconduct a raid\traid\nconsensus of opinion\tconsensus\ncontingent upon\tdepends, hinges on\ncontinue to maintain\tmaintain\ncontinue to remain\tremain\ncooperate together\tcooperate\ncost the sum of\tcost\ncover over\tcover\ncrisis situation\tcrisis\ndates back from (to)\tdates from (to)\ndepart from\tleave\ndespite the fact that\talthough\ndestroyed by fire\tburned\ndivide up (off)\tdivide\ndue to the fact that\tbecause, since, hence\nduring such time as\twhile\nduring the time that\twhile\neach and every one\teach\neconomic situation\teconomy\neliminate altogether\teliminate\nend product\tproduct\nend result\tresult\nentirely absent\tabsent\nentirely complete\tcomplete\nentirely eliminated\teliminated\nestablished a new\testablished\nestimated at about\testimated at\nfamine condition\tfamine\nfew in number\tfew\nfilled to capacity\tfilled\nfinal outcome\toutcome\nfinal settlement\tsettlement\nfirm commitment\tcommitment\nforeign import\timport\nform a new unit\tform a unit\nfor the amount of\tfor\nfor the most part\tusually\nfor the purpose of\tfor, to\nfresh beginning\tbeginning\nfull complement of\tcomplement of\nfuture prospect\tprospect\ngalvanize into action\tspur, prompt\ngave a briefing\tbriefed\n\nUNCLASSIFIED\n\n114",
+  "word_count": 187,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 185,
+      "token_recall": 0.9891891891891892,
+      "token_precision": 0.9786096256684492,
+      "missing_tokens": {
+        "s": 1,
+        "tiy": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 186,
+      "token_recall": 0.989247311827957,
+      "token_precision": 0.983957219251337,
+      "missing_tokens": {
+        "ncl": 1,
+        "ii4": 1
+      }
+    }
+  },
+  "embedded_ocr": "CHAPTER S\n\n\n          For                                   Tiy\n           complete monopoly                     monopoly\n           conduct a raid                                    raid\n           consensus of opinion                       consensus\n            contingent upon                           depends, hinges on\n            continue to maintain                         maintain\n            continue to remain                         remain\n           cooperate together                        cooperate\n            cost the sum of                              cost\n           cover over                                cover\n                crisis situation                                         crisis\n            dates back from (to)                        dates from (to)\n           depart from                                  leave\n            despite the fact that                         although\n           destroyed by fire                         burned\n            divide up (off)                                 divide\n          due to the fact that                         because, since, hence\n            during such time as                          while\n            during the time that                          while\n           each and every one                        each\n          economic situation                     economy\n            eliminate altogether                           eliminate\n          end product                              product\n          end result                                        result\n             entirely absent                             absent\n             entirely complete                         complete\n             entirely eliminated                            eliminated\n            established a new                             established\n           estimated at about                          estimated at\n           famine condition                           famine\n          few in number                          few\n                filled to capacity                                        filled\n               final outcome                          outcome\n               final settlement                             settlement\n             firm commitment                       commitment\n            foreign import                            import\n          form a new unit                         form a unit\n            for the amount of                            for\n            for the most part                              usually\n             for the purpose of                                   for, to\n             fresh beginning                              beginning\n                 full complement of                      complement of\n            future prospect                            prospect\n            galvanize into action                            spur, prompt\n           gave a briefing                                 briefed\n\n\n\n\n                                                114",
+  "tesseract_ocr": "NCl\n\n>\n\nCHAPTER 5\n\nFor\n\ncomplete monopoly\nconduct a raid\nconsensus of opinion\ncontingent upon\ncontinue to maintain\ncontinue to remain\ncooperate together\ncost the sum of\ncover over\n\ncrisis situation\n\ndates back from (to)\ndepart from\n\ndespite the fact that\ndestroyed by fire\ndivide up (off)\n\ndue to the fact that\nduring such time as\nduring the time that\neach and every one\neconomic situation\neliminate altogether\nend product\n\nend result\n\nentirely absent\nentirely complete\nentirely eliminated\nestablished a new\nestimated at about\nfamine condition\nfew in number\n\nfilled to capacity\nfinal outcome\n\nfinal settlement\n\nfirm commitment\nforeign import\n\nform a new unit\n\nfor the amount of\nfor the most part\nfor the purpose of\nfresh beginning\n\nfull complement of\nfuture prospect\ngalvanize into action\ngave a briefing\n\nTry\nmonopoly\nraid\nconsensus\ndepends, hinges on\nmaintain\nremain\ncooperate\ncost\n\ncover\n\ncrisis\n\ndates from (to)\nleave\nalthough\nburned\ndivide\nbecause, since, hence\nwhile\n\nwhile\n\neach\neconomy\neliminate\nproduct\nresult\n\nabsent\ncomplete\neliminated\nestablished\nestimated at\nfamine\n\nfew\n\nfilled\noutcome\nsettlement\ncommitment\nimport\n\nform a unit\nfor\n\nusually\n\nfor, to\nbeginning\ncomplement of\nprospect\nspur, prompt\nbriefed\n\nii4",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1326,
+    "total_tokens": 4653,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 230.25926208496094
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 18.54,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    127,
+    128,
+    129
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

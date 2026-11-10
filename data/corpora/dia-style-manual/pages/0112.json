@@ -1,0 +1,95 @@
+{
+  "pdf_page": 112,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single-column body text with a right-margin sidebar box; header at top right, footer at bottom center and bottom right.",
+  "text": "UNC ASSIFI D\n\ndifferent from. Use this rather than different than or different to.\n\ndilemma. This applies to a choice between evenly balanced alternatives (normally all are unattractive). Do not use dilemma when you mean merely a “predicament” or a “problem.”\n\ndirectional terms. See east, eastern (and similar directional terms).\n\ndisburse, disperse. To disburse is to pay out, as from a fund. To disperse is to scatter or spread widely, disseminate, or make disappear.\n\ndisclose, divulge, expose, reveal. Disclose refers to making public something that has been private. Divulge refers to making public something that has been secret. Expose refers to making public something reprehensible. Reveal implies unveiling something not previously known.\n\ndiscreet, discrete. Often confused because of the similarity in their spellings and pronunciation, these words have no meanings in common. Discreet is “lacking pretension” or “showing a judicious reserve in one’s speech or behavior.” Discrete means “constituting a separate thing” or “consisting of unconnected distinct parts.”\n\ndisinterested, uninterested. Disinterested means impartial. Uninterested means not having interest in something.\n\ndue to. Due to modifies nouns and is normally used after a form of the verb to be, as in “The minister’s fall was due to a bribery scandal.” It works the same way as attributable to. Avoid using due to to modify verbs (“The minister fell due to a bribery scandal”); try because of instead.\n\nduring, over. Although one of the lesser meanings for over is “throughout the duration of something,” this is the primary meaning of during, which is preferable for a passage such as “during the past 3 years.”\n\neach. As a subject, each takes a singular verb and singular pronoun references: “Each has separate duties.” However, when each follows a plural subject, it does not affect the verb; the verb remains plural to correspond with the plural subject: “The president and the vice president each have separate duties.”\n\neast, eastern (and similar directional terms). Indefinite or general directional references end with -ern: “In the eastern part of the country.” Definite directional references use the shorter form: “on the east bank of the river,” “in the east end of town.”\n\neconomic, economical. Economic is an adjective pertaining to finance or production and management of material wealth. Economical is an adjective pertaining to prudent or thrifty management—that which is not wasteful.\n\neffect. See affect, effect and consequence, effect, implication.\n\neither … or, neither … nor. When both parts of an either … or or neither … nor construction are singular or plural, the corresponding verb is singular or plural, respectively. However, when one element is singular and one plural, the verb corresponds with the number of the nearer part: “Either the president or his advisers want the conflict to continue.” You can avoid an awkward (albeit correct) sentence by\n\nCurrent Usage\nEndemic, Indigenous, Native\nSomething that is endemic occurs commonly in a place or region or among a particular people. How the thing or person became endemic, whether by birth or creation or movement, is not at issue. A disease can be endemic in or endemic to a geographic area, but a geographic area cannot be endemic for a disease. Someone indigenous originates in a place rather than moving into or being brought into it. Something indigenous to a locale occurs there naturally, so indigenous should not be used to refer to things produced in a locale; instead, refer to domestic production. Native emphasizes birth or creation in a particular place, region, or country.\n\n99\nUNC ASSIFI D",
+  "word_count": 579,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 577,
+      "token_recall": 0.9566724436741768,
+      "token_precision": 0.9533678756476683,
+      "missing_tokens": {
+        "assffl": 1,
+        "nonnally": 1,
+        "unat": 1,
+        "tractive": 1,
+        "directkxla": 1,
+        "disbutse": 1,
+        "pri": 1,
+        "vate": 1,
+        "pose": 1,
+        "disaete": 1,
+        "minis": 1,
+        "ter": 1,
+        "somettilng": 1,
+        "notterms": 1,
+        "ref": 1,
+        "erences": 1,
+        "xigetlous": 1,
+        "orig": 1,
+        "inates": 1,
+        "inqgenotjs": 1,
+        "noteconomic": 1,
+        "produc": 1,
+        "nativetion": 1,
+        "heither": 1,
+        "assifif": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 582,
+      "token_recall": 0.9673539518900344,
+      "token_precision": 0.9723661485319517,
+      "missing_tokens": {
+        "unat": 1,
+        "tractive": 1,
+        "pri": 1,
+        "vate": 1,
+        "divuige": 1,
+        "s": 1,
+        "minis": 1,
+        "ter": 1,
+        "ref": 1,
+        "erences": 1,
+        "nie": 1,
+        "fora": 1,
+        "ind": 1,
+        "vie": 1,
+        "inates": 1,
+        "bei": 1,
+        "produc": 1,
+        "tion": 1,
+        "assifted": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSffl   )\n\n\n\n\ndifferent from. Use this rather than different than or different to.\ndilemma. This applies to a choice between evenly balanced alternatives (nonnally all are unat-\ntractive). Do not use dilemma when you mean merely a \"predicament\" or a \"problem.\"\ndirectional terms. See east, eastern (and similar directkxla/ terms).\ndisburse, disperse. To disbutse is to pay out, as from a fund. To disperse is to scatter or spread\nwidely, disseminate, or make disappear.\ndisclose, divulge, expose, reveal. Disclose refers to making public something that has been pri-\nvate. Divulge refers to making public something that has been secret. &pose refers to making public\nsomething reprehensible. Reveal implies unveiling something not previously known.\ndiscreet, discrete. Often confused because of the similarity in their spellings and pronunciation,\nthese words have no meanings in common. Discreet is \"lacking pretension\" or \"showing a judicious\nreserve in one's speech or behavior.\" Disaete means \"constituting a separate thing\" or \"consisting of\nunconnected distinct parts.·\ndisinterested, uninterested. Disinterested means impartial. Uninterested means not having interest\nin something.\ndue to. Due to modifies nouns and is normally used after a form of the verb to be, as in \"The minis-\nter's fall was due to a bribery scandal.• It works the same way as attributable to. Avoid using due to to\nmodify verbs (\"The minister fell due to a bribery scandal\"); try because of instead.\nduring, over. Although one of the lesser meanings for over is \"throughout the duration of something,·\nthis is the primary meaning of during. which is preferable for a passage such as \"during the past 3 years.\"\neach. As a subject, each takes a singular verb and singular pronoun references: \"Each has separate\nduties.\" However, when each follows a plural\nsubject, it does not affect the verb; the verb\nremains plural to correspond with the plural       Endemic, Indigenous. Native\nsubject: \"The president and the vice president      Somettilng that is endemic occurs commonly in\neach have separate duties.·                       a place or region or among a particular people.\n                                  How the thing or person became endemic,east, eastern (and similar directional\n                                               whether by birth or creation or movement. is notterms). Indefinite or general directional ref-                                                          at issue. A disease can be endemic in or endemic to\nerences end with~; \"In the eastern part of                                               a geographic area, but a geographic area cannot\nthe country.\" Definite directional references                                               be endemic for a disease. Someone #'xigetlous orig-\nuse the shorter form: \"on the east bank of           inates in a place rather than moving into or being\nthe river,\" \"In the east end of town.\"               brought into It. Something indigenous to a locale\n                                                     occurs there naturally, so inQgenotJs should noteconomic, economical. Economic is an\n                                             be used to refer to things produced In a locale;adjective pertaining to finance or produc-                                                             instead, refer to domestic production. Nativetion and management of material wealth.                                                   emphasizes birth or creation in a particular place,\nEconomical is an adjective pertaining to                                                          region, or country.\nprudent or thrifty management-that which\nis not wasteful.\neffect. See ~ effect and consequence, effect, implication.\neither ... or, neither ••• nor. When both parts of an either •.. or or neither ..• nor construction are\nsingular or plural. the corresponding verb is singular or plural, respectively. However. when one element\n is singular and one plural. the verb corresponds with the number of the nearer part: HEither the president\nor his advisers want the conflict to continue.\" You can avoid an awkward (albeit correct) sentence by\n\n\n\n\n                                      99                              UNC ASSIFif D",
+  "tesseract_ocr": "different from. Use this rather than different than or different to.\n\ndilemma. This applies to a choice between evenly balanced alternatives (normally all are unat-\ntractive). Do not use dilemma when you mean merely a “predicament” or a “problem.”\n\ndirectional terms. See east, eastern (and similar directional terms).\n\ndisburse, disperse. To disburse is to pay out, as from a fund. To disperse is to scatter or spread\nwidely, disseminate, or make disappear.\n\ndisclose, divulge, expose, reveal. Disclose refers to making public something that has been pri-\nvate. Divuige refers to making public something that has been secret. Expose refers to making public\nsomething reprehensible. Reveal implies unveiling something not previously known.\n\ndiscreet, discrete. Often confused because of the similarity in their spellings and pronunciation,\nthese words have no meanings in common. Discreet is “lacking pretension” or “showing a judicious\nreserve in one’s speech or behavior,” Discrete means “constituting a separate thing” or “consisting of\nunconnected distinct parts.”\n\ndisinterested, uninterested. Disinterested means impartial. Uninterested means not having interest\nin something.\n\ndue to. Due to modifies nouns and is normally used after a form of the verb to be, as in “The minis-\nter’s fall was due to a bribery scandal.” It works the same way as attributable to. Avoid using due to to\nmodify verbs (“The minister fell due to a bribery scandal”); try because of instead.\n\nduring, over. Although one of the lesser meanings for over is “throughout the duration of something,”\nthis is the primary meaning of during, which is preferable for a passage such as “during the past 3 years.”\n\neach. As a subject, each takes a singular verb and singular pronoun references: “Each has separate\nduties.” However, when each follows a plural\nsubject, it does not affect the verb; the verb\n\nremains plural to correspond with the plural Endemic, Indigenous, Native\nsubject: “The president and the vice president Something that is endemic occurs commonly in\neach have separate duties.” a place or region or among a particular people.\n\nHow the thing or person became endemic,\nwhether by birth or creation or movement, is not\nat Issue. A disease can be endemic in or endemic to\n\neast, eastern (and similar directional\nterms). Indefinite or general directional ref-\nerences end with -ern: “In the eastern part of\n\nnie a geographic area, but a geographic area cannot\nthe country.” Definite directional references be endemic fora disease. S ind vie\nuse the shorter form: “on the east bank of inates in a place rather than moving into or bei\nthe river,” “in the east end of town.” brought into it. Something indigenous to a locale\neconomic, economical. Economic is an occurs there naturally, so indigenous should not\n\nbe used to refer to things produced In a locale;\ninstead, refer to domestic production. Native\n\nemphasizes birth or creation in a particular place,\nregion, or country.\n\nadjective pertaining to finance or produc-\ntion and management of material wealth.\nEconomical is an adjective pertaining to\nprudent or thrifty management—that which\nis not wasteful.\n\neffect. See affect, effect and consequence, effect, implication.\n\neither ... or, neither ... nor. When both parts of an either ... or or neither ... nor construction are\nsingular or plural, the corresponding verb is singular or plural, respectively. However, when one element\nis singular and one plural, the verb corresponds with the number of the nearer part: “Either the president\nor his advisers want the conflict to continue.” You can avoid an awkward (albeit correct) sentence by\n\n99\n\nUNC ASSIFI 'D\n\nUNC ASSIFtED",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2402,
+    "total_tokens": 5729,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 345.9305725097656
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 21.73,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    112,
+    113,
+    114
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

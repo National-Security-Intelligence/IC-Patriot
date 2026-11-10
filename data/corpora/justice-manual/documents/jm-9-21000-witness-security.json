@@ -1,0 +1,556 @@
+{
+  "id": "jm-9-21000-witness-security",
+  "title": "9-21.000 - Witness Security",
+  "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+  "retrieved_at_utc": "2026-11-10T00:54:27.315718+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "a2fd206ce06712353f83d16ed21a6eac5df069fea7b56c5f9e494bd3b9d9ebee",
+  "raw_file": "raw/jm-9-21000-witness-security.html",
+  "http_last_modified": "Sun, 08 Nov 2026 15:07:50 GMT",
+  "sections": [
+    {
+      "heading": "9-21.000 - Witness Security",
+      "section_id": "9-21.000",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "9-21.010\tIntroduction\n9-21.020\tScope\n9-21.050\tUtilization of Persons in Custody of BOP or USMS for Investigative Purposes, or as Targets of Investigative Activity\n9-21.100\tEligibility for the Witness Security Program\n9-21.110\tInformants\n9-21.130\tPrisoner-Witnesses\n9-21.140\tState and Local Witnesses\n9-21.200\tApproval Authority\n9-21.220\tEmergency Authorization\n9-21.300\tRequests for Preliminary Interviews\n9-21.310\tRepresentations and Promises\n9-21.320\tExpenses\n9-21.330\tPsychological Testing and Evaluation\n9-21.340\tPolygraph Examinations for Prisoner-Witness Candidates\n9-21.400\tProcedures for Securing Protection\n9-21.410\tIllegal Aliens\n9-21.500\tResponsibilities and Prerogatives of the United States Marshals Service\n9-21.600\tPrisoner-Witnesses\n9-21.700\tRequests for Witness's Return to Danger Area for Court Appearances and Requests for Pre-Trial Conferences and Interviews\n9-21.800\tUse of Current or Former Witness Security Program Participants as Informants\n9-21.910\tDual Payments Prohibited\n9-21.920\tPayments of Reward Monies\n9-21.940\tSpecial Handling\n9-21.950\tRelocation Site\n9-21.960\tDuty Officers\n9-21.970\tOther Requests\n9-21.990\tContinuing Protection Responsibilites\n9-21.1010\tResults of Witnesses' Testimony\n9-21.1020\tVictims Compensation Fund (18 U.S.C. 3525)"
+      ],
+      "parent_section_heading": "9-21.000 - Witness Security",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-21.010 - Introduction",
+      "section_id": "9-21.010",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "The purpose of this chapter is to provide information and guidance to Department of Justice (DOJ) attorneys with respect to the Witness Security Reform Act of 1984, Part F of Chapter XII of the Comprehensive Crime Control Act of 1984 (Pub.L. No. 98-473). This chapter contains regulations and provides general information about the Witness Security Program (the Program), and sets forth the procedures by which a government attorney may apply for the services of the Program in order to protect a witness against dangers that may be related to the witness's testimony. This chapter also provides information concerning the investigative use, or targeting, of persons who are in the custody of the United States Marshals Service (USMS) or the Bureau of Prisons (BOP), or who are under BOP supervision.",
+        "For information concerning the Emergency Witness Assistance Program see JM 3-7.340 , or contact any USAO Victim-Witness Coordinator or the Executive Office for United States Attorneys' LECC/Victim-Witness Office."
+      ],
+      "parent_section_heading": "9-21.010 - Introduction",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-21.020 - Scope",
+      "section_id": "9-21.020",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "The procedures set forth infra apply to all organizations within DOJ and all organizations that use the Witness Security Program or use individuals in the custody of the USMS or BOP. The Office of Enforcement Operations (OEO), Criminal Division, is charged with overseeing both of these programs.",
+        "The Witness Security Reform Act of 1984 (the Act) extends the authority of the Attorney General established as part of the Organized Crime Control Act of 1970 to provide protection and security by means of relocation for persons who are witnesses in official proceedings brought against persons involved in organized criminal activity or other serious offenses where it is determined that an offense described in Title 18, United States Code, Chapter 73 (obstruction of justice) or relating to a similar State or local offense involving a crime of violence directed at a witness is likely to occur. The Act also sets forth the authority by which the Attorney General may provide protective services to certain relatives and associates of protected witnesses. In this regard, 28 U.S.C. 524 authorizes the use of DOJ appropriations for the payment of \"compensation and expenses of witnesses... at the rates authorized or approved by the Assistant Attorney General for Administration.\""
+      ],
+      "parent_section_heading": "9-21.020 - Scope",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-21.050 - Utilization of Persons in Custody of BOP or USMS for Investigative Purposes, or as Targets of Investigative Activity",
+      "section_id": "9-21.050",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "This chapter contains the Department’s policies regarding the use and/or targeting of federal prisoners.  The Attorney General stands in a unique position as both the custodian of all federal prisoners and the highest ranking U.S. law enforcement official charged with investigating violations of federal law.  As such, the Department has formulated the following policies and protocols designed to balance these two important Departmental interests.",
+        "Requests to use, for investigative purposes, persons who are in the physical or legal custody of the USMS or BOP, or who are under BOP supervision, or to target such individuals in covert investigations, must be submitted to OEO for review and prior approval.  Such requests must first be approved by the designated official(s) at the requesting law enforcement agency's headquarters, with the concurrence of a federal prosecutor, and then submitted, in writing, by the requesting agency’s headquarters to the Chief, Special Operations Unit, OEO, Criminal Division, U.S. Department of Justice, 950 Pennsylvania Avenue, NW, Criminal Division, OEO, JCK Building, Room 1100, Washington, D.C. 20530-0001.  Requests can be electronically submitted to OEO-SOU-9-21.050@crm.usdoj.gov (DOJ agencies) or OEO-SOU-9-21.050@usdoj.gov (non-DOJ agencies).",
+        "As part of the review process, OEO coordinates with the headquarters component of the requesting agency and the custodial agency (BOP or USMS) to assess legal and operational risk, to include, deconfliction.  This review also seeks to ensure the continued safety and the security of the prisoners, correctional staff, and the public, and promotes nationwide consistency of operational plans.  Please be advised that the BOP and USMS may have specific requirements and conditions for operations occurring within their facilities.  Accordingly, in order for an operation to proceed, OEO must have the concurrence of the headquarters component of the custodial agency.  Upon approval or denial of the request, OEO will advise the requesting agency’s headquarters of the decision, and issue a formal memorandum of the decision and authorization, if authorization is applicable.",
+        "OEO approval is required for operations where a cooperating inmate will be used to conduct a consensual recording of another inmate, visitor, or correctional staff member.",
+        "Please note the following specific and narrow exception to the need for Attorney General/OEO approval regarding the investigative use of a prisoner in federal custody.",
+        "When all four of the following conditions are met, neither Attorney General/OEO approval nor consultation is required for a cooperating prisoner to engage in consensually monitored telephone call(s), consensually monitored text message(s) from a cellular telephone, or consensually monitored computer communication(s) once the prisoner has given consent.  (This situation typically occurs when a newly arrested prisoner is in custody of the investigative agency or the USMS.)",
+        "1. The cooperating prisoner is not in BOP custody or under BOP supervision (e.g., not in a BOP-operated facility, BOP contract facility including BOP halfway house, or under BOP home detention or BOP electronic monitoring);\n2. The prisoner will participate in the consensually monitored telephone call(s), consensually monitored text message(s) from a cellular telephone, or consensually monitored computer communication(s) from one of the following locations:",
+        "a. A detention facility not covered by Paragraph 1 above, or",
+        "b. A federal prosecutor’s office, or",
+        "c. An office of an investigative agency, or",
+        "d. A secure location under the control of the requesting investigative agency;",
+        "1. No follow-up activity by the prisoner that requires OEO approval is anticipated to occur as a result of these consensually monitored telephone call(s), consensually monitored text message(s) from a cellular telephone, or consensually monitored computer communication(s); and\n2. The Special Agent supervising the telephone calls has obtained and documented the concurrence of the appropriate federal prosecutor, and has complied with his or her agency's policies concerning the making of consensually monitored telephone calls, text messages, or computer communications by prisoners.",
+        "Additionally, neither approval nor consultation with OEO is required for a cooperating prisoner to engage in debriefings, polygraphs and proffers once the prisoner has given consent if the prisoner will participate in such activity from one of the following locations:",
+        "a. A detention facility, or",
+        "b. A  federal prosecutor’s office, or",
+        "c. An office of an investigative agency, or",
+        "d. A secure location under the control of the requesting investigative agency.",
+        "Furthermore, neither approval nor consultation with OEO is required in the following circumstances:",
+        "a.      Where an investigative agency obtains a court order to temporarily take custody of a prisoner to allow the prisoner to identify a location; or b.     Where the investigative agency seeks to use an inmate to pass the contact information of an undercover agent to a correctional staff member; or c.      Where the investigative agency seeks to use an inmate strictly for intelligence gathering purposes, i.e., acting as a listening post.",
+        "If there are exigent circumstances requiring an immediate response from OEO, oral requests for approval will be accepted from personnel at the agency's headquarters. However, confirmation of the request and appropriate supporting information must be submitted to OEO in writing as soon as possible after approval.  This information will be held in the strictest confidence, and no dissemination of the information will be made, except to persons in BOP or USMS who have a need to know, without the prior approval from the appropriate personnel at the agency's headquarters.",
+        "Although it is not encouraged, if extraordinary circumstances warrant the investigative utilization of a person in the custody of the BOP or the USMS by a state or local law enforcement agency, OEO will consider that request.  Such a request must be submitted in writing and endorsed by the United States Attorney for the district in which the investigative use is to occur, or where the charges will be brought, whichever is more appropriate.",
+        "In addition, the interception of wire, oral or electronic communications of a federal prisoner, or within a BOP or USMS facility, presents complicated legal, policy, security, and operational issues.  Any proposed activity involving the covert monitoring or interception of federal prisoner oral communications, or within a BOP or USMS facility, must be approved by OEO when the prosecutor has determined that the speaker has a justifiable expectation that the communications are not subject to interception.  When applicable, requests must also comply with USAM 9-7.000 (Electronic Surveillance) and AAG Caldwell’s guidance memorandum “Electronic Surveillance Procedures within the Federal Prison System.” (December 1, 2014).",
+        "Finally, special authority is required for requests to use federal prisoners who are current, or former, participants in the Federal Witness Security Program (Program).  The proposed use of these uniquely situated individuals as cooperating witnesses presents sensitive security and logistical issues.  Any request to use a current Program participant must be routed to OEO.  In order to use a former Program participant, law enforcement officers and prosecutors must consult with the federal prosecutor who originally sponsored the witness into the Program to ensure that the use of the former Program participant does not interfere with the testimony of the witness for which Program participation is authorized.  Additionally, prosecutors using the former Program participant must consult with OEO to determine whether OEO has any discoverable information about the witness in its files.  Law enforcement officers and prosecutors using a former Program participant should be aware that the reinstatement of Program services for a former Program participant who has been terminated from or voluntarily left, the Program is exceedingly rare.  Law enforcement, therefore, should account for necessary safety measures before beginning any operations.",
+        "NOTE: Federal investigative agencies are also required to seek the approval of OEO to use a BOP employee in an undercover capacity."
+      ],
+      "parent_section_heading": "9-21.050 - Utilization of Persons in Custody of BOP or USMS for Investigative Purposes, or as Targets of Investigative Activity",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-21.100 - Eligibility for the Witness Security Program",
+      "section_id": "9-21.100",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "A witness may be considered for acceptance into the Witness Security Program if they are an essential witness in a specific case of the following types:",
+        "A. Any offense defined in Title 18, United States Code, Section 1961(1) (organized crime and racketeering);",
+        "B. Any drug trafficking offense described in Title 21, United States Code;",
+        "C. Any other serious Federal felony for which a witness may provide testimony that may subject the witness to retaliation by violence or threats of violence;",
+        "D. Any State offense that is similar in nature to those set forth above; and",
+        "E. Certain civil and administrative proceedings in which testimony given by a witness may place the safety of that witness in jeopardy.",
+        "In order to facilitate the processing of a request by a government attorney for a witness's acceptance into the Witness Security Program, OEO's Witness Security Special Operations Unit has designed an application form that requests the specific information needed to support the request. This form requires a summarization of the testimony to be provided by the witness and other information evidencing the witness's cooperation, the threat to the witness, and any risk the witness may pose if relocated to a new community. Government attorneys may obtain application forms and instructions concerning a witness's entry into the Witness Security Program (the Program) from the:",
+        "Special Operations Witness Security Unit Office of Enforcement Operations, Criminal Division U.S. Department of Justice P.O. Box 7600 Washington, D.C. 20044-7600",
+        "or call OEO at (202) 514-3684",
+        "Much of the information in OEO’s form is mandated by the Act, which requires the Attorney General to obtain and evaluate all available information regarding the suitability of a witness for inclusion in the Program. This information must include threats against the witness, the witness's criminal history, and a psychological evaluation for the witness and each adult member of the household (18 years and older) that will be entering the Program. Additionally, the Attorney General is required to make a written assessment of the risk the witness and his/her adult family members may present to their new community. Factors which must be evaluated in the risk assessment include, but are not limited to, criminal record, alternatives other than Program protection which have been considered, and the possibility of securing the testimony from other sources. If it is determined that the need for prosecution of the case is outweighed by the danger that the witness or adult family members would pose to the relocation community, the Attorney General is required to exclude the witness from the Program.",
+        "Prior to Program authorization, witnesses will be required to make payment of any known debt for which there is a valid judgment, or make satisfactory arrangements to pay the debt; to satisfy all outstanding criminal and civil obligations ( e.g. , fines, community service, restitution); to provide appropriate child custody documents; and to provide appropriate immigration documents, as necessary. In addition, as a condition of authorization into the Program, the Department may, at its discretion, notify local law enforcement of the presence of the witness in the community and his or her criminal history; mandate random drug or alcohol testing and/or substance abuse counseling; and set other conditions believed to be in the best interests of the Program.",
+        "To avoid any unnecessary delay in processing a Program application, government attorneys should note the following:",
+        "1. In order to make certain that each application for entry of a witness into the Program is both appropriate and timely, the witness should, prior to his/her acceptance into the Program, either appear and testify before the grand jury or in some other manner have committed himself/herself to providing testimony at trial. This requirement relates to the commitment of the witness to testify, and is intended to ensure that the witness's testimony is available at the time of trial. It is equally as important a requirement that the prosecutor intend to have the witness testify, and that the witness's testimony be significant and essential to the success of the prosecution.\n2. The protection and relocation of witnesses and family members are expensive and complicated. In addition, DOJ is obligated to provide for the safety and welfare of a protected witness and family members long after the witness has testified. It is imperative, therefore, that the request for entry of a witness into the Program be made only after the sponsoring attorney has determined that the witness's testimony is significant and essential to the success of the prosecution, as well as credible and certain in coming.",
+        "[updated March 2020]"
+      ],
+      "parent_section_heading": "9-21.100 - Eligibility for the Witness Security Program",
+      "source_update_notes": [
+        "[updated March 2020]"
+      ]
+    },
+    {
+      "heading": "9-21.110 - Informants",
+      "section_id": "9-21.110",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "The safety/security of an informant assisting in an investigation is the responsibility of the investigative agency utilizing the informant. An informant is only eligible for participation in the Witness Security Program if he/she is also a bona fide witness as defined in 18 U.S.C. 3521, et seq .",
+        "Please note that merely requiring an informant to testify with the intent that he or she might become eligible for the Program is not sufficient qualification. He or she must still meet the requirements of being a significant and essential witness."
+      ],
+      "parent_section_heading": "9-21.110 - Informants",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-21.130 - Prisoner-Witnesses",
+      "section_id": "9-21.130",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "Prisoners in a State or Federal institution are eligible for participation in the Witness Security Program provided all other criteria are met. If the prisoner is in State custody, the State must agree to the prisoner serving his/her sentence in the custody of the BOP. The application should be made as prescribed for other witnesses; however, because there is no assessment of the risk to the public unless a witness is to be relocated in the community, there is also no need for a psychological evaluation nor an assessment of the risk to the public (normally submitted by the sponsoring attorney or investigative agency). No preliminary interview is conducted by the USMS until the prisoner is between six to nine months from release and is being considered for the full services of the Program - including relocation. If application is being made for the prisoner's family to be relocated while the prisoner is incarcerated, psychological evaluations and risk assessments are needed for all adult family members, and it must be demonstrated that there is no alternative to placement of the family in the Program at that time."
+      ],
+      "parent_section_heading": "9-21.130 - Prisoner-Witnesses",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-21.140 - State and Local Witnesses",
+      "section_id": "9-21.140",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "The Witness Security Reform Act of 1984 authorizes the Attorney General to provide protection to State and local witnesses. If such a request is received, the State is asked to reimburse the United States for expenses incurred in providing protection, and to enter into an agreement in which the State agrees to cooperate with the Attorney General in carrying out the provisions of the Witness Security Reform Act. The terms of the reimbursement agreements will be determined by the USMS. If the State or local witness is under State or local supervision, the supervising agency must agree to transfer jurisdiction and supervision to Federal supervising authorities, prior to the witness's acceptance into the Witness Security Program.",
+        "Requests from State or local authorities should be directed to the appropriate United States Attorney and should contain all of the information normally required in a Federal witness's Witness Security Program application. The United States Attorney should review the application and furnish his/her recommendation to OEO for consideration."
+      ],
+      "parent_section_heading": "9-21.140 - State and Local Witnesses",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-21.200 - Approval Authority",
+      "section_id": "9-21.200",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "The Witness Security Reform Act provides that the Attorney General may delegate the authority to place individuals into the Witness Security Program to the Deputy Attorney General, the Associate Attorney General, the Assistant Attorneys General of the Criminal and Civil Rights Divisions, and one other person. By Attorney General Order No. 1072-84, the Attorney General has specially designated those individuals named above and the OEO Director to authorize applications for witnesses or prospective witnesses to be admitted into the Program. In the absence of the OEO Director, the OEO Acting Director is authorized to exercise this authority."
+      ],
+      "parent_section_heading": "9-21.200 - Approval Authority",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-21.220 - Emergency Authorization",
+      "section_id": "9-21.220",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "Protection of a witness for whom relocation is being requested remains the responsibility of the sponsoring investigative agency until such time as (1) OEO has reviewed the application and all other relevant information (including the results of the psychological examination), (2) the OEO Director has approved admission of the witness into the Witness Security Program, and (3) the USMS has had the opportunity to arrange the safe removal of the witness and his/her family.",
+        "If it is determined that a witness is in imminent danger of harm and the investigative agency is not able to provide the necessary protection, emergency Program protection may be authorized by OEO and provided by the USMS before completion of the written risk assessment and all parties have entered into a Memorandum of Understanding. However, before this emergency protection can occur, the USMS must first conduct a preliminary interview (see JM 9-21.300 ) to ensure that there are no obstacles to temporary relocation. The assessment and Memorandum of Understanding must be completed as soon as practicable following the authorization for emergency protection."
+      ],
+      "parent_section_heading": "9-21.220 - Emergency Authorization",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-21.300 - Requests for Preliminary Interviews",
+      "section_id": "9-21.300",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "Upon receiving a Witness Security Program application, OEO will arrange for the USMS to interview the prospective witness as part of the application review process. Because of the need for this preliminary interview, it will be necessary for OEO to receive the application for the witness's participation in the Program as soon as it is clear that the individual (1) is an essential witness, (2) is endangered, and (3) will need to enter the Program. This USMS's \"Preliminary Interview\" is designed to provide the witness with an overview of Program guidelines and the services that the witness can - and cannot - expect to receive. It will also ensure that all parties involved are aware of the issues which need to be resolved prior to Program authorization and relocation.",
+        "The USMS will coordinate the preliminary interview directly with the prosecutor or agent. The USMS requires that a copy of the application and threat assessment be provided to it prior to, or at the time of, the scheduled interview. Before providing a copy of the threat assessment, the agent should contact his or her headquarters Witness Security Program contact concerning any special instructions.",
+        "[cited in JM 9-21.220 ]"
+      ],
+      "parent_section_heading": "9-21.300 - Requests for Preliminary Interviews",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-21.310 - Representations and Promises",
+      "section_id": "9-21.310",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "Investigative agents and government trial attorneys are not authorized to make representations to witnesses regarding funding, protection, or other Witness Security Program services, including admission into the Program. Representations or agreements, including those contained in plea agreements, concerning the Program are not authorized and will not be honored without specific authorization from OEO."
+      ],
+      "parent_section_heading": "9-21.310 - Representations and Promises",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-21.320 - Expenses",
+      "section_id": "9-21.320",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "Any expenses incurred by investigative agencies or divisions for witnesses and/or their dependents prior to authorization into the Witness Security Program and pickup by the USMS are the responsibility of the concerned agency or division."
+      ],
+      "parent_section_heading": "9-21.320 - Expenses",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-21.330 - Psychological Testing and Evaluation",
+      "section_id": "9-21.330",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "Before authorizing any witness to enter the Witness Security Program, OEO will arrange for psychological testing and evaluation for each prospective witness and all adult (18 years of age and older) members of the witness's household that are also to be protected. This testing will, to the extent possible, determine if the individuals may present a danger to their relocation communities. Because the reports of the psychologists may contain information that is discoverable as potentially exculpatory Brady material in the criminal prosecution in which the witness is to testify, all materials submitted by the psychologists will be forwarded by OEO to the appropriate United States Attorney's Office (USAO) for review.",
+        "Before undergoing psychological evaluation, the witness must sign a release form authorizing the Department to use the results of the psychological evaluation to the extent necessary in connection with the witness's application for acceptance into the Program or for other lawful uses. The release form is available to Department attorneys. It is the responsibility of the sponsoring prosecutor or agent to have the witness sign the form prior to the evaluation.",
+        "[updated January 2020]"
+      ],
+      "parent_section_heading": "9-21.330 - Psychological Testing and Evaluation",
+      "source_update_notes": [
+        "[updated January 2020]"
+      ]
+    },
+    {
+      "heading": "9-21.340 - Polygraph Examinations for Prisoner-Witness Candidates",
+      "section_id": "9-21.340",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "A polygraph examination is required of all Witness Security Program candidates who are incarcerated in order to maintain the security of those individuals who are now, or will be, housed in a BOP Protective Custody Unit. Authorization for the Program may be rescinded or denied if the results of the polygraph examination reflect that the candidate intends to harm or disclose other protected witnesses or disclose information obtained from such witnesses.",
+        "The prisoner-witness Program candidate will be expected to sign the polygraph examination form acknowledging voluntary submission to the examination. The witness's release form authorizes the Department to use the results of the polygraph examination to the extent necessary in connection with the witness's application for acceptance into the Program or for other lawful uses. It will be the responsibility of the prosecutor/agent to advise the Witness Security candidate of this requirement prior to submitting the Program application to OEO. Depending on the location of the witness and other pertinent factors, the prosecutor/agent or BOP will be asked to disseminate the form to the prisoner. The Polygraph Examination Release Form is available to Department attorneys. After an individual has been polygraphed, the examining authority will prepare and submit a report to OEO.",
+        "[updated January 2020]"
+      ],
+      "parent_section_heading": "9-21.340 - Polygraph Examinations for Prisoner-Witness Candidates",
+      "source_update_notes": [
+        "[updated January 2020]"
+      ]
+    },
+    {
+      "heading": "9-21.400 - Procedures for Securing Protection",
+      "section_id": "9-21.400",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "Requests for protection of witnesses must be made as soon as it is known that the Witness Security Program candidate will be a significant and essential witness and will need relocation. Because of security concerns regarding the witness and his/her family, a witness's pending or actual participation in the Program is not to be publicly disclosed without the prior authorization of OEO. It is incumbent upon each USA, Assistant United States Attorney, and the investigative agencies to present to OEO at the earliest possible time the request for authorization to place an individual in the Program. This will allow time for the USMS preliminary interview, psychological testing, appropriate review, and the actual preparation of assistance by the USMS and/or BOP, thereby minimizing the disruption both to the witness and the concerned government agencies.",
+        "United States Attorneys and Criminal Division Attorneys should transmit requests (applications) to OEO. Communications should be addressed to the Chief, Special Operations Unit, OEO, P.O. Box 7600, Washington, D.C. 20044-7600, and Program applications should be completed online.  The link to obtain a Program application can be found on OEO’s Special Operations Unit’s website, accessible through DOJNet, and is included below. (For security reasons, documents containing sensitive information are not to be e-mailed to OEO.) Program requests must be signed by the USA or, in the USA's absence and pursuant to 28 C.F.R. Sec. 0.131, the Acting USA. In cases being handled by the Criminal Division, the appropriate Division Section Chief/Office Director must sign the request. All other divisions, agencies, and entities applying for Program use must contact OEO for application information and directions.",
+        "Link to Complete Program Application",
+        "http://dojnet.doj.gov/criminal/sou/",
+        "[updated March 2020]"
+      ],
+      "parent_section_heading": "9-21.400 - Procedures for Securing Protection",
+      "source_update_notes": [
+        "[updated March 2020]"
+      ]
+    },
+    {
+      "heading": "9-21.410 - Illegal Aliens",
+      "section_id": "9-21.410",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "Upon the submission of a Witness Security Program application for an illegal alien, the sponsoring attorney and/or investigative agency must obtain from the Department of Homeland Security, Immigration and Customs Enforcement (DHS ICE) appropriate documents which authorize the prospective witness and family members to remain in the United States and facilitate relocation by the USMS out of the State in which they registered. Program candidates who are illegal aliens cannot be relocated by the USMS until all DHS ICE requirements are satisfied and necessary documents have been provided to OEO or the USMS. In cases where the DHS ICE procedure to legalize the alien's status may require a lengthy time period, the sponsor or agent should secure from the DHS ICE a letter of intent to change the witness's status as part of the requirements for relocation under the Program. Excludable alien witnesses who do not need the protective services of the USMS, but who need to remain in the United States, should have their sponsoring government attorneys apply for S Visa classification (see JM 9-72.000 S VISA Program), if the alien qualifies, instead of seeking assistance from the Witness Security Program.",
+        "[updated March 2020]"
+      ],
+      "parent_section_heading": "9-21.410 - Illegal Aliens",
+      "source_update_notes": [
+        "[updated March 2020]"
+      ]
+    },
+    {
+      "heading": "9-21.500 - Responsibilities and Prerogatives of the United States Marshals Service",
+      "section_id": "9-21.500",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "When it has been determined that a witness is a suitable candidate for the Witness Security Program, the witness and his/her adult family members that are to be protected will be asked to sign a Memorandum of Understanding. The USMS is obligated to satisfy each commitment documented, as long as the witness remains in good standing in the Program, and the USMS will not be required to provide amenities or services not included in the document. The witness will likewise be obligated to satisfy his or her documented commitment.",
+        "[updated January 2020]"
+      ],
+      "parent_section_heading": "9-21.500 - Responsibilities and Prerogatives of the United States Marshals Service",
+      "source_update_notes": [
+        "[updated January 2020]"
+      ]
+    },
+    {
+      "heading": "9-21.600 - Prisoner-Witnesses",
+      "section_id": "9-21.600",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "1. Non-Program Cooperating Prisoners (not in, or to be placed in, the Witness Security Program). The prosecutor handling a case, whether an Assistant United States Attorney or a Division attorney, will be responsible for notifying the BOP regional office that has jurisdiction over the area in which a Federal prisoner is incarcerated and the warden of the institution in which the prisoner is incarcerated of the prisoner's cooperation with the government, and the names/descriptions of other prisoners from whom that person should be separated. If the prisoner is in state or local custody, notification should be made to the highest level official possible of the facility in which the prisoner is incarcerated, and, if it is a Federal prisoner in local custody, the United States Marshals Service and the Bureau of Prisons Community Corrections Manager in the prisoner's sentencing district. The prosecutor must provide BOP the following information: Name of offender; Date of birth; Race and Sex; Whether State or Federal prisoner (if State, indicate whether reimbursable or non-reimbursable); Current offense; Current sentence (and judge's name); FBI rap sheet; Outstanding warrants or detainers; Names of all those from whom witness should be separated, biographical data, FBI numbers, and current locations; Pre-sentence investigation and/or prison classification material; Judgment and Commitment papers; and Bail bond status.\n2. Witness Security Program Prisoner-Witnesses. As soon as the prisoner begins cooperating, if the prisoner is in BOP custody, the prosecutor or investigative agency will be responsible for notifying officials at the institution in which the witness is incarcerated of his/her security needs, to ensure that appropriate security precautions are taken prior to possible acceptance in the Program. This information should include the names of individuals and groups from which the prisoner should be separated and the level of danger to the witness. Any special requirements, such as being transported alone, should be communicated also. If the prisioner is in state or local custody, the prosecutor or investigative agency is responsible for making appropriate arrangements for the prisoner's security by contacting the highest level official at the institution in which the prisoner is incarcerated, and providing the information described above. If the prisoner is a Federal prisoner in local custody, the United States Marshals Service and the Bureau of Prisons Community Corrections Manager in the prisioner's sentencing district should be advised as well. Once the Program application is submitted, OEO will notify BOP of the application, so that, if the prisoner is in BOP's custody, whatever additional security measures are necessary can be taken. OEO will consult with the prosecutor concerning whether the prisoner should be placed in administrative detention for security reasons, whether there is any objection to arranging the Program polygraph examination immediately, and whether there is any objection to arranging BOP's precommitment interview (similar to the USMS's preliminary interview). BOP has advised that because of the extraordinary difficulty in determining the appropriate institution for the safe housing of a prisoner-witness, it is imperative that they be furnished the name, alias, DOB, FBI#, race, sex, ethnic origin, offense/charge and any other pertinent factors, such as state of appeal, fugitive escape, non-incarcerated, etc., on all persons who have been identified as posing a threat to the witness. Compliance in providing this information is essential, regardless of whether the prisoner will be housed in a Protective Custody Unit (PCU) or in the general population of a Federal institution, as it will enable BOP to adequately monitor the separation needs of protected prisoner-witnesses. The information must be provided to BOP at the time witness security is being requested for a prisoner-witness in accordance with the other provisions of this Chapter. Requests to house prisoner-witnesses in a PCU must be directed to, and approved by, OEO. Any in-person interviews of a prisoner-witness by prosecutors or agents must take place at the prisoner's designated institution, and must be arranged through OEO. Requests should be made at least five (5) working days in advance, and must include the purpose, date, and estimated duration of the interview, and name of contact person (if other than the requestor), as well as the name of each person (noting USAO/agency) to attend the interview. Some PCUs may be able to accommodate video teleconferencing in lieu of an in-person interview, if the prosecutor or agent so desires.",
+        "[updated March 2020]"
+      ],
+      "parent_section_heading": "9-21.600 - Prisoner-Witnesses",
+      "source_update_notes": [
+        "[updated March 2020]"
+      ]
+    },
+    {
+      "heading": "9-21.700 - Requests for Witness's Return to Danger Area for Court Appearances and Requests for Pre-Trial Conferences and Interviews",
+      "section_id": "9-21.700",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "Requests for the appearance of a relocated witness for trial or pre-trial conferences and interviews in the case for which the witness entered the Witness Security Program should be made by the prosecutor to the Witness Security Inspector of the USMS in the prosecutor's area at least ten (10) working days in advance of the appearance date. Requests should include the following: purpose of appearance, date/time, place, estimated duration of appearance, and, if applicable, name of contact person (if other than the requestor). Investigative agents should make requests for interviews of a relocated witness for cases other than the Program case through authorized agency channels for approval by OEO. Requests should include purpose, date, and estimated duration of the appearance, and, if applicable, any other persons to be present in addition to the requestor. OEO will forward approved requests to the USMS or to BOP (whichever is appropriate).",
+        "Communications should be addressed to the Chief, Special Operations Unit, Office of Enforcement Operations, P.O. Box 7600, Washington, D.C. 20044-7600. In case of emergency, you may contact OEO by phone at (202) 514-3684. In order to conserve the USMS's personnel resources, emergency requests should be avoided.",
+        "Prosecutors and investigative agents will be requested to conduct conferences or interviews of relocated witnesses at neutral sites, or, for prisoner-witnesses, at the prisoner's assigned BOP facility, which will substantially reduce the personnel requirements of the USMS. The USMS will determine the location of all \"neutral sites\" for relocated witness interviews, and will advise the requestor directly.",
+        "It will be the responsibility of the prosecutor and the investigative agents to ensure that maximum use is made of the witness's appearance in the danger area. In the interests of security and limiting the expenses involved, the witness must be returned to the relocation area or designated facility as soon as practicable.",
+        "[cited in JM 9-21.950 ]"
+      ],
+      "parent_section_heading": "9-21.700 - Requests for Witness's Return to Danger Area for Court Appearances and Requests for Pre-Trial Conferences and Interviews",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-21.800 - Use of Current or Former Witness Security Program Participants as Informants",
+      "section_id": "9-21.800",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "A witness, having entered the Witness Security Program (Program), maintains an ongoing relationship with DOJ. Even after subsistence allowances and other support are terminated, the residual relationship requires that investigative agencies and attorneys observe certain restraints in dealing with these persons in connection with investigations and/or new cases.",
+        "1. Current Program Participants Only in extraordinary circumstances will a currently protected witness or anyone relocated because of a witness’s cooperation be authorized to serve as an informant.  Investigators must secure the written authorization of OEO before establishing/registering or using a current Program participant as an informant.  Investigators also must secure the written authorization of OEO before re-establishing/re-registering any such person as an informant if such person previously had been terminated as an informant (for cause or any other reason).\n2. Former Program Participants In addition, formal consultation with OEO is required before using a former Program participant as an informant.  OEO will consult with the former sponsoring United States Attorney’s Office regarding the request to use a former Program participant.\n3. OEO Approval/Consultation Process Evaluation of requests made pursuant to section A (authorization) and B (consultation) above may be time consuming. Investigators should contact OEO’s Special Operations Unit (SOU) at (202) 514-3684 regarding the particular information needed to evaluate such requests.\n4. Judicial Approval in Certain Circumstances If the proposed informant is on probation, supervised release, or pretrial supervision, the prior approval of the Court - through the U.S. Probation or Pretrial Services Officer - must be obtained. If the witness is on parole, approval of the U.S. Parole Commission must be obtained through the U.S. Probation Officer.\n5. Reporting Requirements If any person who has received protective services through the Program is established/registered and used as an informant, during the length of such use, investigators must submit to OEO on a semi-annual basis (i.e., every 180 days), unless otherwise directed by OEO, status reports summarizing the person’s use as an informant, including the estimated duration of the person’s use. Investigators must immediately advise OEO of the termination (for cause or any other reason) of the use of such person as an informant.",
+        "[updated January 2020]"
+      ],
+      "parent_section_heading": "9-21.800 - Use of Current or Former Witness Security Program Participants as Informants",
+      "source_update_notes": [
+        "[updated January 2020]"
+      ]
+    },
+    {
+      "heading": "9-21.910 - Dual Payments Prohibited",
+      "section_id": "9-21.910",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "The USMS is authorized to provide for the maintenance and housing of protected witnesses whenever they appear for trial, pre-trial conferences, or return to a danger area for other appearances approved by OEO. The USMS is authorized to pay for the costs of travel and other associated maintenance expenses. Attorneys should not prepare \"Fact Witness Certificates,\" and Fact Witness fees and allowances should not be disbursed to protected witnesses who are under the protection and maintenance of the USMS. (Witnesses who voluntarily withdraw from participation in the Witness Security Program are exempt from this restriction.)"
+      ],
+      "parent_section_heading": "9-21.910 - Dual Payments Prohibited",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-21.920 - Payments of Reward Monies",
+      "section_id": "9-21.920",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "OEO must be advised of the payment of any reward monies to Witness Security Program participants. The appropriate investigative agency headquarters must provide a written report of such payments reflecting the reason(s) for the payment and the fact that the prosecuting attorney has approved the payment. Payments to relocated witnesses must be sent to the Chief, Witness Security Program, Judicial Security Division, U.S. Marshals Service, 600 Army/Navy Drive, Arlington, Virginia 22202-4210. Payments to prisoners must be sent to the Assistant Administrator, Inmate Monitoring Section, Bureau of Prisons, 320 First Street, N.W., Room 524, Washington, D.C. 20534."
+      ],
+      "parent_section_heading": "9-21.920 - Payments of Reward Monies",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-21.940 - Special Handling",
+      "section_id": "9-21.940",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "All documents relating to a protected witness or an individual nominated for protection will be accorded special handling to ensure disclosure on a strict \"need to know\" basis. All documents should be marked with the security designation \"Sensitive Investigative Matter.\" All court matters discussing a Witness Security Program participant, i.e., prisoner litigation, child custody, etc., must be filed under seal."
+      ],
+      "parent_section_heading": "9-21.940 - Special Handling",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-21.950 - Relocation Site",
+      "section_id": "9-21.950",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "The area of relocation should be known only to the USMS, and must not be made known to the case attorney or agent, or their staffs. All contact with the witness should be made through OEO or the USMS Witness Security Inspector as detailed in JM 9-21.700 . The witness should be instructed to keep secret the area of his/her relocation and all associated matters."
+      ],
+      "parent_section_heading": "9-21.950 - Relocation Site",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-21.960 - Duty Officers",
+      "section_id": "9-21.960",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "Calls concerning a protected witness placed during non-business hours, weekends, and holidays should first be directed to the OEO duty officer through the Justice Command Center."
+      ],
+      "parent_section_heading": "9-21.960 - Duty Officers",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-21.970 - Other Requests",
+      "section_id": "9-21.970",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "All requests for information related to any aspect of the Witness Security Program should be handled as follows:",
+        "1. Requests by members of Congress or their staffs shall be forwarded to the DOJ Office of Legislative Affairs which, in turn, will refer the requests to OEO for processing;\n2. Requests by the news media or the public should be referred to the DOJ Office of Public Affairs;\n3. Other inquiries not covered herein should be referred directly to OEO.",
+        "[updated January 2020]"
+      ],
+      "parent_section_heading": "9-21.970 - Other Requests",
+      "source_update_notes": [
+        "[updated January 2020]"
+      ]
+    },
+    {
+      "heading": "9-21.990 - Continuing Protection Responsibilites",
+      "section_id": "9-21.990",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "Once a witness has been accepted into the Witness Security Program, even if the witness is no longer in the Program, he or she will receive protection in the courtroom for testimony in the case or cases for which the witness entered the Program. If the witness is no longer in the Program, but not living in an area considered to be dangerous to them, the USMS may also produce them for the testimony. If there is clear evidence that a witness who has had their participation in the Program terminated is in immediate jeopardy arising out of the former cooperation, through no fault of the witness, the need for further protective services will be evaluated, and provided, if appropriate."
+      ],
+      "parent_section_heading": "9-21.990 - Continuing Protection Responsibilites",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-21.1010 - Results of Witnesses' Testimony",
+      "section_id": "9-21.1010",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "OEO is responsible for the collection and maintenance of the results of the testimony provided by protected witnesses. Therefore, it is essential that prosecutors provide the following information to OEO as soon as it becomes available:",
+        "A. Name of witness; B. Name of case; C. Jurisdiction; D. Did the witness testify before grand jury? Trial? If so, provide the dates. If the witness did not testify, explain why; E. Status of witness in case (defendant, unindicted co-conspirator, prisoner, victim, other); F. Names of all defendants; G. Statutory violations charged; H. Date of indictment; I. Date of conviction; J. Disposition of the case as to each defendant; K. If convictions, details of sentence imposed on each defendant, including fines levied, restitution, etc.; L. Any information as to significant forfeitures or seizures accomplished because of witness's assistance; and M. Any information as to contributions made by this witness to the overall law enforcement effort - Federal, State, and/or local, - in your district and elsewhere; for example, furnishing probable cause for Title III's, search warrants, locations of fugitives.",
+        "Without the cooperation of prosecutors in assembling this information, it is impossible to demonstrate, through statistics and anecdotal case information, that the Witness Security Program is vital to the successful prosecution of significant cases. Congress's interest is high in obtaining statistics relating to the effectiveness of the Program. This information is used by Congress to set the level of funding for and to determine the continued viability and long range existence of the Program.",
+        "[updated January 2020]"
+      ],
+      "parent_section_heading": "9-21.1010 - Results of Witnesses' Testimony",
+      "source_update_notes": [
+        "[updated January 2020]"
+      ]
+    },
+    {
+      "heading": "9-21.1020 - Victims Compensation Fund (18 U.S.C. 3525)",
+      "section_id": "9-21.1020",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "blocks": [
+        "Pursuant to the provisions of 18 U.S.C. 3525, the Victims Compensation Fund has been established to compensate victims of certain crimes committed by participants in the Witness Security Program. In general, the fund will, up to a statutory limit, cover expenses for medical and/or funeral costs and lost wages that are not reimbursable from any other source. Contact OEO’s Special Operations Unit if information about the fund and the payment of claims is needed.",
+        "[updated March 2020]"
+      ],
+      "parent_section_heading": "9-21.1020 - Victims Compensation Fund (18 U.S.C. 3525)",
+      "source_update_notes": [
+        "[updated March 2020]"
+      ]
+    }
+  ],
+  "outgoing_references": [
+    {
+      "text": "9-21.010",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.010"
+    },
+    {
+      "text": "9-21.020",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.020"
+    },
+    {
+      "text": "9-21.050",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.050"
+    },
+    {
+      "text": "9-21.100",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.100"
+    },
+    {
+      "text": "9-21.110",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.110"
+    },
+    {
+      "text": "9-21.130",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.130"
+    },
+    {
+      "text": "9-21.140",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.140"
+    },
+    {
+      "text": "9-21.200",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.200"
+    },
+    {
+      "text": "9-21.220",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.220"
+    },
+    {
+      "text": "9-21.300",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.300"
+    },
+    {
+      "text": "9-21.310",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.310"
+    },
+    {
+      "text": "9-21.320",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.320"
+    },
+    {
+      "text": "9-21.330",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.330"
+    },
+    {
+      "text": "9-21.340",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.340"
+    },
+    {
+      "text": "9-21.400",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.400"
+    },
+    {
+      "text": "9-21.410",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.410"
+    },
+    {
+      "text": "9-21.500",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.500"
+    },
+    {
+      "text": "9-21.600",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.600"
+    },
+    {
+      "text": "9-21.700",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.700"
+    },
+    {
+      "text": "9-21.800",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.800"
+    },
+    {
+      "text": "9-21.910",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.910"
+    },
+    {
+      "text": "9-21.920",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.920"
+    },
+    {
+      "text": "9-21.940",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.940"
+    },
+    {
+      "text": "9-21.950",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.950"
+    },
+    {
+      "text": "9-21.960",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.960"
+    },
+    {
+      "text": "9-21.970",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.970"
+    },
+    {
+      "text": "9-21.990",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.990"
+    },
+    {
+      "text": "9-21.1010",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.1010"
+    },
+    {
+      "text": "9-21.1020",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.1020"
+    },
+    {
+      "text": "JM 3-7.340",
+      "url": "https://www.justice.gov/usao-sd/pr/eagle-butte-man-indicted-child-abuse#3-7.340#3-7.340"
+    },
+    {
+      "text": "OEO-SOU-9-21.050@crm.usdoj.gov",
+      "url": "mailto:OEO-SOU-9-21.050@crm.usdoj.gov"
+    },
+    {
+      "text": "OEO-SOU-9-21.050@usdoj.gov",
+      "url": "mailto:OEO-SOU-9-21.050@usdoj.gov"
+    },
+    {
+      "text": "JM 9-21.300",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.300#9-21.300"
+    },
+    {
+      "text": "JM 9-21.220",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.220#9-21.220"
+    },
+    {
+      "text": "http://dojnet.doj.gov/criminal/sou/",
+      "url": "http://dojnet.doj.gov/criminal/sou/"
+    },
+    {
+      "text": "JM 9-72.000",
+      "url": "https://www.justice.gov/jm/jm-9-72000-nonimmigrant-visa-classification"
+    },
+    {
+      "text": "JM 9-21.950",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.950#9-21.950"
+    },
+    {
+      "text": "JM 9-21.700",
+      "url": "https://www.justice.gov/jm/jm-9-21000-witness-security#9-21.700#9-21.700"
+    }
+  ],
+  "text": "9-21.000 - Witness Security\n\n9-21.010\tIntroduction\n9-21.020\tScope\n9-21.050\tUtilization of Persons in Custody of BOP or USMS for Investigative Purposes, or as Targets of Investigative Activity\n9-21.100\tEligibility for the Witness Security Program\n9-21.110\tInformants\n9-21.130\tPrisoner-Witnesses\n9-21.140\tState and Local Witnesses\n9-21.200\tApproval Authority\n9-21.220\tEmergency Authorization\n9-21.300\tRequests for Preliminary Interviews\n9-21.310\tRepresentations and Promises\n9-21.320\tExpenses\n9-21.330\tPsychological Testing and Evaluation\n9-21.340\tPolygraph Examinations for Prisoner-Witness Candidates\n9-21.400\tProcedures for Securing Protection\n9-21.410\tIllegal Aliens\n9-21.500\tResponsibilities and Prerogatives of the United States Marshals Service\n9-21.600\tPrisoner-Witnesses\n9-21.700\tRequests for Witness's Return to Danger Area for Court Appearances and Requests for Pre-Trial Conferences and Interviews\n9-21.800\tUse of Current or Former Witness Security Program Participants as Informants\n9-21.910\tDual Payments Prohibited\n9-21.920\tPayments of Reward Monies\n9-21.940\tSpecial Handling\n9-21.950\tRelocation Site\n9-21.960\tDuty Officers\n9-21.970\tOther Requests\n9-21.990\tContinuing Protection Responsibilites\n9-21.1010\tResults of Witnesses' Testimony\n9-21.1020\tVictims Compensation Fund (18 U.S.C. 3525)\n\n9-21.010 - Introduction\n\nThe purpose of this chapter is to provide information and guidance to Department of Justice (DOJ) attorneys with respect to the Witness Security Reform Act of 1984, Part F of Chapter XII of the Comprehensive Crime Control Act of 1984 (Pub.L. No. 98-473). This chapter contains regulations and provides general information about the Witness Security Program (the Program), and sets forth the procedures by which a government attorney may apply for the services of the Program in order to protect a witness against dangers that may be related to the witness's testimony. This chapter also provides information concerning the investigative use, or targeting, of persons who are in the custody of the United States Marshals Service (USMS) or the Bureau of Prisons (BOP), or who are under BOP supervision.\n\nFor information concerning the Emergency Witness Assistance Program see JM 3-7.340 , or contact any USAO Victim-Witness Coordinator or the Executive Office for United States Attorneys' LECC/Victim-Witness Office.\n\n9-21.020 - Scope\n\nThe procedures set forth infra apply to all organizations within DOJ and all organizations that use the Witness Security Program or use individuals in the custody of the USMS or BOP. The Office of Enforcement Operations (OEO), Criminal Division, is charged with overseeing both of these programs.\n\nThe Witness Security Reform Act of 1984 (the Act) extends the authority of the Attorney General established as part of the Organized Crime Control Act of 1970 to provide protection and security by means of relocation for persons who are witnesses in official proceedings brought against persons involved in organized criminal activity or other serious offenses where it is determined that an offense described in Title 18, United States Code, Chapter 73 (obstruction of justice) or relating to a similar State or local offense involving a crime of violence directed at a witness is likely to occur. The Act also sets forth the authority by which the Attorney General may provide protective services to certain relatives and associates of protected witnesses. In this regard, 28 U.S.C. 524 authorizes the use of DOJ appropriations for the payment of \"compensation and expenses of witnesses... at the rates authorized or approved by the Assistant Attorney General for Administration.\"\n\n9-21.050 - Utilization of Persons in Custody of BOP or USMS for Investigative Purposes, or as Targets of Investigative Activity\n\nThis chapter contains the Department’s policies regarding the use and/or targeting of federal prisoners.  The Attorney General stands in a unique position as both the custodian of all federal prisoners and the highest ranking U.S. law enforcement official charged with investigating violations of federal law.  As such, the Department has formulated the following policies and protocols designed to balance these two important Departmental interests.\n\nRequests to use, for investigative purposes, persons who are in the physical or legal custody of the USMS or BOP, or who are under BOP supervision, or to target such individuals in covert investigations, must be submitted to OEO for review and prior approval.  Such requests must first be approved by the designated official(s) at the requesting law enforcement agency's headquarters, with the concurrence of a federal prosecutor, and then submitted, in writing, by the requesting agency’s headquarters to the Chief, Special Operations Unit, OEO, Criminal Division, U.S. Department of Justice, 950 Pennsylvania Avenue, NW, Criminal Division, OEO, JCK Building, Room 1100, Washington, D.C. 20530-0001.  Requests can be electronically submitted to OEO-SOU-9-21.050@crm.usdoj.gov (DOJ agencies) or OEO-SOU-9-21.050@usdoj.gov (non-DOJ agencies).\n\nAs part of the review process, OEO coordinates with the headquarters component of the requesting agency and the custodial agency (BOP or USMS) to assess legal and operational risk, to include, deconfliction.  This review also seeks to ensure the continued safety and the security of the prisoners, correctional staff, and the public, and promotes nationwide consistency of operational plans.  Please be advised that the BOP and USMS may have specific requirements and conditions for operations occurring within their facilities.  Accordingly, in order for an operation to proceed, OEO must have the concurrence of the headquarters component of the custodial agency.  Upon approval or denial of the request, OEO will advise the requesting agency’s headquarters of the decision, and issue a formal memorandum of the decision and authorization, if authorization is applicable.\n\nOEO approval is required for operations where a cooperating inmate will be used to conduct a consensual recording of another inmate, visitor, or correctional staff member.\n\nPlease note the following specific and narrow exception to the need for Attorney General/OEO approval regarding the investigative use of a prisoner in federal custody.\n\nWhen all four of the following conditions are met, neither Attorney General/OEO approval nor consultation is required for a cooperating prisoner to engage in consensually monitored telephone call(s), consensually monitored text message(s) from a cellular telephone, or consensually monitored computer communication(s) once the prisoner has given consent.  (This situation typically occurs when a newly arrested prisoner is in custody of the investigative agency or the USMS.)\n\n1. The cooperating prisoner is not in BOP custody or under BOP supervision (e.g., not in a BOP-operated facility, BOP contract facility including BOP halfway house, or under BOP home detention or BOP electronic monitoring);\n2. The prisoner will participate in the consensually monitored telephone call(s), consensually monitored text message(s) from a cellular telephone, or consensually monitored computer communication(s) from one of the following locations:\n\na. A detention facility not covered by Paragraph 1 above, or\n\nb. A federal prosecutor’s office, or\n\nc. An office of an investigative agency, or\n\nd. A secure location under the control of the requesting investigative agency;\n\n1. No follow-up activity by the prisoner that requires OEO approval is anticipated to occur as a result of these consensually monitored telephone call(s), consensually monitored text message(s) from a cellular telephone, or consensually monitored computer communication(s); and\n2. The Special Agent supervising the telephone calls has obtained and documented the concurrence of the appropriate federal prosecutor, and has complied with his or her agency's policies concerning the making of consensually monitored telephone calls, text messages, or computer communications by prisoners.\n\nAdditionally, neither approval nor consultation with OEO is required for a cooperating prisoner to engage in debriefings, polygraphs and proffers once the prisoner has given consent if the prisoner will participate in such activity from one of the following locations:\n\na. A detention facility, or\n\nb. A  federal prosecutor’s office, or\n\nc. An office of an investigative agency, or\n\nd. A secure location under the control of the requesting investigative agency.\n\nFurthermore, neither approval nor consultation with OEO is required in the following circumstances:\n\na.      Where an investigative agency obtains a court order to temporarily take custody of a prisoner to allow the prisoner to identify a location; or b.     Where the investigative agency seeks to use an inmate to pass the contact information of an undercover agent to a correctional staff member; or c.      Where the investigative agency seeks to use an inmate strictly for intelligence gathering purposes, i.e., acting as a listening post.\n\nIf there are exigent circumstances requiring an immediate response from OEO, oral requests for approval will be accepted from personnel at the agency's headquarters. However, confirmation of the request and appropriate supporting information must be submitted to OEO in writing as soon as possible after approval.  This information will be held in the strictest confidence, and no dissemination of the information will be made, except to persons in BOP or USMS who have a need to know, without the prior approval from the appropriate personnel at the agency's headquarters.\n\nAlthough it is not encouraged, if extraordinary circumstances warrant the investigative utilization of a person in the custody of the BOP or the USMS by a state or local law enforcement agency, OEO will consider that request.  Such a request must be submitted in writing and endorsed by the United States Attorney for the district in which the investigative use is to occur, or where the charges will be brought, whichever is more appropriate.\n\nIn addition, the interception of wire, oral or electronic communications of a federal prisoner, or within a BOP or USMS facility, presents complicated legal, policy, security, and operational issues.  Any proposed activity involving the covert monitoring or interception of federal prisoner oral communications, or within a BOP or USMS facility, must be approved by OEO when the prosecutor has determined that the speaker has a justifiable expectation that the communications are not subject to interception.  When applicable, requests must also comply with USAM 9-7.000 (Electronic Surveillance) and AAG Caldwell’s guidance memorandum “Electronic Surveillance Procedures within the Federal Prison System.” (December 1, 2014).\n\nFinally, special authority is required for requests to use federal prisoners who are current, or former, participants in the Federal Witness Security Program (Program).  The proposed use of these uniquely situated individuals as cooperating witnesses presents sensitive security and logistical issues.  Any request to use a current Program participant must be routed to OEO.  In order to use a former Program participant, law enforcement officers and prosecutors must consult with the federal prosecutor who originally sponsored the witness into the Program to ensure that the use of the former Program participant does not interfere with the testimony of the witness for which Program participation is authorized.  Additionally, prosecutors using the former Program participant must consult with OEO to determine whether OEO has any discoverable information about the witness in its files.  Law enforcement officers and prosecutors using a former Program participant should be aware that the reinstatement of Program services for a former Program participant who has been terminated from or voluntarily left, the Program is exceedingly rare.  Law enforcement, therefore, should account for necessary safety measures before beginning any operations.\n\nNOTE: Federal investigative agencies are also required to seek the approval of OEO to use a BOP employee in an undercover capacity.\n\n9-21.100 - Eligibility for the Witness Security Program\n\nA witness may be considered for acceptance into the Witness Security Program if they are an essential witness in a specific case of the following types:\n\nA. Any offense defined in Title 18, United States Code, Section 1961(1) (organized crime and racketeering);\n\nB. Any drug trafficking offense described in Title 21, United States Code;\n\nC. Any other serious Federal felony for which a witness may provide testimony that may subject the witness to retaliation by violence or threats of violence;\n\nD. Any State offense that is similar in nature to those set forth above; and\n\nE. Certain civil and administrative proceedings in which testimony given by a witness may place the safety of that witness in jeopardy.\n\nIn order to facilitate the processing of a request by a government attorney for a witness's acceptance into the Witness Security Program, OEO's Witness Security Special Operations Unit has designed an application form that requests the specific information needed to support the request. This form requires a summarization of the testimony to be provided by the witness and other information evidencing the witness's cooperation, the threat to the witness, and any risk the witness may pose if relocated to a new community. Government attorneys may obtain application forms and instructions concerning a witness's entry into the Witness Security Program (the Program) from the:\n\nSpecial Operations Witness Security Unit Office of Enforcement Operations, Criminal Division U.S. Department of Justice P.O. Box 7600 Washington, D.C. 20044-7600\n\nor call OEO at (202) 514-3684\n\nMuch of the information in OEO’s form is mandated by the Act, which requires the Attorney General to obtain and evaluate all available information regarding the suitability of a witness for inclusion in the Program. This information must include threats against the witness, the witness's criminal history, and a psychological evaluation for the witness and each adult member of the household (18 years and older) that will be entering the Program. Additionally, the Attorney General is required to make a written assessment of the risk the witness and his/her adult family members may present to their new community. Factors which must be evaluated in the risk assessment include, but are not limited to, criminal record, alternatives other than Program protection which have been considered, and the possibility of securing the testimony from other sources. If it is determined that the need for prosecution of the case is outweighed by the danger that the witness or adult family members would pose to the relocation community, the Attorney General is required to exclude the witness from the Program.\n\nPrior to Program authorization, witnesses will be required to make payment of any known debt for which there is a valid judgment, or make satisfactory arrangements to pay the debt; to satisfy all outstanding criminal and civil obligations ( e.g. , fines, community service, restitution); to provide appropriate child custody documents; and to provide appropriate immigration documents, as necessary. In addition, as a condition of authorization into the Program, the Department may, at its discretion, notify local law enforcement of the presence of the witness in the community and his or her criminal history; mandate random drug or alcohol testing and/or substance abuse counseling; and set other conditions believed to be in the best interests of the Program.\n\nTo avoid any unnecessary delay in processing a Program application, government attorneys should note the following:\n\n1. In order to make certain that each application for entry of a witness into the Program is both appropriate and timely, the witness should, prior to his/her acceptance into the Program, either appear and testify before the grand jury or in some other manner have committed himself/herself to providing testimony at trial. This requirement relates to the commitment of the witness to testify, and is intended to ensure that the witness's testimony is available at the time of trial. It is equally as important a requirement that the prosecutor intend to have the witness testify, and that the witness's testimony be significant and essential to the success of the prosecution.\n2. The protection and relocation of witnesses and family members are expensive and complicated. In addition, DOJ is obligated to provide for the safety and welfare of a protected witness and family members long after the witness has testified. It is imperative, therefore, that the request for entry of a witness into the Program be made only after the sponsoring attorney has determined that the witness's testimony is significant and essential to the success of the prosecution, as well as credible and certain in coming.\n\n[updated March 2020]\n\n9-21.110 - Informants\n\nThe safety/security of an informant assisting in an investigation is the responsibility of the investigative agency utilizing the informant. An informant is only eligible for participation in the Witness Security Program if he/she is also a bona fide witness as defined in 18 U.S.C. 3521, et seq .\n\nPlease note that merely requiring an informant to testify with the intent that he or she might become eligible for the Program is not sufficient qualification. He or she must still meet the requirements of being a significant and essential witness.\n\n9-21.130 - Prisoner-Witnesses\n\nPrisoners in a State or Federal institution are eligible for participation in the Witness Security Program provided all other criteria are met. If the prisoner is in State custody, the State must agree to the prisoner serving his/her sentence in the custody of the BOP. The application should be made as prescribed for other witnesses; however, because there is no assessment of the risk to the public unless a witness is to be relocated in the community, there is also no need for a psychological evaluation nor an assessment of the risk to the public (normally submitted by the sponsoring attorney or investigative agency). No preliminary interview is conducted by the USMS until the prisoner is between six to nine months from release and is being considered for the full services of the Program - including relocation. If application is being made for the prisoner's family to be relocated while the prisoner is incarcerated, psychological evaluations and risk assessments are needed for all adult family members, and it must be demonstrated that there is no alternative to placement of the family in the Program at that time.\n\n9-21.140 - State and Local Witnesses\n\nThe Witness Security Reform Act of 1984 authorizes the Attorney General to provide protection to State and local witnesses. If such a request is received, the State is asked to reimburse the United States for expenses incurred in providing protection, and to enter into an agreement in which the State agrees to cooperate with the Attorney General in carrying out the provisions of the Witness Security Reform Act. The terms of the reimbursement agreements will be determined by the USMS. If the State or local witness is under State or local supervision, the supervising agency must agree to transfer jurisdiction and supervision to Federal supervising authorities, prior to the witness's acceptance into the Witness Security Program.\n\nRequests from State or local authorities should be directed to the appropriate United States Attorney and should contain all of the information normally required in a Federal witness's Witness Security Program application. The United States Attorney should review the application and furnish his/her recommendation to OEO for consideration.\n\n9-21.200 - Approval Authority\n\nThe Witness Security Reform Act provides that the Attorney General may delegate the authority to place individuals into the Witness Security Program to the Deputy Attorney General, the Associate Attorney General, the Assistant Attorneys General of the Criminal and Civil Rights Divisions, and one other person. By Attorney General Order No. 1072-84, the Attorney General has specially designated those individuals named above and the OEO Director to authorize applications for witnesses or prospective witnesses to be admitted into the Program. In the absence of the OEO Director, the OEO Acting Director is authorized to exercise this authority.\n\n9-21.220 - Emergency Authorization\n\nProtection of a witness for whom relocation is being requested remains the responsibility of the sponsoring investigative agency until such time as (1) OEO has reviewed the application and all other relevant information (including the results of the psychological examination), (2) the OEO Director has approved admission of the witness into the Witness Security Program, and (3) the USMS has had the opportunity to arrange the safe removal of the witness and his/her family.\n\nIf it is determined that a witness is in imminent danger of harm and the investigative agency is not able to provide the necessary protection, emergency Program protection may be authorized by OEO and provided by the USMS before completion of the written risk assessment and all parties have entered into a Memorandum of Understanding. However, before this emergency protection can occur, the USMS must first conduct a preliminary interview (see JM 9-21.300 ) to ensure that there are no obstacles to temporary relocation. The assessment and Memorandum of Understanding must be completed as soon as practicable following the authorization for emergency protection.\n\n9-21.300 - Requests for Preliminary Interviews\n\nUpon receiving a Witness Security Program application, OEO will arrange for the USMS to interview the prospective witness as part of the application review process. Because of the need for this preliminary interview, it will be necessary for OEO to receive the application for the witness's participation in the Program as soon as it is clear that the individual (1) is an essential witness, (2) is endangered, and (3) will need to enter the Program. This USMS's \"Preliminary Interview\" is designed to provide the witness with an overview of Program guidelines and the services that the witness can - and cannot - expect to receive. It will also ensure that all parties involved are aware of the issues which need to be resolved prior to Program authorization and relocation.\n\nThe USMS will coordinate the preliminary interview directly with the prosecutor or agent. The USMS requires that a copy of the application and threat assessment be provided to it prior to, or at the time of, the scheduled interview. Before providing a copy of the threat assessment, the agent should contact his or her headquarters Witness Security Program contact concerning any special instructions.\n\n[cited in JM 9-21.220 ]\n\n9-21.310 - Representations and Promises\n\nInvestigative agents and government trial attorneys are not authorized to make representations to witnesses regarding funding, protection, or other Witness Security Program services, including admission into the Program. Representations or agreements, including those contained in plea agreements, concerning the Program are not authorized and will not be honored without specific authorization from OEO.\n\n9-21.320 - Expenses\n\nAny expenses incurred by investigative agencies or divisions for witnesses and/or their dependents prior to authorization into the Witness Security Program and pickup by the USMS are the responsibility of the concerned agency or division.\n\n9-21.330 - Psychological Testing and Evaluation\n\nBefore authorizing any witness to enter the Witness Security Program, OEO will arrange for psychological testing and evaluation for each prospective witness and all adult (18 years of age and older) members of the witness's household that are also to be protected. This testing will, to the extent possible, determine if the individuals may present a danger to their relocation communities. Because the reports of the psychologists may contain information that is discoverable as potentially exculpatory Brady material in the criminal prosecution in which the witness is to testify, all materials submitted by the psychologists will be forwarded by OEO to the appropriate United States Attorney's Office (USAO) for review.\n\nBefore undergoing psychological evaluation, the witness must sign a release form authorizing the Department to use the results of the psychological evaluation to the extent necessary in connection with the witness's application for acceptance into the Program or for other lawful uses. The release form is available to Department attorneys. It is the responsibility of the sponsoring prosecutor or agent to have the witness sign the form prior to the evaluation.\n\n[updated January 2020]\n\n9-21.340 - Polygraph Examinations for Prisoner-Witness Candidates\n\nA polygraph examination is required of all Witness Security Program candidates who are incarcerated in order to maintain the security of those individuals who are now, or will be, housed in a BOP Protective Custody Unit. Authorization for the Program may be rescinded or denied if the results of the polygraph examination reflect that the candidate intends to harm or disclose other protected witnesses or disclose information obtained from such witnesses.\n\nThe prisoner-witness Program candidate will be expected to sign the polygraph examination form acknowledging voluntary submission to the examination. The witness's release form authorizes the Department to use the results of the polygraph examination to the extent necessary in connection with the witness's application for acceptance into the Program or for other lawful uses. It will be the responsibility of the prosecutor/agent to advise the Witness Security candidate of this requirement prior to submitting the Program application to OEO. Depending on the location of the witness and other pertinent factors, the prosecutor/agent or BOP will be asked to disseminate the form to the prisoner. The Polygraph Examination Release Form is available to Department attorneys. After an individual has been polygraphed, the examining authority will prepare and submit a report to OEO.\n\n[updated January 2020]\n\n9-21.400 - Procedures for Securing Protection\n\nRequests for protection of witnesses must be made as soon as it is known that the Witness Security Program candidate will be a significant and essential witness and will need relocation. Because of security concerns regarding the witness and his/her family, a witness's pending or actual participation in the Program is not to be publicly disclosed without the prior authorization of OEO. It is incumbent upon each USA, Assistant United States Attorney, and the investigative agencies to present to OEO at the earliest possible time the request for authorization to place an individual in the Program. This will allow time for the USMS preliminary interview, psychological testing, appropriate review, and the actual preparation of assistance by the USMS and/or BOP, thereby minimizing the disruption both to the witness and the concerned government agencies.\n\nUnited States Attorneys and Criminal Division Attorneys should transmit requests (applications) to OEO. Communications should be addressed to the Chief, Special Operations Unit, OEO, P.O. Box 7600, Washington, D.C. 20044-7600, and Program applications should be completed online.  The link to obtain a Program application can be found on OEO’s Special Operations Unit’s website, accessible through DOJNet, and is included below. (For security reasons, documents containing sensitive information are not to be e-mailed to OEO.) Program requests must be signed by the USA or, in the USA's absence and pursuant to 28 C.F.R. Sec. 0.131, the Acting USA. In cases being handled by the Criminal Division, the appropriate Division Section Chief/Office Director must sign the request. All other divisions, agencies, and entities applying for Program use must contact OEO for application information and directions.\n\nLink to Complete Program Application\n\nhttp://dojnet.doj.gov/criminal/sou/\n\n[updated March 2020]\n\n9-21.410 - Illegal Aliens\n\nUpon the submission of a Witness Security Program application for an illegal alien, the sponsoring attorney and/or investigative agency must obtain from the Department of Homeland Security, Immigration and Customs Enforcement (DHS ICE) appropriate documents which authorize the prospective witness and family members to remain in the United States and facilitate relocation by the USMS out of the State in which they registered. Program candidates who are illegal aliens cannot be relocated by the USMS until all DHS ICE requirements are satisfied and necessary documents have been provided to OEO or the USMS. In cases where the DHS ICE procedure to legalize the alien's status may require a lengthy time period, the sponsor or agent should secure from the DHS ICE a letter of intent to change the witness's status as part of the requirements for relocation under the Program. Excludable alien witnesses who do not need the protective services of the USMS, but who need to remain in the United States, should have their sponsoring government attorneys apply for S Visa classification (see JM 9-72.000 S VISA Program), if the alien qualifies, instead of seeking assistance from the Witness Security Program.\n\n[updated March 2020]\n\n9-21.500 - Responsibilities and Prerogatives of the United States Marshals Service\n\nWhen it has been determined that a witness is a suitable candidate for the Witness Security Program, the witness and his/her adult family members that are to be protected will be asked to sign a Memorandum of Understanding. The USMS is obligated to satisfy each commitment documented, as long as the witness remains in good standing in the Program, and the USMS will not be required to provide amenities or services not included in the document. The witness will likewise be obligated to satisfy his or her documented commitment.\n\n[updated January 2020]\n\n9-21.600 - Prisoner-Witnesses\n\n1. Non-Program Cooperating Prisoners (not in, or to be placed in, the Witness Security Program). The prosecutor handling a case, whether an Assistant United States Attorney or a Division attorney, will be responsible for notifying the BOP regional office that has jurisdiction over the area in which a Federal prisoner is incarcerated and the warden of the institution in which the prisoner is incarcerated of the prisoner's cooperation with the government, and the names/descriptions of other prisoners from whom that person should be separated. If the prisoner is in state or local custody, notification should be made to the highest level official possible of the facility in which the prisoner is incarcerated, and, if it is a Federal prisoner in local custody, the United States Marshals Service and the Bureau of Prisons Community Corrections Manager in the prisoner's sentencing district. The prosecutor must provide BOP the following information: Name of offender; Date of birth; Race and Sex; Whether State or Federal prisoner (if State, indicate whether reimbursable or non-reimbursable); Current offense; Current sentence (and judge's name); FBI rap sheet; Outstanding warrants or detainers; Names of all those from whom witness should be separated, biographical data, FBI numbers, and current locations; Pre-sentence investigation and/or prison classification material; Judgment and Commitment papers; and Bail bond status.\n2. Witness Security Program Prisoner-Witnesses. As soon as the prisoner begins cooperating, if the prisoner is in BOP custody, the prosecutor or investigative agency will be responsible for notifying officials at the institution in which the witness is incarcerated of his/her security needs, to ensure that appropriate security precautions are taken prior to possible acceptance in the Program. This information should include the names of individuals and groups from which the prisoner should be separated and the level of danger to the witness. Any special requirements, such as being transported alone, should be communicated also. If the prisioner is in state or local custody, the prosecutor or investigative agency is responsible for making appropriate arrangements for the prisoner's security by contacting the highest level official at the institution in which the prisoner is incarcerated, and providing the information described above. If the prisoner is a Federal prisoner in local custody, the United States Marshals Service and the Bureau of Prisons Community Corrections Manager in the prisioner's sentencing district should be advised as well. Once the Program application is submitted, OEO will notify BOP of the application, so that, if the prisoner is in BOP's custody, whatever additional security measures are necessary can be taken. OEO will consult with the prosecutor concerning whether the prisoner should be placed in administrative detention for security reasons, whether there is any objection to arranging the Program polygraph examination immediately, and whether there is any objection to arranging BOP's precommitment interview (similar to the USMS's preliminary interview). BOP has advised that because of the extraordinary difficulty in determining the appropriate institution for the safe housing of a prisoner-witness, it is imperative that they be furnished the name, alias, DOB, FBI#, race, sex, ethnic origin, offense/charge and any other pertinent factors, such as state of appeal, fugitive escape, non-incarcerated, etc., on all persons who have been identified as posing a threat to the witness. Compliance in providing this information is essential, regardless of whether the prisoner will be housed in a Protective Custody Unit (PCU) or in the general population of a Federal institution, as it will enable BOP to adequately monitor the separation needs of protected prisoner-witnesses. The information must be provided to BOP at the time witness security is being requested for a prisoner-witness in accordance with the other provisions of this Chapter. Requests to house prisoner-witnesses in a PCU must be directed to, and approved by, OEO. Any in-person interviews of a prisoner-witness by prosecutors or agents must take place at the prisoner's designated institution, and must be arranged through OEO. Requests should be made at least five (5) working days in advance, and must include the purpose, date, and estimated duration of the interview, and name of contact person (if other than the requestor), as well as the name of each person (noting USAO/agency) to attend the interview. Some PCUs may be able to accommodate video teleconferencing in lieu of an in-person interview, if the prosecutor or agent so desires.\n\n[updated March 2020]\n\n9-21.700 - Requests for Witness's Return to Danger Area for Court Appearances and Requests for Pre-Trial Conferences and Interviews\n\nRequests for the appearance of a relocated witness for trial or pre-trial conferences and interviews in the case for which the witness entered the Witness Security Program should be made by the prosecutor to the Witness Security Inspector of the USMS in the prosecutor's area at least ten (10) working days in advance of the appearance date. Requests should include the following: purpose of appearance, date/time, place, estimated duration of appearance, and, if applicable, name of contact person (if other than the requestor). Investigative agents should make requests for interviews of a relocated witness for cases other than the Program case through authorized agency channels for approval by OEO. Requests should include purpose, date, and estimated duration of the appearance, and, if applicable, any other persons to be present in addition to the requestor. OEO will forward approved requests to the USMS or to BOP (whichever is appropriate).\n\nCommunications should be addressed to the Chief, Special Operations Unit, Office of Enforcement Operations, P.O. Box 7600, Washington, D.C. 20044-7600. In case of emergency, you may contact OEO by phone at (202) 514-3684. In order to conserve the USMS's personnel resources, emergency requests should be avoided.\n\nProsecutors and investigative agents will be requested to conduct conferences or interviews of relocated witnesses at neutral sites, or, for prisoner-witnesses, at the prisoner's assigned BOP facility, which will substantially reduce the personnel requirements of the USMS. The USMS will determine the location of all \"neutral sites\" for relocated witness interviews, and will advise the requestor directly.\n\nIt will be the responsibility of the prosecutor and the investigative agents to ensure that maximum use is made of the witness's appearance in the danger area. In the interests of security and limiting the expenses involved, the witness must be returned to the relocation area or designated facility as soon as practicable.\n\n[cited in JM 9-21.950 ]\n\n9-21.800 - Use of Current or Former Witness Security Program Participants as Informants\n\nA witness, having entered the Witness Security Program (Program), maintains an ongoing relationship with DOJ. Even after subsistence allowances and other support are terminated, the residual relationship requires that investigative agencies and attorneys observe certain restraints in dealing with these persons in connection with investigations and/or new cases.\n\n1. Current Program Participants Only in extraordinary circumstances will a currently protected witness or anyone relocated because of a witness’s cooperation be authorized to serve as an informant.  Investigators must secure the written authorization of OEO before establishing/registering or using a current Program participant as an informant.  Investigators also must secure the written authorization of OEO before re-establishing/re-registering any such person as an informant if such person previously had been terminated as an informant (for cause or any other reason).\n2. Former Program Participants In addition, formal consultation with OEO is required before using a former Program participant as an informant.  OEO will consult with the former sponsoring United States Attorney’s Office regarding the request to use a former Program participant.\n3. OEO Approval/Consultation Process Evaluation of requests made pursuant to section A (authorization) and B (consultation) above may be time consuming. Investigators should contact OEO’s Special Operations Unit (SOU) at (202) 514-3684 regarding the particular information needed to evaluate such requests.\n4. Judicial Approval in Certain Circumstances If the proposed informant is on probation, supervised release, or pretrial supervision, the prior approval of the Court - through the U.S. Probation or Pretrial Services Officer - must be obtained. If the witness is on parole, approval of the U.S. Parole Commission must be obtained through the U.S. Probation Officer.\n5. Reporting Requirements If any person who has received protective services through the Program is established/registered and used as an informant, during the length of such use, investigators must submit to OEO on a semi-annual basis (i.e., every 180 days), unless otherwise directed by OEO, status reports summarizing the person’s use as an informant, including the estimated duration of the person’s use. Investigators must immediately advise OEO of the termination (for cause or any other reason) of the use of such person as an informant.\n\n[updated January 2020]\n\n9-21.910 - Dual Payments Prohibited\n\nThe USMS is authorized to provide for the maintenance and housing of protected witnesses whenever they appear for trial, pre-trial conferences, or return to a danger area for other appearances approved by OEO. The USMS is authorized to pay for the costs of travel and other associated maintenance expenses. Attorneys should not prepare \"Fact Witness Certificates,\" and Fact Witness fees and allowances should not be disbursed to protected witnesses who are under the protection and maintenance of the USMS. (Witnesses who voluntarily withdraw from participation in the Witness Security Program are exempt from this restriction.)\n\n9-21.920 - Payments of Reward Monies\n\nOEO must be advised of the payment of any reward monies to Witness Security Program participants. The appropriate investigative agency headquarters must provide a written report of such payments reflecting the reason(s) for the payment and the fact that the prosecuting attorney has approved the payment. Payments to relocated witnesses must be sent to the Chief, Witness Security Program, Judicial Security Division, U.S. Marshals Service, 600 Army/Navy Drive, Arlington, Virginia 22202-4210. Payments to prisoners must be sent to the Assistant Administrator, Inmate Monitoring Section, Bureau of Prisons, 320 First Street, N.W., Room 524, Washington, D.C. 20534.\n\n9-21.940 - Special Handling\n\nAll documents relating to a protected witness or an individual nominated for protection will be accorded special handling to ensure disclosure on a strict \"need to know\" basis. All documents should be marked with the security designation \"Sensitive Investigative Matter.\" All court matters discussing a Witness Security Program participant, i.e., prisoner litigation, child custody, etc., must be filed under seal.\n\n9-21.950 - Relocation Site\n\nThe area of relocation should be known only to the USMS, and must not be made known to the case attorney or agent, or their staffs. All contact with the witness should be made through OEO or the USMS Witness Security Inspector as detailed in JM 9-21.700 . The witness should be instructed to keep secret the area of his/her relocation and all associated matters.\n\n9-21.960 - Duty Officers\n\nCalls concerning a protected witness placed during non-business hours, weekends, and holidays should first be directed to the OEO duty officer through the Justice Command Center.\n\n9-21.970 - Other Requests\n\nAll requests for information related to any aspect of the Witness Security Program should be handled as follows:\n\n1. Requests by members of Congress or their staffs shall be forwarded to the DOJ Office of Legislative Affairs which, in turn, will refer the requests to OEO for processing;\n2. Requests by the news media or the public should be referred to the DOJ Office of Public Affairs;\n3. Other inquiries not covered herein should be referred directly to OEO.\n\n[updated January 2020]\n\n9-21.990 - Continuing Protection Responsibilites\n\nOnce a witness has been accepted into the Witness Security Program, even if the witness is no longer in the Program, he or she will receive protection in the courtroom for testimony in the case or cases for which the witness entered the Program. If the witness is no longer in the Program, but not living in an area considered to be dangerous to them, the USMS may also produce them for the testimony. If there is clear evidence that a witness who has had their participation in the Program terminated is in immediate jeopardy arising out of the former cooperation, through no fault of the witness, the need for further protective services will be evaluated, and provided, if appropriate.\n\n9-21.1010 - Results of Witnesses' Testimony\n\nOEO is responsible for the collection and maintenance of the results of the testimony provided by protected witnesses. Therefore, it is essential that prosecutors provide the following information to OEO as soon as it becomes available:\n\nA. Name of witness; B. Name of case; C. Jurisdiction; D. Did the witness testify before grand jury? Trial? If so, provide the dates. If the witness did not testify, explain why; E. Status of witness in case (defendant, unindicted co-conspirator, prisoner, victim, other); F. Names of all defendants; G. Statutory violations charged; H. Date of indictment; I. Date of conviction; J. Disposition of the case as to each defendant; K. If convictions, details of sentence imposed on each defendant, including fines levied, restitution, etc.; L. Any information as to significant forfeitures or seizures accomplished because of witness's assistance; and M. Any information as to contributions made by this witness to the overall law enforcement effort - Federal, State, and/or local, - in your district and elsewhere; for example, furnishing probable cause for Title III's, search warrants, locations of fugitives.\n\nWithout the cooperation of prosecutors in assembling this information, it is impossible to demonstrate, through statistics and anecdotal case information, that the Witness Security Program is vital to the successful prosecution of significant cases. Congress's interest is high in obtaining statistics relating to the effectiveness of the Program. This information is used by Congress to set the level of funding for and to determine the continued viability and long range existence of the Program.\n\n[updated January 2020]\n\n9-21.1020 - Victims Compensation Fund (18 U.S.C. 3525)\n\nPursuant to the provisions of 18 U.S.C. 3525, the Victims Compensation Fund has been established to compensate victims of certain crimes committed by participants in the Witness Security Program. In general, the fund will, up to a statutory limit, cover expenses for medical and/or funeral costs and lost wages that are not reimbursable from any other source. Contact OEO’s Special Operations Unit if information about the fund and the payment of claims is needed.\n\n[updated March 2020]"
+}

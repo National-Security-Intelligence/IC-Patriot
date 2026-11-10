@@ -1,0 +1,63 @@
+{
+  "pdf_page": 1,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "1. Top-left circular seal/logo: \"GOVERNMENTATTIC.ORG\", \"Videre licet\", \"2007\".\n2. Top-center header: \"governmentattic.org\", tagline \"“Rummaging in the government’s attic”\".\n3. Main metadata block, label/value rows:\n   - \"Description of document:\" → \"Defense Intelligence Agency (DIA) Style Manual for Intelligence Production, 2016\"\n   - \"Requested date:\" → \"20-June-2014\"\n   - \"Released date:\" → \"02-February-2017\"\n   - \"Posted date:\" → \"13-March-2017\"\n   - \"Source of document:\" → \"FOIA Request\", \"Defense Intelligence Agency\", \"ATTN: FAC2A1 (FOIA)\", \"7400 Pentagon\", \"Washington, DC 20301-7400\", \"Fax: (301) 394-5356\", \"Email: FOIA@dodlis.mil\", \"FOIA Request Online Templates:\", \"PDF\", \"Microsoft WORD\".\n4. Bottom disclaimer paragraph beginning \"The governmentattic.org web site (“the site”) is noncommercial...\".\n5. Bottom-center footer: \"-- Web site design Copyright 2007 governmentattic.org --\".",
+  "text": "GOVERNMENTATTIC.ORG\nVidere\nlicet\n- 2007 -\n\ngovernmentattic.org\n“Rummaging in the government’s attic”\n\nDescription of document:\tDefense Intelligence Agency (DIA) Style Manual for\n\tIntelligence Production, 2016\nRequested date:\t20-June-2014\nReleased date:\t02-February-2017\nPosted date:\t13-March-2017\nSource of document:\tFOIA Request\n\tDefense Intelligence Agency\n\tATTN: FAC2A1 (FOIA)\n\t7400 Pentagon\n\tWashington, DC 20301-7400\n\tFax: (301) 394-5356\n\tEmail: FOIA@dodiis.mil\n\tFOIA Request Online Templates:\n\tPDF\n\tMicrosoft WORD\n\nThe governmentattic.org web site (“the site”) is noncommercial and free to the public. The site and materials made available on the site, such as this file, are for reference only. The governmentattic.org web site and its principals have made every effort to make this information as complete and as accurate as possible, however, there may be mistakes and omissions, both typographical and in content. The governmentattic.org web site and its principals shall have neither liability nor responsibility to any person or entity with respect to any loss or damage caused, or alleged to have been caused, directly or indirectly, by the information provided on the governmentattic.org web site or in this file. The public records published on the site were obtained from government agencies using proper legal channels. Each document is identified as to the source. Any concerns about the contents of the site should be directed to the agency originating the document in question. GovernmentAttic.org is not responsible for the contents of documents published on the website.\n\n-- Web site design Copyright 2007 governmentattic.org --",
+  "word_count": 253,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 233,
+      "token_recall": 1.0,
+      "token_precision": 0.9209486166007905,
+      "missing_tokens": {}
+    },
+    "tesseract": {
+      "word_count": 248,
+      "token_recall": 0.9879032258064516,
+      "token_precision": 0.9683794466403162,
+      "missing_tokens": {
+        "governments": 1,
+        "ging": 1,
+        "foja": 1
+      }
+    }
+  },
+  "embedded_ocr": "Description of document:       Defense Intelligence Agency (DIA) Style Manual for\n                                  Intelligence Production, 2016\n\nRequested date:                20-June-2014\n\nReleased date:                 02-February-2017\n\nPosted date:                  13-March-2017\n\nSource of document:         FOIA Request\n                             Defense Intelligence Agency\n                       ATTN: FAC2A1 (FOIA)\n                           7400 Pentagon\n                             Washington, DC 20301-7400\n                              Fax:    (301) 394-5356\n                              Email: FOIA@dodiis.mil\n                       FOIA Request Online Templates:\n                        PDF\n                                 Microsoft WORD\n\n\n\n\n\nThe governmentattic.org web site (“the site”) is noncommercial and free to the public. The site and materials\nmade available on the site, such as this file, are for reference only. The governmentattic.org web site and its\nprincipals have made every effort to make this information as complete and as accurate as possible, however,\nthere may be mistakes and omissions, both typographical and in content. The governmentattic.org web site and\nits principals shall have neither liability nor responsibility to any person or entity with respect to any loss or\ndamage caused, or alleged to have been caused, directly or indirectly, by the information provided on the\ngovernmentattic.org web site or in this file.  The public records published on the site were obtained from\ngovernment agencies using proper legal channels. Each document is identified as to the source. Any concerns\nabout the contents of the  site should be directed to the agency originating the document in question.\nGovernmentAttic.org is not responsible for the contents of documents published on the website.",
+  "tesseract_ocr": "governmentattic.org\n\n“Rummaging in the governments attic”\nging &\n\nDescription of document: Defense Intelligence Agency (DIA) Style Manual for\nIntelligence Production, 2016\n\nRequested date: 20-June-2014\n\nReleased date: 02-February-2017\n\nPosted date: 13-March-2017\n\nSource of document: FOIA Request\n\nDefense Intelligence Agency\nATTN: FAC2A1 (FOIA)\n7400 Pentagon\nWashington, DC 20301-7400\nFax: (301) 394-5356\nEmail: FOJA @dodiis.mil\nFOIA Request Online Templates:\nPDF\nMicrosoft WORD\n\nThe governmentattic.org web site (“the site”) is noncommercial and free to the public. The site and materials\nmade available on the site, such as this file, are for reference only. The governmentattic.org web site and its\nprincipals have made every effort to make this information as complete and as accurate as possible, however,\nthere may be mistakes and omissions, both typographical and in content. The governmentattic.org web site and\nits principals shall have neither liability nor responsibility to any person or entity with respect to any loss or\ndamage caused, or alleged to have been caused, directly or indirectly, by the information provided on the\ngovernmentattic.org web site or in this file. The public records published on the site were obtained from\ngovernment agencies using proper legal channels. Each document is identified as to the source. Any concerns\nabout the contents of the site should be directed to the agency originating the document in question.\nGovernmentAttic.org is not responsible for the contents of documents published on the website.\n\n-- Web site design Copyright 2007 governmentattic.org --",
+  "layout_usage": {
+    "prompt_tokens": 1103,
+    "completion_tokens": 270,
+    "total_tokens": 1373,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "neurons": 59.5363655090332
+  },
+  "transcription_usage": {
+    "prompt_tokens": 1516,
+    "completion_tokens": 396,
+    "total_tokens": 1912,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 79.41382598876953
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 7.76,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "GOVERNMENTATTIC.ORG\nVidere\nlicet\n- 2007 -\n\ngovernmentattic.org\n“Rummaging in the government’s attic”\n\nDescription of document:\tDefense Intelligence Agency (DIA) Style Manual for\n\tIntelligence Production, 2016\nRequested date:\t20-June-2014\nReleased date:\t02-February-2017\nPosted date:\t13-March-2017\nSource of document:\tFOIA Request\n\tDefense Intelligence Agency\n\tATTN: FAC2A1 (FOIA)\n\t7400 Pentagon\n\tWashington, DC 20301-7400\n\tFax: (301) 394-5356\n\tEmail: FOIA@dodlis.mil\n\tFOIA Request Online Templates:\n\tPDF\n\tMicrosoft WORD\n\nThe governmentattic.org web site (“the site”) is noncommercial and free to the public. The site and materials made available on the site, such as this file, are for reference only. The governmentattic.org web site and its principals have made every effort to make this information as complete and as accurate as possible, however, there may be mistakes and omissions, both typographical and in content. The governmentattic.org web site and its principals shall have neither liability nor responsibility to any person or entity with respect to any loss or damage caused, or alleged to have been caused, directly or indirectly, by the information provided on the governmentattic.org web site or in this file. The public records published on the site were obtained from government agencies using proper legal channels. Each document is identified as to the source. Any concerns about the contents of the site should be directed to the agency originating the document in question. GovernmentAttic.org is not responsible for the contents of documents published on the website.\n\n-- Web site design Copyright 2007 governmentattic.org --",
+  "visual_corrections": [
+    {
+      "before": "FOIA@dodlis.mil",
+      "after": "FOIA@dodiis.mil",
+      "basis": "Direct inspection of PDF page 1 at 129.6 DPI"
+    }
+  ],
+  "spot_checked": true
+}

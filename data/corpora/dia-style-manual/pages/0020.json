@@ -1,0 +1,75 @@
+{
+  "pdf_page": 20,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single main column with a right-margin vertical sidebar; header at top right, footer at bottom.",
+  "text": "Practical Advice for\nWriters and Editors\n\nUNCLASSIFIED\n\nNot:\tOverextended police forces have done little to protect farmers threatened by strongmen employed by drug dealers, interdict drug shipments, or destroy processing laboratories.\nBut:\tOverextended police forces have done little to protect farmers threatened by strongmen employed by drug dealers, to interdict drug shipments, or to destroy processing laboratories.\n\nPut Modifiers in Their Place\nRestrictive Modifiers\nPlacement of restrictive modifiers such as almost, every, just, merely, most, nearly, only, primarily, and principally requires care. Look at the effect of placement for only in “This plant produces lug nuts.”\n\nOnly this plant produces lug nuts. [No other plant produces them.]\nThis plant only produces lug nuts. [The plant doesn’t do anything else with them, such as marketing.]\nThis plant produces only lug nuts. [The plant produces nothing else.]\nThis plant produces lug nuts only. [The plant produces nothing else.]\n\nAs a general rule, put modifiers close to whatever they modify. “Close to” can be before or after the thing modified, so long as the sentence makes sense.\n\nNot:\tThe agreement provided for military equipment which was signed recently.\nBut:\tThe agreement, which was signed recently, provided for military equipment.\nOr:\tThe recently signed agreement provided for military equipment.\n\nDanglers\nPay particular attention to a modifier that begins a sentence. Dangling modifiers can occur anywhere in a sentence but are most common at the beginning. Readers expect an introductory word or phrase modifier to refer to the subject of the sentence. When the modifier cannot logically modify the subject, the modifier “dangles.”\n\nNot:\tWhen completely filled out and checked, the taxpayer should sign the form.\nBut:\tWhen the form is completely filled out and checked, the taxpayer should sign it.\nOr:\tAfter completely filling out and checking the form, the taxpayer should sign it.\n\nNote, however, that some introductory phrases express a general truth rather than modifying the subject of the sentence. These introductory phrases do not dangle.\n\nGiven the importance of the operation, the staff studied a number of scenarios.\nTo sum up, we all agree to support the change.\n\nAvoid Illogical Shifts Within a Sentence\nSudden, illogical shifts within a sentence or passage obscure the meaning and hamper reading:\n\nTense\nNot:\tThe farmer was intimidated by threats and cultivates coca leaves. [Shift from past tense to present tense.]\nBut:\tThe farmer was intimidated by threats and began cultivating coca leaves. [Both verbs in past tense, with the second verb implying a continuing action.]\n\nMood\nNot:\tDetermine the margins for the page, and then you should set tabs. [Shift from imperative mood to indicative mood.]\nBut:\tDetermine the margins for the page, and then set the tabs. [Both verbs in imperative mood.]\n\n7\nUNCLASSIFIED",
+  "word_count": 452,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 448,
+      "token_recall": 0.9866071428571429,
+      "token_precision": 0.9778761061946902,
+      "missing_tokens": {
+        "prin6": 1,
+        "pally": 1,
+        "hclose": 1,
+        "bui": 1,
+        "unc": 1,
+        "assified": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 459,
+      "token_recall": 0.9586056644880174,
+      "token_precision": 0.9734513274336283,
+      "missing_tokens": {
+        "madifiers": 1,
+        "princi": 1,
+        "pally": 1,
+        "fug": 1,
+        "a": 1,
+        "ilogical": 1,
+        "unc": 1,
+        "_assified": 1,
+        "fs": 1,
+        "5": 1,
+        "e4": 1,
+        "ps": 1,
+        "3": 1,
+        "m": 1,
+        "g": 1,
+        "jo": 1,
+        "bd1apy": 1,
+        "fei": 1,
+        "iieig": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCLASSIFIED\n\n\n\n\n     Not:      Overextended police forces have done little to protect farmers threatened by strongmen\n              employed by drug dealers, interdict drug shipments, or destroy processing laboratories.\n     But:      Overextended police forces have done little to protect farmers threatened by strongmen\n              employed by drug dealers, to interdict drug shipments, or to destroy processing laboratories.\n\nPut Modifiers in Their Place\nRestrictive Modifiers\nPlacement of restrictive modifiers such as almost. every, just, merely. most,. nearly. only. primarily, and prin6\npally requires care. Look at the effect of placement for only in ''This plant produces lug nuts.''\n   Only this plant produces lug nuts. [No other plant produces them.)\n    This plant only produces lug nuts. [The plant doesn't do anything else with them, such as marketing.)\n    This plant produces only lug nuts. [The plant produces nothing else.]\n    This plant produces lug nuts only. [The plant produces nothing else.]\n\nAs a general rule, put modifiers close to whatever they modify. HClose to\" can be before or after the\nthing modified, so long as the sentence makes sense.\n     Not:     The agreement provided for military equipment which was signed recently.\n     But:     The agreement. which was signed recently. provided for military equipment.\n     Or:      The recently signed agreement provided for military equipment.\n\nDanglers\nPay particular attention to a modifier that begins a sentence. Dangling modifiers can occur anywhere\nin a sentence but are most common at the beginning. Readers expect an introductory word or phrase\nmodifier to refer to the subject of the sentence. When the modifier cannot logically modify the subject.\nthe modifier \"dangles.\"\n     Not:     When completely filled out and checked. the taxpayer should sign the form.\n     But:     When the form is completely filled out and checked, the taxpayer should sign it.\n     Or:        After completely filling out and checking the form, the taxpayer should sign it.\n\nNote, however, that some introductory phrases express a general truth rather than modifying the\nsubject of the sentence. These introductory phrases do not dangle.\n   Given the importance of the operation, the staff studied a number of scenarios.\n   To sum up. we all agree to support the change.\n\nAvoid Illogical Shifts Within a Sentence\nSudden, illogical shifts within a sentence or passage obscure the meaning and hamper reading:\n\nTense\n     Not:     The farmer was intimidated by threats and cultivates coca leaves. [Shift from past tense\n                  to present tense.]\n     But:      The farmer was intimidated by threats and began cultivating coca leaves. [Both verbs in\n                  past tense, with the second verb implying a continuing action.)\n\nMood\n     Not:      Determine the margins for the page, and then you should set tabs. [Shift from Imperative\n             mood to indicative mood.]\n     Bui:       Determine the margins for the page. and then set the tabs. [Both verbs in imperative mood.]\n\n\n\n\n                                        7                              UNC ASSIFIED",
+  "tesseract_ocr": "Not: Overextended police forces have done little to protect farmers threatened by strongmen\nemployed by drug dealers, interdict drug shipments, or destroy processing laboratories.\nBut: Overextended police forces have done little to protect farmers threatened by strongmen\n\nemployed by drug dealers, to interdict drug shipments, or to destroy processing laboratories.\n\nPut Modifiers in Their Place\n\nRestrictive Madifiers\nPlacement of restrictive modifiers such as almost, every, just, merely, most, nearly, only, primarily, and princi-\npally requires care. Look at the effect of placement for only in “This plant produces lug nuts.”\n\nOnly this plant produces lug nuts. [No other plant produces them.]\n\nThis plant only produces lug nuts. [The plant doesn’t do anything else with them, such as marketing.\n\nThis plant produces only lug nuts. [The plant produces nothing else.]\n\nThis plant produces fug nuts only. [The plant produces nothing else.]\n\nAs a general rule, put modifiers close to whatever they modify. “Close to” can be before or after the\nthing modified, so long as the sentence makes sense.\n\nNot: The agreement provided for military equipment which was signed recently.\nBut: The agreement, which was signed recently, provided for military equipment.\nOr: The recently signed agreement provided for military equipment.\n\nDanglers\n\nPay particular attention to a modifier that begins a sentence. Dangling modifiers can occur anywhere\n\nin a sentence but are most common at the beginning. Readers expect an introductory word or phrase\nmodifier to refer to the subject of the sentence. When the modifier cannot logically modify the subject,\nthe modifier “dangles.”\n\nNot: When completely filled out and checked, the taxpayer should sign the form.\nBut: When the form is completely filled out and checked, the taxpayer should sign it.\nOr: After completely filling out and checking the form, the taxpayer should sign it.\n\nNote, however, that some introductory phrases express a general truth rather than modifying the\nsubject of the sentence. These introductory phrases do not dangle.\n\nGiven the importance of the operation, the staff studied a number of scenarios.\nTo sum up, we all agree to support the change.\n\nAvoid ILogical Shifts Within a Sentence\n\nSudden, illogical shifts within a sentence or passage obscure the meaning and hamper reading:\n\nTense\nNot: The farmer was intimidated by threats and cultivates coca leaves. [Shift from past tense\nto present tense.]\nBut: The farmer was intimidated by threats and began cultivating coca leaves. [Both verbs in\npast tense, with the second verb implying a continuing action.]\nMood\nNot: Determine the margins for the page, and then you should set tabs. [Shift from imperative\nmood to indicative mood.]\nBut: Determine the margins for the page, and then set the tabs. [Both verbs in imperative mood.]\n\nUNCLASSIFIED\n\nUNC _ASSIFIED\n\n=\nFS\n5\nE4\nPs\n[3\n&\nm\n&\n=\ng\na\n\nJO} BD1APy feI!IIeIg",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 2336,
+    "completion_tokens": 1324,
+    "total_tokens": 3660,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 201.30328369140625
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 23.57,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    20,
+    21
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

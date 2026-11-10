@@ -1,0 +1,81 @@
+{
+  "pdf_page": 36,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation list with header, footer, and right-margin sidebar.",
+  "text": "UNC ASSIFI O\n\nAbbreviations\n\nA\nA\tangstrom(s)\nAA*\tantiaircraft\nAAB\tAbdallah Azzam Brigades\nAAA*\tantiaircraft artillery\nAAH\tAsaib Ahl al-Haq\nAAI\tair-to-air intercept\nAAIED\tantiarmor improvised explosive device\nAAM*\tair-to-air missile\nAAR\tair-to-air refueling\nAAS\tAnsar al-Sharia\nAAS-T\tAnsar al-Sharia in Tunisia\nAAW\tantiair warfare\nAB*\tairbase [in the proper name of a U.S. OCONUS airbase, Air Base—for example, Incirlik Air Base]\nABCCC\tairborne battlefield command and control center\nABM*\tantiballistic missile\nabn\tairborne\nABNCP\tairborne command post\nAC\talternating current\nacft\taircraft\nACI\tairborne-controlled intercept\nACIC\tArmy Counterintelligence Center\nACINT\tacoustic intelligence\nACP\talternate command post\nACR\tarmored cavalry regiment\nACRV\tarmored command and reconnaissance vehicle; artillery command and reconnaissance vehicle\nACV\tair-cushion vehicle; armored combat vehicle\nACW\taircraft warning and control; anticarrier warfare\nAD\tair defense\n\nADA\tair defense artillery\nADATS\tair defense antitank system\nADCC\tair defense command center\nADD\tair defense district\nADF\tautomatic direction finding\nADG\tdegaussing/deperming ship\nADIZ\tair defense identification zone\nADOC\tair defense operations center\nadv\tadvanced\nADX\tair defense exercise\nADZ\tair defense zone\nAE\tammunition ship\nAESA\tactive electronically scanned array\nAEV\tarmored engineer vehicle\nAEW\tairborne early warning\nAEW&C\tairborne early warning and control\nAF\tstores ship\nAFB*\tair force base\nAFC\tautomatic frequency control\nAFDM\tmedium auxiliary floating drydock (non-self-propelled)\nAFIAA\tAir Force Intelligence Analysis Agency\nAFIOC\tAir Force Information Operations Center\nAFISRA\tAir Force Intelligence, Surveillance and Reconnaissance Agency\nafld\tairfield\nAFMIC\tArmed Forces Medical Intelligence Center [now NCMI—National Center for Medical Intelligence]\nAFOSI\tAir Force Office of Special Investigations\nAFOTEC\tAir Force Operational Test and Evaluation Center\n\n23\nUNC ASSIFI O",
+  "word_count": 285,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 275,
+      "token_recall": 0.9054545454545454,
+      "token_precision": 0.8736842105263158,
+      "missing_tokens": {
+        "ao": 2,
+        "asslf": 1,
+        "i": 1,
+        "artillerya": 1,
+        "aof": 1,
+        "sharla": 1,
+        "propef": 1,
+        "jr": 1,
+        "bas": 1,
+        "lncirlik": 1,
+        "ajr": 1,
+        "warningabc": 1,
+        "cc": 1,
+        "shipabm": 1,
+        "baseabn": 1,
+        "controlabncp": 1,
+        "floatingac": 1,
+        "agencyacr": 1,
+        "airfieldacrv": 1,
+        "ncml": 1,
+        "acy": 1,
+        "investigationsacw": 1,
+        "centerad": 1,
+        "assll": 1,
+        "l": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 267,
+      "token_recall": 0.9812734082397003,
+      "token_precision": 0.9192982456140351,
+      "missing_tokens": {
+        "ac": 1,
+        "ahi": 1,
+        "au": 1,
+        "aoz": 1,
+        "assif": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSlf I   )\n\n\n\n\n                                                                                  air defense artilleryA                               ADA\n                                    ADATS            air defense antitank system\nA               angstrom(s)\n                                ADCC             air defense command center\nAA•                antiaircraft\n                               ADD               air defense district\nAAB             Abdallah Azzam Brigades\n                                   AOF            automatic direction finding\nAAA•              antiaircraft artillery\n                               ADG            degaussing/ deperming ship\nAAH            Asaib Ahl al-Haq\n                                      ADIZ              air defense\nAAI                air-to-air intercept                                                                                 identification zone\nAAIED          antiarmor improvised                               ADOC             air defense\n                  explosive device                                                                     operations center\nAAM*              air-to-air missile                                               adv             advanced\nAAR               air-to-air refueling                                ADX               air defense exercise\nAAS            Ansar al-Sharla                                  ADZ               air defense zone\nAAS-T          Ansar al-Sharia in Tunisia                                       AE             ammunition ship\nAAW              antiair warfare                                      AESA             active electronically\nAB•               airbase [in the proPef\" name                           scanned array\n                   of a U.S. OCONUS airbase.                                     AEV           armored engineer vehicle\n                                 /'.jr Bas~for example, lncirlik\n                              AEW            airborne early warning                    Ajr Base]\n                               AEW&C         airborne early warningABC CC          airborne battlefield\n                                                             and control             command and control center\n                                      AF               stores shipABM*               antiballistic missile\n                                           AFB\"               air force baseabn              airborne\n                                      AFC             automatic frequency controlABNCP          airborne command post\n                                  AFDM         medium auxiliary floatingAC                alternating current\n                                                               drydock (non-self-propelled)\nacft                 aircraft\n                                        AFIAA           Air Force Intelligence\nAO              airborne-controlled intercept                                                                          Analysis Agency\nACIC         Army Counterintelligence                                      AFIOC           Air Force Information\n                Center                                                                Operations Center\nACINT           acoustic intelligence                                          AFISRA          Air Force Intelligence.\nAO'              alternate command post                                Surveillance and\n                                                                   Reconnaissance AgencyACR           armored cavalry regiment\n                                                             afld                 airfieldACRV          armored command and\n                  reconnaissance vehicle;          AFMIC        Armed Forces Medical\n                      artillery command and                                    Intelligence Center (now\n                  reconnaissance vehicle                             NCMl-National Center for\n                                                                               Medical Intelligence]ACY              air-cushion vehicle;\n               armored combat vehicle          AFOSI           Air Force Office of\n                                                                            Special InvestigationsACW              aircraft warning and control;\n                    anticarrier warfare            AFOTEC         Air Force Operational\n                                                                     Test and Evaluation CenterAD                 air defense\n\n\n\n                                        23                              UNC  ASSll'l   )",
+  "tesseract_ocr": ">\n\nAA’\n\nAAA’\nAAH\nAAI\nAAIED\n\nAAM*\nAAR\nAAS\nAAS-T\nAAW\nAB*\n\nABCCC\n\nABM*\nabn\nABNCP\nAC\n\nAC]\nACIC\n\nACINT\nACP\nACR\nACRV\n\nACW\n\nAD\n\nangstrom(s)\n\nantiaircraft\n\nAbdallah Azzam Brigades\nantiaircraft artillery\nAsaib Ahi al-Haq\nair-to-air intercept\n\nantiarmor improvised\nexplosive device\n\nair-to-air missile\n\nair-to-air refueling\n\nAnsar al-Sharia\n\nAnsar al-Sharia in Tunisia\nantiair warfare\n\nairbase [in the proper name\nof aU.S. OCONUS airbase,\nAir Base—for example, Incirlik\nAir Base]\n\nairborne battlefield\ncommand and control center\nantiballistic missile\nairborne\n\nairborne command post\nalternating current\n\naircraft\n\nairborne-controlled intercept\n\nArmy Counterintelligence\nCenter\n\nacoustic intelligence\nalternate command post\narmored cavalry regiment\n\narmored command and\nreconnaissance vehicle;\nartillery command and\nreconnaissance vehicle\n\nair-cushion vehicle;\narmored combat vehicle\n\naircraft warning and control;\nanticarrier warfare\n\nair defense\n\n23\n\nadv\n\nAOZ\nAE\nAESA\n\nAEV\nAEW\nAEW&C\n\nAF\nAFB*\nAFC\nAFDM\n\nAFIAA\n\nAFIOC\n\nAFISRA\n\nafld\nAFMIC\n\nAFOSI\n\nAFOTEC\n\nair defense artillery\n\nair defense antitank system\nair defense command center\nair defense district\nautomatic direction finding\ndegaussing/deperming ship\n\nair defense\nidentification zone\n\nair defense\nOperations center\n\nadvanced\n\nair defense exercise\nair defense zone\nammunition ship\n\nactive electronically\nscanned array\n\narmored engineer vehicle\nairborne early warning\n\nairborne early warning\nand control\n\nstores ship\n\nair force base\n\nautomatic frequency control\nmedium auxiliary floating\ndrydock (non-self-propelled)\nAir Force Intelligence\nAnalysis Agency\n\nAir Force Information\nOperations Center\n\nAir Force Intelligence,\nSurveillance and\nReconnaissance Agency\n\nairfield\n\nArmed Forces Medical\nIntelligence Center (now\nNCMI—National Center for\n\nMedical Intelligence]\n\nAir Force Office of\nSpecial Investigations\n\nAir Force Operational\nTest and Evaluation Center\n\nUNC ASSIF! >\n\nUNC ASSIFI >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1871,
+    "total_tokens": 5198,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 289.7138366699219
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 28.48,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    34,
+    35,
+    36
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

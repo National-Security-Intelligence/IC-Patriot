@@ -1,0 +1,80 @@
+{
+  "pdf_page": 43,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation-definition list. Header at top left, page number at bottom center, footer at bottom left. Left column runs from DHCP to DMS; right column runs from DMZ to DR.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 2\n\nDHCP\tdynamic host configuration protocol\nDHKP/C\tRevolutionary People's Liberation Party/Front\nDHS\tDepartment of Homeland Security\nDI\tDirectorate for Analysis; Director for Analysis\nDIA*\tDefense Intelligence Agency\nDIAC\tDefense Intelligence Analysis Center [now DIA Headquarters]\nDIAD\tDefense Intelligence Agency directive\nDIAI\tDefense Intelligence Agency instruction\nDIAL\tDefense Intelligence Agency Liaison Office\ndiam\tdiameter\nDIAM\tDefense Intelligence Agency manual\nDIAP\tDefense Intelligence Analysis Program\nDIAR\tDefense Intelligence Agency regulation\nDID\tDefense Intelligence Digest\nDIO\tdefense intelligence officer; Defence Intelligence Organisation [Australia]\nDIS\tDefence Intelligence Staff [United Kingdom]\nDISA\tDefense Information Systems Agency\nDISES\tDefense Intelligence Senior Executive Service\nDISL\tDefense Intelligence Senior Level\ndiv\tdivision\nDLO\tDefense Liaison Office\nDMPI\tdesired mean point of impact\nDMS\tDefense Message System\n\nDMZ\tdemilitarized zone [use initial capitalization when spelling out a proper name, such as Korean Demilitarized Zone]\nDNA*\tdeoxyribonucleic acid\nDNI\tDirector of National Intelligence\nDOB*\tdate of birth\nDOC\tDepartment of Commerce [or Commerce Department]\nDOCEX\tdocument exploitation\nDoD*\tDepartment of Defense [or Defense Department]\nDoDD\tDepartment of Defense directive\nDoDIIS\tDepartment of Defense Intelligence Information System\nDoDM\tDepartment of Defense manual\nDoDR\tDepartment of Defense regulation\nDOE\tDepartment of Energy [or Energy Department]\nDOI\tdate of information; Department of Interior [or Interior Department]\nDOJ\tDepartment of Justice [or Justice Department]\nDOMEX\tdocument and media exploitation\nDOS\tDepartment of State [or State Department]\nDoS\tdenial of service\nDOT\tDepartment of Transportation [or Transportation Department]\nDOT&E\tdirector of Operational Test and Evaluation\nDPI\tdesired point of impact\nDPP\tdiesel powerplant\nDR\tdirector\n\nUNCLASSIFIED\t30",
+  "word_count": 258,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 266,
+      "token_recall": 0.9210526315789473,
+      "token_precision": 0.9496124031007752,
+      "missing_tokens": {
+        "do": 3,
+        "df": 1,
+        "jci": 1,
+        "assi": 1,
+        "ii": 1,
+        "ohs": 1,
+        "doo": 1,
+        "dd": 1,
+        "dodlls": 1,
+        "om": 1,
+        "dr": 1,
+        "cl": 1,
+        "010": 1,
+        "dom": 1,
+        "ex": 1,
+        "opp": 1,
+        "oms": 1,
+        "unci": 1,
+        "assifll": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 257,
+      "token_recall": 0.9610894941634242,
+      "token_precision": 0.9573643410852714,
+      "missing_tokens": {
+        "unclass": 1,
+        "ih": 1,
+        "jeiie": 1,
+        "dmp": 1,
+        "oms": 1,
+        "unci": 1,
+        "assifie": 1,
+        "for": 1,
+        "do": 1,
+        "opp": 1
+      }
+    }
+  },
+  "embedded_ocr": "df\\JCI ASSI   II  )\n\n      CHAPTER 2\n\n\n           DHCP          dynamic host             DMZ             demilitarized zone [use initial\n                                     configuration protocol                                          capitalization when spelling out\n            DHKP/C         Revolutionary People's                              a proper name, such as Korean\n                                     Liberation Party/Front                                      Demilitarized Zone]\n                                               DNA•           deoxyribonucleic acid           OHS           Department of\n                             Homeland Security             DNI             Director of\n               DI               Directorate for Analysis;                              National Intelligence\n                                   Director for Analysis           DOB•           date of birth\n               DIA\"            Defense Intelligence Agency     DOC          Department of Commerce\n                                                                                                       [or Commerce Department]             DIAC           Defense Intelligence Analysis\n                                Center [now DIA Headquarters]     DOCEX        document exploitation\n            DIAD           Defense Intelligence           Doo•          Department of Defense\n                              Agency directive                                           [or Defense Department]\n               DIAi            Defense Intelligence           Do DD         Department of\n                              Agency instruction                                Defense directive\n              DIAL           Defense Intelligence              DoDllS          Department of Defense\n                              Agency Liaison Office                                        Intelligence Information System\n               diam            diameter                  Do OM         Department of\n                                                                               Defense manual            DIAM           Defense Intelligence\n                              Agency manual              Do DR          Department of\n                                                                              Defense regulation             DIAP           Defense Intelligence\n                                     Analysis Program            DOE           Department of Energy\n                                                                                                                                        [Cl\" Energy Department]             DIAR           Defense Intelligence\n                              Agency regulation             DOI             date of information;\n                                                                            Department of Interior             DID              Defense Intelligence Digest\n                                                                                                   [or Interior Department]\n            010             defense intelligence officer:\n                                                  DOJ           Department of justice                               Defence Intelligence\n                                                                                                        [or justice Department]                                   Organisation [Australia]\n               DIS            Defence Intelligence Staff\n                                       (United Kingdom]           DOM EX       document and media\n                                                                                              exploitation\n              DISA           Defense Information\n                                Systems Agency            DOS           Department of State\n                                                                                                        [or State Department]\n               DISES           Defense Intelligence\n                                  Senior Executive Service         DoS               denial of service\n               DISL            Defense Intelligence          DOT           Department of Transportation\n                                  Senior Level                                                 [or Transportation Department]\n                  div                division                  DOT&E          director of Operational\n                                                                                       Test and Evaluation\n           DLO            Defense Liaison Office\n                                                             DPI              desired point of impact\n             DMPI             desired mean point of impact\n                                                 OPP               diesel powerplant\n           OMS            Defense Message System\n                                            DR               director\n\n\n\n\n\nUNCI ASSIFll  )                                       30",
+  "tesseract_ocr": "UNCLASS! Ih\n\nCHAPTER 2\n\nDHCP\n\nDHKP/C\n\nDHS\n\nDI\n\nDIA*\nDIAC\n\nDIAD\n\nDIAI\n\nDIAL\n\ndiam\nDIAM\n\nDIAP\n\nDIAR\n\nDID\n\njeiie)\n\nDIS\n\nDISA\n\nDISES\n\nDISL\n\ndiv\nDLO\nDMP!\nOMS\n\nUNCI ASSIFIE >\n\ndynamic host\n\nconfiguration protocol\n\nRevolutionary People’s\nLiberation Party/Front\n\nDepartment of\nHomeland Security\n\nDirectorate for Analysis;\nDirector for Analysis\n\nDefense Intelligence Agency\n\nDefense Intelligence Analysis\nCenter [now DIA Headquarters]\n\nDefense Intelligence\nAgency directive\n\nDefense Intelligence\nAgency instruction\nDefense Intelligence\nAgency Liaison Office\ndiameter\n\nDefense intelligence\nAgency manual\n\nDefense Intelligence\nAnalysis Program\n\nDefense Intelligence\nAgency regulation\n\nDefense Intelligence Digest\ndefense intelligence officer:\n\nDefence Intelligence\nOrganisation [Australia]\n\nDefence Intelligence Staff\n[United Kingdom]\n\nDefense Information\nSystems Agency\n\nDefense Intelligence\nSenior Executive Service\n\nDefense Intelligence\nSenior Level\n\ndivision\n\nDefense Liaison Office\ndesired mean point of impact\nDefense Message System\n\nDMZ\n\nDNA*\nDNI\n\nDOB*\nDOC\n\nDOCEX\nDoD*\n\nDoDD\n\nDoDIIS\n\nDoDM\n\nDoDR\n\nDOE\n\nDO}\n\nDOMEX\n\nDoS\nDOT\n\nDOT&E\n\nDPI\nOPP\nOR\n\ndemilitarized zone [use initial\ncapitalization when spelling out\na proper name, such as Korean\nDemilitarized Zone]\ndeoxyribonucleic acid\nDirector of\n\nNational Intelligence\n\ndate of birth\n\nDepartment of Commerce\n[or Commerce Department]\n\ndocument exploitation\n\nDepartment of Defense\n{or Defense Department]\n\nDepartment of\nDefense directive\n\nDepartment of Defense\nIntelligence information System\n\nDepartment of\nDefense manual\n\nDepartment of\nDefense regulation\n\nDepartment of Energy\nfor Energy Department]\n\ndate of information;\nDepartment of Interior\n[or interior Department]\n\nDepartment of justice\n[or Justice Department]\n\ndocument and media\nexploitation\n\nDepartment of State\n[or State Department]\n\ndenial of service\n\nDepartment of Transportation\n[or Transportation Department]\n\ndirector of Operational\nTest and Evaluation\n\ndesired point of impact\ndiesel powerplant\n\ndirector",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1631,
+    "total_tokens": 4958,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 263.5320129394531
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 24.17,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    43,
+    44,
+    45
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

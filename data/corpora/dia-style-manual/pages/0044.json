@@ -1,0 +1,89 @@
+{
+  "pdf_page": 44,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation-definition list with a sidebar tab on the right edge. Header at top right, page number at bottom center, footer at bottom right. Left column runs from DRC to ECOWAS; right column runs from E&E to ER.",
+  "text": "UNCLASSIFIED\n\nDRC\tDemocratic Republic of the Congo\nDRFM\tdigital radiofrequency memory\nDSCA\tDefense Security Cooperation Agency\nDSCS\tDefense Satellite Communications System\nDSN*\tDefense Switched Network\nDSP\tDefense Support Program\nDSRV\tdeep-submergence rescue vehicle (self-propelled)\nDSS\tDefense Security Service\nDSV\tdeep-submergence vehicle (self-propelled)\nDTA\tdynamic threat assessment\nDTIP\tDisruptive Technology Innovations Partnership\nDTO\tdrug trafficking organization\nDTRA\tDefense Threat Reduction Agency\nDTSA\tDefense Technology Security Administration\nDUG\tdeep underground [facility]\nDVD*\tdigital video disc\ndwt\tdeadweight ton(s)\nDZ/LZ\tdrop zone/landing zone\n\nE\nEA\telectronic attack [formerly ECM—electronic countermeasures]\nECCM\telectronic counter-countermeasures [now EP—electronic protection]\nECM\telectronic countermeasures [now EA—electronic attack]\nECOWAS\tEconomic Community of West African States\n\nE&E\tescape and evasion\nEEI\tessential element of information\nEEZ\texclusive economic zone\nEFP\texplosively formed penetrator\nEHF\textremely high frequency\nEIj\tEgyptian Islamic Jihad\nEIU\tEconomist Intelligence Unit\nEKIA\tenemy killed in action\nELF\textremely low frequency\nELINT*\telectronic intelligence\nelm\telement\nELN\tNational Liberation Army [Colombia]\nemail*\telectronic mail\nEMCON\temission control\nEMINT\temissions intelligence\nEMP\telectromagnetic pulse\nENDP\texception to National Disclosure Policy\nEO\telectro-optical; executive order\nEOB\telectronic order of battle\nEOD\texplosive ordnance disposal\nEORSAT\tELINT ocean reconnaissance satellite\nEOSAT\tEarth observation satellite\nEOW\telectro-optical warfare\nEP\telectronic protection [formerly ECCM—electronic counter-countermeasures]\nEPIC\tEl Paso Intelligence Center\nEPIL\texplosively pumped iodine laser\nEPL\tELINT Parameter Limits\nEPW\tearth-penetrator weapon\nER\textended-range\n\nAbbreviations\n\n31\tUNCLASSIFIED",
+  "word_count": 243,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 242,
+      "token_recall": 0.9173553719008265,
+      "token_precision": 0.9135802469135802,
+      "missing_tokens": {
+        "unc": 2,
+        "asslfl": 1,
+        "osca": 1,
+        "elinp": 1,
+        "intelligencedss": 1,
+        "elementdsv": 1,
+        "ota": 1,
+        "emait": 1,
+        "maildtip": 1,
+        "em": 1,
+        "con": 1,
+        "oto": 1,
+        "fonnerly": 1,
+        "electroniccounter": 1,
+        "elecuonlc": 1,
+        "countenneasures": 1,
+        "elecuonic": 1,
+        "asslf": 1,
+        "1": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 241,
+      "token_recall": 0.9087136929460581,
+      "token_precision": 0.9012345679012346,
+      "missing_tokens": {
+        "formerty": 2,
+        "unc": 2,
+        "assifi": 2,
+        "orfm": 1,
+        "osn": 1,
+        "osp": 1,
+        "osrv": 1,
+        "oss": 1,
+        "ota": 1,
+        "oto": 1,
+        "ovd": 1,
+        "ee": 1,
+        "el": 1,
+        "epww": 1,
+        "contro": 1,
+        "electroniccounter": 1,
+        "lodine": 1,
+        "iaser": 1,
+        "5": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSlfl   )\n\n\n\nDRC           Democratic Republic            E&E            escape and evasion\n                of the Congo                                                       EEi                 essential element\nDRFM                digital radiofrequency memory                        of information\nOSCA          Defense Security               EEZ              exclusive economic zone\n                Cooperation Agency                                            EFP                explosively formed penetrator\nDSCS           Defense Satellite                                       EHF             extremely high frequency\n               Communications System\n                                                                      EIJ                Egyptian Islamic Jihad\nDSN*           Defense Switched Network\n                                              EIU             Economist Intelligence Unit\nDSP            Defense Support Program\n                                           EKIA          enemy killed in action\nDSRV          deep-submergence rescue\n                                               ELF             extremely low frequency                   vehicle (self-propelled)\n                                     ELINP           electronic intelligenceDSS            Defense Security Service\n                                             elm             elementDSV            deep-submergence\n                   vehicle (self-propelled)          ELN             National Liberation\n                                                     Army [Colombia)OTA            dynamic threat assessment\n                                                     emait•            electronic mailDTIP             Disruptive Technology\n                  Innovations Partnership         EM CON         emission control\nOTO           drug trafficking organization       EMINT           emissions intelligence\nDTRA          Defense Threat              EMP             electromagnetic pulse\n                 Reduction Agency                                  ENDP           exception to National\nDTSA           Defense Technology Security                          Disclosure Policy\n                  Administration                                  EO                electro-optical;\nDUG          deep underground [facility)                            executive order\nDVD\"               digital video disc             EOB              electronic order of battle\ndwt             deadweight ton(s)           EOD             explosive ordnance disposal\nDZ/LZ         drop zone/landing zone         EORSAT       ELINT ocean\n                                                                     reconnaissance satellite\n                                     EOSAT          Earth observation satellite\n                            EOW             electro-optical warfare\nE                                         EP                electronic protection\nEA                electronic attack                                           [fonnerly ECCM---\n                    [formerly ECM---                                             electroniccounter-\n                    elecuonlc countenneasures]                                countermeasures]\nECCM            electronic counter-               EPIC                 El Paso Intelligence Center\n                countermeasures                  EPIL              explosively pumped\n                [now EP-elecuonic protection]                           iodine laser\nECM              electronic countermeasures       EPL           ELINT Parameter Limits\n                (now EA-electronic attack)\n                                EPW            earth-penetrator weapon\nECOWAS       Economic Community of\n                                        ER              extended-range\n             West African States\n\n\n\n\n                                                31                               UNC  ASSlf-1   )",
+  "tesseract_ocr": "DRC\n\nORFM\nDSCA\n\nDSCS\n\nOSN*\nOSP\nOSRV\n\nOSs\nDSV\n\nOTA\nDTIP\n\nOTO\nDTRA\n\nDTSA\n\nDUG\nOVD*\n\nDZ/LZ\n\nEA\n\nECCM\n\nECM\n\nECOWAS\n\nDemocratic Republic\nof the Congo\n\ndigital radiofrequency memory\nDefense Security\nCooperation Agency\n\nDefense Satellite\nCommunications System\n\nDefense Switched Network\nDefense Support Program\n\ndeep-submergence rescue\nvehicle (self-propelled)\n\nDefense Security Service\n\ndeep-submergence\nvehicle (self-propelled)\n\ndynamic threat assessment\n\nDisruptive Technology\nInnovations Partnership\n\ndrug trafficking organization\n\nDefense Threat\nReduction Agency\n\nDefense Technology Security\nAdministration\n\ndeep underground [facility]\ndigital video disc\ndeadweight ton(s)\n\ndrop zone/landing zone\n\nelectronic attack\n\n[formerty ECM—\n\nelectronic countermeasures]\nelectronic counter-\ncountermeasures\n\n[now EP—electronic protection]\nelectronic countermeasures\n[now EA—electronic attack]\n\nEconomic Community of\nWest African States\n\n31\n\nE&E\nEE!\n\nEEZ\nEFP\nEHF\n\nEl\n\nEIU\nEKIA\nELF\nELINT*\nelm\nELN\n\nemail®\nEMCON\nEMINT\n\nEMP\nENDP\n\nEO\n\nEOB\nEOD\nEORSAT\n\nEOSAT\n\nEP\n\nEPIC\nEPIL\n\nEPL\nEPWw\nER\n\nescape and evasion\n\nessential element\nof information\n\nexclusive economic zone\nexplosively formed penetrator\nextremely high frequency\nEgyptian Islamic Jihad\nEconomist Intelligence Unit\nenemy killed in action\nextremely low frequency\nelectronic intelligence\nelement\n\nNational Liberation\n\nArmy [Colombia]\n\nelectronic mail\n\nemission contro!\n\nemissions intelligence\nelectromagnetic pulse\n\nexception to National\nDisclosure Policy\n\nelectro-optical;\nexecutive order\n\nelectronic order of battle\nexplosive ordnance disposal\n\nELINT ocean\nreconnaissance satellite\n\nEarth observation satellite\nelectro-optical warfare\n\nelectronic protection\n\n[formerty ECCM—\nelectroniccounter-\n\ncountermeasures]\nEl Paso Intelligence Center\n\nexplosively pumped\nlodine iaser\n\nELINT Parameter Limits\nearth-penetrator weapon\nextended-range\n\nUNC ASSIFI 5\n\nUNC ASSIFI\n\n)",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1631,
+    "total_tokens": 4958,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 263.5320129394531
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 24.17,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    43,
+    44,
+    45
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

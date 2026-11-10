@@ -1,0 +1,1224 @@
+{
+  "index_url": "https://www.justice.gov/jm/justice-manual",
+  "index_sha256": "4700be8a74215e8a1cc9c2c7175522511d307e3ee4380c52fdf0f99427b4bff3",
+  "indexed_chapter_urls": 134,
+  "downloaded_chapters": 134,
+  "section_count": 1566,
+  "retrieval_chunks": 1718,
+  "failures": [],
+  "sources": [
+    {
+      "id": "jm-1-1000-introduction",
+      "title": "1-1.000 - Introduction",
+      "source_url": "https://www.justice.gov/jm/jm-1-1000-introduction",
+      "retrieved_at_utc": "2026-11-10T00:54:02.098314+00:00",
+      "source_sha256": "cf1a5e1e18f5e73514ab4b9298c610de21e8e9754f91d26fc5a3efefbb0a08fe",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-1-1000-introduction.html"
+    },
+    {
+      "id": "jm-1-10000-litigation-against-state-governments-relations-client-agencies",
+      "title": "1-10.000 - Litigation Against State Governments; Relations With Client Agencies",
+      "source_url": "https://www.justice.gov/jm/jm-1-10000-litigation-against-state-governments-relations-client-agencies",
+      "retrieved_at_utc": "2026-11-10T00:54:02.117449+00:00",
+      "source_sha256": "79ac4c2b61cf926b2d42a2eff35721d4ead235c0b9daa510e44c9d7c1243e966",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-1-10000-litigation-against-state-governments-relations-client-agencies.html"
+    },
+    {
+      "id": "jm-1-12000-coordination-parallel-criminal-civil-regulatory-and-administrative-proceedings",
+      "title": "1-12.000 - Coordination of Parallel Criminal, Civil, Regulatory, and Administrative Proceedings",
+      "source_url": "https://www.justice.gov/jm/jm-1-12000-coordination-parallel-criminal-civil-regulatory-and-administrative-proceedings",
+      "retrieved_at_utc": "2026-11-10T00:54:02.163278+00:00",
+      "source_sha256": "52400bacf5205be5629e4a5ef088fe096db4e322e6ce0ffc678309248674b765",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-1-12000-coordination-parallel-criminal-civil-regulatory-and-administrative-proceedings.html"
+    },
+    {
+      "id": "jm-1-13000-urgent-reports",
+      "title": "1-13.000 - Urgent Reports",
+      "source_url": "https://www.justice.gov/jm/jm-1-13000-urgent-reports",
+      "retrieved_at_utc": "2026-11-10T00:54:02.871889+00:00",
+      "source_sha256": "1bf79809866b6b8b4443b3ffaafaa901c001f93132ea7643cd5933a078b6a33b",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-1-13000-urgent-reports.html"
+    },
+    {
+      "id": "jm-1-4000-standards-conduct",
+      "title": "1-4.000 - Standards Of Conduct",
+      "source_url": "https://www.justice.gov/jm/jm-1-4000-standards-conduct",
+      "retrieved_at_utc": "2026-11-10T00:54:02.894261+00:00",
+      "source_sha256": "dcb395fe306f014c063ef4a73ee58ffa630463f42c098df6a59803207839f9bd",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-1-4000-standards-conduct.html"
+    },
+    {
+      "id": "jm-1-5000-judicial-disqualification",
+      "title": "1-5.000 - Judicial Disqualification",
+      "source_url": "https://www.justice.gov/jm/jm-1-5000-judicial-disqualification",
+      "retrieved_at_utc": "2026-11-10T00:54:02.909246+00:00",
+      "source_sha256": "eda30c23271e148a2f5be12aa2b9902804cd7ca753a3fc3f711d7e8f03c013ce",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-1-5000-judicial-disqualification.html"
+    },
+    {
+      "id": "jm-1-6000-doj-personnel-witnesses",
+      "title": "1-6.000 - DOJ Personnel As Witnesses",
+      "source_url": "https://www.justice.gov/jm/jm-1-6000-doj-personnel-witnesses",
+      "retrieved_at_utc": "2026-11-10T00:54:03.802673+00:00",
+      "source_sha256": "4736b92cf6b6a2a8cb6bf1c05833f0507f8a8fe1605e1ab7bb82c363527cbce1",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-1-6000-doj-personnel-witnesses.html"
+    },
+    {
+      "id": "jm-1-7000-media-relations",
+      "title": "1-7.000 - Confidentiality and Media Contacts Policy",
+      "source_url": "https://www.justice.gov/jm/jm-1-7000-media-relations",
+      "retrieved_at_utc": "2026-11-10T00:54:03.761623+00:00",
+      "source_sha256": "974f9baf9bc52d4cb954c766587a34c41f3abf9f6b0d442b776b8d9ace197d2d",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-1-7000-media-relations.html"
+    },
+    {
+      "id": "jm-1-8000-congressional-relations",
+      "title": "1-8.000 - Congressional and White House Relations",
+      "source_url": "https://www.justice.gov/jm/jm-1-8000-congressional-relations",
+      "retrieved_at_utc": "2026-11-10T00:54:03.783002+00:00",
+      "source_sha256": "6f9851f46a08a652041e3675d8ac2244f423274ba6cd9211b3332181b6a91103",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-1-8000-congressional-relations.html"
+    },
+    {
+      "id": "jm-1-9000-personal-use-of-social-media",
+      "title": "1-9.000 - Personal Use of Social Media",
+      "source_url": "https://www.justice.gov/jm/jm-1-9000-personal-use-of-social-media",
+      "retrieved_at_utc": "2026-11-10T00:54:04.943722+00:00",
+      "source_sha256": "c187308af4c77d3f987bd12f2103d71d739fb9d459f08a0345ad3b47a62d2eae",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-1-9000-personal-use-of-social-media.html"
+    },
+    {
+      "id": "jm-2-1000-appeals-general",
+      "title": "2-1.000 - Appeals In General",
+      "source_url": "https://www.justice.gov/jm/jm-2-1000-appeals-general",
+      "retrieved_at_utc": "2026-11-10T00:54:04.947828+00:00",
+      "source_sha256": "3c68c840237153955f5549289bad24bb8295fc407a862dd63cf5e9d76bbfbed3",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-2-1000-appeals-general.html"
+    },
+    {
+      "id": "jm-2-2000-procedure-respect-appeals-generally",
+      "title": "2-2.000 - Procedure With Respect To Appeals Generally",
+      "source_url": "https://www.justice.gov/jm/jm-2-2000-procedure-respect-appeals-generally",
+      "retrieved_at_utc": "2026-11-10T00:54:04.975112+00:00",
+      "source_sha256": "087cc5ea19892f05dc5eaa3aa35f1de3185802f087a1793e4e42865123d15e72",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-2-2000-procedure-respect-appeals-generally.html"
+    },
+    {
+      "id": "jm-2-3000-responsibilities-and-steps-be-taken-courts-appeals-civil-and-criminal-cases",
+      "title": "2-3.000 - Responsibilities And Steps To Be Taken In Courts Of Appeals In Civil And Criminal Cases",
+      "source_url": "https://www.justice.gov/jm/jm-2-3000-responsibilities-and-steps-be-taken-courts-appeals-civil-and-criminal-cases",
+      "retrieved_at_utc": "2026-11-10T00:54:06.093822+00:00",
+      "source_sha256": "727b2541ad6fa4a8c92a1817ef5004750a83995f7f49572752dedf13fb900092",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-2-3000-responsibilities-and-steps-be-taken-courts-appeals-civil-and-criminal-cases.html"
+    },
+    {
+      "id": "jm-2-4000-time-appeal-or-petition-review-or-certiorari",
+      "title": "2-4.000 - Time To Appeal Or Petition For Review Or Certiorari: Criminal and Civil Cases",
+      "source_url": "https://www.justice.gov/jm/jm-2-4000-time-appeal-or-petition-review-or-certiorari",
+      "retrieved_at_utc": "2026-11-10T00:54:06.046610+00:00",
+      "source_sha256": "4a2251520897ef5e7b83ff09e0f7551b482fd4c616872c2e9f4a3b196f0efa2f",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-2-4000-time-appeal-or-petition-review-or-certiorari.html"
+    },
+    {
+      "id": "jm-2-5000-appellate-standards-us-attorneys-offices",
+      "title": "2-5.000 - Appellate Standards For U.S. Attorneys' Offices",
+      "source_url": "https://www.justice.gov/jm/jm-2-5000-appellate-standards-us-attorneys-offices",
+      "retrieved_at_utc": "2026-11-10T00:54:06.015606+00:00",
+      "source_sha256": "b349e167520a9d86bfd26a6bf4042b775e8fea39e28abfa09b079462d6bf3bb4",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-2-5000-appellate-standards-us-attorneys-offices.html"
+    },
+    {
+      "id": "jm-3-1000-organizationprior-approvals",
+      "title": "3-1.000 - Organization",
+      "source_url": "https://www.justice.gov/jm/jm-3-1000-organizationprior-approvals",
+      "retrieved_at_utc": "2026-11-10T00:54:06.733608+00:00",
+      "source_sha256": "592b8d48612c0a0d218211074542af4f170e79bb630263e40b8697d5b9cb4527",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-3-1000-organizationprior-approvals.html"
+    },
+    {
+      "id": "jm-3-13000-procurement-property-and-property-management",
+      "title": "3-13.000 - Procurement, and Property Management",
+      "source_url": "https://www.justice.gov/jm/jm-3-13000-procurement-property-and-property-management",
+      "retrieved_at_utc": "2026-11-10T00:54:06.787689+00:00",
+      "source_sha256": "cc31e788102de749c4321b8af243df74c09e7fd1856494e2fbe9372404affef3",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-3-13000-procurement-property-and-property-management.html"
+    },
+    {
+      "id": "jm-3-14000-space-management",
+      "title": "3-14.000 - Space Management",
+      "source_url": "https://www.justice.gov/jm/jm-3-14000-space-management",
+      "retrieved_at_utc": "2026-11-10T00:54:06.818879+00:00",
+      "source_sha256": "d4b698eb2c124c05034fb2801151b2473731f62e060dc2ed6bff0684cc9487ae",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-3-14000-space-management.html"
+    },
+    {
+      "id": "jm-3-15000-security-programs-management",
+      "title": "3-15.000 - Security Programs and Emergency Management",
+      "source_url": "https://www.justice.gov/jm/jm-3-15000-security-programs-management",
+      "retrieved_at_utc": "2026-11-10T00:54:07.457729+00:00",
+      "source_sha256": "fe8ce8cfc2812b7f22649b3d82883a549c829b5b65b40c2d266b2c5b607a4717",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-3-15000-security-programs-management.html"
+    },
+    {
+      "id": "jm-3-16000-information-management",
+      "title": "3-16.000 - Information Management",
+      "source_url": "https://www.justice.gov/jm/jm-3-16000-information-management",
+      "retrieved_at_utc": "2026-11-10T00:54:07.513036+00:00",
+      "source_sha256": "f5b5125cfb303c028ca194c7135695bcd4d402a5e45b90b4f600a09e13307a9c",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-3-16000-information-management.html"
+    },
+    {
+      "id": "jm-3-4000-personnel-management",
+      "title": "3-4.000 - Personnel Management",
+      "source_url": "https://www.justice.gov/jm/jm-3-4000-personnel-management",
+      "retrieved_at_utc": "2026-11-10T00:54:07.572166+00:00",
+      "source_sha256": "bd35ab6f2e71cb7a5c26035fdef77754ecd54c7ff0b88e0c072fd262aed0abf1",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-3-4000-personnel-management.html"
+    },
+    {
+      "id": "jm-3-8000-financial-management",
+      "title": "3-8.000 - Financial Management",
+      "source_url": "https://www.justice.gov/jm/jm-3-8000-financial-management",
+      "retrieved_at_utc": "2026-11-10T00:54:08.249331+00:00",
+      "source_sha256": "fa88e88791ed0cc784adf4eac349eab4b6bdef76f900bcf5b0c78dffef6048a8",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-3-8000-financial-management.html"
+    },
+    {
+      "id": "jm-4-1000-assignment-responsibilities",
+      "title": "4-1.000 - Assignment Of Responsibilities",
+      "source_url": "https://www.justice.gov/jm/jm-4-1000-assignment-responsibilities",
+      "retrieved_at_utc": "2026-11-10T00:54:08.368871+00:00",
+      "source_sha256": "808d8f65e40c63bf4f4ec7705f19c97043fb7260a8c7f67b732186f1e404089b",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-4-1000-assignment-responsibilities.html"
+    },
+    {
+      "id": "jm-4-10000-judgments-against-government",
+      "title": "4-10.000 - Judgments Against The Government",
+      "source_url": "https://www.justice.gov/jm/jm-4-10000-judgments-against-government",
+      "retrieved_at_utc": "2026-11-10T00:54:08.301985+00:00",
+      "source_sha256": "07d6866e5d65fc9481667184398e06246b63790807c4714719e7a27186681fe9",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-4-10000-judgments-against-government.html"
+    },
+    {
+      "id": "jm-4-3000-compromising-and-closing",
+      "title": "4-3.000 - Compromising And Closing",
+      "source_url": "https://www.justice.gov/jm/jm-4-3000-compromising-and-closing",
+      "retrieved_at_utc": "2026-11-10T00:54:09.034476+00:00",
+      "source_sha256": "25e269af7d57e74068860e86bcd75ee28495d338fe46fde350882a2868139597",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-4-3000-compromising-and-closing.html"
+    },
+    {
+      "id": "jm-4-4000-commercial-litigation",
+      "title": "4-4.000 - Commercial Litigation",
+      "source_url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation",
+      "retrieved_at_utc": "2026-11-10T00:54:09.057424+00:00",
+      "source_sha256": "7d1251bf0247ec9f815ce911741b0ea3658e73a387dbe0284fb3c165b2bb4721",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-4-4000-commercial-litigation.html"
+    },
+    {
+      "id": "jm-4-5000-tort-litigation",
+      "title": "4-5.000 - Tort Litigation",
+      "source_url": "https://www.justice.gov/jm/jm-4-5000-tort-litigation",
+      "retrieved_at_utc": "2026-11-10T00:54:09.167782+00:00",
+      "source_sha256": "917f40c7cfa285ff496d8608ea553f25e73f72bfb07c20cafc037eaeec935c19",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-4-5000-tort-litigation.html"
+    },
+    {
+      "id": "jm-4-6000-federal-programs",
+      "title": "4-6.000 - Federal Programs",
+      "source_url": "https://www.justice.gov/jm/jm-4-6000-federal-programs",
+      "retrieved_at_utc": "2026-11-10T00:54:09.946585+00:00",
+      "source_sha256": "57b1fac1e00ef3f751ae9308b54aae36e13dd1a383eb1b429c51ea3d80b1f5ae",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-4-6000-federal-programs.html"
+    },
+    {
+      "id": "jm-4-7000-immigration-litigation",
+      "title": "4-7.000 - Immigration Litigation",
+      "source_url": "https://www.justice.gov/jm/jm-4-7000-immigration-litigation",
+      "retrieved_at_utc": "2026-11-10T00:54:09.912615+00:00",
+      "source_sha256": "518a69c94ca1f0fa72f7b4cef5dcfc9230834320005a9846b4252a8123eb6e35",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-4-7000-immigration-litigation.html"
+    },
+    {
+      "id": "jm-4-8000-consumer-protection",
+      "title": "4-8.000 - Consumer Protection",
+      "source_url": "https://www.justice.gov/jm/jm-4-8000-consumer-protection",
+      "retrieved_at_utc": "2026-11-10T00:54:09.929595+00:00",
+      "source_sha256": "47ab6d1c40805efc9214ec71eed3fd5f3d6f371fed9fcf98881e93950cdb7808",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-4-8000-consumer-protection.html"
+    },
+    {
+      "id": "jm-5-1000-policy",
+      "title": "5-1.000 - Policy",
+      "source_url": "https://www.justice.gov/jm/jm-5-1000-policy",
+      "retrieved_at_utc": "2026-11-10T00:54:10.716737+00:00",
+      "source_sha256": "aa61e6587dec7a7140ac8620bb27ae5c2459d164b8ab20b678db84a2d706c107",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-5-1000-policy.html"
+    },
+    {
+      "id": "jm-5-10000-wildlife-and-marine-resources-section",
+      "title": "5-10.000 - Wildlife And Marine Resources Section",
+      "source_url": "https://www.justice.gov/jm/jm-5-10000-wildlife-and-marine-resources-section",
+      "retrieved_at_utc": "2026-11-10T00:54:10.737565+00:00",
+      "source_sha256": "e993a6e014478a44f90289e09f0fc6cc06b842a57a5ca4903e8d6598ffe64bf7",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-5-10000-wildlife-and-marine-resources-section.html"
+    },
+    {
+      "id": "jm-5-11000-environmental-crimes",
+      "title": "5-11.000 - Environmental Crimes",
+      "source_url": "https://www.justice.gov/jm/jm-5-11000-environmental-crimes",
+      "retrieved_at_utc": "2026-11-10T00:54:10.758058+00:00",
+      "source_sha256": "03fea784476402ac103b68d48c20130c825fbd5eb3ad6a26ae03e560b3ff1ae6",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-5-11000-environmental-crimes.html"
+    },
+    {
+      "id": "jm-5-12000-environmental-enforcement-section",
+      "title": "5-12.000 - Environmental Enforcement Section",
+      "source_url": "https://www.justice.gov/jm/jm-5-12000-environmental-enforcement-section",
+      "retrieved_at_utc": "2026-11-10T00:54:11.654168+00:00",
+      "source_sha256": "012fabc8c8f44be69a7231d8130eb548e36f28e16b8acc8f072474c702eea563",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-5-12000-environmental-enforcement-section.html"
+    },
+    {
+      "id": "jm-5-14000-indian-resources-section",
+      "title": "5-14.000 - Indian Resources Section",
+      "source_url": "https://www.justice.gov/jm/jm-5-14000-indian-resources-section",
+      "retrieved_at_utc": "2026-11-10T00:54:11.629916+00:00",
+      "source_sha256": "8a52d619aa36a63352b88718c65e157000dad29c26fd722d71a8b399b4c78864",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-5-14000-indian-resources-section.html"
+    },
+    {
+      "id": "jm-5-15000-land-acquisition-section",
+      "title": "5-15.000 - Land Acquisition Section",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "retrieved_at_utc": "2026-11-10T00:54:11.691939+00:00",
+      "source_sha256": "e9170fc0c127ff6c36159e2223c488493f1cc404cff6e6c4ba5cc807046d2035",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-5-15000-land-acquisition-section.html"
+    },
+    {
+      "id": "jm-5-2000-prior-approvals",
+      "title": "5-2.000 - Actions for Which Prior ENRD Authorization Is Needed",
+      "source_url": "https://www.justice.gov/jm/jm-5-2000-prior-approvals",
+      "retrieved_at_utc": "2026-11-10T00:54:12.570078+00:00",
+      "source_sha256": "221a90ccabc3e25f6239fe841956de5a2c5a8dc1e6115fcb7cd248844e5d6ef9",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-5-2000-prior-approvals.html"
+    },
+    {
+      "id": "jm-5-3000-organization-division",
+      "title": "5-3.000 - Organization Of The Division",
+      "source_url": "https://www.justice.gov/jm/jm-5-3000-organization-division",
+      "retrieved_at_utc": "2026-11-10T00:54:12.534578+00:00",
+      "source_sha256": "7a7720b5e29d6e40d6a145915312448c7b7bec163a9e6bc7e8af81a9e4a056c3",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-5-3000-organization-division.html"
+    },
+    {
+      "id": "jm-5-4000-statutes",
+      "title": "5-4.000 - Statutes",
+      "source_url": "https://www.justice.gov/jm/jm-5-4000-statutes",
+      "retrieved_at_utc": "2026-11-10T00:54:12.560212+00:00",
+      "source_sha256": "b1d9f3a81b90645e7ecabeed4605ee3caa65ee16cb3267704dfdf65b7b25157d",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-5-4000-statutes.html"
+    },
+    {
+      "id": "jm-5-5000-procedures",
+      "title": "5-5.000 - Procedures",
+      "source_url": "https://www.justice.gov/jm/jm-5-5000-procedures",
+      "retrieved_at_utc": "2026-11-10T00:54:13.847663+00:00",
+      "source_sha256": "eb0f554f1a65efb00163d86b19c277879661c693ed38fb58542aa83a665dd40b",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-5-5000-procedures.html"
+    },
+    {
+      "id": "jm-5-6000-environmental-defense-section",
+      "title": "5-6.000 - Environmental Defense Section",
+      "source_url": "https://www.justice.gov/jm/jm-5-6000-environmental-defense-section",
+      "retrieved_at_utc": "2026-11-10T00:54:13.887689+00:00",
+      "source_sha256": "44f75dc40a482b4255d92acadc4aef16c9cb4a747c2453430002eb46008308ad",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-5-6000-environmental-defense-section.html"
+    },
+    {
+      "id": "jm-5-7000-general-litigation-section",
+      "title": "5-7.000 - Natural Resources Section",
+      "source_url": "https://www.justice.gov/jm/jm-5-7000-general-litigation-section",
+      "retrieved_at_utc": "2026-11-10T00:54:13.869401+00:00",
+      "source_sha256": "51e1793f251cdbb5ca24996060e4ccba3daf5dd3031bea874c849ede6ff81793",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-5-7000-general-litigation-section.html"
+    },
+    {
+      "id": "jm-5-8000-appellate-section",
+      "title": "5-8.000 - Appellate Section",
+      "source_url": "https://www.justice.gov/jm/jm-5-8000-appellate-section",
+      "retrieved_at_utc": "2026-11-10T00:54:14.761197+00:00",
+      "source_sha256": "54e105d8bccd04a28f0a539d62efceb39062dbd4a6cddd01aa8392c6312252c6",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-5-8000-appellate-section.html"
+    },
+    {
+      "id": "jm-5-9000-policy-legislation-and-special-litigation-section",
+      "title": "5-9.000 - Law and Policy Section",
+      "source_url": "https://www.justice.gov/jm/jm-5-9000-policy-legislation-and-special-litigation-section",
+      "retrieved_at_utc": "2026-11-10T00:54:14.746751+00:00",
+      "source_sha256": "5a6022c144fae7b08927ca8d23010bca4859c3d26b7c762e0664384308bfd236",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-5-9000-policy-legislation-and-special-litigation-section.html"
+    },
+    {
+      "id": "jm-6-1000-policy",
+      "title": "6-1.000 - Policy",
+      "source_url": "https://www.justice.gov/jm/jm-6-1000-policy",
+      "retrieved_at_utc": "2026-11-10T00:54:14.657452+00:00",
+      "source_sha256": "9dc88dd0e881f4810ecb184328b3eeb0759e5824568f4e314fc92f95f5309e5f",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-6-1000-policy.html"
+    },
+    {
+      "id": "jm-6-2000-prior-approvals",
+      "title": "6-2.000 - Prior Approvals",
+      "source_url": "https://www.justice.gov/jm/jm-6-2000-prior-approvals",
+      "retrieved_at_utc": "2026-11-10T00:54:15.386050+00:00",
+      "source_sha256": "a12caaf5830cd96726d3cc56b78db0a7a724905a15d8ff29c892689c4d99e530",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-6-2000-prior-approvals.html"
+    },
+    {
+      "id": "jm-6-3000-prior-approvals",
+      "title": "6-3.000 - Prior Approvals",
+      "source_url": "https://www.justice.gov/jm/jm-6-3000-prior-approvals",
+      "retrieved_at_utc": "2026-11-10T00:54:15.500788+00:00",
+      "source_sha256": "945f60df734dd2074ae90f3ccf93d79ea199e8bfb95285d7a2fb361683363867",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-6-3000-prior-approvals.html"
+    },
+    {
+      "id": "jm-6-4000-criminal-tax-case-procedures",
+      "title": "6-4.000 - Criminal Tax Case Procedures",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "retrieved_at_utc": "2026-11-10T00:54:15.548249+00:00",
+      "source_sha256": "a4223f09a53bc6eef86bd86f5202d33f5ee424ede493a1c4779cd5957ede1f89",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-6-4000-criminal-tax-case-procedures.html"
+    },
+    {
+      "id": "jm-6-5000-civil-tax-case-responsibility",
+      "title": "6-5.000 - Civil Tax Case Responsibility",
+      "source_url": "https://www.justice.gov/jm/jm-6-5000-civil-tax-case-responsibility",
+      "retrieved_at_utc": "2026-11-10T00:54:16.154259+00:00",
+      "source_sha256": "172a3b16f2329755b811740e57d62bfc5dcf2d2366de8332ce45135fa4d46797",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-6-5000-civil-tax-case-responsibility.html"
+    },
+    {
+      "id": "jm-6-6000-compromises-and-concessions",
+      "title": "6-6.000 - Compromises And Concessions",
+      "source_url": "https://www.justice.gov/jm/jm-6-6000-compromises-and-concessions",
+      "retrieved_at_utc": "2026-11-10T00:54:16.233261+00:00",
+      "source_sha256": "0aca4d6a531f8a48a823748e9a3e47bd8d1086c27abcaf36cfa536ad2375e450",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-6-6000-compromises-and-concessions.html"
+    },
+    {
+      "id": "jm-6-7000-post-judgment-collection",
+      "title": "6-7.000 - Post-Judgment Collection",
+      "source_url": "https://www.justice.gov/jm/jm-6-7000-post-judgment-collection",
+      "retrieved_at_utc": "2026-11-10T00:54:16.278818+00:00",
+      "source_sha256": "5c8120e80af07f6e1bec5f5ae9cdcb48d6a8b2ca89bc363ee3fb0c1b8c2b8e7d",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-6-7000-post-judgment-collection.html"
+    },
+    {
+      "id": "jm-7-1000-policy",
+      "title": "7-1.000 - Policy and Organization",
+      "source_url": "https://www.justice.gov/jm/jm-7-1000-policy",
+      "retrieved_at_utc": "2026-11-10T00:54:16.961545+00:00",
+      "source_sha256": "dacd6e553cd3742ff18d9f4d7e9ac8cb87c4a7ef401f04361c1378b6f0c2c456",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-7-1000-policy.html"
+    },
+    {
+      "id": "jm-7-2000-prior-approvals",
+      "title": "7-2.000 - Antitrust Statutes",
+      "source_url": "https://www.justice.gov/jm/jm-7-2000-prior-approvals",
+      "retrieved_at_utc": "2026-11-10T00:54:16.999843+00:00",
+      "source_sha256": "9f54542a6ea764848906993e5d1e69a4412f21a382c7bd64c40f9124e19e899b",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-7-2000-prior-approvals.html"
+    },
+    {
+      "id": "jm-7-3000-organization-division",
+      "title": "7-3.000 - Criminal Enforcement",
+      "source_url": "https://www.justice.gov/jm/jm-7-3000-organization-division",
+      "retrieved_at_utc": "2026-11-10T00:54:17.028419+00:00",
+      "source_sha256": "dcac4e6448c68f3b48e96048a713f78ab08ba0f1b0778eb9c39adcef8f3100d7",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-7-3000-organization-division.html"
+    },
+    {
+      "id": "jm-8-1000-civil-rights-division",
+      "title": "8-1.000 - Civil Rights Division",
+      "source_url": "https://www.justice.gov/jm/jm-8-1000-civil-rights-division",
+      "retrieved_at_utc": "2026-11-10T00:54:17.692205+00:00",
+      "source_sha256": "2c7ecce3bf434809f504bc22836b1f13589dc92b83d673ceb4fca1d705953342",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-8-1000-civil-rights-division.html"
+    },
+    {
+      "id": "jm-8-2000-enforcement-civil-rights-civil-statutes",
+      "title": "8-2.000 - Enforcement Of Civil Rights Civil Statutes",
+      "source_url": "https://www.justice.gov/jm/jm-8-2000-enforcement-civil-rights-civil-statutes",
+      "retrieved_at_utc": "2026-11-10T00:54:17.891198+00:00",
+      "source_sha256": "9c1f8e80466c568e2de8ed81e9612a45fd41e64defa4cd8a626e8a6b74204196",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-8-2000-enforcement-civil-rights-civil-statutes.html"
+    },
+    {
+      "id": "jm-8-3000-enforcement-civil-rights-criminal-statutes",
+      "title": "8-3.000 - Enforcement Of Civil Rights Criminal Statutes",
+      "source_url": "https://www.justice.gov/jm/jm-8-3000-enforcement-civil-rights-criminal-statutes",
+      "retrieved_at_utc": "2026-11-10T00:54:17.865871+00:00",
+      "source_sha256": "ae11dbca43ee749142b3143b565010f06d7f85c747f7b96c9a8339fdd436d0f2",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-8-3000-enforcement-civil-rights-criminal-statutes.html"
+    },
+    {
+      "id": "jm-9-1000-department-justice-policy-and-responsibilities",
+      "title": "9-1.000 - Department Of Justice Policy And Responsibilities",
+      "source_url": "https://www.justice.gov/jm/jm-9-1000-department-justice-policy-and-responsibilities",
+      "retrieved_at_utc": "2026-11-10T00:54:18.464880+00:00",
+      "source_sha256": "5a494c950612f341c2e4830a23053b94fdd86c6909a3ce942c383756fe47b6a1",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-1000-department-justice-policy-and-responsibilities.html"
+    },
+    {
+      "id": "jm-9-10000-capital-crimes",
+      "title": "9-10.000 - Capital Crimes",
+      "source_url": "https://www.justice.gov/jm/jm-9-10000-capital-crimes",
+      "retrieved_at_utc": "2026-11-10T00:54:18.654907+00:00",
+      "source_sha256": "17ec34222f8379f9f00c7a08c37ff8293259ea121781e23338fdffc764ee3804",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-10000-capital-crimes.html"
+    },
+    {
+      "id": "jm-9-100000-controlled-substances-act",
+      "title": "9-100.000 - The Controlled Substances Act",
+      "source_url": "https://www.justice.gov/jm/jm-9-100000-controlled-substances-act",
+      "retrieved_at_utc": "2026-11-10T00:54:18.612674+00:00",
+      "source_sha256": "c2ec3c65e35d78396eb07e280d430d72c906b9433598447c3a798d31d2e2bee7",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-100000-controlled-substances-act.html"
+    },
+    {
+      "id": "jm-9-105000-money-laundering",
+      "title": "9-105.000 - Money Laundering",
+      "source_url": "https://www.justice.gov/jm/jm-9-105000-money-laundering",
+      "retrieved_at_utc": "2026-11-10T00:54:19.261436+00:00",
+      "source_sha256": "f0d8f515780a499c6369a1ed23b27314107dbf6c5685237225d0f9252c4c476e",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-105000-money-laundering.html"
+    },
+    {
+      "id": "jm-9-11000-grand-jury",
+      "title": "9-11.000 - Grand Jury",
+      "source_url": "https://www.justice.gov/jm/jm-9-11000-grand-jury",
+      "retrieved_at_utc": "2026-11-10T00:54:19.388156+00:00",
+      "source_sha256": "2c51da519b19f5900c28e368532f9338b2c83c4f9cbe34f7ba56dffb16629c58",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-11000-grand-jury.html"
+    },
+    {
+      "id": "jm-9-110000-organized-crime-and-racketeering",
+      "title": "9-110.000 - Organized Crime And Racketeering",
+      "source_url": "https://www.justice.gov/jm/jm-9-110000-organized-crime-and-racketeering",
+      "retrieved_at_utc": "2026-11-10T00:54:19.583282+00:00",
+      "source_sha256": "03f69f7bc8bf7c2b0c1b3cc240f41138da5436336cd7864201b5d1224bd98cb6",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-110000-organized-crime-and-racketeering.html"
+    },
+    {
+      "id": "jm-9-111000-forfeitureseizure",
+      "title": "9-111.000 - Forfeiture/Seizure",
+      "source_url": "https://www.justice.gov/jm/jm-9-111000-forfeitureseizure",
+      "retrieved_at_utc": "2026-11-10T00:54:20.018121+00:00",
+      "source_sha256": "08f7f3e20d9b14f2e21d4cf9d38779eb8df57eeca33955c9e7e9124dd604ef0c",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-111000-forfeitureseizure.html"
+    },
+    {
+      "id": "jm-9-112000-administrative-and-judicial-forfeiture",
+      "title": "9-112.000 - Administrative And Judicial Forfeiture",
+      "source_url": "https://www.justice.gov/jm/jm-9-112000-administrative-and-judicial-forfeiture",
+      "retrieved_at_utc": "2026-11-10T00:54:20.201882+00:00",
+      "source_sha256": "f1f5e5f865df6b5dedc7838a209ebb9b11df88f4c59a1897533b9c9d708e27cd",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-112000-administrative-and-judicial-forfeiture.html"
+    },
+    {
+      "id": "jm-9-113000-forfeiture-settlements",
+      "title": "9-113.000 - Forfeiture Settlements",
+      "source_url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements",
+      "retrieved_at_utc": "2026-11-10T00:54:20.385366+00:00",
+      "source_sha256": "f176e7950a6dee76c8714ec4a55e40c872038ab7a5cc3201f4d6c057b8909a5a",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-113000-forfeiture-settlements.html"
+    },
+    {
+      "id": "jm-9-114000-third-party-interests",
+      "title": "9-114.000 - Third Party Interests",
+      "source_url": "https://www.justice.gov/jm/jm-9-114000-third-party-interests",
+      "retrieved_at_utc": "2026-11-10T00:54:20.778175+00:00",
+      "source_sha256": "3bae6a4135412a90aa5cf4b190b56698c1ee8b2c6858f8e33fbe085627b6fb17",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-114000-third-party-interests.html"
+    },
+    {
+      "id": "jm-9-115000-use-and-disposition-seized-and-forfeited-property",
+      "title": "9-115.000 - Use And Disposition Of Seized And Forfeited Property",
+      "source_url": "https://www.justice.gov/jm/jm-9-115000-use-and-disposition-seized-and-forfeited-property",
+      "retrieved_at_utc": "2026-11-10T00:54:20.958551+00:00",
+      "source_sha256": "19c0d4508f28d8d1fcb2c7db34876c650f9112f1ed8db1f282edefcab91ff85b",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-115000-use-and-disposition-seized-and-forfeited-property.html"
+    },
+    {
+      "id": "jm-9-116000-equitable-sharing-and-federal-adoption",
+      "title": "9-116.000 - Equitable Sharing And Federal Adoption",
+      "source_url": "https://www.justice.gov/jm/jm-9-116000-equitable-sharing-and-federal-adoption",
+      "retrieved_at_utc": "2026-11-10T00:54:21.165466+00:00",
+      "source_sha256": "8798db062543e989e8d8ad67d7a53b18bc7d6541973dffa56917c2ac7b4d5316",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-116000-equitable-sharing-and-federal-adoption.html"
+    },
+    {
+      "id": "jm-9-117000-department-justice-assets-forfeiture-fund",
+      "title": "9-117.000 - Department Of Justice Assets Forfeiture Fund",
+      "source_url": "https://www.justice.gov/jm/jm-9-117000-department-justice-assets-forfeiture-fund",
+      "retrieved_at_utc": "2026-11-10T00:54:21.479900+00:00",
+      "source_sha256": "0714e6da6e75c7cf39c426e8765b4e9b0c91649e3efc915f1142b9318e7e8ca8",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-117000-department-justice-assets-forfeiture-fund.html"
+    },
+    {
+      "id": "jm-9-118000-ag-guidelines-seized-and-forfeited-property",
+      "title": "9-118.000 - AG Guidelines On Seized And Forfeited Property",
+      "source_url": "https://www.justice.gov/jm/jm-9-118000-ag-guidelines-seized-and-forfeited-property",
+      "retrieved_at_utc": "2026-11-10T00:54:21.743921+00:00",
+      "source_sha256": "3f896513a7a3664108699702e959e3c2db97e2bef9857438c86e6f3c0d20e322",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-118000-ag-guidelines-seized-and-forfeited-property.html"
+    },
+    {
+      "id": "jm-9-119000-asset-forfeiture-approval-consultation-and-notification-requirements",
+      "title": "9-119.000 - Asset Forfeiture Approval, Consultation, And Notification Requirements",
+      "source_url": "https://www.justice.gov/jm/jm-9-119000-asset-forfeiture-approval-consultation-and-notification-requirements",
+      "retrieved_at_utc": "2026-11-10T00:54:21.914270+00:00",
+      "source_sha256": "02c660665c0fa270ed46cb93f7be7b13c034b38e1b8fa7c44fed2ee5efea237a",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-119000-asset-forfeiture-approval-consultation-and-notification-requirements.html"
+    },
+    {
+      "id": "jm-9-120000-attorney-fee-forfeiture-guidelines",
+      "title": "9-120.000 - Attorney Fee Forfeiture Guidelines",
+      "source_url": "https://www.justice.gov/jm/jm-9-120000-attorney-fee-forfeiture-guidelines",
+      "retrieved_at_utc": "2026-11-10T00:54:22.235465+00:00",
+      "source_sha256": "fd8a1fdb0e72cd7e30a4129ff37805626362d4dc5f5c521cb267806cf5566d3d",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-120000-attorney-fee-forfeiture-guidelines.html"
+    },
+    {
+      "id": "jm-9-121000-remission-mitigation-and-restoration-forfeited-properties",
+      "title": "9-121.000 - Remission, Mitigation, And Restoration Of Forfeited Properties",
+      "source_url": "https://www.justice.gov/jm/jm-9-121000-remission-mitigation-and-restoration-forfeited-properties",
+      "retrieved_at_utc": "2026-11-10T00:54:22.497655+00:00",
+      "source_sha256": "c6fcffcf61973cad2fc528b9e8e8a511a72e0a196a55ef233d88255a7f9ffcf1",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-121000-remission-mitigation-and-restoration-forfeited-properties.html"
+    },
+    {
+      "id": "jm-9-13000-obtaining-evidence",
+      "title": "9-13.000 - Obtaining Evidence",
+      "source_url": "https://www.justice.gov/jm/jm-9-13000-obtaining-evidence",
+      "retrieved_at_utc": "2026-11-10T00:54:22.700965+00:00",
+      "source_sha256": "d2e320dbe4ce6cdbe19bc5d40d85f3aecbcf9dd181caa3d1058d58e8a2e0eebb",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-13000-obtaining-evidence.html"
+    },
+    {
+      "id": "jm-9-130000-labor-statutes-generally",
+      "title": "9-130.000 - Labor Statutes Generally",
+      "source_url": "https://www.justice.gov/jm/jm-9-130000-labor-statutes-generally",
+      "retrieved_at_utc": "2026-11-10T00:54:22.937377+00:00",
+      "source_sha256": "eb182af404fdef1ca4706a66210d3d1950d7dd7a74c55fc8c4925a80332f085d",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-130000-labor-statutes-generally.html"
+    },
+    {
+      "id": "jm-9-131000-hobbs-act-18-usc-1951",
+      "title": "9-131.000 - The Hobbs Act - 18 U.S.C. § 1951",
+      "source_url": "https://www.justice.gov/jm/jm-9-131000-hobbs-act-18-usc-1951",
+      "retrieved_at_utc": "2026-11-10T00:54:23.327721+00:00",
+      "source_sha256": "bc4c86edc522a815df84aa317bf4c5c436284b1f03f23c3e5d81560389616b5a",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-131000-hobbs-act-18-usc-1951.html"
+    },
+    {
+      "id": "jm-9-132000-labor-management-relations-act-29-usc-186",
+      "title": "9-132.000 - Labor Management Relations Act - 29 U.S.C. § 186",
+      "source_url": "https://www.justice.gov/jm/jm-9-132000-labor-management-relations-act-29-usc-186",
+      "retrieved_at_utc": "2026-11-10T00:54:23.396853+00:00",
+      "source_sha256": "6e52e8f4f5c171d3b5e7c2f29ad869a962d30adbd739334d11e7697b4abebb35",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-132000-labor-management-relations-act-29-usc-186.html"
+    },
+    {
+      "id": "jm-9-133000-embezzlement-and-theft-labor-unions-and-employee-benefit-plans",
+      "title": "9-133.000 - Embezzlement And Theft From Labor Unions And Employee Benefit Plans",
+      "source_url": "https://www.justice.gov/jm/jm-9-133000-embezzlement-and-theft-labor-unions-and-employee-benefit-plans",
+      "retrieved_at_utc": "2026-11-10T00:54:23.693162+00:00",
+      "source_sha256": "b8c24864d54bfd42bd444e4cd4da1466a5671b3a9e74d296f403f51f95fc9686",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-133000-embezzlement-and-theft-labor-unions-and-employee-benefit-plans.html"
+    },
+    {
+      "id": "jm-9-134000-employee-benefit-plan-kickbacks",
+      "title": "9-134.000 - Employee Benefit Plan Kickbacks",
+      "source_url": "https://www.justice.gov/jm/jm-9-134000-employee-benefit-plan-kickbacks",
+      "retrieved_at_utc": "2026-11-10T00:54:24.081475+00:00",
+      "source_sha256": "5e46179e03a4f5108b9a1c2fc21b94a484178615aa1c546556c12449e45fe7ae",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-134000-employee-benefit-plan-kickbacks.html"
+    },
+    {
+      "id": "jm-9-135000-employee-retirement-income-security-act-1974-erisa",
+      "title": "9-135.000 - Employee Retirement Income Security Act Of 1974 (ERISA)",
+      "source_url": "https://www.justice.gov/jm/jm-9-135000-employee-retirement-income-security-act-1974-erisa",
+      "retrieved_at_utc": "2026-11-10T00:54:24.127172+00:00",
+      "source_sha256": "06382ffa8380699e5d3064c25dc3c38c3dd7a816ac50f8b12404402b2f340dca",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-135000-employee-retirement-income-security-act-1974-erisa.html"
+    },
+    {
+      "id": "jm-9-136000-labor-and-pensionwelfare-reporting-and-record-keeping",
+      "title": "9-136.000 - Labor And Pension/Welfare Reporting And Record keeping",
+      "source_url": "https://www.justice.gov/jm/jm-9-136000-labor-and-pensionwelfare-reporting-and-record-keeping",
+      "retrieved_at_utc": "2026-11-10T00:54:24.445263+00:00",
+      "source_sha256": "255b1a8c09d3d9a4bb9127d3f9397ee199d8d705de9617e2f3fbef83bf404253",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-136000-labor-and-pensionwelfare-reporting-and-record-keeping.html"
+    },
+    {
+      "id": "jm-9-137000-deprivation-rights-violence",
+      "title": "9-137.000 - Deprivation Of Rights By Violence",
+      "source_url": "https://www.justice.gov/jm/jm-9-137000-deprivation-rights-violence",
+      "retrieved_at_utc": "2026-11-10T00:54:24.826645+00:00",
+      "source_sha256": "a65ddba1329ebd0094a148d1d5075f3630fd85f39658e7c04d7cb3cff659a012",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-137000-deprivation-rights-violence.html"
+    },
+    {
+      "id": "jm-9-138000-prohibition-against-certain-persons-holding-office-and-employment",
+      "title": "9-138.000 - Prohibition Against Certain Persons Holding Office And Employment",
+      "source_url": "https://www.justice.gov/jm/jm-9-138000-prohibition-against-certain-persons-holding-office-and-employment",
+      "retrieved_at_utc": "2026-11-10T00:54:24.847239+00:00",
+      "source_sha256": "289e8364fa9f7c726d72dfda53bce476089d287d807098cf67963759322b4636",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-138000-prohibition-against-certain-persons-holding-office-and-employment.html"
+    },
+    {
+      "id": "jm-9-139000-miscellaneous-labor-statutes",
+      "title": "9-139.000 - Miscellaneous Labor Statutes",
+      "source_url": "https://www.justice.gov/jm/jm-9-139000-miscellaneous-labor-statutes",
+      "retrieved_at_utc": "2026-11-10T00:54:25.183741+00:00",
+      "source_sha256": "93e6f1db784e563044cabeacbe24d827cb14af04224fbe34a4aadddc93eab94d",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-139000-miscellaneous-labor-statutes.html"
+    },
+    {
+      "id": "jm-9-140000-pardon-attorney",
+      "title": "9-140.000 - Pardon Attorney",
+      "source_url": "https://www.justice.gov/jm/jm-9-140000-pardon-attorney",
+      "retrieved_at_utc": "2026-11-10T00:54:25.668081+00:00",
+      "source_sha256": "501a9f6896bb77a1887d2d147af3b9462425a058cef1700fdc1c1117c0236e12",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-140000-pardon-attorney.html"
+    },
+    {
+      "id": "jm-9-15000-international-extradition-and-related-matters",
+      "title": "9-15.000 - International Extradition And Related Matters",
+      "source_url": "https://www.justice.gov/jm/jm-9-15000-international-extradition-and-related-matters",
+      "retrieved_at_utc": "2026-11-10T00:54:25.685752+00:00",
+      "source_sha256": "8f289caf8b1d342f143aca870060cb0e6d1678a4f45e6f6eb723875d934714e1",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-15000-international-extradition-and-related-matters.html"
+    },
+    {
+      "id": "jm-9-16000-pleas-federal-rule-criminal-procedure-11",
+      "title": "9-16.000 - Pleas - Federal Rule Of Criminal Procedure 11",
+      "source_url": "https://www.justice.gov/jm/jm-9-16000-pleas-federal-rule-criminal-procedure-11",
+      "retrieved_at_utc": "2026-11-10T00:54:25.959840+00:00",
+      "source_sha256": "de558a28959bd06f154a66c5154767aaa4c3381e1defb0aa53cdb47961e6ef6b",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-16000-pleas-federal-rule-criminal-procedure-11.html"
+    },
+    {
+      "id": "jm-9-17000-speedy-trial-act-1974",
+      "title": "9-17.000 - Speedy Trial Act Of 1974",
+      "source_url": "https://www.justice.gov/jm/jm-9-17000-speedy-trial-act-1974",
+      "retrieved_at_utc": "2026-11-10T00:54:26.446012+00:00",
+      "source_sha256": "3fb30e05bbf3fda3cfc8e2074d8a17d211db1278a923fcbe7f4f5ce78222ad9d",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-17000-speedy-trial-act-1974.html"
+    },
+    {
+      "id": "jm-9-19000-documentary-material-held-third-parties",
+      "title": "9-19.000 - Documentary Material Held By Third Parties",
+      "source_url": "https://www.justice.gov/jm/jm-9-19000-documentary-material-held-third-parties",
+      "retrieved_at_utc": "2026-11-10T00:54:26.427334+00:00",
+      "source_sha256": "7e5b64eecde957f1b7f57327902e9a3069a1eddc96236b9d7beeaa6593af218e",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-19000-documentary-material-held-third-parties.html"
+    },
+    {
+      "id": "jm-9-2000-authority-us-attorney-criminal-division-mattersprior-approvals",
+      "title": "9-2.000 - Authority Of The U.S. Attorney In Criminal Division Matters/Prior Approvals",
+      "source_url": "https://www.justice.gov/jm/jm-9-2000-authority-us-attorney-criminal-division-mattersprior-approvals",
+      "retrieved_at_utc": "2026-11-10T00:54:26.852671+00:00",
+      "source_sha256": "2fb9bd8f8525029c26514f4636921146dc065409c7878186acee58d031394203",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-2000-authority-us-attorney-criminal-division-mattersprior-approvals.html"
+    },
+    {
+      "id": "jm-9-20000-maritime-territorial-and-indian-jurisdiction",
+      "title": "9-20.000 - Maritime, Territorial And Indian Jurisdiction",
+      "source_url": "https://www.justice.gov/jm/jm-9-20000-maritime-territorial-and-indian-jurisdiction",
+      "retrieved_at_utc": "2026-11-10T00:54:27.269088+00:00",
+      "source_sha256": "0cc4e02239aadfb77caa1637f4509579349ebf8bfce5769a8d796be1380e86b2",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-20000-maritime-territorial-and-indian-jurisdiction.html"
+    },
+    {
+      "id": "jm-9-21000-witness-security",
+      "title": "9-21.000 - Witness Security",
+      "source_url": "https://www.justice.gov/jm/jm-9-21000-witness-security",
+      "retrieved_at_utc": "2026-11-10T00:54:27.315718+00:00",
+      "source_sha256": "a2fd206ce06712353f83d16ed21a6eac5df069fea7b56c5f9e494bd3b9d9ebee",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-21000-witness-security.html"
+    },
+    {
+      "id": "jm-9-22000-pretrial-diversion-program",
+      "title": "9-22.000 - Pretrial Diversion Program",
+      "source_url": "https://www.justice.gov/jm/jm-9-22000-pretrial-diversion-program",
+      "retrieved_at_utc": "2026-11-10T00:54:27.560915+00:00",
+      "source_sha256": "05673ef69a99dafebc3e1e4a0064a47fa986918c553085e92b0fc8544adbc7fc",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-22000-pretrial-diversion-program.html"
+    },
+    {
+      "id": "jm-9-23000-witness-immunity",
+      "title": "9-23.000 - Witness Immunity",
+      "source_url": "https://www.justice.gov/jm/jm-9-23000-witness-immunity",
+      "retrieved_at_utc": "2026-11-10T00:54:28.007432+00:00",
+      "source_sha256": "72a45e0ced409dc8db5a0323e0edef2b9def440e273a19001d4ee3e44369b52d",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-23000-witness-immunity.html"
+    },
+    {
+      "id": "jm-9-24000-requests-special-confinement-conditions",
+      "title": "9-24.000 - Requests For Special Confinement Conditions",
+      "source_url": "https://www.justice.gov/jm/jm-9-24000-requests-special-confinement-conditions",
+      "retrieved_at_utc": "2026-11-10T00:54:28.044661+00:00",
+      "source_sha256": "cb4a86d1a939faf36f803485de232d8c6c81de69c7b8aa4e35a92121571f47fd",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-24000-requests-special-confinement-conditions.html"
+    },
+    {
+      "id": "jm-9-27000-principles-federal-prosecution",
+      "title": "9-27.000 - Principles of Federal Prosecution",
+      "source_url": "https://www.justice.gov/jm/jm-9-27000-principles-federal-prosecution",
+      "retrieved_at_utc": "2026-11-10T00:54:28.385691+00:00",
+      "source_sha256": "16774663c9b673b52d78b1f3bd7b30f09b92152f8d9a4b1974c9e11110539776",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-27000-principles-federal-prosecution.html"
+    },
+    {
+      "id": "jm-9-28000-principles-federal-prosecution-business-organizations",
+      "title": "9-28.000 - Principles of Federal Prosecution Of Business Organizations",
+      "source_url": "https://www.justice.gov/jm/jm-9-28000-principles-federal-prosecution-business-organizations",
+      "retrieved_at_utc": "2026-11-10T00:54:28.866825+00:00",
+      "source_sha256": "4eb81de1a02d7f3ac759685d9a6beb0f4c7f7e7715ff3985c842f4b3f58879e5",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-28000-principles-federal-prosecution-business-organizations.html"
+    },
+    {
+      "id": "jm-9-3000-organization-criminal-division",
+      "title": "9-3.000 - Organization Of The Criminal Division",
+      "source_url": "https://www.justice.gov/jm/jm-9-3000-organization-criminal-division",
+      "retrieved_at_utc": "2026-11-10T00:54:28.877922+00:00",
+      "source_sha256": "e922c068e80dc9f0501f25f00d5fa02f3cb8590c92b8125cfae302d7024eca45",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-3000-organization-criminal-division.html"
+    },
+    {
+      "id": "jm-9-35000-international-prisoner-transfers",
+      "title": "9-35.000 - International Prisoner Transfers",
+      "source_url": "https://www.justice.gov/jm/jm-9-35000-international-prisoner-transfers",
+      "retrieved_at_utc": "2026-11-10T00:54:29.190450+00:00",
+      "source_sha256": "487e41d33ba57ad901a70b10aa2549686abba7ecc4d98c607c34889b02a6840d",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-35000-international-prisoner-transfers.html"
+    },
+    {
+      "id": "jm-9-37000-federal-habeas-corpus",
+      "title": "9-37.000 - Federal Habeas Corpus",
+      "source_url": "https://www.justice.gov/jm/jm-9-37000-federal-habeas-corpus",
+      "retrieved_at_utc": "2026-11-10T00:54:29.642495+00:00",
+      "source_sha256": "1bfb78fe271e54d2d4240871e0ebe84c2b4e7aad5b68edf80cfce5d9c549a4b3",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-37000-federal-habeas-corpus.html"
+    },
+    {
+      "id": "jm-9-39000-contempt-court",
+      "title": "9-39.000 - Contempt Of Court",
+      "source_url": "https://www.justice.gov/jm/jm-9-39000-contempt-court",
+      "retrieved_at_utc": "2026-11-10T00:54:29.645703+00:00",
+      "source_sha256": "88ecd6fc6cb36ea2b0f43064d590d2dc03eb6ebe8ae3a41ac5f2bcbbfe05c8e8",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-39000-contempt-court.html"
+    },
+    {
+      "id": "jm-9-41000-bankruptcy-fraud",
+      "title": "9-41.000 - Bankruptcy Fraud",
+      "source_url": "https://www.justice.gov/jm/jm-9-41000-bankruptcy-fraud",
+      "retrieved_at_utc": "2026-11-10T00:54:29.950657+00:00",
+      "source_sha256": "ccc71f91a2190041e33236a749164879612d057884f202716c386d405fe0756c",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-41000-bankruptcy-fraud.html"
+    },
+    {
+      "id": "jm-9-42000-fraud-against-the-government",
+      "title": "9-42.000 - Fraud Against the Government",
+      "source_url": "https://www.justice.gov/jm/jm-9-42000-fraud-against-the-government",
+      "retrieved_at_utc": "2026-11-10T00:54:30.756075+00:00",
+      "source_sha256": "506536449255f6e71d371f59b418ce9d9e209d289addbed5c67e9fc19e08f72b",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-42000-fraud-against-the-government.html"
+    },
+    {
+      "id": "jm-9-43000-mail-fraud-and-wire-fraud",
+      "title": "9-43.000 - Mail Fraud And Wire Fraud",
+      "source_url": "https://www.justice.gov/jm/jm-9-43000-mail-fraud-and-wire-fraud",
+      "retrieved_at_utc": "2026-11-10T00:54:30.700593+00:00",
+      "source_sha256": "2408b2144f42d7e42487c1c8339c0d0ae55d9f55ff9e472e40a9db895cca0728",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-43000-mail-fraud-and-wire-fraud.html"
+    },
+    {
+      "id": "jm-9-44000-health-care-fraud",
+      "title": "9-44.000 - Health Care Fraud",
+      "source_url": "https://www.justice.gov/jm/jm-9-44000-health-care-fraud",
+      "retrieved_at_utc": "2026-11-10T00:54:30.730990+00:00",
+      "source_sha256": "ed9845f947979cbb3633be3bc87f2f3a8dd12d1b19fee51626a86c13beaf3553",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-44000-health-care-fraud.html"
+    },
+    {
+      "id": "jm-9-46000-program-fraud-and-bribery",
+      "title": "9-46.000 - Program Fraud And Bribery",
+      "source_url": "https://www.justice.gov/jm/jm-9-46000-program-fraud-and-bribery",
+      "retrieved_at_utc": "2026-11-10T00:54:31.575597+00:00",
+      "source_sha256": "8547bbc13ff3b5795b2c87c507ee591ef30df441c6e0d89c8a9dd5399acd2ad1",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-46000-program-fraud-and-bribery.html"
+    },
+    {
+      "id": "jm-9-47000-foreign-corrupt-practices-act-1977",
+      "title": "9-47.000 - Foreign Corrupt Practices Act Of 1977 and the Foreign Extortion Prevention Act of 2023",
+      "source_url": "https://www.justice.gov/jm/jm-9-47000-foreign-corrupt-practices-act-1977",
+      "retrieved_at_utc": "2026-11-10T00:54:31.613219+00:00",
+      "source_sha256": "77f8e55268f2da54f5b7dbdbff2bc88018323f8a4cc13f8912de5eafb027a972",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-47000-foreign-corrupt-practices-act-1977.html"
+    },
+    {
+      "id": "jm-9-48000-computer-fraud",
+      "title": "9-48.000 - Computer Fraud and Abuse Act",
+      "source_url": "https://www.justice.gov/jm/jm-9-48000-computer-fraud",
+      "retrieved_at_utc": "2026-11-10T00:54:31.595965+00:00",
+      "source_sha256": "02b1e36c06ba19915f5c38bd5ea7485cdb9108be3beffed4534f6f9e9803ace8",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-48000-computer-fraud.html"
+    },
+    {
+      "id": "jm-9-5000-issues-related-trials-and-other-court-proceedings",
+      "title": "9-5.000 - Issues Related To Discovery, Trials, And Other Proceedings",
+      "source_url": "https://www.justice.gov/jm/jm-9-5000-issues-related-trials-and-other-court-proceedings",
+      "retrieved_at_utc": "2026-11-10T00:54:32.359863+00:00",
+      "source_sha256": "24f9e05232585f8ebdca645d098260454dac769c8a132032a2c62d255ff80103",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-5000-issues-related-trials-and-other-court-proceedings.html"
+    },
+    {
+      "id": "jm-9-50000-chip-guidance",
+      "title": "9-50.000 - CHIP Guidance",
+      "source_url": "https://www.justice.gov/jm/jm-9-50000-chip-guidance",
+      "retrieved_at_utc": "2026-11-10T00:54:32.376282+00:00",
+      "source_sha256": "037a623e5a2d59e4866e00e2571f5170ee4de63194aa231a55f97cec934cec98",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-50000-chip-guidance.html"
+    },
+    {
+      "id": "jm-9-59000-economic-espionage",
+      "title": "9-59.000 - Economic Espionage",
+      "source_url": "https://www.justice.gov/jm/jm-9-59000-economic-espionage",
+      "retrieved_at_utc": "2026-11-10T00:54:32.340575+00:00",
+      "source_sha256": "cc85c71525a927872910e0f22456fa36ff797e4d24f90415ef65223485eb27e7",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-59000-economic-espionage.html"
+    },
+    {
+      "id": "jm-9-6000-release-and-detention-pending-judicial-proceedings",
+      "title": "9-6.000 - Release And Detention Pending Judicial Proceedings",
+      "source_url": "https://www.justice.gov/jm/jm-9-6000-release-and-detention-pending-judicial-proceedings",
+      "retrieved_at_utc": "2026-11-10T00:54:33.078570+00:00",
+      "source_sha256": "bf2d307dffe8811c7cb3feac591f44aea51c58e22e10101aa6ccd9e0288af607",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-6000-release-and-detention-pending-judicial-proceedings.html"
+    },
+    {
+      "id": "jm-9-60000-protection-individual",
+      "title": "9-60.000 - Protection Of The Individual",
+      "source_url": "https://www.justice.gov/jm/jm-9-60000-protection-individual",
+      "retrieved_at_utc": "2026-11-10T00:54:33.100074+00:00",
+      "source_sha256": "dbc2ad5655034b09ce33f3e6ff628c911cde7e5b99363a54e630f307df32dc4c",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-60000-protection-individual.html"
+    },
+    {
+      "id": "jm-9-61000-crimes-involving-property",
+      "title": "9-61.000 - Crimes Involving Property",
+      "source_url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property",
+      "retrieved_at_utc": "2026-11-10T00:54:33.125384+00:00",
+      "source_sha256": "653f9f947d617a925a65fa4795f7c010addaaee7480ec2daba820d66159052cc",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-61000-crimes-involving-property.html"
+    },
+    {
+      "id": "jm-9-63000-protection-public-order",
+      "title": "9-63.000 - Protection Of Public Order",
+      "source_url": "https://www.justice.gov/jm/jm-9-63000-protection-public-order",
+      "retrieved_at_utc": "2026-11-10T00:54:34.060285+00:00",
+      "source_sha256": "12b2338abcc9c510f215b6b48fa8455c5cbe8fabca3591a5d48246d0c877e712",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-63000-protection-public-order.html"
+    },
+    {
+      "id": "jm-9-64000-protection-government-functions",
+      "title": "9-64.000 - Protection Of Government Functions",
+      "source_url": "https://www.justice.gov/jm/jm-9-64000-protection-government-functions",
+      "retrieved_at_utc": "2026-11-10T00:54:34.013432+00:00",
+      "source_sha256": "3f2bbc69a3c7f133a2be960516e0265981930d46f8f92a05cc2313df028c7ae3",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-64000-protection-government-functions.html"
+    },
+    {
+      "id": "jm-9-65000-protection-government-officials",
+      "title": "9-65.000 - Protection Of Government Officials",
+      "source_url": "https://www.justice.gov/jm/jm-9-65000-protection-government-officials",
+      "retrieved_at_utc": "2026-11-10T00:54:34.091120+00:00",
+      "source_sha256": "3f74a67db5f84ef32bf2e2f1962f725fe6f1983030dc2a553389c79b4756442d",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-65000-protection-government-officials.html"
+    },
+    {
+      "id": "jm-9-66000-protection-government-property",
+      "title": "9-66.000 - Protection Of Government Property",
+      "source_url": "https://www.justice.gov/jm/jm-9-66000-protection-government-property",
+      "retrieved_at_utc": "2026-11-10T00:54:34.920044+00:00",
+      "source_sha256": "64b8866256172b69b60e2358881336b2da7564c4d1c7aa98db77b3b1e1ef7900",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-66000-protection-government-property.html"
+    },
+    {
+      "id": "jm-9-68000-trademark-counterfeiting",
+      "title": "9-68.000 - Trademark Counterfeiting",
+      "source_url": "https://www.justice.gov/jm/jm-9-68000-trademark-counterfeiting",
+      "retrieved_at_utc": "2026-11-10T00:54:34.887762+00:00",
+      "source_sha256": "c492c1e8ac02a35be339facf5119bed83638ad8e48775974516f04a5239ceda0",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-68000-trademark-counterfeiting.html"
+    },
+    {
+      "id": "jm-9-69000-protection-government-processes",
+      "title": "9-69.000 - Protection Of Government Processes",
+      "source_url": "https://www.justice.gov/jm/jm-9-69000-protection-government-processes",
+      "retrieved_at_utc": "2026-11-10T00:54:34.924309+00:00",
+      "source_sha256": "428b5245b07484e41df127d49b72f7838e761ddf8982cefb4f0ef7aae1d102e6",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-69000-protection-government-processes.html"
+    },
+    {
+      "id": "jm-9-7000-electronic-surveillance",
+      "title": "9-7.000 - Electronic Surveillance",
+      "source_url": "https://www.justice.gov/jm/jm-9-7000-electronic-surveillance",
+      "retrieved_at_utc": "2026-11-10T00:54:35.732900+00:00",
+      "source_sha256": "c1c3d35a31728d4fe11fd1ac49a97b10605b76d6ee172d741c644b6d5521f0db",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-7000-electronic-surveillance.html"
+    },
+    {
+      "id": "jm-9-70000-harboring-offenses",
+      "title": "9-70.000 - Harboring Offenses",
+      "source_url": "https://www.justice.gov/jm/jm-9-70000-harboring-offenses",
+      "retrieved_at_utc": "2026-11-10T00:54:35.679160+00:00",
+      "source_sha256": "3b0b65875dfec7816f2fd8b1ab1cd7b70cc2d3b7839c169cca1ce5ad3469d2e4",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-70000-harboring-offenses.html"
+    },
+    {
+      "id": "jm-9-71000-copyright-law",
+      "title": "9-71.000 - Copyright Law",
+      "source_url": "https://www.justice.gov/jm/jm-9-71000-copyright-law",
+      "retrieved_at_utc": "2026-11-10T00:54:35.660433+00:00",
+      "source_sha256": "5f5b4cdf0d03bfa055c326fb270a5fa2e9b64113944a769701283cc9c981cc92",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-71000-copyright-law.html"
+    },
+    {
+      "id": "jm-9-72000-nonimmigrant-visa-classification",
+      "title": "9-72.000 - Nonimmigrant VISA Classification",
+      "source_url": "https://www.justice.gov/jm/jm-9-72000-nonimmigrant-visa-classification",
+      "retrieved_at_utc": "2026-11-10T00:54:36.411009+00:00",
+      "source_sha256": "5c4a83977cf20ed008de89839d7bfabc18a2e5b2db3e07b10bc3a0ae5eaebc17",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-72000-nonimmigrant-visa-classification.html"
+    },
+    {
+      "id": "jm-9-73000-immigrant-violations-passport-and-visa",
+      "title": "9-73.000 - Immigrant Violations - Passport and VISA",
+      "source_url": "https://www.justice.gov/jm/jm-9-73000-immigrant-violations-passport-and-visa",
+      "retrieved_at_utc": "2026-11-10T00:54:36.431330+00:00",
+      "source_sha256": "5e46a495befbd09e462e74edc8221ddd89a75bc5bafb06619f382cb153ae2cc5",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-73000-immigrant-violations-passport-and-visa.html"
+    },
+    {
+      "id": "jm-9-74000-child-support-and-international-parental-kidnapping",
+      "title": "9-74.000 - Child Support And International Parental Kidnapping",
+      "source_url": "https://www.justice.gov/jm/jm-9-74000-child-support-and-international-parental-kidnapping",
+      "retrieved_at_utc": "2026-11-10T00:54:36.465287+00:00",
+      "source_sha256": "ba0af31b523d240adb23c1634eb3e1195190b97f5ecfc80f647e44636482c4ca",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-74000-child-support-and-international-parental-kidnapping.html"
+    },
+    {
+      "id": "jm-9-75000-obscenity-sexual-exploitation-sexual-abuse-and-related-offenses",
+      "title": "9-75.000 - Child Sexual Exploitation, Sexual Abuse, and Obscenity",
+      "source_url": "https://www.justice.gov/jm/jm-9-75000-obscenity-sexual-exploitation-sexual-abuse-and-related-offenses",
+      "retrieved_at_utc": "2026-11-10T00:54:37.187287+00:00",
+      "source_sha256": "24af23bb2ccc13e509a040c1ce7463056e07c007bebd50da752822c43ad774d7",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-75000-obscenity-sexual-exploitation-sexual-abuse-and-related-offenses.html"
+    },
+    {
+      "id": "jm-9-76000-transportation",
+      "title": "9-76.000 - Transportation",
+      "source_url": "https://www.justice.gov/jm/jm-9-76000-transportation",
+      "retrieved_at_utc": "2026-11-10T00:54:37.166234+00:00",
+      "source_sha256": "880e63a1cb4d38ba262bd6b6bb35669f167e45cbec5a78aae2ae6f2870abc5fc",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-76000-transportation.html"
+    },
+    {
+      "id": "jm-9-78000-worker-protection-statutes",
+      "title": "9-78.000 - Worker Safety Crimes",
+      "source_url": "https://www.justice.gov/jm/jm-9-78000-worker-protection-statutes",
+      "retrieved_at_utc": "2026-11-10T00:54:37.202365+00:00",
+      "source_sha256": "34ff6d6361ecd084799114ef932ccb3df9968461f05f3878b72d68b6eab3ad6b",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-78000-worker-protection-statutes.html"
+    },
+    {
+      "id": "jm-9-79000-other-criminal-division-statutes",
+      "title": "9-79.000 - Other Criminal Division Statutes",
+      "source_url": "https://www.justice.gov/jm/jm-9-79000-other-criminal-division-statutes",
+      "retrieved_at_utc": "2026-11-10T00:54:37.936948+00:00",
+      "source_sha256": "7b4f072f94084e81e2d30fbd51d9c4d48fdd62f56aba7c6ba686685a260f20fa",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-79000-other-criminal-division-statutes.html"
+    },
+    {
+      "id": "jm-9-8000-juveniles",
+      "title": "9-8.000 - Principles of Federal Juvenile Prosecution",
+      "source_url": "https://www.justice.gov/jm/jm-9-8000-juveniles",
+      "retrieved_at_utc": "2026-11-10T00:54:37.972023+00:00",
+      "source_sha256": "9d49c5e483c5fab3a1be08d2d14338eb85d31d5f264b88791eaa4d0f99412986",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-8000-juveniles.html"
+    },
+    {
+      "id": "jm-9-85000-protection-government-integrity",
+      "title": "9-85.000 - Protection of Government Integrity",
+      "source_url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity",
+      "retrieved_at_utc": "2026-11-10T00:54:37.954654+00:00",
+      "source_sha256": "d7815aadc8c603d333581597d843737cd2a74c5646895ce6796d3711059a2e46",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-85000-protection-government-integrity.html"
+    },
+    {
+      "id": "jm-9-90000-national-security",
+      "title": "9-90.000 - National Security",
+      "source_url": "https://www.justice.gov/jm/jm-9-90000-national-security",
+      "retrieved_at_utc": "2026-11-10T00:54:38.779505+00:00",
+      "source_sha256": "f7f6099fdacd24ef4c93d4dada0633ac639d22c609815269870347099e5dccfc",
+      "source_type": "doj_policy",
+      "raw_file": "raw/jm-9-90000-national-security.html"
+    }
+  ],
+  "scope": "Numbered chapter links present in the public Justice Manual index at retrieval time.",
+  "limitations": [
+    "DOJ policy is not a comprehensive collection of statutes, regulations, or precedent.",
+    "Linked external documents and Criminal Resource Manual supplements are not downloaded.",
+    "This is a source snapshot; currency and applicability require review.",
+    "Chunks are not yet embedded or deployed to a vector index."
+  ]
+}

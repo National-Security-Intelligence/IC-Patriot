@@ -1,0 +1,282 @@
+{
+  "id": "jm-9-85000-protection-government-integrity",
+  "title": "9-85.000 - Protection of Government Integrity",
+  "source_url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity",
+  "retrieved_at_utc": "2026-11-10T00:54:37.954654+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "d7815aadc8c603d333581597d843737cd2a74c5646895ce6796d3711059a2e46",
+  "raw_file": "raw/jm-9-85000-protection-government-integrity.html",
+  "http_last_modified": "Sat, 07 Nov 2026 17:44:19 GMT",
+  "sections": [
+    {
+      "heading": "9-85.000 - Protection of Government Integrity",
+      "section_id": "9-85.000",
+      "source_url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity",
+      "blocks": [
+        "9-85.100\tSupervisory Jurisdiction\n9-85.101\tBribery of Public Officials\n9-85.110\tInvestigations Involving Members of Congress\n9-85.200\tFederally Protected Activities (18 U.S.C. § 245)\n9-85.210\tViolations of Campaign Financing Laws, Federal Patronage Laws, and Corruption of Elections—Consultation Requirement\n9-85.220\tPurchase and Sale of Public Office (18 U.S.C. §§ 210, 211)\n9-85.300\tNon-Interference in Elections When Conducting Federal Criminal Investigations Involving Ballot Fraud\n9-85.400\tArmed Officials Where Elections are Held\n9-85.500\tActions that May Have an Impact on an Election"
+      ],
+      "parent_section_heading": "9-85.000 - Protection of Government Integrity",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-85.100 Supervisory Jurisdiction",
+      "section_id": "9-85.100",
+      "source_url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity",
+      "blocks": [
+        "This chapter addresses crimes which affect government integrity, including bribery of public officials and accepting a gratuity, election crimes, and other related offenses. The Public Integrity Section of the Criminal Division has supervisory jurisdiction over these offenses.",
+        "[Updated April 2018]"
+      ],
+      "parent_section_heading": "9-85.100 Supervisory Jurisdiction",
+      "source_update_notes": [
+        "[Updated April 2018]"
+      ]
+    },
+    {
+      "heading": "9-85.101 Bribery of Public Officials",
+      "section_id": "9-85.101",
+      "source_url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity",
+      "blocks": [
+        "Section 201 of Title 18 is entitled \"Bribery of public officials and witnesses.\" The statute comprises two distinct offenses, however, in common parlance only the first, codified in section 201(b) of the statute, is true \"bribery.\" The second offense, codified in section 201(c), concerns what are commonly known as \"gratuities,\" although that word does not appear anywhere in the statute. Due to this distinction, government attorneys should take particular care and should not hesitate to consult with the Public Integrity Section of the Criminal Division.",
+        "[updated January 2020]"
+      ],
+      "parent_section_heading": "9-85.101 Bribery of Public Officials",
+      "source_update_notes": [
+        "[updated January 2020]"
+      ]
+    },
+    {
+      "heading": "9-85.110 Investigations Involving Members of Congress",
+      "section_id": "9-85.110",
+      "source_url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity",
+      "blocks": [
+        "Consultation with the Public Integrity Section (“PIN”) is required in all investigations involving a Member of Congress or congressional staff member (“Congressional Staffer”). [1] As set forth in the table below, such consultation shall occur, and where required, approval shall be obtained, prior to opening any investigation or taking particular investigative steps involving a Member of Congress or Congressional Staffer, including, but not limited to:",
+        "- interviewing or subpoenaing a Member of Congress or Congressional Staffer (unless the Member of Congress or Congressional Staffer is being interviewed as a victim);\n- obtaining a subpoena, 2703(d) order, search warrant, or other legal process for records, information, or property belonging to a Member of Congress, Congressional Office, or Congressional Staffer; or\n- engaging in consensual monitoring of oral communications of a Member of Congress or Congressional Staffer.  Consensual monitoring in an investigation involving allegations of misconduct by a Member of Congress also requires approval by a Deputy Assistant Attorney General. See JM 9-7.302 .",
+        "PIN may also recommend partnership with United States Attorney’s Offices or other prosecuting components on particular matters that implicate PIN’s areas of expertise.",
+        "As set forth in the table below, certain charging decisions and resolutions of criminal charges in such investigations require PIN approval.  For example, any criminal charge, resolution of a criminal charge, or declination in a matter in which a Member of Congress is an investigative subject or target requires prior approval by PIN. (Note that plea agreements involving defendants who are candidates for Congress also require prior approval by PIN. See JM 9-16.110 .)  Where consultation or approval is required, no investigative action shall be taken until such consultation has been completed or such approval has been obtained.",
+        "U.S. Attorney’s Offices should also apply elevated internal review and approval requirements for all investigative steps identified below, with U.S. Attorney approval required where PIN approval is required.",
+        "The requirements in this section are in addition, and not an alternative, to other consultation and approval requirements in the Justice Manual. Further, prior to taking an investigative step governed by one of the requirements set forth in this section, the United States Attorney’s Office or other prosecuting component must file an Urgent Report. See JM 1-13.130 .  The Urgent Report should indicate whether PIN concurred with, or approved of, the planned investigative step.",
+        "Investigative Step/Prosecutorial Decision\tConsultation or Approval Requirement [2]\nCase Opening, Where a Subject or Target is a Member of Congress, or Congressional Staffer When Related to the Staffer’s Duties\tConsultation with PIN\nIssuance of Subpoena to a Congressional Office, Member of Congress, or Congressional Staffer\tConsultation with PIN\nIssuance of Subpoena to Third Party for Records Belonging to a Congressional Office, Member of Congress, or Congressional Staffer When Related to the Staffer’s Duties\tApproval by PIN\nIssuance of Subpoena to Third Party for Records Belonging to Congressional Staffer When Unrelated to the Staffer’s Duties\tConsultation with PIN\nApplications, Pursuant to 18 U.S.C. §§ 2703(d) or 2705(b), [3] for Records Belonging to a Congressional Office Member of Congress, or Congressional Staffer When Related to the Staffer’s Duties\tApproval by PIN\nApplications, Pursuant to 18 U.S.C. §§ 2703(d) or 2705(b), for Records Belonging to Congressional Staffer When Unrelated to the Staffer’s Duties\tConsultation with PIN\nApplication for Pen Register or Trap & Trace Surveillance of Devices or Accounts Belonging to a Congressional Office Member of Congress, or Congressional Staffer When Related to the Staffer’s Duties\tApproval by PIN\nApplication for Pen Register or Trap & Trace Surveillance of Devices or Accounts Belonging to a Congressional Staffer When Unrelated to the Staffer’s Duties\tConsultation with PIN\nInterview of Member of Congress or Congressional Staffer, Except When Member of Congress or Congressional Staffer Is a Victim\tConsultation with PIN\nGovernment-Directed Contact, by a Source or Government Cooperator, with Member of Congress or Congressional Staffer\tApproval by PIN\nApplication for Warrant for Records, Information, or Property Belonging to a Congressional Office, Member of Congress, or Congressional Staffer, or for a Location or Device in Which Legislative Materials Are Likely To Be Found [4]\tApproval by PIN\nApplication for Title III Electronic Surveillance if Member of Congress’s or Congressional Staffer’s Communications May Be Intercepted\tApproval by PIN [5]\nConsensual Electronic Monitoring of Oral Communications of Member of Congress or Congressional Staffer\tApproval by PIN\nCharging (Whether by Criminal Complaint, Information, or Indictment) in Matter in Which a Member of Congress Is a Subject or Target for Conduct Related to Public Office or Campaign Activities\tApproval by PIN\nCharging (Whether by Criminal Complaint, Information, or Indictment) in Matter in Which a Member of Congress Is a Subject or Target for Conduct Unrelated to Public Office or Campaign Activities\tConsultation with PIN\nResolution of Criminal Charges (Guilty Plea, DPA, NPA, or Declination) in Matter in Which a Member of Congress Is a Subject or Target\tApproval by PIN\nResolution of Criminal Charges Against a Congressional Staffer (Guilty Plea, DPA, NPA, or Declination) in Matter in Which a Member of Congress Is Not a Subject or Target\tConsultation with PIN",
+        "[1] In investigations in which Members of Congress or their offices or staff are crime victims—such as in a threats case, or when money or property is stolen from a Congressional office—prosecutors are generally encouraged but not required to consult with PIN.  However, if investigative or prosecutorial steps that are otherwise addressed in this section become necessary in such a case, then the PIN consultation and approval requirements set forth in the chart below would apply. For example, if the investigation into a crime committed against a Member of Congress were to require a subpoena for records belonging to a Congressional office, then PIN consultation would be required.\n\n[2] PIN must notify the Criminal Division’s Assistant Attorney General of consultations and approvals undertaken.\n\n[3] If a § 2705(b) order would delay notice to a Member of Congress, Congressional Office, or a Congressional Staffer, as defined in JM 9-85.110 , the prosecutor must disclose such information in the application to the Court. JM 9-13.700(2) .\n\n[4] This approval requirement also applies to warrants for GPS or other location data and tracking devices for vehicles or other property, devices, or accounts belonging to a Member of Congress, Congressional Staffer, Congressional Office, or in which legislative materials are likely to be found.\n\n[5] Additional approvals from the Office of Enforcement Operations, a Criminal Division Deputy Assistant Attorney General, and/or an Assistant Attorney General are required for TIIIs, as well as consensual monitoring in certain circumstances. See JM 9-7.000 et seq.\n\n[updated September 2024]"
+      ],
+      "parent_section_heading": "9-85.110 Investigations Involving Members of Congress",
+      "source_update_notes": [
+        "[updated September 2024]"
+      ]
+    },
+    {
+      "heading": "9-85.200 - Federally Protected Activities (18 U.S.C. § 245)",
+      "section_id": "9-85.200",
+      "source_url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity",
+      "blocks": [
+        "No prosecution of an offense described in 18 U.S.C. § 245 (Federally Protected Activities) may be undertaken by the United States except upon the certification of the Attorney General, Deputy Attorney General, Associate Attorney General, or Assistant Attorney General for the Civil Rights or Criminal Division that in his or her judgment a prosecution by the United States is in the public interest and necessary to secure substantial justice.  The function of certification may not be delegated. See 18 U.S.C. § 245(a)(1).  The anti-riot provision, 18 U.S.C. § 245(b)(3), and violations of 18 U.S.C. § 245(b)(1), insofar as that provision relates to matters not involving discrimination or intimidation on grounds of race, color, religion, or national origin, are assigned to the Criminal Division and requests for certification relating to them should be sent to the Criminal Division.",
+        "When the offense involves voting, and race is not an issue, prosecutors should contact the Public Integrity Section of the Criminal Division. When the offense involves voting and race is an issue, prosecutors should contact the Criminal Section of the Civil Rights Division. For required authorizations in civil rights cases, including offenses under 18 U.S.C. §§ 247 and 249, see JM Sections 8-1.010 to 8-3.300 .",
+        "[cited in JM 9-2.112 ; JM 9-85.210 ] [updated August 2022]"
+      ],
+      "parent_section_heading": "9-85.200 - Federally Protected Activities (18 U.S.C. § 245)",
+      "source_update_notes": [
+        "[updated August 2022]"
+      ]
+    },
+    {
+      "heading": "9-85.210 - Violations of Campaign Financing Laws, Federal Patronage Laws, and Corruption of Elections—Consultation Requirement",
+      "section_id": "9-85.210",
+      "source_url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity",
+      "blocks": [
+        "Department leadership is currently revising this section.  The Consultation Requirement is suspended while revisions are ongoing. [June 2025]",
+        "Consultation with the Public Integrity Section of the Criminal Division is required in each federal criminal matter that involves alleged or suspected violations of federal or state campaign financing laws, federal patronage crimes, or corruption of the election process.",
+        "Federal prosecutors and agents must consult with the Public Integrity Section prior to opening any such matter or taking any potentially overt investigative step, including but not limited to interviewing witnesses, issuing grand jury subpoenas, executing search warrants, or conducting surveillance.  This provision does not, however, apply to intaking a complaint, provided that the intaking component advises the complainant that receiving a complaint in no way implies that there is or will be any federal criminal investigation of the allegation.",
+        "Federal prosecutors shall also consult with the Public Integrity Section before instituting grand jury proceedings relating to, or filing an information or seeking an indictment charging, a campaign finance, ballot fraud, or patronage offense.",
+        "Matters for which consultation with the Public Integrity Section is required include, but are not limited to, investigations and prosecutions of the offenses codified in: 18 U.S.C. §§ 592 to 611; 52 U.S.C. §§ 10307, 20511, 20701, 30101-30145; and prosecutive theories that involve election fraud or campaign fund raising violations using 18 U.S.C. §§ 241, 242, and 245; 18 U.S.C. § 371; 18 U.S.C. §§ 1341, 1343, and 1346; 18 U.S.C. § 1952; and 18 U.S.C. §§ 1956 and 1957.",
+        "[cited in JM 9-43.100 ] [updated August 2022]"
+      ],
+      "parent_section_heading": "9-85.210 - Violations of Campaign Financing Laws, Federal Patronage Laws, and Corruption of Elections—Consultation Requirement",
+      "source_update_notes": [
+        "[updated August 2022]"
+      ]
+    },
+    {
+      "heading": "9-85.220 - Purchase and Sale of Public Office (18 U.S.C. §§ 210, 211)",
+      "section_id": "9-85.220",
+      "source_url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity",
+      "blocks": [
+        "United States Attorneys shall consult with the Public Integrity Section of the Criminal Division before instituting grand jury proceedings, filing an information, or seeking an indictment for violations of 18 U.S.C. §§ 210 and 211 (Purchase and Sale of Public Office).",
+        "[updated August 2022]"
+      ],
+      "parent_section_heading": "9-85.220 - Purchase and Sale of Public Office (18 U.S.C. §§ 210, 211)",
+      "source_update_notes": [
+        "[updated August 2022]"
+      ]
+    },
+    {
+      "heading": "9-85.300 Non-Interference in Elections When Conducting Federal Criminal Investigations Involving Ballot Fraud",
+      "section_id": "9-85.300",
+      "source_url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity",
+      "blocks": [
+        "Ballot fraud is crime involving the process by which voters are registered, votes are cast, or votes are tabulated.  The Department has long recognized that the States – not the federal government – are responsible for administering elections, determining the validity of votes, and tabulating the results, with challenges handled by the appropriate election administrators, officials, legislatures, and courts.  The Department has a limited role in these processes and should generally avoid interfering or appearing to interfere with election administration, tabulation, validation, or certification. See § 9-85.500 .  The Department’s role is limited to investigating and prosecuting violations of federal election laws and deterring criminal conduct.  Accordingly, the Department should not engage in overt criminal investigative measures in matters involving alleged ballot fraud until the election in question has been concluded, its results certified, and all recounts and election contests concluded.  Doing otherwise runs the risk of chilling legitimate voting and campaign activities and of interjecting the investigation itself into ongoing campaigns and the adjudication of any ensuing election contest.  It may, however, often be appropriate, in consultation with the Public Integrity Section, to share information and allegations involving such matters with state or local authorities where an immediate need for overt measures exists.  Exceptions to this policy may be recognized, but only with the approval of the Public Integrity Section.",
+        "[added August 2022]"
+      ],
+      "parent_section_heading": "9-85.300 Non-Interference in Elections When Conducting Federal Criminal Investigations Involving Ballot Fraud",
+      "source_update_notes": [
+        "[added August 2022]"
+      ]
+    },
+    {
+      "heading": "9-85.400 Armed Officials Where Elections are Held",
+      "section_id": "9-85.400",
+      "source_url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity",
+      "blocks": [
+        "Issues involving the application of 18 U.S.C. § 592, which prohibits armed federal presence where elections are held, are supervised by the Public Integrity Section.  When issues arise regarding the presence of armed officials at a location where an election is being held, federal prosecutors and agents must consult the Public Integrity Section.",
+        "[added August 2022]"
+      ],
+      "parent_section_heading": "9-85.400 Armed Officials Where Elections are Held",
+      "source_update_notes": [
+        "[added August 2022]"
+      ]
+    },
+    {
+      "heading": "9-85.500 Actions that May Have an Impact on an Election",
+      "section_id": "9-85.500",
+      "source_url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity",
+      "blocks": [
+        "Federal prosecutors and agents may never select the timing of any action, including investigative steps, criminal charges, or statements, for the purpose of affecting any election, or for the purpose of giving an advantage or disadvantage to any candidate or political party. Such a purpose is inconsistent with the Department’s mission and with the Principles of Federal Prosecution. See § 9-27.260 . Any action likely to raise an issue or the perception of an issue under this provision requires consultation with the Public Integrity Section, and such action shall not be taken if the Public Integrity Section advises that further consultation is required with the Deputy Attorney General or Attorney General.",
+        "[added August 2022]"
+      ],
+      "parent_section_heading": "9-85.500 Actions that May Have an Impact on an Election",
+      "source_update_notes": [
+        "[added August 2022]"
+      ]
+    }
+  ],
+  "outgoing_references": [
+    {
+      "text": "9-85.100",
+      "url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity#9-85.100"
+    },
+    {
+      "text": "9-85.101",
+      "url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity#9-85.101"
+    },
+    {
+      "text": "9-85.110",
+      "url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity#9-85.110"
+    },
+    {
+      "text": "9-85.200",
+      "url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity#9-85.200"
+    },
+    {
+      "text": "9-85.210",
+      "url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity#9-85.210"
+    },
+    {
+      "text": "9-85.220",
+      "url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity#9-85.220"
+    },
+    {
+      "text": "9-85.300",
+      "url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity#9-85.300"
+    },
+    {
+      "text": "9-85.400",
+      "url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity#9-85.400"
+    },
+    {
+      "text": "9-85.500",
+      "url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity#9-85.500"
+    },
+    {
+      "text": "[1]",
+      "url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity#_ftn1"
+    },
+    {
+      "text": "JM 9-7.302",
+      "url": "https://www.justice.gov/jm/jm-9-7000-electronic-surveillance#9-7.302"
+    },
+    {
+      "text": "JM 9-16.110",
+      "url": "https://www.justice.gov/jm/jm-9-16000-pleas-federal-rule-criminal-procedure-11#9-16.010"
+    },
+    {
+      "text": "JM 1-13.130",
+      "url": "https://www.justice.gov/jm/jm-1-13000-urgent-reports#1-13.130"
+    },
+    {
+      "text": "[2]",
+      "url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity#_ftn2"
+    },
+    {
+      "text": "[3]",
+      "url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity#_ftn3"
+    },
+    {
+      "text": "[4]",
+      "url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity#_ftn4"
+    },
+    {
+      "text": "[5]",
+      "url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity#_ftn5"
+    },
+    {
+      "text": "[1]",
+      "url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity#_ftnref1"
+    },
+    {
+      "text": "[2]",
+      "url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity#_ftnref2"
+    },
+    {
+      "text": "[3]",
+      "url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity#_ftnref3"
+    },
+    {
+      "text": "JM 9-85.110",
+      "url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity#9-85.110"
+    },
+    {
+      "text": "JM 9-13.700(2)",
+      "url": "https://www.justice.gov/jm/jm-9-13000-obtaining-evidence#9-13.700"
+    },
+    {
+      "text": "[4]",
+      "url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity#_ftnref4"
+    },
+    {
+      "text": "[5]",
+      "url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity#_ftnref5"
+    },
+    {
+      "text": "JM 9-7.000",
+      "url": "https://www.justice.gov/jm/jm-9-7000-electronic-surveillance"
+    },
+    {
+      "text": "JM Sections 8-1.010",
+      "url": "https://www.justice.gov/jm/title-8-civil-rights"
+    },
+    {
+      "text": "8-3.300",
+      "url": "https://www.justice.gov/jm/title-8-civil-rights"
+    },
+    {
+      "text": "JM 9-2.112",
+      "url": "https://www.justice.gov/jm/jm-9-2000-authority-us-attorney-criminal-division-mattersprior-approvals#9-2.112#9-2.112"
+    },
+    {
+      "text": "JM 9-85.210",
+      "url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity#9-85.210#9-85.210"
+    },
+    {
+      "text": "JM 9-43.100",
+      "url": "https://www.justice.gov/jm/jm-9-43000-mail-fraud-and-wire-fraud#9-43.100#9-43.100"
+    },
+    {
+      "text": "§ 9-85.500",
+      "url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity#9-85.500"
+    },
+    {
+      "text": "§ 9-27.260",
+      "url": "https://www.justice.gov/jm/jm-9-27000-principles-federal-prosecution#9-27.260"
+    }
+  ],
+  "text": "9-85.000 - Protection of Government Integrity\n\n9-85.100\tSupervisory Jurisdiction\n9-85.101\tBribery of Public Officials\n9-85.110\tInvestigations Involving Members of Congress\n9-85.200\tFederally Protected Activities (18 U.S.C. § 245)\n9-85.210\tViolations of Campaign Financing Laws, Federal Patronage Laws, and Corruption of Elections—Consultation Requirement\n9-85.220\tPurchase and Sale of Public Office (18 U.S.C. §§ 210, 211)\n9-85.300\tNon-Interference in Elections When Conducting Federal Criminal Investigations Involving Ballot Fraud\n9-85.400\tArmed Officials Where Elections are Held\n9-85.500\tActions that May Have an Impact on an Election\n\n9-85.100 Supervisory Jurisdiction\n\nThis chapter addresses crimes which affect government integrity, including bribery of public officials and accepting a gratuity, election crimes, and other related offenses. The Public Integrity Section of the Criminal Division has supervisory jurisdiction over these offenses.\n\n[Updated April 2018]\n\n9-85.101 Bribery of Public Officials\n\nSection 201 of Title 18 is entitled \"Bribery of public officials and witnesses.\" The statute comprises two distinct offenses, however, in common parlance only the first, codified in section 201(b) of the statute, is true \"bribery.\" The second offense, codified in section 201(c), concerns what are commonly known as \"gratuities,\" although that word does not appear anywhere in the statute. Due to this distinction, government attorneys should take particular care and should not hesitate to consult with the Public Integrity Section of the Criminal Division.\n\n[updated January 2020]\n\n9-85.110 Investigations Involving Members of Congress\n\nConsultation with the Public Integrity Section (“PIN”) is required in all investigations involving a Member of Congress or congressional staff member (“Congressional Staffer”). [1] As set forth in the table below, such consultation shall occur, and where required, approval shall be obtained, prior to opening any investigation or taking particular investigative steps involving a Member of Congress or Congressional Staffer, including, but not limited to:\n\n- interviewing or subpoenaing a Member of Congress or Congressional Staffer (unless the Member of Congress or Congressional Staffer is being interviewed as a victim);\n- obtaining a subpoena, 2703(d) order, search warrant, or other legal process for records, information, or property belonging to a Member of Congress, Congressional Office, or Congressional Staffer; or\n- engaging in consensual monitoring of oral communications of a Member of Congress or Congressional Staffer.  Consensual monitoring in an investigation involving allegations of misconduct by a Member of Congress also requires approval by a Deputy Assistant Attorney General. See JM 9-7.302 .\n\nPIN may also recommend partnership with United States Attorney’s Offices or other prosecuting components on particular matters that implicate PIN’s areas of expertise.\n\nAs set forth in the table below, certain charging decisions and resolutions of criminal charges in such investigations require PIN approval.  For example, any criminal charge, resolution of a criminal charge, or declination in a matter in which a Member of Congress is an investigative subject or target requires prior approval by PIN. (Note that plea agreements involving defendants who are candidates for Congress also require prior approval by PIN. See JM 9-16.110 .)  Where consultation or approval is required, no investigative action shall be taken until such consultation has been completed or such approval has been obtained.\n\nU.S. Attorney’s Offices should also apply elevated internal review and approval requirements for all investigative steps identified below, with U.S. Attorney approval required where PIN approval is required.\n\nThe requirements in this section are in addition, and not an alternative, to other consultation and approval requirements in the Justice Manual. Further, prior to taking an investigative step governed by one of the requirements set forth in this section, the United States Attorney’s Office or other prosecuting component must file an Urgent Report. See JM 1-13.130 .  The Urgent Report should indicate whether PIN concurred with, or approved of, the planned investigative step.\n\nInvestigative Step/Prosecutorial Decision\tConsultation or Approval Requirement [2]\nCase Opening, Where a Subject or Target is a Member of Congress, or Congressional Staffer When Related to the Staffer’s Duties\tConsultation with PIN\nIssuance of Subpoena to a Congressional Office, Member of Congress, or Congressional Staffer\tConsultation with PIN\nIssuance of Subpoena to Third Party for Records Belonging to a Congressional Office, Member of Congress, or Congressional Staffer When Related to the Staffer’s Duties\tApproval by PIN\nIssuance of Subpoena to Third Party for Records Belonging to Congressional Staffer When Unrelated to the Staffer’s Duties\tConsultation with PIN\nApplications, Pursuant to 18 U.S.C. §§ 2703(d) or 2705(b), [3] for Records Belonging to a Congressional Office Member of Congress, or Congressional Staffer When Related to the Staffer’s Duties\tApproval by PIN\nApplications, Pursuant to 18 U.S.C. §§ 2703(d) or 2705(b), for Records Belonging to Congressional Staffer When Unrelated to the Staffer’s Duties\tConsultation with PIN\nApplication for Pen Register or Trap & Trace Surveillance of Devices or Accounts Belonging to a Congressional Office Member of Congress, or Congressional Staffer When Related to the Staffer’s Duties\tApproval by PIN\nApplication for Pen Register or Trap & Trace Surveillance of Devices or Accounts Belonging to a Congressional Staffer When Unrelated to the Staffer’s Duties\tConsultation with PIN\nInterview of Member of Congress or Congressional Staffer, Except When Member of Congress or Congressional Staffer Is a Victim\tConsultation with PIN\nGovernment-Directed Contact, by a Source or Government Cooperator, with Member of Congress or Congressional Staffer\tApproval by PIN\nApplication for Warrant for Records, Information, or Property Belonging to a Congressional Office, Member of Congress, or Congressional Staffer, or for a Location or Device in Which Legislative Materials Are Likely To Be Found [4]\tApproval by PIN\nApplication for Title III Electronic Surveillance if Member of Congress’s or Congressional Staffer’s Communications May Be Intercepted\tApproval by PIN [5]\nConsensual Electronic Monitoring of Oral Communications of Member of Congress or Congressional Staffer\tApproval by PIN\nCharging (Whether by Criminal Complaint, Information, or Indictment) in Matter in Which a Member of Congress Is a Subject or Target for Conduct Related to Public Office or Campaign Activities\tApproval by PIN\nCharging (Whether by Criminal Complaint, Information, or Indictment) in Matter in Which a Member of Congress Is a Subject or Target for Conduct Unrelated to Public Office or Campaign Activities\tConsultation with PIN\nResolution of Criminal Charges (Guilty Plea, DPA, NPA, or Declination) in Matter in Which a Member of Congress Is a Subject or Target\tApproval by PIN\nResolution of Criminal Charges Against a Congressional Staffer (Guilty Plea, DPA, NPA, or Declination) in Matter in Which a Member of Congress Is Not a Subject or Target\tConsultation with PIN\n\n[1] In investigations in which Members of Congress or their offices or staff are crime victims—such as in a threats case, or when money or property is stolen from a Congressional office—prosecutors are generally encouraged but not required to consult with PIN.  However, if investigative or prosecutorial steps that are otherwise addressed in this section become necessary in such a case, then the PIN consultation and approval requirements set forth in the chart below would apply. For example, if the investigation into a crime committed against a Member of Congress were to require a subpoena for records belonging to a Congressional office, then PIN consultation would be required.\n\n[2] PIN must notify the Criminal Division’s Assistant Attorney General of consultations and approvals undertaken.\n\n[3] If a § 2705(b) order would delay notice to a Member of Congress, Congressional Office, or a Congressional Staffer, as defined in JM 9-85.110 , the prosecutor must disclose such information in the application to the Court. JM 9-13.700(2) .\n\n[4] This approval requirement also applies to warrants for GPS or other location data and tracking devices for vehicles or other property, devices, or accounts belonging to a Member of Congress, Congressional Staffer, Congressional Office, or in which legislative materials are likely to be found.\n\n[5] Additional approvals from the Office of Enforcement Operations, a Criminal Division Deputy Assistant Attorney General, and/or an Assistant Attorney General are required for TIIIs, as well as consensual monitoring in certain circumstances. See JM 9-7.000 et seq.\n\n[updated September 2024]\n\n9-85.200 - Federally Protected Activities (18 U.S.C. § 245)\n\nNo prosecution of an offense described in 18 U.S.C. § 245 (Federally Protected Activities) may be undertaken by the United States except upon the certification of the Attorney General, Deputy Attorney General, Associate Attorney General, or Assistant Attorney General for the Civil Rights or Criminal Division that in his or her judgment a prosecution by the United States is in the public interest and necessary to secure substantial justice.  The function of certification may not be delegated. See 18 U.S.C. § 245(a)(1).  The anti-riot provision, 18 U.S.C. § 245(b)(3), and violations of 18 U.S.C. § 245(b)(1), insofar as that provision relates to matters not involving discrimination or intimidation on grounds of race, color, religion, or national origin, are assigned to the Criminal Division and requests for certification relating to them should be sent to the Criminal Division.\n\nWhen the offense involves voting, and race is not an issue, prosecutors should contact the Public Integrity Section of the Criminal Division. When the offense involves voting and race is an issue, prosecutors should contact the Criminal Section of the Civil Rights Division. For required authorizations in civil rights cases, including offenses under 18 U.S.C. §§ 247 and 249, see JM Sections 8-1.010 to 8-3.300 .\n\n[cited in JM 9-2.112 ; JM 9-85.210 ] [updated August 2022]\n\n9-85.210 - Violations of Campaign Financing Laws, Federal Patronage Laws, and Corruption of Elections—Consultation Requirement\n\nDepartment leadership is currently revising this section.  The Consultation Requirement is suspended while revisions are ongoing. [June 2025]\n\nConsultation with the Public Integrity Section of the Criminal Division is required in each federal criminal matter that involves alleged or suspected violations of federal or state campaign financing laws, federal patronage crimes, or corruption of the election process.\n\nFederal prosecutors and agents must consult with the Public Integrity Section prior to opening any such matter or taking any potentially overt investigative step, including but not limited to interviewing witnesses, issuing grand jury subpoenas, executing search warrants, or conducting surveillance.  This provision does not, however, apply to intaking a complaint, provided that the intaking component advises the complainant that receiving a complaint in no way implies that there is or will be any federal criminal investigation of the allegation.\n\nFederal prosecutors shall also consult with the Public Integrity Section before instituting grand jury proceedings relating to, or filing an information or seeking an indictment charging, a campaign finance, ballot fraud, or patronage offense.\n\nMatters for which consultation with the Public Integrity Section is required include, but are not limited to, investigations and prosecutions of the offenses codified in: 18 U.S.C. §§ 592 to 611; 52 U.S.C. §§ 10307, 20511, 20701, 30101-30145; and prosecutive theories that involve election fraud or campaign fund raising violations using 18 U.S.C. §§ 241, 242, and 245; 18 U.S.C. § 371; 18 U.S.C. §§ 1341, 1343, and 1346; 18 U.S.C. § 1952; and 18 U.S.C. §§ 1956 and 1957.\n\n[cited in JM 9-43.100 ] [updated August 2022]\n\n9-85.220 - Purchase and Sale of Public Office (18 U.S.C. §§ 210, 211)\n\nUnited States Attorneys shall consult with the Public Integrity Section of the Criminal Division before instituting grand jury proceedings, filing an information, or seeking an indictment for violations of 18 U.S.C. §§ 210 and 211 (Purchase and Sale of Public Office).\n\n[updated August 2022]\n\n9-85.300 Non-Interference in Elections When Conducting Federal Criminal Investigations Involving Ballot Fraud\n\nBallot fraud is crime involving the process by which voters are registered, votes are cast, or votes are tabulated.  The Department has long recognized that the States – not the federal government – are responsible for administering elections, determining the validity of votes, and tabulating the results, with challenges handled by the appropriate election administrators, officials, legislatures, and courts.  The Department has a limited role in these processes and should generally avoid interfering or appearing to interfere with election administration, tabulation, validation, or certification. See § 9-85.500 .  The Department’s role is limited to investigating and prosecuting violations of federal election laws and deterring criminal conduct.  Accordingly, the Department should not engage in overt criminal investigative measures in matters involving alleged ballot fraud until the election in question has been concluded, its results certified, and all recounts and election contests concluded.  Doing otherwise runs the risk of chilling legitimate voting and campaign activities and of interjecting the investigation itself into ongoing campaigns and the adjudication of any ensuing election contest.  It may, however, often be appropriate, in consultation with the Public Integrity Section, to share information and allegations involving such matters with state or local authorities where an immediate need for overt measures exists.  Exceptions to this policy may be recognized, but only with the approval of the Public Integrity Section.\n\n[added August 2022]\n\n9-85.400 Armed Officials Where Elections are Held\n\nIssues involving the application of 18 U.S.C. § 592, which prohibits armed federal presence where elections are held, are supervised by the Public Integrity Section.  When issues arise regarding the presence of armed officials at a location where an election is being held, federal prosecutors and agents must consult the Public Integrity Section.\n\n[added August 2022]\n\n9-85.500 Actions that May Have an Impact on an Election\n\nFederal prosecutors and agents may never select the timing of any action, including investigative steps, criminal charges, or statements, for the purpose of affecting any election, or for the purpose of giving an advantage or disadvantage to any candidate or political party. Such a purpose is inconsistent with the Department’s mission and with the Principles of Federal Prosecution. See § 9-27.260 . Any action likely to raise an issue or the perception of an issue under this provision requires consultation with the Public Integrity Section, and such action shall not be taken if the Public Integrity Section advises that further consultation is required with the Deputy Attorney General or Attorney General.\n\n[added August 2022]"
+}

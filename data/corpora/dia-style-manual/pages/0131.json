@@ -1,0 +1,60 @@
+{
+  "pdf_page": 131,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Chapter heading, section heading with introductory paragraph, then two-column word-substitution table (For / Try); header and footer markings.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 5\n\nSimple Words\nKeep writing simple and direct. In many cases using the following simple words will strengthen the writing and make it easier to read.\n\nFor\tTry\naccomplish\tdo\nadequate\tenough\nadvantageous\thelpful\nadvise\treport, say, tell\nameliorate\timprove, better\napproximately\tabout, nearly, roughly, some\nascertain\tlearn, find out\nassistance\thelp, aid\nattempt\ttry\ncitizenry\tcitizens\ncommence\tbegin, start\nconcerning\tabout, on\nconstruct\tmake, build\ncontradistinction\topposite\ncustomary\tusual\ndeem\tthink\ndemonstrate\tshow\ndialogue\tconversation, discussion, talks\ndispatch\tsend\ndwell\tlive\neffectuate\tcause\nendeavor\ttry\nevince\tshow\nexacerbate\taggravate, worsen\nfabricate\tmake, build\nfacilitate\tease, help\nfinalize\tcomplete, finish, conclude\nfrequently\toften\nheretofore\tbefore, until now\nimpact\teffect\nimplement\tcarry out, fulfill, do\ninaugurate\tbegin, start\nindividual flotation device\tlifejacket\ninduce\tpersuade\ninitial\tfirst\ninitiate\tbegin, start\ninnumerable\tmany\nmaterialize\thappen, appear\nmaximum\tmost, greatest\nminimum\tleast, smallest\n\nUNCLASSIFIED\n118",
+  "word_count": 143,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 145,
+      "token_recall": 0.9517241379310345,
+      "token_precision": 0.965034965034965,
+      "missing_tokens": {
+        "unclassi": 1,
+        "ii": 1,
+        "chapters": 1,
+        "frequendy": 1,
+        "uncl": 1,
+        "assifh": 1,
+        "d": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 144,
+      "token_recall": 0.9861111111111112,
+      "token_precision": 0.993006993006993,
+      "missing_tokens": {
+        "unclass": 1,
+        "it": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNClASSI   II  )\n\n     CHAPTERS\n\n\n           Simple Words\n              Keep writing simple and direct. In many cases using the following simple words will strengthen the\n                   writing and make it easier to read.\n                For                                Try\n                    accomplish                          do\n                    adequate                               enough\n                    advantageous                                   helpful\n                      advise                                        report, say, tell\n                     ameliorate                                 improve, better\n                    approximately                               about, nearly, roughly, some\n                       ascertain                                         learn, find out\n                       assistance                                        help, aid\n                    attempt                                         try\n                        citizenry                                          citizens\n                commence                                     begin, Start\n                     concerning                                  about, on\n                     construct                               make, build\n                       contradistinction                           opposite\n                   customary                                    usual\n                deem                                         think\n                   demonstrate                          show\n                      dialogue                                     conversation, discussion, talks\n                      dispatch                                  send\n                     dwell                                               live\n                       effectuate                                 cause\n                   endeavor                                        try\n                     evince                              show\n                    exacerbate                                   aggravate, worsen\n                       fabricate                                make. build\n                           facilitate                                       ease, help\n                           finalize                                    complete, finish, conclude\n                    frequendy                                   often\n                     heretofore                                   before, until now\n                    impact                                          effect\n                   implement                                   carry out, fulfill, do\n                      inaugurate                                     begin, Start\n                        individual flotation device                        lifejacket\n                     induce                                   persuade\n                               initial                                                     first\n                           initiate                                         begin, Start\n                    innumerable                          many\n                       materialize                                happen. appear\n                maximum                                 most. greatest\n                 minimum                                            least. smallest\n\n\n\n\n\nUNCl ASSIFH D                                         118",
+  "tesseract_ocr": "UNCLASS! It >\n\nCHAPTER 5\n\nUNCLASSIFIED\n\nSimple Words\n\nKeep writing simple and direct. In many cases using the following simple words will strengthen the\nwriting and make it easier to read.\n\nFor\naccomplish\nadequate\nadvantageous\nadvise\nameliorate\napproximately\nascertain\nassistance\nattempt\ncitizenry\ncommence\nconcerning\nconstruct\ncontradistinction\ncustomary\ndeem\ndemonstrate\ndialogue\ndispatch\ndwell\neffectuate\nendeavor\nevince\nexacerbate\nfabricate\nfacilitate\nfinalize\nfrequently\nheretofore\nimpact\nimplement\ninaugurate\nindividual flotation device\ninduce\n\ninitial\n\ninitiate\ninnumerable\nmaterialize\nmaximum\nminimum\n\nTry\n\ndo\n\nenough\n\nhelpful\n\nreport, say, tell\n\nimprove, better\n\nabout, nearly, roughly, some\nlearn, find out\n\nhelp, aid\n\ntry\n\ncitizens\n\nbegin, start\n\nabout, on\n\nmake, build\n\nopposite\n\nusual\n\nthink\n\nshow\n\nconversation, discussion, talks\n\nsend\nlive\ncause\ntry\nshow\n\naggravate, worsen\nmake, build\n\nease, help\ncomplete, finish, conclude\noften\n\nbefore, until now\neffect\n\ncarry out, fulfill, do\nbegin, start\nlifejacket\n\npersuade\n\nfirst\n\nbegin, start\n\nmany\n\nhappen, appear\nmost, greatest\nleast, smallest\n\n118",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 987,
+    "total_tokens": 4314,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 193.27745056152344
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 19.05,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    130,
+    131,
+    132
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

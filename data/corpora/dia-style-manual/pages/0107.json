@@ -1,0 +1,86 @@
+{
+  "pdf_page": 107,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column of dictionary-style entries; header and footer present.",
+  "text": "UNC ASSIFI D\nCHAPTER 5\n\nbut average is acceptable for general usage. A median is the middle figure in an arithmetically arranged list of figures; half the numbers are less than the median, and half are greater than the median. Each of the three terms refers to a single figure, so a sentence such as \"The tide averages between 2 and 4 meters\" should be replaced by \"The tide averages 3 meters\" or \"The mean tide is 3 meters.\"\n\naverse. See adverse, averse.\n\nawhile, a while. Awhile is an adverb meaning \"for a time\"; while is a noun meaning \"a period of time.\" Both imply a short time. For is a part of the sense of awhile and should not be used with it. Thus, \"stay for a while\" is correct, but \"stay for awhile\" should be \"stay awhile.\"\n\nback of, in back of, behind. Use behind in place of back of and in back of.\n\nbad, badly. Bad (the adjective) is correct after linking verbs such as feel and look.\n\nbecause. See as, because, for, since.\n\nbecause (reason is). In \"The reason is because ...,\" replace because with that when the following material is a clause.\n\nbegin, commence, start, initiate. Begin, commence, and start usually are interchangeable; in general senses, commence is less desirable than either of the other two because it is more formal. However, commence has a stronger sense of initiative—of some person or force initiating an action. Start is particularly appropriate when action must begin following a period of inactivity. Initiate refers to taking the first steps in a process and does not refer to what follows.\n\nbelieve. Avoid using \"DIA believes.\" Assessing or judging requires weighing the data; believing does not. By contrast, believe can be appropriate when describing what the subject of DIA analysis thinks about something: \"The defense minister probably believes that the arms purchase will strengthen the military.\"\n\nbelow. See above, below.\n\nbeside, besides. Use besides for the senses of \"except for\" and \"in addition to\": \"No vehicles were present besides one staff car outside the headquarters building.\" \"Besides the commander, the chief of staff also attended.\" Beside means \"at the side of.\" Thus, \"No one entered the room beside me\" and \"No one entered the room besides me\" state different things.\n\nbetween. See among, between.\n\nbiannual, biennial, bimonthly, biweekly. In standard usage, biannual means \"happening twice each year\" or \"semiannual,\" whereas biennial means \"happening every second year\" or \"lasting for 2 years.\" However, both biannual and biennial have secondary meanings that can greatly confuse the timeframe. Bimonthly means \"once in 2 months,\" and biweekly means \"once in 2 weeks.\" Because of the possibility for confusion, writing \"occurring every other year,\" \"occurring twice a year,\" \"every 2 weeks,\" \"twice a week,\" and so on, is safer.\n\nblatant, flagrant. Blatant means \"unpleasantly noisy\" or \"offensively conspicuous\"—stressing offensiveness and noisiness. Flagrant emphasizes wrongdoing or evil intent. Thus, the difference between a \"blatant act\" and a \"flagrant act\" is the degree of intent.\n\nblond, blonde, brunet, brunette. Blond and brunet should be used with either gender; avoid blonde and brunette.\n\nboat, ship. A ship is large and travels the sea lanes. A boat is relatively small, stays mostly in shallow or sheltered waters, and can be carried on a ship. Boat also is acceptable in reference to a submarine.\n\nUNCI ASSIFI D\n94",
+  "word_count": 559,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 563,
+      "token_recall": 0.9520426287744227,
+      "token_precision": 0.9588550983899821,
+      "missing_tokens": {
+        "uncl": 1,
+        "assi": 1,
+        "if": 1,
+        "overage": 1,
+        "tenns": 1,
+        "mett": 1,
+        "rs": 1,
+        "or": 1,
+        "cu": 1,
+        "netse": 1,
+        "cjve": 1,
+        "e": 1,
+        "8od": 1,
+        "fee": 1,
+        "ls": 1,
+        "besln": 1,
+        "ab": 1,
+        "we": 1,
+        "biamucj": 1,
+        "gready": 1,
+        "offen": 1,
+        "slveness": 1,
+        "rogront": 1,
+        "bnxlet": 1,
+        "mosdy": 1,
+        "boot": 1,
+        "assiflf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 559,
+      "token_recall": 0.9856887298747764,
+      "token_precision": 0.9856887298747764,
+      "missing_tokens": {
+        "unclass": 1,
+        "i": 1,
+        "if": 1,
+        "assififid": 1,
+        "blatont": 1,
+        "offen": 1,
+        "siveness": 1,
+        "agrant": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCL ASSI  If  )\n\n     CHAPTER 5\n\n\n                 but overage is acceptable for general usage. A median is the middle figure in an arithmetically arranged list of\n                      figures: half the numbers are less than the median, and half are greater than the median. Each of the three\n                 tenns refers to a single figure, so a sentence such as \"The tide averages between 2 and 4 mett~rs\" should be\n                  replaced by \"The tide averages 3 meters\" or \"The mean tide is 3 meters.\"\n                averse. See cu:NetSe, cJVe/!e.\n                awhile, a while. Awhile is an adverb meaning \"for a time\"; while is a noun meaning \"a period of\n                  time.\" Both imply a short time. For is a part of the sense of awhile and should not be used with it.\n                Thus, \"stay for a while\" is correct, but \"stay for awhile\" should be \"stay awhile.\"\n             back of, In back of, behind. Use behind in place of back of and in back of.\n               bad, badly. 8od (the adjective) is correct after linking verbs such as fee/ and look.\n               because. See as. because, (or. since.\n              because (reason ls). In \"The reason is because .... \" replace because with that when the following\n                  material is a clause.\n                besln, commence, start, initiate. Begin, commence, and start usually are interchangeable; in\n                 general senses. commence is less desirable than either of the other two because it Is more formal.\n               However, commence has a stronger sense of initiative-of some person or force initiating an action.\n                      Start Is particularly appropriate when action must begin following a period of inactivity. Initiate refers\n                 to taking the first steps in a process and does not refer to what follows.\n                 believe. Avoid using \"DIA believes.\" Assessing or judging requires weighing the data: believing does\n                 not. By contrast, believe can be appropriate when describing what the subject of DIA analysis thinks about\n                 something: \"The defense minister probably believes that the arms purchase will strengthen the military.\"\n               below. See ab<we, below.\n                beside , besides. Use besides for the senses of \"except for\" and \"in addition to\" : \"No vehicles were\n                 present besides one staff car outside the headquarters building.\" \"Besides the commander, the chief\n                of staff also attended.• Beside means \"at the side of.\" Thus, \"No one entered the room beside me\"\n               and \"No one entered the room besides me\" state different things.\n              between. See among. between\n                biannual, biennial, bimonthly, biweekly. In standard usage, biaMUCJ/ means \"happening twice\n                each year\" or \"semiannual,\" whereas biennial means \"happening every second year\" or \"lasting for\n             2 years.\" However, both biannual and biennial have secondary meanings that can gready confuse the\n                 timeframe. Bimonthly means \"once in 2 months,\" and biweekly means \"once in 2 weeks.· Because of\n                 the possibility for confusion, writing \"occurring every other year,\" \"occurring twice a year,\" \"every 2\n                 weeks,\" \"twice a week,• and so on, is safer.\n                blatant, flagrant. Blatant means \"unpleasantly noisy\" or \"offensively conspicuous\" -  stressing offen·\n                  slveness and noisiness. Rogront emphasizes wrongdoing or evil intent. Thus. the difference between a\n                   \"blatant act\" and a \"flagrant act\" is the degree of intent.\n               blond, blonde, brunet, brunette. Blond and bnxlet should be used with either gender: avoid blonde\n               and brunette.\n                boat, ship. A ship Is large and travels the sea lanes. A boat is relatively small. stays mosdy in shallow\n               or sheltered waters, and can be carried on a ship. Boot also is acceptable in reference to a submarine.\n\n\n\n\n\nUNCI ASSIFlf [)                                        94",
+  "tesseract_ocr": "UNCLASS!I IF >\n\nCHAPTER 5\n\nUNC ASSIFIFID\n\nbut average is acceptable for general usage. A median is the middle figure in an arithmetically arranged list of\nfigures; half the numbers are less than the median, and half are greater than the median. Each of the three\nterms refers to a single figure, so a sentence such as “The tide averages between 2 and 4 meters” should be\nreplaced by “The tide averages 3 meters” or “The mean tide is 3 meters.”\n\naverse. See adverse, averse.\n\nawhile, a while. Awhile is an adverb meaning “for a time”; while is a noun meaning ”a period of\ntime.” Both imply a short time. For is a part of the sense of awhile and should not be used with it.\nThus, “stay for a while” is correct, but “stay for awhile” should be “stay awhile.”\n\nback of, in back of, behind. Use behind in place of back of and in back of.\nbad, badly. Bad (the adjective) is correct after linking verbs such as feel and look.\nbecause. See as, because, for, since.\n\nbecause (reason is). In “The reason is because ...,” replace because with that when the following\nmaterial is a clause.\n\nbegin, commence, start, initiate. Begin, commence, and start usually are interchangeable; in\ngeneral senses, commence is less desirable than either of the other two because it is more formal.\nHowever, commence has a stronger sense of initiative—of some person or force initiating an action.\nStart is particularly appropriate when action must begin following a period of inactivity. Initiate refers\nto taking the first steps in a process and does not refer to what follows.\n\nbelieve. Avoid using “DIA believes.” Assessing or judging requires weighing the data; believing does\nnot. By contrast, believe can be appropriate when describing what the subject of DIA analysis thinks about\nsomething: “The defense minister probably believes that the arms purchase will strengthen the military.”\n\nbelow. See above, below.\n\nbeside, besides. Use besides for the senses of “except for” and “in addition to”: “No vehicles were\npresent besides one staff car outside the headquarters building.” “Besides the commander, the chief\nof staff also attended.” Beside means “at the side of.” Thus, “No one entered the room beside me”\nand “No one entered the room besides me” state different things.\n\nbetween. See among, between.\n\nbiannual, biennial, bimonthly, biweekly. in standard usage, biannual means “happening twice\neach year” or “semiannual,” whereas biennial means “happening every second year” or “lasting for\n\n2 years.” However, both biannual and biennial have secondary meanings that can greatly confuse the\ntimeframe. Bimonthly means “once in 2 months,” and biweekly means “once in 2 weeks.” Because of\nthe possibility for confusion, writing “occurring every other year,” “occurring twice a year,” “every 2\nweeks,” “twice a week,” and so on, is safer.\n\nblatant, flagrant. Blatont means “unpleasantly noisy” or “offensively conspicuous”\"—stressing offen-\nsiveness and noisiness. agrant emphasizes wrongdoing or evil intent. Thus, the difference between a\n“blatant act” and a “flagrant act” is the degree of intent.\n\nblond, blonde, brunet, brunette. Blond and brunet should be used with either gender; avoid blonde\nand brunette.\n\nboat, ship. A ship is large and travels the sea lanes. A boat is relatively small, stays mostly in shallow\nor sheltered waters, and can be carried on a ship. Boat also is acceptable in reference to a submarine.\n\n94",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2635,
+    "total_tokens": 5962,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 373.0592956542969
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 24.33,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    106,
+    107,
+    108
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

@@ -1,0 +1,123 @@
+{
+  "id": "jm-5-3000-organization-division",
+  "title": "5-3.000 - Organization Of The Division",
+  "source_url": "https://www.justice.gov/jm/jm-5-3000-organization-division",
+  "retrieved_at_utc": "2026-11-10T00:54:12.534578+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "7a7720b5e29d6e40d6a145915312448c7b7bec163a9e6bc7e8af81a9e4a056c3",
+  "raw_file": "raw/jm-5-3000-organization-division.html",
+  "http_last_modified": "Mon, 09 Nov 2026 01:49:58 GMT",
+  "sections": [
+    {
+      "heading": "5-3.000 - Organization Of The Division",
+      "section_id": "5-3.000",
+      "source_url": "https://www.justice.gov/jm/jm-5-3000-organization-division",
+      "blocks": [
+        "5-3.100\tGeneral\n5-3.200\tLitigating Sections\n5-3.300\tSupport Units"
+      ],
+      "parent_section_heading": "5-3.000 - Organization Of The Division",
+      "source_update_notes": []
+    },
+    {
+      "heading": "5-3.100 - General",
+      "section_id": "5-3.100",
+      "source_url": "https://www.justice.gov/jm/jm-5-3000-organization-division",
+      "blocks": [
+        "The Division is administered by an Assistant Attorney General, who is assisted by up to five Deputy Assistant Attorneys General (DAAGs).  Each DAAG has oversight responsibility over one or more sections within the Division.  See ENRD Website for an organizational chart: https://www.justice.gov/enrd/organization-chart/chart .",
+        "[updated April  2018]"
+      ],
+      "parent_section_heading": "5-3.100 - General",
+      "source_update_notes": [
+        "[updated April  2018]"
+      ]
+    },
+    {
+      "heading": "5-3.200 - Litigating Sections",
+      "section_id": "5-3.200",
+      "source_url": "https://www.justice.gov/jm/jm-5-3000-organization-division",
+      "blocks": [
+        "1. The Environmental Defense Section (described in detail in JM 5-6.000 );\n2. The Natural Resources Section (described in detail in JM 5-7.000 );\n3. The Appellate Section (described in detail in JM 5-8.000 );\n4. The Law and Policy Section (described in detail in JM 5-9.000 );\n5. The Wildlife and Marine Resources Section (described in detail in JM 5-10.000 );\n6. The Environmental Crimes Section (described in detail in JM 5-11.000 );\n7. The Environmental Enforcement Section (described in detail in JM 5-12.000 );\n8. The Indian Resources Section (described in detail in JM 5-14.000 );\n9. The Land Acquisition Section (described in detail in JM 5-15.000 ).",
+        "[updated April  2018]"
+      ],
+      "parent_section_heading": "5-3.200 - Litigating Sections",
+      "source_update_notes": [
+        "[updated April  2018]"
+      ]
+    },
+    {
+      "heading": "5-3.300 - Support Units",
+      "section_id": "5-3.300",
+      "source_url": "https://www.justice.gov/jm/jm-5-3000-organization-division",
+      "blocks": [
+        "5-3.300 - Support Units",
+        "Policy planning, legislative and special activities are assigned to the Law and Policy Section (described in detail in JM 5-9.000 ).",
+        "Other functions (including administration, information and technology, litigation support, financial management and planning, and management and planning) are assigned to the Division's Executive Office.",
+        "[updated April  2018]"
+      ],
+      "parent_section_heading": "5-3.300 - Support Units",
+      "source_update_notes": [
+        "[updated April  2018]"
+      ]
+    }
+  ],
+  "outgoing_references": [
+    {
+      "text": "5-3.100",
+      "url": "https://www.justice.gov/jm/jm-5-3000-organization-division#5-3.100"
+    },
+    {
+      "text": "5-3.200",
+      "url": "https://www.justice.gov/jm/jm-5-3000-organization-division#5-3.200"
+    },
+    {
+      "text": "5-3.300",
+      "url": "https://www.justice.gov/jm/jm-5-3000-organization-division#5-3.300"
+    },
+    {
+      "text": "https://www.justice.gov/enrd/organization-chart/chart",
+      "url": "https://www.justice.gov/node/395391/chart"
+    },
+    {
+      "text": "JM 5-6.000",
+      "url": "https://www.justice.gov/usao/eousa/foia_reading_room/usam/title5/6menv.htm#5-6.000"
+    },
+    {
+      "text": "JM 5-7.000",
+      "url": "https://www.justice.gov/usao/eousa/foia_reading_room/usam/title5/7menv.htm#5-7.000"
+    },
+    {
+      "text": "JM 5-8.000",
+      "url": "https://www.justice.gov/usao/eousa/foia_reading_room/usam/title5/8menv.htm#5-8.000"
+    },
+    {
+      "text": "JM 5-9.000",
+      "url": "https://www.justice.gov/usao/eousa/foia_reading_room/usam/title5/9menv.htm#5-9.000"
+    },
+    {
+      "text": "JM 5-10.000",
+      "url": "https://www.justice.gov/usao/eousa/foia_reading_room/usam/title5/10menv.htm#5-10.000"
+    },
+    {
+      "text": "JM 5-11.000",
+      "url": "https://www.justice.gov/usao/eousa/foia_reading_room/usam/title5/11menv.htm#5-11.000"
+    },
+    {
+      "text": "JM 5-12.000",
+      "url": "https://www.justice.gov/usao/eousa/foia_reading_room/usam/title5/12menv.htm#5-12.000"
+    },
+    {
+      "text": "JM 5-14.000",
+      "url": "https://www.justice.gov/usao/eousa/foia_reading_room/usam/title5/14menv.htm#5-14.000"
+    },
+    {
+      "text": "JM 5-15.000",
+      "url": "https://www.justice.gov/usao/eousa/foia_reading_room/usam/title5/15menv.htm#5-15.000"
+    },
+    {
+      "text": "JM 5-9.000",
+      "url": "https://www.justice.gov/usao/eousa/foia_reading_room/usam/title5/9menv.htm#5-9.000"
+    }
+  ],
+  "text": "5-3.000 - Organization Of The Division\n\n5-3.100\tGeneral\n5-3.200\tLitigating Sections\n5-3.300\tSupport Units\n\n5-3.100 - General\n\nThe Division is administered by an Assistant Attorney General, who is assisted by up to five Deputy Assistant Attorneys General (DAAGs).  Each DAAG has oversight responsibility over one or more sections within the Division.  See ENRD Website for an organizational chart: https://www.justice.gov/enrd/organization-chart/chart .\n\n[updated April  2018]\n\n5-3.200 - Litigating Sections\n\n1. The Environmental Defense Section (described in detail in JM 5-6.000 );\n2. The Natural Resources Section (described in detail in JM 5-7.000 );\n3. The Appellate Section (described in detail in JM 5-8.000 );\n4. The Law and Policy Section (described in detail in JM 5-9.000 );\n5. The Wildlife and Marine Resources Section (described in detail in JM 5-10.000 );\n6. The Environmental Crimes Section (described in detail in JM 5-11.000 );\n7. The Environmental Enforcement Section (described in detail in JM 5-12.000 );\n8. The Indian Resources Section (described in detail in JM 5-14.000 );\n9. The Land Acquisition Section (described in detail in JM 5-15.000 ).\n\n[updated April  2018]\n\n5-3.300 - Support Units\n\n5-3.300 - Support Units\n\nPolicy planning, legislative and special activities are assigned to the Law and Policy Section (described in detail in JM 5-9.000 ).\n\nOther functions (including administration, information and technology, litigation support, financial management and planning, and management and planning) are assigned to the Division's Executive Office.\n\n[updated April  2018]"
+}

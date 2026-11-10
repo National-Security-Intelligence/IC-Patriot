@@ -1,0 +1,71 @@
+{
+  "pdf_page": 223,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header and footer; reading order: header, left column, middle column, right column, footer.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 7\n\ntea-colored (um)\nteacup\nteakettle\nteammate\nteamplay\nteamplayer\nteamwork\nteapot\nteardown (adj, n)\ntear down (v)\nteardrop\nteargas, -sed (v)\ntear gas (adj, n)\ntearline\ntear-off (adj, n)\ntear-out (adj, n)\ntear-stained (um)\nteaspoon\ntechnique\ntechno (pref)\n    technobabble\n    technological\n    technophobia\n    all one word\ntechnology transfer\nteenage (adj)\nteenager\nteetotaler\ntele (cf)\n    telecommunication(s)\n    all one word\nteleo (cf)\n    all one word\ntelltale\ntelo (cf)\n    all one word\ntemporo (cf)\n    temporo-occipital\n    rest one word\ntender boat\ntenderfoot\ntender-footed (um)\ntenfold\ntenpenny (nail)\ntentpole\nterminus, termini\nterra cotta\nterra firma\nterritorywide\ntest bed\ntest-fire (v)\n\ntest-fly (v)\ntest-launch (v)\ntest range\ntete-a-tete\ntetra (cf)\n    all one word\ntext (n, v)\ntextbook\ntext box\ntext-message (adj, v)\ntext message (n)\nthanksgiving (gratitude)\nthatch-roofed (um)\ntheater\ntheatergoing\ntheaterwide\nthenceforth\nthen-ruling (um)\nthen-troublesome (um) (etc)\ntheo (cf)\n    all one word\ntheologico (cf)\n    all one word\nthereabout(s)\nthereafter\nthereat\nthereby\ntherefore\ntherefrom\ntherein\nthereof\nthereon\nthereto\nthereupon\ntherewith\nthermo (cf)\n    all one word\nthesis, theses\nthickset (adj, n)\nthickskinned\nthick-wooded (um)\nthick-woven (um)\nthink tank\nthinset (um)\nthinskinned\nthird-class (adj)\nthird-country (adj)\nthird-degree (adj)\nthird-generation (adj)\nthirdhand (adj, adv)\nthird-party (adj)\n\nthird-quarter (adj)\nthird-rate (um)\nthird-rater\nthoroughbred\nthoroughfare\nthoroughgoing\nthought-out (um)\nthought-provoking (um)\nthousandfold\nthralldom\nthreadbare\nthreadworm\nthree-cornered (um)\nthree-dimensional (adj)\n    or 3-D\nthreefold\nthree-in-hand\nthreepenny (nail)\nthree-piece (um)\nthree-ply (um)\nthreescore\nthreesome\nthree-square\nthreshold\nthroughout\nthroughput\nthrough road\nthrowaway (adj, n)\nthrow away (v)\nthrowback (adj, n)\nthrow back (v)\nthrow-in (adj, n)\nthrow line\nthrowoff (adj, n)\nthrow-on (adj, n)\nthrowout (adj, n)\nthrow weight (adj, n)\nthrust-pound\nthumb drive\nthumbmark\nthumb-marked (um)\nthumbnail\nthumbprint\nthumbscrew\nthumbs-up (adj, n)\nthumbtack\nthunderbolt\nthunderclap\nthundercloud\nthunderhead\nthundershower\n\nUNCLASSIFIED\n\n210",
+  "word_count": 316,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 317,
+      "token_recall": 0.9400630914826499,
+      "token_precision": 0.9430379746835443,
+      "missing_tokens": {
+        "al": 5,
+        "uncl": 1,
+        "assifll": 1,
+        "a": 1,
+        "team": 1,
+        "play": 1,
+        "threadwom": 1,
+        "or3": 1,
+        "d": 1,
+        "lone": 1,
+        "tenninus": 1,
+        "terracotta": 1,
+        "testbed": 1,
+        "unci": 1,
+        "assiflf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 317,
+      "token_recall": 0.9842271293375394,
+      "token_precision": 0.9873417721518988,
+      "missing_tokens": {
+        "unci": 1,
+        "assifie": 1,
+        "ail": 1,
+        "telitale": 1,
+        "threadworn": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCL ASSIFll ()\n\n      CHAPTER 7\n\n\n                 tea-colored (um)                      test-fly (v)                        third-quarter (adj)\n                teacup                             test-launch (v)                      third-rate (um)\n                   teakettle                            test range                          third-rater\n               teammate                         tete-a •tete                     thoroughbred\n               team play                           tetra (cf)                        thoroughfare\n                teamplayer                           al/one word                    thoroughgoing\n              teamwork                        text (n, v)                       thought-out (um)\n                 teapot                         textbook                       thought-provoking (um)\n               teardown (adj, n)                  text box                        thousandfold\n                  tear down (v)                    text-message (adj, v)              thralldom\n                teardrop                          text message (n)                 threadbare\n                   teargas. -sed (v)                   thanksgiving (gratitude)         threadwom\n                  tear gas (adj. n)                   thatch-roofed (um)              three-cornered (um)\n                   tearline                          theater                          three-dimensional (adj)\n                  tear-off (adj, n)                   theatergoing                  or3-D\n                 tear-out (adj, n)                  theaterwide                       threefold\n                  tear-stained (um)                 thenceforth                      three-in-hand\n                teaspoon                          then-ruling (um)                threepenny (nail)\n                 technique                      then-troublesome (um) (etc)      three-piece (um)\n                techno (pref)                   theo (cf)                          three-ply (um)\n                  technobabble                      al/one word                     threescore\n                    technological                   theologico (cf)                 threesome\n                  technophobia                      al/one word                     three-square\n                     al/one word                      thereabout(s)                    threshold\n                technology transfer               thereafter                      throughout\n                teenage (adj)                     thereat                        throughput\n                 teenager                        thereby                        through road\n                  teetotaler                        therefore                     throwaway (adj, n)\n                    tele (cf)                        therefrom                    throw away (v)\n                   telecommunication(s)            therein                       throwback (adj, n)\n                     al/one word                     thereof                      throw back (v)\n                  teleo (cf)                       thereon                         throw-in (adj, n)\n                           all one word                     thereto                      throw line\n                      telltale                         thereupon                      throwoff (adj, n)\n                   telo (cf)                         therewith                     throw-on (adj, n)\n                     a/lone word                  thermo (cf)                    throwout (adj, n)\n              temporo (cf)                                  all one word                   throw weight (adj, n)\n                   temporo-occipital                 thesis, theses                    thrust-pound\n                         rest one word                      thickset (adj, n)                thumb drive\n                tender boat                       thickskinned                 thumbmark\n                 tenderfoot                     thick-wooded (um)             thumb-marked (um)\n                 tender-footed (um)               thick-woven (um)                thumbnail\n                  tenfold                             think tank                      thumbprint\n                tenpenny (nail)                     thinset (um)                   thumbscrew\n                 tentpole                          thinskinned                    thumbs-up (adj, n)\n                  tenninus. termini                   third-class (adj)                 thumbtack\n                 terracotta                        third-country (adj)               thunderbolt\n                  terra firma                       third-degree (adj)                thunderclap\n                  territorywide                     third-generation (adj)            thundercloud\n                testbed                          thirdhand (adj, adv)              thunderhead\n                     test-fire (v)                        third-party (adj)                thundershower\n\n\n\n\nUNCI ASSIFlf D                                       210",
+  "tesseract_ocr": "UNCLASSIFIED\n\nCHAPTER 7\n\nUNCI ASSIFIE\n\ntea-colored (um)\nteacup\nteakettle\nteammate\nteamplay\nteamplayer\nteamwork\nteapot\nteardown (adj, n)\ntear down (v)\nteardrop\nteargas, -sed (v)\ntear gas (adj, n)\ntearline\ntear-off (adj, n)\ntear-out (adj, n)\ntear-stained (um)\nteaspoon\ntechnique\ntechno (pref)\ntechnobabble\ntechnological\ntechnophobia\nall one word\ntechnology transfer\n\nteenage (adj)\nteenager\nteetotaler\ntele (cf)\ntelecommunication(s)\nall one word\nteleo (cf)\nail one word\ntelitale\ntelo (cf)\nall one word\ntemporo (cf)\ntemporo-occipital\nrest one word\ntender boat\ntenderfoot\ntender-footed (um)\ntenfold\ntenpenny (nail)\ntentpole\nterminus, termini\nterra cotta\nterra firma\nterritorywide\ntest bed\ntest-fire (v)\n\ntest-fly (v)\ntest-launch (v)\ntest range\ntete-a-tete\ntetra (cf)\n\nall one word\ntext (n, v)\ntextbook\ntext box\ntext-message (adj, v)\ntext message (n)\nthanksgiving (gratitude)\nthatch-roofed (um)\ntheater\ntheatergoing\ntheaterwide\nthenceforth\nthen-ruling (um)\nthen-troublesome (um) (etc)\ntheo (cf)\n\nall one word\ntheologico (cf)\n\nall one word\nthereabout(s)\nthereafter\nthereat\nthereby\ntherefore\ntherefrom\ntherein\nthereof\nthereon\nthereto\nthereupon\ntherewith\nthermo (cf)\n\nall one word\nthesis, theses\nthickset (adj, n)\nthickskinned\nthick-wooded (um)\nthick-woven (um)\nthink tank\nthinset (um)\nthinskinned\nthird-class (adj)\nthird-country (adj)\nthird-degree (adj)\nthird-generation (adj)\nthirdhand (adj, adv)\nthird-party (adj)\n\nthird-quarter (adj)\nthird-rate (um)\nthird-rater\nthoroughbred\nthoroughfare\nthoroughgoing\nthought-out (um)\nthought-provoking (um)\nthousandfold\nthralldom\nthreadbare\nthreadworn\nthree-cornered (um)\nthree-dimensional (adj)\nor 3-D\nthreefold\nthree-in-hand\nthreepenny (nail)\nthree-piece (um)\nthree-ply (um)\nthreescore\nthreesome\nthree-square\nthreshold\nthroughout\nthroughput\nthrough road\nthrowaway (adj, n)\nthrow away (v)\nthrowback (adj, n)\nthrow back (v)\nthrow-in (adj, n)\nthrow line\nthrowoff (adj, n)\nthrow-on (adj, n)\nthrowout (adj, n)\nthrow weight (adj, n)\nthrust-pound\nthumb drive\nthumbmark\nthumb-marked (um)\nthumbnail\nthumbprint\nthumbscrew\nthumbs-up (adj, n)\nthumbtack\nthunderbolt\nthunderclap\nthundercloud\nthunderhead\nthundershower\n\n210",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2595,
+    "total_tokens": 5922,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 368.6956481933594
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 206.05,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    223,
+    224,
+    225
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

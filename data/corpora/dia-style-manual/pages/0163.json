@@ -1,0 +1,65 @@
+{
+  "pdf_page": 163,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with header, body text, subheadings, and indented example lists; footer with page number.",
+  "text": "UNCI ASSIFI D\n\nCHAPTER 7\n\nWhen possible, spellings in text and on maps should agree. For example, beware of showing Rhodes in text but showing Rhodos or Rhodus on an accompanying map.\n\nAmerican Versus British Spellings\nWhen American and British spellings of common English words differ, use the American spelling. However, when the words are part of a proper name for a party, organization, office, etc., use the British spelling, but only within the proper name.\n\nlabor relations of the Labour Party\ndefense intelligence reports from the Australian Defence Intelligence Organisation\nIndustrialisation Board rulings on industrialization issues\n\nPlurals of Compound Terms\nFor plurals of compound terms, form the plural on the significant word or words. If no word is significant or all parts are equally significant, form the plural on the last word.\n\nsignificant word first:\tadjutants general, aides-de-camp, courts-martial, goings-on\nsignificant word in middle:\tdeputy chiefs of staff, assistant surgeons general\nsignificant word last:\tmajor generals, provost marshals, trade unions\nboth words equally significant:\tgentlemen farmers, women writers\nno word significant:\talso-rans, go-betweens, pick-me-ups\n\nCompounding Rules\nCompounding conveys an idea by combining two or more words to form a thought. The result can be separate words in an unconnected sequence, words linked with a hyphen or hyphens, or words joined as a solid, single word. Current language trends lead to closing up many word sets that have become associated in readers' minds through frequent use.\n\nGeneral Rules\nSeparate Words\nOne compounding form is to write words in sequence, without joining them or linking them with a hyphen, if this form causes no ambiguity in sense or sound.\n\nblood pressure\treal estate\nearly warning\ttraining ship\n\nJoined or Hyphenated Words\nOften words are joined (written solid) or linked with hyphens to express ideas that would not be as clear if the words remained unconnected.\n\nbookkeeping\tcross-reference\nnewsprint\tdo-gooder\nwhitewash\tright-of-way\n\nDerivatives\nDerivatives of a compound usually retain the hyphenated or solid form of the original.\n\nfootnote, footnoting\tcost-effective, cost-effectiveness\npraiseworthy, praiseworthiness\till-advised, ill-advisedly\n\nUNCI ASSIFI D\t150",
+  "word_count": 353,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 353,
+      "token_recall": 0.9773371104815864,
+      "token_precision": 0.9773371104815864,
+      "missing_tokens": {
+        "uncl": 1,
+        "assi": 1,
+        "if": 1,
+        "spettings": 1,
+        "signif": 1,
+        "icant": 1,
+        "gendemen": 1,
+        "assiflf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 352,
+      "token_recall": 0.9829545454545454,
+      "token_precision": 0.9801699716713881,
+      "missing_tokens": {
+        "unclass": 1,
+        "if": 1,
+        "uncli": 1,
+        "assifif": 1,
+        "signif": 1,
+        "icant": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSI  If  )\n\n      CHAPTER 7\n\n\n            When possible, spellings in text and on maps should agree. For example, beware of showing Rhodes\n                      in text but showing Rhodos or Rhodus on an accompanying map.\n\n              American Versus British Spettings\n            When American and British spellings of common English words differ, use the American spelling.\n               However, when the words are part of a proper name for a party, organization, office, etc., use the\n                     British spelling, but only within the proper name.\n\n                     labor relations of the Labour Party\n                    defense intelligence reports from the Australian Defence Intelligence Organisation\n                         Industrialisation Board rulings on industrialization issues\n                  Plurals of Compound Terms\n                For plurals of compound terms, form the plural on the significant word or words. If no word is signif-\n                   icant or all parts are equally significant, form the plural on the last word.\n                         significant word first:          adjutants general, aides-de-camp. courts-martial, goings-on\n                         significant word in middle:    deputy chiefs of staff, assistant surgeons general\n                         significant word last:        major generals. provost marshals, trade unions\n                     both words equally significant: gendemen farmers, women writers\n                   no word significant:            also-rans, go-betweens, pick-me-ups\n\n          Compounding Rules\n              Compounding conveys an idea by combining two or more words to form a thought. The result can\n               be separate words in an unconnected sequence, words linked with a hyphen or hyphens, or words\n                  joined as a solid, single word. Current language trends lead to closing up many word sets that have\n              become associated in readers' minds through frequent use.\n\n               General Rules\n                Separate Words\n            One compounding form is to write words in sequence, without joining them or linking them with a\n                hyphen, if this form causes no ambiguity in sense or sound.\n\n                    blood pressure                                    real estate\n                       early warning                                    training ship\n                joined or Hyphenated Words\n                Often words are joined (written solid) or linked with hyphens to express ideas that would not be as\n                   clear if the words remained unconnected.\n                   bookkeeping                                 cross-reference\n                     newsprint                               do-gooder\n                   whitewash                                    right-of-way\n\n                 Derivatives\n                  Derivatives of a compound usually retain the hyphenated or solid form of the original.\n                      footnote, footnoting                             cost-effective, cost-effectiveness\n                      praiseworthy, praiseworthiness                  ill-advised, ill-advisedly\n\n\n\n\n\n UNCI ASSIFlf  )                                          150",
+  "tesseract_ocr": "UNCLASS! IF >\n\nCHAPTER 7\n\nUNCLI ASSIFIF >\n\nWhen possible, spellings in text and on maps should agree. For example, beware of showing Rhodes\nin text but showing Rhodos or Rhodus on an accompanying map.\n\nAmerican Versus British Spellings\n\nWhen American and British spellings of common English words differ, use the American spelling.\nHowever, when the words are part of a proper name for a party, organization, office, etc., use the\n\nBritish spelling, but only within the proper name.\nlabor relations of the Labour Party\n\ndefense intelligence reports from the Australian Defence Intelligence Organisation\nIndustrialisation Board rulings on industrialization issues\n\nPlurals of Compound Terms\n\nFor plurals of compound terms, form the plural on the significant word or words. If no word is signif-\nicant or all parts are equally significant, form the plural on the last word,\n\nsignificant word first: adjutants general, aides-de-camp, courts-martial, goings-on\nsignificant word in middle: deputy chiefs of staff, assistant surgeons general\nsignificant word last: major generals, provost marshals, trade unions\nboth words equally significant: gentlemen farmers, women writers\nno word significant: also-rans, go-betweens, pick-me-ups\n\nCompounding Rules\n\nCompounding conveys an idea by combining two or more words to form a thought. The result can\nbe separate words in an unconnected sequence, words linked with a hyphen or hyphens, or words\njoined as a solid, single word. Current language trends lead to closing up many word sets that have\nbecome associated in readers’ minds through frequent use.\n\nGeneral Rules\nSeparate Words\n\nOne compounding form is to write words in sequence, without joining them or linking them with a\nhyphen, if this form causes no ambiguity in sense or sound.\n\nblood pressure real estate\nearly warning training ship\n\nJoined or Hyphenated Words\n\nOften words are joined (written solid) or linked with hyphens to express ideas that would not be as\nclear if the words remained unconnected.\n\nbookkeeping cross-reference\nnewsprint do-gooder\nwhitewash right-of-way\n\nDerivatives\n\nDerivatives of a compound usually retain the hyphenated or solid form of the original.\nfootnote, footnoting cost-effective, cost-effectiveness\npraiseworthy, praiseworthiness ill-advised, ill-advisedly\n\n150",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2009,
+    "total_tokens": 5336,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 303.0578308105469
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 25.29,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    163,
+    164,
+    165
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

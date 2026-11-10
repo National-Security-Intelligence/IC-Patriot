@@ -1,0 +1,80 @@
+{
+  "pdf_page": 95,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column. Header at top left and top center, footer at bottom left and bottom center.",
+  "text": "UNCLASSIFI D\nCHAPTER 4\n\nBE Numbers\nFor Basic Encyclopedia (BE) numbers, use BE, a space, and the number. In a table with \"BE Number\"\nas a column heading, show only the number in the column (omitting BE).\n    BE 0254-08342                                BE 0254CA8342\nSeparate a BE number from any associated O-suffix with a slash.\n    BE 0613DJ0002/DJ003\nIf such data will appear in a table, use a column heading of \"BE Number/O-Suffix.\"\n\nGeographic Coordinates\nUse hyphens between degrees, minutes, and seconds, and leave a space between latitude and longi-\ntude. Show all three places for degrees for longitude.\n    The village was at 60-17-44N 135-20-16E.\n    The border crossing was at 22-12-17N 015-34-10W. [not \"15-34-10W\"]\nPortraying decimal coordinates may imply an accuracy that is not correct and is unnecessary for\nmost intelligence products. Decimal-second accuracy is important for targeting lists and databases of\nground features when a high degree of accuracy is necessary for precise locations. For these reasons,\ndecimal coordinates should be reserved for those limited cases for which such accuracy is critical and\nshould not be used with general intelligence publications.\n\nMathematical Expressions\nUse numerals when referring to numbers in mathematical expressions, no matter the size of the number.\n    multiplied by 3\n    divided by 4\n    Data points are rounded to the nearest 10th.\n    The estimate could be off by a factor of 2 or 3.\n\nNumerical Designators\nUse arabic numerals for designators for tables, graphics, footnotes, endnotes, parts of publica-\ntions, and so forth. (However, appendixes to publications have letter designators: \"Appendix A,\"\n\"Appendix B,\" etc.)\n    Table 1                                     Figure 3\n    Part 4                                      Section 5\n\nNumbers in Proper Names\nTreat numbers appearing as parts of proper names as they commonly appear for those names; do\nnot apply basic numbers rules to such names.\n    Three Rivers, Pennsylvania                  Air Force One\n    1st Army\n\nUNCLASSIFI D\n82",
+  "word_count": 316,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 324,
+      "token_recall": 0.9197530864197531,
+      "token_precision": 0.9430379746835443,
+      "missing_tokens": {
+        "i": 7,
+        "0": 2,
+        "iow": 2,
+        "unclassi": 1,
+        "ii": 1,
+        "sufflx": 1,
+        "06": 1,
+        "3dj0002": 1,
+        "i7": 1,
+        "3s": 1,
+        "6e": 1,
+        "0th": 1,
+        "8": 1,
+        "s": 1,
+        "st": 1,
+        "l": 1,
+        "nci": 1,
+        "assihi": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 316,
+      "token_recall": 0.9651898734177216,
+      "token_precision": 0.9651898734177216,
+      "missing_tokens": {
+        "unclass": 1,
+        "it": 1,
+        "ul": 1,
+        "nci": 1,
+        "assifieid": 1,
+        "tongi": 1,
+        "35": 1,
+        "1ow": 1,
+        "5": 1,
+        "oth": 1,
+        "st": 1
+      }
+    }
+  },
+  "embedded_ocr": "uNCLASSI  II  )\n\n      CHAPTER 4\n\n\n            BE Numbers\n                For Basic Encyclopedia (BE) numbers, use BE. a space, and the number. In a table with \"BE Number\"\n                  as a column heading, show only the number in the column (omitting BE).\n                  BE 0254-08342                         BE 0254CA8342\n                 Separate a BE number from any associated 0-sufflx with a slash.\n                 BE 06 I 3Dj0002/Dj003\n                          If such data will appear in a table, use a column heading of \"BE Number/0-Suffix.\"\n\n              Geographic Coordinates\n              Use hyphens between degrees, minutes. and seconds, and leave a space between latitude and longi-\n                 tude. Show all three places for degrees for longitude.\n                 The village was at 60- I7-44N I 3S-20- I 6E.\n                 The border crossing was at 22-12-17N 015-34-IOW. [not \"15-34-IOW\")\n                  Portraying decimal coordinates may imply an accuracy that is not correct and is unnecessary for\n              most intelligence products. Decimal-second accuracy is important for targeting lists and databases of\n               ground features when a high degree of accuracy is necessary for precise locations. For these reasons.\n                 decimal coordinates should be reserved for those limited cases for which such accuracy is critical and\n                 should not be used with general intelligence publications.\n\n              Mathematical Expressions\n               Use numerals when referring to numbers in mathematical expressions, no matter the size of the number.\n                       multiplied by 3\n                      divided by 4\n                   Data points are rounded to the nearest I 0th.\n                The estimate could be off by a factor of 2 or 3.\n\n              Numerical Designators\n              Use arabic numerals for designators for tables, graphics, footnotes, endnotes, parts of publica-\n                    tions, and so forth. (However. appendixes to publications have letter designators: \"Appendix A,\"\n               \"Appendix 8.\" etc.)\n                     Table I                                        Figure 3\n                       Part 4                                       Section S\n\n             Numbers in Proper Names\n                 Treat numbers appearing as parts of proper names as they commonly appear for those names; do\n                not apply basic numbers rules to such names.\n                   Three Rivers, Pennsylvania                  Air Force One\n                                  I st Army\n\n\n\n\n\n l NCI ASSIHI I)                                        82",
+  "tesseract_ocr": "UNCLASS! It >\n\nCHAPTER 4\n\nUL NCI ASSIFIEID\n\nBE Numbers\n\nFor Basic Encyclopedia (BE) numbers, use BE, a space, and the number. In a table with “BE Number”\nas a column heading, show only the number in the column (omitting BE).\n\nBE 0254-08342 BE 0254CA8342\nSeparate a BE number from any associated O-suffix with a slash.\nBE 0613Dj0002/Dj003\n\nIf such data will appear in a table, use a column heading of “BE Number/O-Suffix.”\n\nGeographic Coordinates\n\nUse hyphens between degrees, minutes, and seconds, and leave a space between latitude and tongi-\ntude. Show all three places for degrees for longitude.\n\nThe village was at 60-17-44N |35-20-16E.\nThe border crossing was at 22-12-17N 015-34-1OW, [not “(5-34 10W\"]\n\nPortraying decimal coordinates may imply an accuracy that is not correct and is unnecessary for\nmost intelligence products. Decimal-second accuracy is important for targeting lists and databases of\nground features when a high degree of accuracy is necessary for precise locations. For these reasons,\ndecimal coordinates should be reserved for those limited cases for which such accuracy is critical and\nshould not be used with general intelligence publications.\n\nMathematical Expressions\nUse numerals when referring to numbers in mathematical expressions, no matter the size of the number.\nmultiplied by 3\ndivided by 4\nData points are rounded to the nearest | Oth.\nThe estimate could be off by a factor of 2 or 3.\n\nNumerical Designators\nUse arabic numerals for designators for tables, graphics, footnotes, endnotes, parts of publica-\ntions, and so forth. (However, appendixes to publications have letter designators: “Appendix A,”\n\n“Appendix B,” etc.)\n\nTable | Figure 3\nPart 4 Section 5\nNumbers in Proper Names\n\nTreat numbers appearing as parts of proper names as they commonly appear for those names; do\nnot apply basic numbers rules to such names.\n\nThree Rivers, Pennsylvania Air Force One\n(st Army\n\n82",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2066,
+    "total_tokens": 5393,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 309.2760314941406
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 27.21,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    94,
+    95,
+    96
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

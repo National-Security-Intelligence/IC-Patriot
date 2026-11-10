@@ -1,0 +1,74 @@
+{
+  "pdf_page": 78,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with a right-margin vertical sidebar; header at top right, footer at bottom.",
+  "text": "UNC ASSIFI [ILLEGIBLE]\n\n     the Royal Air Force; the Air Force; an Air Force pilot [controlled by the Royal Air Force]\n     the Syrian Arab Air and Air Defense Forces; the Air and Air Defense Forces; Air Defense units\n          [controlled by the Syrian Air and Air Defense Forces]; air defense guns and missiles [generic reference\n          to weapon types]\n     the Spanish Guardia Civil [the Spanish form of the proper name]; the Spanish Civil Guard [the English\n          equivalent for the proper name]; Spain's national police; the national police\n     the Barbados Coast Guard; the Coast Guard; the navy of Barbados\n     the Jamaica Air Wing; the Air Wing; Jamaica's air force; the air force\n\nThe Russian military has six combat arms: the Ground Forces, the Navy, the Air Forces, the Airborne Troops, the Strategic Rocket Forces, and the Space Troops. In this structure, army is a generic reference:\n\n     the Russian Ground Forces; a Ground Forces unit; the Russian army; an army unit\n\nUse lowercase for shortened forms of individual unit names.\n\n     the 1st Army; the army\n     the 6th Fleet; the fleet\n     the 1028th Brigade; the brigade\n     I Corps; the corps\n\nUse lowercase—other than for proper names—for military services as a group, for general references to one kind of service in the plural form, or for the plural form of a military service type for more than one country.\n\n     the British military establishment\n     NATO naval forces; NATO navies\n     Central European air forces\n     British-supplied air force, naval, and ground equipment\n     but   Greek and Turkish Navies; British, Indian, and French Air Forces [the plural form of\n          the common noun following the proper adjective portion of two or more proper names]\n     the armies of the United States and the United Kingdom\n\nU.S. Military Services and Combatant Commands\nFor the U.S. military, use initial uppercase for Military Service(s) but lowercase for service(s), unified command(s), specified command(s), and combatant command(s).\n\nDo not capitalize these terms in connection with the militaries of other countries or for U.S. commands below the combatant command level (except as part of the full name of a command).\n\nInternational Organizations\nCapitalize the full proper name of an international organization and its subelements; use lowercase for shortened forms of the names and for use of the terms in general senses.\n\n     the UN General Assembly; the assembly\n     the International Bank for Reconstruction and Development; the bank\n     representatives from a number of international banks\n\nDiplomatic and Consular Units\nCapitalize the name of a specific embassy, mission, or consulate. Use lowercase for shortened forms of those words and for their use in general senses—except for U.S. diplomatic entities, which should appear with initial capitalization.\n\n     the British Embassy in Washington; the embassy\n     the French Consulate in New York; the consulate\n\n[Sidebar]\nCapitalization\n\n65          UNC ASSIFI [ILLEGIBLE]",
+  "word_count": 468,
+  "review_required": true,
+  "review_flags": [
+    "illegible_text"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 466,
+      "token_recall": 0.9678111587982833,
+      "token_precision": 0.9636752136752137,
+      "missing_tokens": {
+        "assll": 1,
+        "1": 1,
+        "fonn": 1,
+        "i": 1,
+        "st": 1,
+        "i028th": 1,
+        "col": 1,
+        "wltry": 1,
+        "theph": 1,
+        "nlform": 1,
+        "mifitary": 1,
+        "setvice": 1,
+        "mllitarles": 1,
+        "fnternotionot": 1,
+        "orianizations": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 465,
+      "token_recall": 0.9870967741935484,
+      "token_precision": 0.9807692307692307,
+      "missing_tokens": {
+        "mititary": 1,
+        "airbome": 1,
+        "ist": 1,
+        "assifl": 1,
+        "9": 1,
+        "2": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSll 1  )\n\n\n\n    the Royal Air Force; the Air Force; an Air Force pilot [controlled by the Royal Air Force]\n    the Syrian Arab Air and Air Defense Forces; the Air and Air Defense Forces; Air Defense units\n          [controlled by the Syrian Air and Air Defense Forces]; air defense guns and missiles [generic reference\n         to weapon types]\n    the Spanish Guardia Civil [the Spanish fonn of the proper name]; the Spanish Civil Guard [the English\n          equivalent for the proper name]; Spain's national police: the national police\n    the Barbados Coast Guard; the Coast Guard; the navy of Barbados\n    the Jamaica Air Wing; the Air Wing; Jamaica's air force: the air force\n   The Russian military has six combat arms: the Ground Forces. the Navy, the Air Forces, the Airborne\n    Troops, the Strategic Rocket Forces, and the Space Troops. In this structure, army is a generic reference:\n         the Russian Ground Forces: a Ground Forces unit; the Russian army: an army unit\nUse lowercase for shortened forms of individual unit names.\n   the I st Army: the army\n    the 6th Fleet: the fleet\n    the I028th Brigade; the brigade\n    I Corps: the corps\nUse lowercase----other than for proper names----for military services as a group. for general references to one\nkind of service in the plural form, or for the plural form of a military service type for more than one COl.Wltry.\n   the British military establishment\n  NATO naval forces; NATO navies\n   Central European air forces\n    British-supplied air force, naval, and ground equipment\n    but Greek and Turkish Navies; British. Indian. and French Air Forces [theph.nlform of\n         the common noun following the proper adjective portion of two or more proper names]\n   the armies of the United States and the United Kingdom\n\nU.S. Mifitary Services and Combatant Commands\nFor the U.S. military. use initial uppercase for Military Setvice(s) but lowercase for service(s), unified\ncommand(s), specified command(s), and combatant command(s).\nDo not capitalize these terms In connection with the mllitarles of other countries or for U.S.\ncommands below the combatant command level (except as part of the full name of a command).\n\nfnternotionot Orianizations\nCapitalize the full proper name of an international organization and its subelements: use lowercase\nfor shortened forms of the names and for use of the terms in general senses.\n    the UN General Assembly: the assembly\n    the International Bank for Reconstruction and Development; the bank\n    representatives from a number of international banks\n\nDiplomatic and Consular Units\nCapitalize the name of a specific embassy. mission, or consulate. Use lowercase for shortened forms\nof those words and for their use in general senses-except for U.S. diplomatic entities, which should\nappear with initial capitalization.\n   the British Embassy in Washington: the embassy\n    the French Consulate in New York; the consulate\n\n\n\n                                        65                              UNC ASSIFI   )",
+  "tesseract_ocr": "the Royal Air Force; the Air Force; an Air Force pilot [controlled by the Royal Air Force]\n\nthe Syrian Arab Air and Air Defense Forces; the Air and Air Defense Forces; Air Defense units\n[controlled by the Syrian Air and Air Defense Forces); air defense guns and missiles [generic reference\nto weapon types]\n\nthe Spanish Guardia Civil [the Spanish form of the proper name]; the Spanish Civil Guard [the English\nequivalent for the proper name]; Spain's national police; the national police\n\nthe Barbados Coast Guard; the Coast Guard; the navy of Barbados\n\nthe Jamaica Air Wing; the Air Wing; Jamaica's air force: the air force\n\nThe Russian mititary has six combat arms: the Ground Forces, the Navy, the Air Forces, the Airbome\nTroops, the Strategic Rocket Forces, and the Space Troops. In this structure, army is a generic reference:\n\nthe Russian Ground Forces; a Ground Forces unit; the Russian army; an army unit\n\nUse lowercase for shortened forms of individual unit names.\n\nthe Ist Army; the army\nthe 6th Fleet; the fleet\n\nthe 1028th Brigade; the brigade\n| Corps: the corps\n\nUse lowercase—other than for proper names—for military services as a group, for general references to one\nkind of service in the plural form, or for the plural form of a military service type for more than one country.\n\nthe British military establishment\n\nNATO naval forces; NATO navies\n\nCentral European air forces\n\nBritish-supplied air force, naval, and ground equipment\n\nbut Greek and Turkish Navies; British, Indian, and French Air Forces [the plural form of\n\nthe common noun following the proper adjective portion of two or more proper names]\nthe armies of the United States and the United Kingdom\n\nU.S. Military Services and Combatant Commands\n\nFor the U.S. military, use initial uppercase for Military Service(s) but lowercase for service(s), unified\ncommand(s), specified command(s), and combatant command(s).\n\nDo not capitalize these terms in connection with the militaries of other countries or for U.S.\ncommands below the combatant command level {except as part of the full name of a command).\n\nInternational Organizations\nCapitalize the full proper name of an international organization and its subelements; use lowercase\nfor shortened forms of the names and for use of the terms in general senses.\n\nthe UN General Assembly; the assembly\nthe International Bank for Reconstruction and Development; the bank\nrepresentatives from a number of international banks\n\nDiplomatic and Consular Units\n\nCapitalize the name of a specific embassy, mission, or consulate. Use lowercase for shortened forms\nof those words and for their use in general senses—except for U.S. diplomatic entities, which should\nappear with initial capitalization.\n\nthe British Embassy in Washington; the embassy\nthe French Consulate in New York; the consulate\n\n65\n\nUNC ASSIFL 9\n\nUNC ASSIFI\n\n2)",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2142,
+    "total_tokens": 5469,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 317.5669250488281
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 21.49,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    76,
+    77,
+    78
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

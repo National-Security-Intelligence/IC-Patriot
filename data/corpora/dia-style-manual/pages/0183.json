@@ -1,0 +1,116 @@
+{
+  "pdf_page": 183,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Header; left column top to bottom; middle column top to bottom; right column top to bottom; side tab and footer.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 7\n\ncome-off (adj, n)\ncome-on (adj, n)\ncome-out (n)\ncomeuppance\ncommand and control\ncommander in chief\ncommando(s)\ncommand post\ncommandwide\ncommingle\ncommit, -ted, -ting\ncommon law\ncommonplace\ncommon sense\ncommonweal\ncommonwealth\ncommunique\ncommunitywide\ncompanionship\ncompanywide\ncompel, -led, -ling\ncompendium,\n  compendiums\ncondominium,\n  condominiums\ncone-shaped (um)\nconference room\nconfidant (masculine\n  and feminine)\n  confident (sure)\nconfidence- and\n  security-building (um)\nconfidence-building (um)\nconfirmer\nconfrere\ncongressman at large\nconjurer\nconnecter\nconsignor\nconsomme\nconsortium, consortiums\nconsulter\ncontainer ship\ncontra (pref)\n  contra-acting\n  contradictor\n  contraindicate\n  contra-ion\n  rest one word\ncontrol, -lable, -led, -ling\nconverter\n\nconveyor\ncookoff (adj, n)\ncookout (adj, n)\ncookstove\ncoolheaded\ncooped-up (um)\ncopilot\ncopout (n)\ncop out (v)\ncopper-bottomed (um)\ncopper-colored (um)\ncopperhead\ncopper mine\ncopper miner\ncopperplate\ncopper-plated (um)\ncopperworker\ncopperworks\ncopycat\ncopydesk\ncopyedit\ncopyreader\ncopyright\ncoral-red (um)\ncork-lined (um)\ncorkscrew\ncorncob\ncornerpost\ncorn-fed (um)\ncorn-growing (um)\ncornhusk\ncornmeal\ncornstarch\ncorpsmember\ncorral, -led, -ling\ncost-effective (adj)\ncost-effectiveness\ncosto (cf)\n  all one word\ncost-of-living (um)\ncost-saving (um)\ncotton-growing (um)\ncotton mill\ncottonmouth (snake)\ncottonseed\ncoulee\ncouncilor (of council)\n  counselor (adviser)\ncounseled, -ing\ncountdown (adj, n)\ncounter (cf)\n\ncounteract\ncounterattack\ncounter checking (banking)\ncounter-countermeasures\ncounterintelligence\ncounter-off\ncounternarcotics\n  but counter-narcotics-\n  trafficking efforts\ncounterpropaganda\ncounterrebel\ncounterregime\ncounter septum\ncounterterrorism\n  but counter-\n  terrorism-finance\n  efforts (etc)\n  rest one word\ncountry-born (um)\ncountry-bred (um)\ncountryside\ncountry-western\ncountrywide\ncoup de grace, coups de grace\ncoup d'etat, coups d'etat\ncoupe\ncoursework\ncourt-martial\ncourtship\ncousin-in-law\ncoveralls\ncovername\ncover term\ncoverup (adj, n)\ncover up (v)\ncowcatcher\ncowhand\ncowherd\ncowhide\ncowpath\ncowpen\ncozy\ncrackdown (adj, n)\ncrack down (v)\ncrackup (adj, n)\ncraneway\ncranio (cf)\n  all one word\ncrankcase\ncrank-driven (um)\ncrankshaft\n\nUNCLASSIFIED\n170",
+  "word_count": 297,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 302,
+      "token_recall": 0.9503311258278145,
+      "token_precision": 0.9663299663299664,
+      "missing_tokens": {
+        "uncl": 1,
+        "assll": 1,
+        "11": 1,
+        "cook": 1,
+        "stove": 1,
+        "counterterrorisrn": 1,
+        "terrorisrn": 1,
+        "d": 1,
+        "ollone": 1,
+        "cow": 1,
+        "pen": 1,
+        "a": 1,
+        "lone": 1,
+        "unci": 1,
+        "assifie": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 298,
+      "token_recall": 0.9932885906040269,
+      "token_precision": 0.9966329966329966,
+      "missing_tokens": {
+        "unci": 1,
+        "assifiedd": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSll 11 [)\n\n      CHAPTER 7\n\n\n                come-off (adj, n)                conveyor                         counteract\n              come-on (adj, n)                 cookoff (adj, n)                     counterattack\n              come-out (n)                   cookout (adj, n)                   counter checking (banking)\n              comeuppance                 cook stove                        counter-countermeasures\n             command and control            coolheaded                          counterintelligence\n              commander in chief             cooped-up (um)                    counter-off\n               commando(s)                      copilot                             counternarcotics\n             command post                 copout (n)                           but counter-narcotics·\n              commandwide                 cop out (v)                               trafficking efforts\n               commingle                     copper-bottomed (um)            counterpropaganda\n               commit, -ted, -ting               copper-colored (um)               counterrebel\n            common law                   copperhead                      counterregime\n              commonplace                  copper mine                      counter septum\n            common sense                 copper miner                       counterterrorisrn\n              commonweal                    copperplate                          but counter-\n              commonwealth                  copper-plated (um)                    terrorisrn-finance\n              communique                   copperworker                         efforts (etc)\n               communitywide                copperworks                              rest one word\n                companionship                   copycat                         country-born (um)\n              companywide                  copydesk                       country-bred (um)\n                compel. -led, -ling                copyedit                         countryside\n               compendium,                   copyreader                     country-western\n                compendiums                   copyright                      countrywide\n               condominium,                     coral-red (um)                 coup de grace, coups de grace\n                 condominiums                   cork-lined (um)                coup d'etat, coups d'etat\n                cone-shaped (um)               corkscrew                    coupe\n                conference room               corncob                      coursework\n                  confidant (masculine             cornerpost                        court-martial\n                  and feminine)                 corn-fed (um)                     courtship\n                   confident (sure)                corn-growing (um)                cousin-in-law\n                 confidence- and                 cornhusk                           coveralls\n                     security-building (um)          cornmeal                     covername\n                  confidence-building (um)          cornstarch                      cover term\n                confirmer                    corpsmember                  coverup (adj, n)\n                 confrere                            corral, -led, -ling                 cover up (v)\n                congressman at large               cost-effective (adj)               cowcatcher\n                 conjurer                           cost-effectiveness              cowhand\n                connecter                       costo (cf)                    cowherd\n                 consignor                            ollone word                   cowhide\n             consomme                           cost-of-living (um)              cowpath\n                 consortium, consortiums          cost-saving (um)              cow pen\n                  consulter                       cotton-growing (um)             cozy\n                 container ship                   cotton mill                    crackdown (adj, n)\n                 contra (pref)                   cottonmouth (snake)             crack down (v)\n                   contra ·acting                  cottonseed                      crackup (adj, n)\n                   contradictor                   coulee                        craneway\n                    contraindicate                   councilor (of council)              cranio (cf)\n                    contra-ion                       counselor (adviser)                 a/lone word\n                        rest one word                    counseled, -Ing                   crankcase\n                   control, -lable, -led, -ling         countdown (adj, n)                crank-driven (um)\n                 converter                       counter (cf)                      crankshaft\n\n\n\n\nUNCI ASSIFIE D                                         170",
+  "tesseract_ocr": "UNCLASSIFIED\n\nCHAPTER 7\n\nUNCI ASSIFIEDD\n\ncome-off (adj, n)\ncome-on (adj, n)\ncome-out (n)\ncomeuppance\ncommand and control\ncommander in chief\ncommando(s)\ncommand post\ncommandwide\ncommingle\ncommit, -ted, -ting\ncommon law\ncommonplace\ncommon sense\ncommonweal\ncommonwealth\ncommunique\ncommunitywide\ncompanionship\ncompanywide\ncompel, -led, -ling\ncompendium,\ncompendiums\ncondominium,\ncondominiums\ncone-shaped (um)\nconference room\nconfidant (masculine\nand feminine)\nconfident (sure)\nconfidence- and\nsecurity-building (um)\nconfidence-building (um)\nconfirmer\nconfrere\ncongressman at large\nconjurer\nconnecter\nconsignor\nconsomme\nconsortium, consortiums\nconsulter\ncontainer ship\ncontra (pref)\ncontra-acting\ncontradictor\ncontraindicate\ncontra-ion\nrest one word\ncontrol, -lable, -led, -ling\nconverter\n\nconveyor\ncookoff (adj, n)\ncookout (adj, n)\ncookstove\ncoolheaded\ncooped-up (um)\ncopilot\ncopout (n)\ncop out (v)\ncopper-bottomed (um)\ncopper-colored (um)\ncopperhead\ncopper mine\ncopper miner\ncopperplate\ncopper-plated (um)\ncopperworker\ncopperworks\ncopycat\ncopydesk\ncopyedit\ncopyreader\ncopyright\ncoral-red (um)\ncork-lined (um)\ncorkscrew\ncorncob\ncornerpost\ncorn-fed (um)\ncorn-growing (um)\ncornhusk\ncornmeal\ncornstarch\ncorpsmember\ncorral, -led, -ling\ncost-effective (adj)\ncost-effectiveness\ncosto (cf)\nall one word\ncost-of-living (um)\ncost-saving (um)\ncotton-growing (um)\ncotton mill\ncottonmouth (snake)\ncottonseed\ncoulee\ncouncilor (of council)\ncounselor (adviser)\ncounseled, -ing\ncountdown (adj, n)\ncounter (cf)\n\n170\n\ncounteract\ncounterattack\ncounter checking (banking)\ncounter-countermeasures\ncounterintelligence\ncounter-off\ncounternarcotics\nbut counter-narcotics-\ntrafficking efforts\ncounterpropaganda\ncounterrebel\ncounterregime\ncounter septum\ncounterterrorism\nbut counter-\nterrorism-finance\nefforts (etc)\nrest one word\ncountry-born (um)\ncountry-bred (um)\ncountryside\ncountry-western\ncountrywide\ncoup de grace, coups de grace\ncoup d'etat, coups d’etat\ncoupe\ncoursework\ncourt-martial\ncourtship\ncousin-in-law\ncoveralls\ncovername\ncover term\ncoverup (adj, n)\ncover up (v)\ncowcatcher\ncowhand\ncowherd\ncowhide\ncowpath\ncowpen\ncozy\ncrackdown (adj, n)\ncrack down (v)\ncrackup (adj, n)\ncraneway\ncranio (cf)\nall one word\ncrankcase\ncrank-driven (um)\ncrankshaft",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 2336,
+    "completion_tokens": 1652,
+    "total_tokens": 3988,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 237.08509826660156
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 16.18,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    182,
+    183
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNCLASSIFIED\n\nCHAPTER 7\n\ncome-off (adj, n)\tconveyor\tcounteract\ncome-on (adj, n)\tcookoff (adj, n)\tcounterattack\ncome-out (n)\tcookout (adj, n)\tcounter checking (banking)\ncomeuppance\tcookstove\tcounter-countermeasures\ncommand and control\tcoolheaded\tcounterintelligence\ncommander in chief\tcooped-up (um)\tcounter-off\ncommando(s)\tcopilot\tcountermarcotics\ncommand post\tcopout (n)\t  but counter-narcotics-\ncommandwide\tcop out (v)\t  trafficking efforts\ncommingle\tcopper-bottomed (um)\tcounterpropaganda\ncommit, -ted, -ting\tcopper-colored (um)\tcounterrebel\ncommon law\tcopperhead\tcounterregime\ncommonplace\tcopper mine\tcounter septum\ncommon sense\tcopper miner\tcounterterrorism\ncommonweal\tcopperplate\t  but counter-\ncommonwealth\tcopper-plated (um)\t  terrorism-finance\ncommunique\tcopperworker\t  efforts (etc)\ncommunitywide\tcopperworks\t  rest one word\ncompanionship\tcopycat\tcountry-born (um)\ncompanywide\tcopydesk\tcountry-bred (um)\ncompel, -led, -ling\tcopyedit\tcountryside\ncompendium,\tcopyreader\tcountry-western\n  compendiums\tcopyright\tcountrywide\ncondominium,\tcoral-red (um)\tcoup de grace, coups de grace\n  condominiums\tcork-lined (um)\tcoup d'etat, coups d'etat\ncone-shaped (um)\tcorkscrew\tcoupe\nconference room\tcorncob\tcoursework\nconfidant (masculine\tcornerpost\tcourt-martial\n  and feminine)\tcorn-fed (um)\tcourtship\n  confident (sure)\tcorn-growing (um)\tcousin-in-law\nconfidence- and\tcornhusk\tcoveralls\n  security-building (um)\tcornmeal\tcover name\nconfidence-building (um)\tcornstarch\tcover term\nconfirmer\tcorpsmember\tcoverup (adj, n)\nconfrere\tcorral, -led, -ling\tcover up (v)\ncongressman at large\tcost-effective (adj)\tcowcatcher\nconjurer\tcost-effectiveness\tcowhand\nconnecter\tcosto (cf)\tcowherd\nconsignor\t  all one word\tcowhide\nconsomme\tcost-of-living (um)\tcowpath\nconsortium, consortiums\tcost-saving (um)\tcowpen\nconsulter\tcotton-growing (um)\tcozy\ncontainer ship\tcotton mill\tcrackdown (adj, n)\ncontra (pref)\tcottonmouth (snake)\tcrack down (v)\n  contra-acting\tcottonseed\tcrackup (adj, n)\n  contradictor\tcoulee\tcraneway\n  contraindicate\tcouncilor (of council)\tcranio (cf)\n  contra-ion\t  counselor (adviser)\t  all one word\n  rest one word\tcounseled, -ing\tcrankcase\ncontrol, -lable, -led, -ling\tcountdown (adj, n)\tcrank-driven (um)\nconverter\tcounter (cf)\tcrankshaft\n\nUNCLASSIFIED\n170",
+  "before_column_repair_text": "UNCLASSIFIED\n\nCHAPTER 7\n\ncome-off (adj, n)\tconveyor\tcounteract\ncome-on (adj, n)\tcookoff (adj, n)\tcounterattack\ncome-out (n)\tcookout (adj, n)\tcounter checking (banking)\ncomeuppance\tcookstove\tcounter-countermeasures\ncommand and control\tcoolheaded\tcounterintelligence\ncommander in chief\tcooped-up (um)\tcounter-off\ncommando(s)\tcopilot\tcountermarcotics\ncommand post\tcopout (n)\t  but counter-narcotics-\ncommandwide\tcop out (v)\t  trafficking efforts\ncommingle\tcopper-bottomed (um)\tcounterpropaganda\ncommit, -ted, -ting\tcopper-colored (um)\tcounterrebel\ncommon law\tcopperhead\tcounterregime\ncommonplace\tcopper mine\tcounter septum\ncommon sense\tcopper miner\tcounterterrorism\ncommonweal\tcopperplate\t  but counter-\ncommonwealth\tcopper-plated (um)\t  terrorism-finance\ncommunique\tcopperworker\t  efforts (etc)\ncommunitywide\tcopperworks\t  rest one word\ncompanionship\tcopycat\tcountry-born (um)\ncompanywide\tcopydesk\tcountry-bred (um)\ncompel, -led, -ling\tcopyedit\tcountryside\ncompendium,\tcopyreader\tcountry-western\n  compendiums\tcopyright\tcountrywide\ncondominium,\tcoral-red (um)\tcoup de grace, coups de grace\n  condominiums\tcork-lined (um)\tcoup d'etat, coups d'etat\ncone-shaped (um)\tcorkscrew\tcoupe\nconference room\tcorncob\tcoursework\nconfidant (masculine\tcornerpost\tcourt-martial\n  and feminine)\tcorn-fed (um)\tcourtship\n  confident (sure)\tcorn-growing (um)\tcousin-in-law\nconfidence- and\tcornhusk\tcoveralls\n  security-building (um)\tcornmeal\tcover name\nconfidence-building (um)\tcornstarch\tcover term\nconfirmer\tcorpsmember\tcoverup (adj, n)\nconfrere\tcorral, -led, -ling\tcover up (v)\ncongressman at large\tcost-effective (adj)\tcowcatcher\nconjurer\tcost-effectiveness\tcowhand\nconnecter\tcosto (cf)\tcowherd\nconsignor\t  all one word\tcowhide\nconsomme\tcost-of-living (um)\tcowpath\nconsortium, consortiums\tcost-saving (um)\tcowpen\nconsulter\tcotton-growing (um)\tcozy\ncontainer ship\tcotton mill\tcrackdown (adj, n)\ncontra (pref)\tcottonmouth (snake)\tcrack down (v)\n  contra-acting\tcottonseed\tcrackup (adj, n)\n  contradictor\tcoulee\tcraneway\n  contraindicate\tcouncilor (of council)\tcranio (cf)\n  contra-ion\t  counselor (adviser)\t  all one word\n  rest one word\tcounseled, -ing\tcrankcase\ncontrol, -lable, -led, -ling\tcountdown (adj, n)\tcrank-driven (um)\nconverter\tcounter (cf)\tcrankshaft\n\nUNCLASSIFIED\n170",
+  "column_repair": {
+    "method": "three_independent_image_crops",
+    "columns": [
+      {
+        "column": 1,
+        "text": "come-off (adj, n)\ncome-on (adj, n)\ncome-out (n)\ncomeuppance\ncommand and control\ncommander in chief\ncommando(s)\ncommand post\ncommandwide\ncommingle\ncommit, -ted, -ting\ncommon law\ncommonplace\ncommon sense\ncommonweal\ncommonwealth\ncommunique\ncommunitywide\ncompanionship\ncompanywide\ncompel, -led, -ling\ncompendium,\n  compendiums\ncondominium,\n  condominiums\ncone-shaped (um)\nconference room\nconfidant (masculine\n  and feminine)\n  confident (sure)\nconfidence- and\n  security-building (um)\nconfidence-building (um)\nconfirmer\nconfrere\ncongressman at large\nconjurer\nconnecter\nconsignor\nconsomme\nconsortium, consortiums\nconsulter\ncontainer ship\ncontra (pref)\n  contra-acting\n  contradictor\n  contraindicate\n  contra-ion\n  rest one word\ncontrol, -lable, -led, -ling\nconverter"
+      },
+      {
+        "column": 2,
+        "text": "conveyor\ncookoff (adj, n)\ncookout (adj, n)\ncookstove\ncoolheaded\ncooped-up (um)\ncopilot\ncopout (n)\ncop out (v)\ncopper-bottomed (um)\ncopper-colored (um)\ncopperhead\ncopper mine\ncopper miner\ncopperplate\ncopper-plated (um)\ncopperworker\ncopperworks\ncopycat\ncopydesk\ncopyedit\ncopyreader\ncopyright\ncoral-red (um)\ncork-lined (um)\ncorkscrew\ncorncob\ncornerpost\ncorn-fed (um)\ncorn-growing (um)\ncornhusk\ncornmeal\ncornstarch\ncorpsmember\ncorral, -led, -ling\ncost-effective (adj)\ncost-effectiveness\ncosto (cf)\n  all one word\ncost-of-living (um)\ncost-saving (um)\ncotton-growing (um)\ncotton mill\ncottonmouth (snake)\ncottonseed\ncoulee\ncouncilor (of council)\n  counselor (adviser)\ncounseled, -ing\ncountdown (adj, n)\ncounter (cf)"
+      },
+      {
+        "column": 3,
+        "text": "counteract\ncounterattack\ncounter checking (banking)\ncounter-countermeasures\ncounterintelligence\ncounter-off\ncounternarcotics\n  but counter-narcotics-\n  trafficking efforts\ncounterpropaganda\ncounterrebel\ncounterregime\ncounter septum\ncounterterrorism\n  but counter-\n  terrorism-finance\n  efforts (etc)\n  rest one word\ncountry-born (um)\ncountry-bred (um)\ncountryside\ncountry-western\ncountrywide\ncoup de grace, coups de grace\ncoup d'etat, coups d'etat\ncoupe\ncoursework\ncourt-martial\ncourtship\ncousin-in-law\ncoveralls\ncovername\ncover term\ncoverup (adj, n)\ncover up (v)\ncowcatcher\ncowhand\ncowherd\ncowhide\ncowpath\ncowpen\ncozy\ncrackdown (adj, n)\ncrack down (v)\ncrackup (adj, n)\ncraneway\ncranio (cf)\n  all one word\ncrankcase\ncrank-driven (um)\ncrankshaft"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2809,
+      "completion_tokens": 793,
+      "total_tokens": 3602,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "neurons": 163.11819458007812
+    },
+    "finish_reason": "stop",
+    "crop_boxes": [
+      [
+        108,
+        85,
+        248,
+        700
+      ],
+      [
+        248,
+        85,
+        378,
+        700
+      ],
+      [
+        378,
+        85,
+        562,
+        700
+      ]
+    ]
+  }
+}

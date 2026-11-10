@@ -1,0 +1,88 @@
+{
+  "pdf_page": 59,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation list with chapter heading. Header and footer text present.",
+  "text": "UNC ASSIFI D\n\nCHAPTER 2\n\nP\nP5\tpermanent five members of the UN Security Council (United States, United Kingdom, France, China, Russia)\nP5+1\tpermanent five members of the UN Security Council plus Germany\nPA\tPalestinian Authority; probability of arrival\nPAL\tpermissive action link\nPAP\tPeople's Armed Police [China]\nPAR\tprecision-approach radar; phased-array radar\nPatriot†\tphased-array tracking radar intercept on target\nPAWS\tPhased-Array Warning System\nPB\tpatrol boat\nPBA\tair-cushion patrol boat\nPBD\tdrone patrol boat\nPBG\tguided-missile patrol boat\nPBH\thydrofoil patrol boat\nPBR\triver patrol craft\nPBT\ttraining patrol boat\nPBV\tpostboost vehicle\nPC\tpersonal computer; coastal patrol craft\nPCF\tfast patrol craft\nPCFA\tfast air-cushion patrol craft\nPCFG\tfast guided-missile patrol craft\nPCFH\tfast hydrofoil patrol craft\nPCFS\tfire-support patrol craft\nPCH\thydrofoil patrol craft\nPCS\tpermanent change of station\nPD\tprobability of damage; pulse duration\n\nPDA\tpersonal digital assistant\nPDB\tPresident's Daily Brief\nPDF\tportable document format\nPED\tpersonal electronic device\npenaid\tpenetration aid\nPFLP\tPopular Front for the Liberation of Palestine\nPFLP-GC\tPopular Front for the Liberation of Palestine–General Command\nPFP\tPartnership for Peace\nPG\tpatrol combatant\nPGG\tguided-missile patrol combatant\nPGGA\tair-cushion guided-missile patrol combatant\nPGH\thydrofoil patrol combatant\nPGM\tprecision-guided munition\nPh.D.\tdoctor of philosophy\nPHM\tpatrol combatant missile (hydrofoil) [hydrofoil guided-missile patrol combatant]\nPHOTINT*\tphotographic intelligence\nPIJ\tPalestine Islamic Jihad\nPIR\tpassive infrared; priority intelligence requirement\nPII\tpersonally identifiable information\nPKI\tpublic key infrastructure\nPKK\t[former] Kurdistan Workers' Party [see KGK]\nPKO\tpeacekeeping operation\nPLA\tPeople's Liberation Army [China]\nPLF\tPalestine Liberation Front\nPLO\tPalestine Liberation Organization\nplt\tplatoon\np/m\tpart(s) per million\nPM*\tpost meridian (after noon)\n\nUNCI ASSIFI D\n46",
+  "word_count": 292,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 294,
+      "token_recall": 0.9251700680272109,
+      "token_precision": 0.9315068493150684,
+      "missing_tokens": {
+        "ps": 2,
+        "dncl": 1,
+        "assll": 1,
+        "if": 1,
+        "poa": 1,
+        "pob": 1,
+        "i": 1,
+        "patroi": 1,
+        "guid": 1,
+        "ed": 1,
+        "pacrol": 1,
+        "photinp": 1,
+        "p8g": 1,
+        "plj": 1,
+        "p8h": 1,
+        "pst": 1,
+        "pll": 1,
+        "infor": 1,
+        "mation": 1,
+        "pit": 1,
+        "assifll": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 287,
+      "token_recall": 0.9407665505226481,
+      "token_precision": 0.9246575342465754,
+      "missing_tokens": {
+        "ps": 2,
+        "unclassif": 1,
+        "ie": 1,
+        "i": 1,
+        "p8t": 1,
+        "pbyv": 1,
+        "assifif": 1,
+        "id": 1,
+        "pi": 1,
+        "pil": 1,
+        "pit": 1,
+        "fhydrofoll": 1,
+        "guid": 1,
+        "ed": 1,
+        "infor": 1,
+        "mation": 1
+      }
+    }
+  },
+  "embedded_ocr": "dNCl ASSll If  )\n\n      CHAPTER 2\n\n\n                                               POA             personal digital assistant        p\n                                                POB              President's Daily Brief\n               PS             permanent five members\n                                                  PDF             portable document format                                of the UN Security Council\n                                   (United States, United          PED             personal electronic device\n                                Kingdom, France,                                                                   penaid           penetration aid\n                                   China, Russia)\n                                                           PFLP            Popular Front for the\n                PS+I           permanent five members                                                                                            Liberation of Palestine\n                                of the UN Security Council\n                                                       PFLP-GC        Popular Front for the                                     plus Germany\n                                                                                            Liberation of Palestine-\n             PA                 Palestinian Authority;                                                                                 General Command\n                                      probability of arrival\n                                                            PFP              Partnership for Peace\n              PAL              permissive action link\n                                                PG                patrOI combatant\n             PAP               People's Armed\n                                             PGG             guided-missile                                      Police [China]\n                                                                                               patrol combatant\n             PAR              precision-approach radar;\n                                            PGGA            air-cushion guided-missile                                  phased-array radar\n                                                                                               patrol combatant\n                    Patriot!          phased-array tracking radar\n                                              PGH              hydrofoil patrol combatant                                      intercept on target\n                                            PGM             precision-guided munition           PAWS           Phased-Array\n                              Warning System                   Ph.D.           doctor of philosophy\n              PB                patrol boat                PHM              patrol combatant missile\n                                                                                                 (hydrofoil) [hydrofoil guid-             PBA              air-cushion patrol boat\n                                                                                                          ed-missile pacrol combatant]\n            PBD           drone patrol boat\n                                             PHOTINP      photographic intelligence\n            P8G              guided-missile patrol boat\n                                                                                              Plj                 Palestine Islamic Jihad\n             P8H              hydrofoil patrol boat\n                                                                    PIR               passive infrared; priority\n             PBR               river patrol craft                                                                                                     intelligence requirement\n             PST               training patrol boat                                                                                              Pll                personally identifiable infor-\n             PBV             postboost vehicle                                 mation\n            PC               personal computer;                PKI                public key infrastructure\n                                     coastal patrol craft                                                    PKK               [former] Kurdistan Workers'\n             PCF                fast patrol craft                                       Party [see KGK]\n             PCFA              fast air-cushion patrol craft       PKO            peacekeeping operation\n            PCFG              fast guided-missile             PLA              People's Liberation\n                                     patrol craft                               Army [China]\n             PCFH              fast hydrofoil patrol craft          PLF                Palestine Liberation Front\n              PCFS             fire-support patrol craft         PLO               Palestine Liberation\n                                                                                       Organization           PCH              hydrofoil patrol craft\n                                                                                   pit              platoon             PCS            permanent change of station\n                                                   p/m               part(s) per million            PD                probability of damage;\n                                    pulse duration                PM\"             post meridian (after noon)\n\n\n\n\nUNCI ASSIFll D                                        46",
+  "tesseract_ocr": "UNCLASSIF IE >\n\nCHAPTER 2\n\nP\n\nPS\n\nPS+I\n\nPA\n\nPAL\nPAP\n\nPAR\nPatriot!\n\nPAWS\n\nPBA\nPBD\n\nPBH\nPBR\nP8T\nPBYV\n\nPCF\nPCFA\nPCFG\n\nPCFH\nPCFS\nPCH\nPCS\nPD\n\nUNCI ASSIFIF ID\n\npermanent five members\nof the UN Security Council\n(United States, United\nKingdom, France,\n\nChina, Russia)\n\npermanent five members\nof the UN Security Council\nplus Germany\n\nPalestinian Authority;\nprobability of arrival\n\npermissive action link\n\nPeople’s Armed\nPolice [China]\n\nprecision-approach radar;\nphased-array radar\n\nphased-array tracking radar\nintercept on target\n\nPhased-Array\nWarning System\n\npatrol boat\n\nair-cushion patrol boat\ndrone patrol boat\nguided-missile patrol boat\nhydrofoil patrol boat\nriver patrol craft\n\ntraining patrol boat\npostboost vehicle\n\npersonal computer;\ncoastal patrol craft\n\nfast patrol craft\nfast air-cushion patrol craft\n\nfast guided-missile\npatrol craft\n\nfast hydrofoil patrol craft\nfire-support patrol craft\nhydrofoil patrol craft\npermanent change of station\n\nprobability of damage;\npulse duration\n\n46\n\nPDA\nPDB\nPDF\nPED\n\nPFLP\n\nPFLP-GC\n\nPFP\n\nPGG\n\nPGGA\n\nPGH\n\nPGM\nPh.D.\nPHM\n\nPHOTINT®\nPi\nPIR\n\nPil\n\nPKI\nPKK\n\nPKO\nPLA\n\nPLF\nPLO\n\npit\np/m\n\npersonal digital assistant\nPresident's Daily Brief\nportable document format\npersonal electronic device\nPenetration aid\n\nPopular Front for the\nLiberation of Palestine\n\nPopular Front for the\nLiberation of Palestine—\nGeneral Command\n\nPartnership for Peace\npatrol combatant\n\nguided-missile\npatrol combatant\n\nair-cushion guided-missile\npatrol combatant\n\nhydrofoil patrol combatant\nprecision-guided munition\ndoctor of philosophy\n\npatrol combatant missile\n\n(hydrofoil) fhydrofoll guid-\ned-missile patrol combatant]\n\nphotographic intelligence\nPalestine Islamic Jihad\npassive infrared; priority\nintelligence requirement\n\npersonally identifiable infor-\nmation\n\npublic key infrastructure\n\n[former] Kurdistan Workers’\nParty {see KGK]\n\npeacekeeping operation\nPeople’s Liberation\n\nArmy [China]\n\nPalestine Liberation Front\n\nPalestine Liberation\nOrganization\n\nplatoon\npart(s) per million\n\npost meridian (after noon)",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 3761,
+    "total_tokens": 7088,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 495.8956604003906
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 28.72,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    58,
+    59,
+    60
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

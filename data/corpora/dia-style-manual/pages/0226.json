@@ -1,0 +1,88 @@
+{
+  "pdf_page": 226,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header and footer; sidebar tab on right edge.",
+  "text": "UNC ASSIFI D\n\ntrouble-free (um)\ntroublemaking\ntroubleshooter\ntroublesome\ntrouble spot\ntroweled, -ing\ntruckborne\ntruckdriver\n   but delivery truck driver (etc)\ntruckline\ntruckload\ntruckstop\ntruck tractor\ntruck trailer\ntrue-blue (um)\ntrunkline\ntry-on (adj, n)\ntryout (adj, n)\nT-scale (score)\nT-shape (n)\nT-shaped\nT-shirt\nT-square\ntube-fed\ntube-feed (v)\ntugboat\ntug of war\ntuneup (adj, n)\ntune up (v)\ntunnel-boring (um)\ntunneled, -ing\ntunneler\ntunnel-shaped (um)\nturbo (cf)\n   turbo-ramjet (um)\n   rest one word\nturf-covered (um)\nTurko-Greek (etc)\nturnabout (adj, n)\nturn about (v)\nturnaround (adj, n)\nturn around (v)\nturnback (adj, n)\nturn back (v)\nturnbuckle\nturncoat\nturndown (adj, n)\nturn down (v)\nturned-back (um)\nturned-down (um)\nturned-in (um)\nturned-on (um)\nturned-out (um)\nturned-over (um)\nturn-in (adj, n)\nturn in (v)\nturnkey\nturnoff (adj, n)\nturn off (v)\nturnout (adj, n)\nturn out (v)\nturnover (adj, n)\nturn over (v)\nturnpike\nturnscrew\nturnstile\nturntable\nturn-to (n)\nturnup (adj, n)\nturret deck\nturret gun\nturret ship\nturtleback\ntwelve-fold\ntwenty-first\ntwentyfold\ntwenty-one\ntwice-born (um)\ntwice-told (um)\ntwice-reviewed\ntwin boat\ntwin-engine (adj)\ntwin-jet (adj)\ntwin-motor (um)\ntwin-screw (adj)\ntwo-a-day (um)\ntwo-faced (um)\ntwofold\ntwo-handed (um)\ntwopenny (nail)\ntwo-piece (adj)\ntwo-ply (um)\ntwo-seater\ntwo-sided (um)\ntwosome\ntwo-striper\ntwo-thirds\ntwo-up (adj, n)\ntwo-way (adj)\ntwo-wheeler\ntypecase\ntypecast\ntypeface\ntypescript\ntypeset\ntypesetting\ntypewrite (v)\ntypewriting\ntypo (cf)\n   all one word\ntyro\n\nU\nU-boat\nU-cut\nUighur\nulama (variant of ulema)\nulema\nultra (pref)\n   ultra-ambitious\n   ultra-atomic\n   ultra-English (etc)\n   ultrahigh frequency (n)\n   ultrahigh-frequency (adj)\n   ultrahigh-performance (adj)\n   ultrahigh-speed (adj)\n   ultrahigh-voltage (adj)\n   ultra-large-scale (adj)\n   ultralow frequency (n)\n   ultralow-frequency (adj)\nultraorthodox\nultrarightwing\nultrashortwave\nultrasonic\nultraviolet\n   rest one word\nU-magnet\nun (pref)\n   un-American (etc)\n   unapparent\n   uncalled-for (um)\n   undamaged\n   unheard-of (um)\n   un-ionized (um)\n   unMIRVed\n   unself-conscious\n   unsent-for (um)\n   unthought-of (um)\n   rest one word\nunder (pref)\n   underage (deficit) (n)\n   underage (too young) (adj, n)\n   under contract\n\nSpelling and\nCompounding\n\n213\nUNC ASSIFI D",
+  "word_count": 359,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 359,
+      "token_recall": 0.9665738161559888,
+      "token_precision": 0.9665738161559888,
+      "missing_tokens": {
+        "tum": 3,
+        "assif": 1,
+        "trucks": 1,
+        "top": 1,
+        "u": 1,
+        "screw": 1,
+        "ema": 1,
+        "ultra": 1,
+        "orthodox": 1,
+        "tumback": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 351,
+      "token_recall": 0.9971509971509972,
+      "token_precision": 0.9749303621169917,
+      "missing_tokens": {
+        "assif": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSif    )\n\n\n\ntrouble-free (um)                turned-on (um)                   typeface\ntroublemaking                   turned-out (um)                   typescript\ntroubleshooter                  turned-over (um)                 typeset\ntroublesome                       turn-in (adj, n)                     typesetting\ntrouble spot                      turn in (v)                       typewrite (v)\ntroweled, -Ing                    turnkey                          typewriting\ntruckborne                        turnoff (adj, n)                  typo (cf)\ntruckdriver                       turn off (v)                                      all one word\n  but delivery truck driver (etc)    turnout (adj, n)                   tyro\ntruckline                          turn out (v)\ntruckload                       turnover (adj, n)trucks top                         turn over (v)       u\ntruck tractor                     turnpike                      U-boat\ntruck trailer                       turn screw                      U-cut\ntrue-blue (um)                       turnstile                        Uighur\ntrunkline                          turntable                      ulama (variant of u/ema)\ntry-on (adj, n)                     turn-to (n)                     ulema\ntryout (adj, n)                   turnup (adj, n)                       ultra (pref)\nT-scale (score)                     turret deck                         ultra-ambitious\nT-shape (n)                        turret gun                          ultra-atomic\nT-shaped                          turret ship                            ultra-English (etc)\nT-shirt                            turtleback                            ultrahigh frequency (n)\nT-square                          twelve-fold                         ultrahigh-frequency (adj)\ntube-fed                           twenty-first                       ultrahigh-performance (adj)\ntube-feed (v)                     twentyfold                         ultrahigh-speed (adj)\ntugboat                        twenty-one                          ultrahigh-voltage (adj)\ntug of war                       twice-born (um)                      ultra-large-scale (adj)\ntuneup (adj. n)                     twice-told (um)                     ultralow frequency (n)\ntune up (v)                       twice -reviewed                    ultralow-frequency (adj)\ntunnel-boring (um)               twin boat                              ultra orthodox\ntunneled, -Ing                    twin-engine (adj)                    ultrarightwing\ntunneler                           twin-jet (adj)                      ultrashortwave\ntunnel-shaped (um)              twin-motor (um)                     ultrasonic\nturbo (cf)                       twin-screw (adj)                       ultraviolet\n  turbo-ramjet (um)             two-a-day (um)                          rest one word\n  rest one word                   two-faced (um)                U-magnet\nturf-covered (um)                twofold                       un (pref)\nTurko-Greek (etc)              two-handed (um)                 un-American (etc)\nturnabout (adj, n)              twopenny (nail)                   unapparent\ntum about (v)                   two-piece (adj)                      uncalled-for (um)\nturnaround (adj, n)               two·ply (um)                   undamaged\nturn around (v)                  two-seater                       unheard-of (um)\ntumback (adj, n)                 two-sided (um)                     un-ionized (um)\ntum back (v)                 twosome                      unMIRVed\nturnbuckle                       two-striper                         unself-conscious\nturncoat                         two-thirds                          unsent-for (um)\nturndown (adj, n)               two-up (adj, n)                    unthought-of (um)\ntum down (v)                 two-way (adj)                            rest one word\nturned-back (um)               two-wheeler                  under (pref)\nturned-down (um)               typecase                        underage (deficit) (n)\nturned-in (um)                    typecast                         underage (too young) (adj, n)\n                                                             under contract\n\n\n\n\n                                     213                               UNC ASSIFI D",
+  "tesseract_ocr": "trouble-free (um)\ntroublemaking\ntroubleshooter\ntroublesome\ntrouble spot\ntroweled, -ing\ntruckborne\ntruckdriver\n\nbut delivery truck driver (etc)\ntruckline\ntruckload\ntruckstop\ntruck tractor\ntruck trailer\ntrue-blue (um)\ntrunkline\ntry-on (adj, n)\ntryout (adj, n)\nT-scale (score)\nT-shape (n)\nT-shaped\nT-shirt\nT-square\ntube-fed\ntube-feed (v)\n\ntuneup (adj, n)\ntune up (v)\ntunnel-boring (um)\ntunneled, -ing\ntunneler\ntunnel-shaped (um)\nturbo (cf)\nturbo-ramjet (um)\nrest one word\nturf-covered (um)\nTurko-Greek (etc)\nturnabout (adj, n)\nturn about (v)\nturnaround (adj, n)\nturn around (v)\nturnback (adj, n)\nturn back (v)\nturnbuckle\nturncoat\nturndown (adj, n)\nturn down (v)\nturned-back (um)\nturned-down (um)\nturned-in (um)\n\nturned-on (um)\nturned-out (um)\nturned-over (um)\nturn-in (adj, n)\nturn in (v)\nturnkey\n\nturnoff (adj, n)\nturn off (v)\nturnout (adj, n)\nturn out (v)\nturnover (adj, n)\nturn over (v)\nturnpike\nturnscrew\nturnstile\nturntable\nturn-to (n)\nturnup (adj, n)\nturret deck\nturret gun\nturret ship\nturtleback\ntwelve-fold\ntwenty-first\ntwentyfold\ntwenty-one\ntwice-born (um)\ntwice-told (um)\ntwice-reviewed\ntwin boat\ntwin-engine (adj)\ntwin-jet (adj)\ntwin-motor (um)\ntwin-screw (adj)\ntwo-a-day (um)\ntwo-faced (um)\ntwofold\ntwo-handed (um)\ntwopenny (nail)\ntwo-piece (adj)\ntwo-ply (um)\ntwo-seater\ntwo-sided (um)\ntwosome\ntwo-striper\ntwo-thirds\ntwo-up (adj, n)\ntwo-way (adj)\ntwo-wheeler\ntypecase\ntypecast\n\ntypeface\ntypescript\ntypeset\ntypesetting\ntypewrite (v)\ntypewriting\ntypo (cf)\n\nall one word\ntyro\n\nU\n\nU-boat\n\nU-cut\n\nUighur\n\nulama (variant of ulema)\n\nulema\n\nultra (pref)\nultra-ambitious\nultra-atomic\nultra-English (etc)\nultrahigh frequency (n)\nultrahigh-frequency (adj)\nultrahigh-performance (adj)\nultrahigh-speed (adj)\nultrahigh-voltage (adj)\nultra-large-scale (adj)\nultralow frequency (n)\nultralow-frequency (adj)\nultraorthodox\nultrarightwing\nultrashortwave\nultrasonic\nultraviolet\nrest one word\n\nU-magnet\n\nun (pref)\nun-American (etc)\nunapparent\nuncalled-for (um)\nundamaged\nunheard-of (um)\nun-ionized (um)\nunMIRVed\nunself-conscious\nunsent-for (um)\nunthought-of (um)\nrest one word\n\nunder (pref)\nunderage (deficit) (n)\nunderage (too young) (adj, n)\nunder contract\n\n213\n\nUNC ASSIF)) >\n\nUNC ASSIFI D",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2489,
+    "total_tokens": 5816,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 357.13201904296875
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 94.36,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    226,
+    227,
+    228
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNC ASSIFI D\n\ntrouble-free (um)\ntroublemaking\ntroubleshooter\ntroublesome\ntrouble spot\ntroweled, -ing\ntruckborne\ntruckdriver\n   but delivery truck driver (etc)\ntruckline\ntruckload\ntruckstop\ntruck tractor\ntruck trailer\ntrue-blue (um)\ntrunkline\ntry-on (adj, n)\ntryout (adj, n)\nT-scale (score)\nT-shape (n)\nT-shaped\nT-shirt\nT-square\ntube-fed\ntube-feed (v)\ntugboat\ntug of war\ntuneup (adj, n)\ntune up (v)\ntunnel-boring (um)\ntunneled, -ing\ntunneler\ntunnel-shaped (um)\nturbo (cf)\n   turbo-ramjet (um)\n   rest one word\nturf-covered (um)\nTurko-Greek (etc)\nturnabout (adj, n)\nturn about (v)\nturnaround (adj, n)\nturn around (v)\nturnback (adj, n)\nturn back (v)\nturnbuckle\nturncoat\nturndown (adj, n)\nturn down (v)\nturned-back (um)\nturned-down (um)\nturned-in (um)\nturned-on (um)\nturned-out (um)\nturned-over (um)\nturn-in (adj, n)\nturn in (v)\nturnkey\nturnoff (adj, n)\nturn off (v)\nturnout (adj, n)\nturn out (v)\nturnover (adj, n)\nturn over (v)\nturnpike\nturnscrew\nturnstile\nturntable\nturn-to (n)\nturnup (adj, n)\nturret deck\nturret gun\nturret ship\nturtleback\ntwelve-fold\ntwenty-first\ntwentyfold\ntwenty-one\ntwice-born (um)\ntwice-told (um)\ntwice-reviewed\ntwin boat\ntwin-engine (adj)\ntwin-jet (adj)\ntwin-motor (um)\ntwin-screw (adj)\ntwo-a-day (um)\ntwo-faced (um)\ntwofold\ntwo-handed (um)\ntwopenny (nail)\ntwo-piece (adj)\ntwo-ply (um)\ntwo-seater\ntwo-sided (um)\ntwosome\ntwo-striper\ntwo-thirds\ntwo-up (adj, n)\ntwo-way (adj)\ntwo-wheeler\ntypecase\ntypecast\ntypeface\ntypescript\ntypeset\ntypesetting\ntypewrite (v)\ntypewriting\ntypo (cf)\n   all one word\ntyro\n\nU\nU-boat\nU-cut\nUlghur\nulama (variant of ulema)\nulema\nultra (pref)\n   ultra-ambitious\n   ultra-atomic\n   ultra-English (etc)\n   ultrahigh frequency (n)\n   ultrahigh-frequency (adj)\n   ultrahigh-performance (adj)\n   ultrahigh-speed (adj)\n   ultrahigh-voltage (adj)\n   ultra-large-scale (adj)\n   ultralow frequency (n)\n   ultralow-frequency (adj)\nultraorthodox\nultrarightwing\nultrashortwave\nultrasonic\nultraviolet\n   rest one word\nU-magnet\nun (pref)\n   un-American (etc)\n   unapparent\n   uncalled-for (um)\n   undamaged\n   unheard-of (um)\n   un-ionized (um)\n   unMIRVed\n   unself-conscious\n   unsent-for (um)\n   unthought-of (um)\n   rest one word\nunder (pref)\n   underage (deficit) (n)\n   underage (too young) (adj, n)\n   under contract\n\nSpelling and\nCompounding\n\n213\nUNC ASSIFI D",
+  "before_proofread_text": "UNC ASSIFI D\n\ntrouble-free (um)\ntroublemaking\ntroubleshooter\ntroublesome\ntrouble spot\ntroweled, -ing\ntruckborne\ntruckdriver\n   but delivery truck driver (etc)\ntruckline\ntruckload\ntruckstop\ntruck tractor\ntruck trailer\ntrue-blue (um)\ntrunkline\ntry-on (adj, n)\ntryout (adj, n)\nT-scale (score)\nT-shape (n)\nT-shaped\nT-shirt\nT-square\ntube-fed\ntube-feed (v)\ntugboat\ntug of war\ntuneup (adj, n)\ntune up (v)\ntunnel-boring (um)\ntunneled, -ing\ntunneler\ntunnel-shaped (um)\nturbo (cf)\n   turbo-ramjet (um)\n   rest one word\nturf-covered (um)\nTurko-Greek (etc)\nturnabout (adj, n)\nturn about (v)\nturnaround (adj, n)\nturn around (v)\nturnback (adj, n)\nturn back (v)\nturnbuckle\nturncoat\nturndown (adj, n)\nturn down (v)\nturned-back (um)\nturned-down (um)\nturned-in (um)\nturned-on (um)\nturned-out (um)\nturned-over (um)\nturn-in (adj, n)\nturn in (v)\nturnkey\nturnoff (adj, n)\nturn off (v)\nturnout (adj, n)\nturn out (v)\nturnover (adj, n)\nturn over (v)\nturnpike\nturnscrew\nturnstile\nturntable\nturn-to (n)\nturnup (adj, n)\nturret deck\nturret gun\nturret ship\nturtleback\ntwelve-fold\ntwenty-first\ntwentyfold\ntwenty-one\ntwice-born (um)\ntwice-told (um)\ntwice-reviewed\ntwin boat\ntwin-engine (adj)\ntwin-jet (adj)\ntwin-motor (um)\ntwin-screw (adj)\ntwo-a-day (um)\ntwo-faced (um)\ntwofold\ntwo-handed (um)\ntwopenny (nail)\ntwo-piece (adj)\ntwo-ply (um)\ntwo-seater\ntwo-sided (um)\ntwosome\ntwo-striper\ntwo-thirds\ntwo-up (adj, n)\ntwo-way (adj)\ntwo-wheeler\ntypecase\ntypecast\ntypeface\ntypescript\ntypeset\ntypesetting\ntypewrite (v)\ntypewriting\ntypo (cf)\n   all one word\ntyro\n\nU\nU-boat\nU-cut\nUlghur\nulama (variant of ulema)\nulema\nultra (pref)\n   ultra-ambitious\n   ultra-atomic\n   ultra-English (etc)\n   ultrahigh frequency (n)\n   ultrahigh-frequency (adj)\n   ultrahigh-performance (adj)\n   ultrahigh-speed (adj)\n   ultrahigh-voltage (adj)\n   ultra-large-scale (adj)\n   ultralow frequency (n)\n   ultralow-frequency (adj)\nultraorthodox\nultrarightwing\nultrashortwave\nultrasonic\nultraviolet\n   rest one word\nU-magnet\nun (pref)\n   un-American (etc)\n   unapparent\n   uncalled-for (um)\n   undamaged\n   unheard-of (um)\n   un-ionized (um)\n   unMIRVed\n   unself-conscious\n   unsent-for (um)\n   unthought-of (um)\n   rest one word\nunder (pref)\n   underage (deficit) (n)\n   underage (too young) (adj, n)\n   under contract\n\nSpelling and\nCompounding\n\n213\nUNC ASSIFI D",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "Ulghur",
+        "new": "Uighur",
+        "reason": "The image shows Uighur, not Ulghur."
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8059,
+      "completion_tokens": 204,
+      "total_tokens": 8263,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 236.91383361816406
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

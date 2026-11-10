@@ -1,0 +1,53 @@
+{
+  "pdf_page": 69,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single page with faint header and footer only; body blank.",
+  "text": "[ILLEGIBLE]\n\n[ILLEGIBLE]",
+  "word_count": 2,
+  "review_required": true,
+  "review_flags": [
+    "illegible_text"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 0,
+      "token_recall": null,
+      "token_precision": 0.0,
+      "missing_tokens": {}
+    },
+    "tesseract": {
+      "word_count": 1,
+      "token_recall": 0.0,
+      "token_precision": 0.0,
+      "missing_tokens": {
+        "we": 1
+      }
+    }
+  },
+  "embedded_ocr": "",
+  "tesseract_ocr": "we",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1018,
+    "total_tokens": 4345,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 194.94873046875
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 13.74,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    67,
+    68,
+    69
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

@@ -1,0 +1,65 @@
+{
+  "id": "jm-9-68000-trademark-counterfeiting",
+  "title": "9-68.000 - Trademark Counterfeiting",
+  "source_url": "https://www.justice.gov/jm/jm-9-68000-trademark-counterfeiting",
+  "retrieved_at_utc": "2026-11-10T00:54:34.887762+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "c492c1e8ac02a35be339facf5119bed83638ad8e48775974516f04a5239ceda0",
+  "raw_file": "raw/jm-9-68000-trademark-counterfeiting.html",
+  "http_last_modified": "Mon, 09 Nov 2026 01:52:53 GMT",
+  "sections": [
+    {
+      "heading": "9-68.000 - Trademark Counterfeiting",
+      "section_id": "9-68.000",
+      "source_url": "https://www.justice.gov/jm/jm-9-68000-trademark-counterfeiting",
+      "blocks": [
+        "9-68.100\tIntroduction\n9-68.150\tTrademark Counterfeiting—Reporting Requirements"
+      ],
+      "parent_section_heading": "9-68.000 - Trademark Counterfeiting",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-68.100 - Introduction",
+      "section_id": "9-68.100",
+      "source_url": "https://www.justice.gov/jm/jm-9-68000-trademark-counterfeiting",
+      "blocks": [
+        "This chapter focuses on the investigation and prosecution of trademark counterfeiting (18 U.S.C. § 2320). Supervisory responsibility for prosecutions brought under 18 U.S.C. § 2320 rests with the Computer Crimes and Intellectual Property Section of the Criminal Division. Approval authority for all RICO prosecutions rests with the Violent Crime and Racketeering Section of the Criminal Division. See JM Chapter 9-110.000 (RICO). Investigative responsibility for complaints of trademark counterfeiting rests with the Federal Bureau of Investigation. Cases involving importation of infringing articles may also be investigated by the United States Customs Service.",
+        "Prior authorization from the Criminal Division is not required for initiating prosecutions under 18 U.S.C. § 2320. However, insofar as applicable civil and criminal statutes have been subject to frequent revision, and criminal trademark violations may often involve other violations of Federal criminal laws that protect intellectual property rights, United States Attorneys are encouraged to consult with the Computer Crimes and Intellectual Property Section on such matters.",
+        "[updated January 2020]"
+      ],
+      "parent_section_heading": "9-68.100 - Introduction",
+      "source_update_notes": [
+        "[updated January 2020]"
+      ]
+    },
+    {
+      "heading": "9-68.150 - Trademark Counterfeiting— Reporting Requirements",
+      "section_id": "9-68.150",
+      "source_url": "https://www.justice.gov/jm/jm-9-68000-trademark-counterfeiting",
+      "blocks": [
+        "Section 2320(e), as amended by the Anticounterfeiting Consumer Protection Act of 1996, requires the Attorney General to provide Congress with detailed information concerning investigations and prosecutions under the criminal intellectual property statutes, 18 U.S.C. §§ 2318, 2319, 2319A, and 2320.",
+        "[updated January 2020]"
+      ],
+      "parent_section_heading": "9-68.150 - Trademark Counterfeiting— Reporting Requirements",
+      "source_update_notes": [
+        "[updated January 2020]"
+      ]
+    }
+  ],
+  "outgoing_references": [
+    {
+      "text": "9-68.100",
+      "url": "https://www.justice.gov/jm/jm-9-68000-trademark-counterfeiting#9-68.100"
+    },
+    {
+      "text": "9-68.150",
+      "url": "https://www.justice.gov/jm/jm-9-68000-trademark-counterfeiting#9-68.150"
+    },
+    {
+      "text": "JM Chapter 9-110.000",
+      "url": "https://www.justice.gov/jm/jm-9-110000-organized-crime-and-racketeering"
+    }
+  ],
+  "text": "9-68.000 - Trademark Counterfeiting\n\n9-68.100\tIntroduction\n9-68.150\tTrademark Counterfeiting—Reporting Requirements\n\n9-68.100 - Introduction\n\nThis chapter focuses on the investigation and prosecution of trademark counterfeiting (18 U.S.C. § 2320). Supervisory responsibility for prosecutions brought under 18 U.S.C. § 2320 rests with the Computer Crimes and Intellectual Property Section of the Criminal Division. Approval authority for all RICO prosecutions rests with the Violent Crime and Racketeering Section of the Criminal Division. See JM Chapter 9-110.000 (RICO). Investigative responsibility for complaints of trademark counterfeiting rests with the Federal Bureau of Investigation. Cases involving importation of infringing articles may also be investigated by the United States Customs Service.\n\nPrior authorization from the Criminal Division is not required for initiating prosecutions under 18 U.S.C. § 2320. However, insofar as applicable civil and criminal statutes have been subject to frequent revision, and criminal trademark violations may often involve other violations of Federal criminal laws that protect intellectual property rights, United States Attorneys are encouraged to consult with the Computer Crimes and Intellectual Property Section on such matters.\n\n[updated January 2020]\n\n9-68.150 - Trademark Counterfeiting— Reporting Requirements\n\nSection 2320(e), as amended by the Anticounterfeiting Consumer Protection Act of 1996, requires the Attorney General to provide Congress with detailed information concerning investigations and prosecutions under the criminal intellectual property statutes, 18 U.S.C. §§ 2318, 2319, 2319A, and 2320.\n\n[updated January 2020]"
+}

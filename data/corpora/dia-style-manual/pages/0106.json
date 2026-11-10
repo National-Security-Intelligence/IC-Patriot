@@ -1,0 +1,101 @@
+{
+  "pdf_page": 106,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column of dictionary-style entries with a right-margin sidebar tab; header and footer present.",
+  "text": "UNC ASSIFI D\n\nanyone, anybody. Each of these usually is written as one word (except in the sense of \"any one of a group\"). They take singular verbs and singular pronoun references. If you have trouble remembering that these words are singular, try thinking of them as \"any-single-one\" and \"any-single-body.\"\n\napparent, evident. These words share a sense of \"obvious\" or \"open to view\" but differ slightly: apparent suggests use of reasoning; evident suggests a basis of facts or external signs. Apparent also means \"seeming but not necessarily true.\" Before a noun that meaning is clear (\"her apparent concern\"); however, after a form of to be, apparent can mean either \"obvious\" or \"seeming,\" so the context needs to be worded to make the meaning clear.\n\napparently. See qualifiers.\n\napproximately, about, roughly, some. Do not use any word of approximation with an exact number: \"approximately 5,600\" but not \"approximately 5,613.\" See also about, around.\n\napt, liable. Although these words are interchanged in informal usage, their meanings remain distinct. Reserve apt for instances in which the subject has a natural tendency: \"He is apt to settle the issue without consultation.\" In this sense, liable means \"susceptible\" and suggests a probability for something unwanted or burdensome: \"Temperatures are liable to drop below freezing in higher elevations.\"\n\narch-, arched-. Arch- can be used with shaped in a unit modifier: \"an arch-shaped structure.\" Modifiers in names of structural components use arched- (\"arched-roof segments\"), whereas the name of the completed structure uses arch- (\"an arch-roofed bunker\").\n\naround. See about, around.\n\nas, because, for, since. Because is the strongest of these conjunctions expressing cause or reason; since, the next most strong; and as, the weakest. Use caution with since, which may be read as meaning \"from a specific time.\" As works best with a dependent clause that ends a sentence; a comma precedes it when as appears as a conjunction showing a causal relationship. For, a coordinating conjunction, shows a causal relationship between independent clauses.\n\nas if, as though, like. Both as if and as though are acceptable as conjunctions (for example, \"The exterior of the building looked as if it had been raked by gunfire\"). Either is preferable to like for introducing a clause.\n\nas per, as regards. Replace these with according to, concerning, or about.\n\nassess. See access, assess.\n\nas such. As such requires an antecedent, as in \"Applicants will not be treated as U.S. persons unless identified as such\" [identified as U.S. persons]. Avoid using as such to mean \"therefore\"; don't write \"As such, we expect a dropoff in applicants.\"\n\nassure, ensure, insure. Similar in the sense of making certain, these words require different usages. Assure refers to a person—setting that person's mind at ease by making him or her certain of something. Use ensure for the sense of making a thing certain. Reserve insure for guaranteeing life or property from risk.\n\nas to. This phrase should be replaced or deleted. In a sentence such as \"She was uncertain as to the proper answer,\" replace as to with about. In expressions such as as to whether, as to where, or as to which, the as to is unnecessary.\n\nas well as. See along with.\n\nattributive nouns. See nouns as adjectives.\n\naverage, median, mean. Average is that which is midway between two extremes. Common usage has made it synonymous with an arithmetic mean (the result of dividing the sum of a series of figures by the number of figures). Mean is a more precise term when you actually want to refer to a mathematical result,\n\nCurrent Usage\n\n93\nUNC ASSIFI D",
+  "word_count": 609,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 609,
+      "token_recall": 0.9605911330049262,
+      "token_precision": 0.9605911330049262,
+      "missing_tokens": {
+        "os": 7,
+        "ing": 2,
+        "s": 2,
+        "remember": 1,
+        "imdent": 1,
+        "mean": 1,
+        "600m": 1,
+        "hable": 1,
+        "con": 1,
+        "junction": 1,
+        "dause": 1,
+        "oc": 1,
+        "cording": 1,
+        "ft": 1,
+        "om": 1,
+        "ayemge": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 607,
+      "token_recall": 0.9785831960461285,
+      "token_precision": 0.9753694581280788,
+      "missing_tokens": {
+        "ing": 2,
+        "remember": 1,
+        "mean": 1,
+        "lable": 1,
+        "arct": 1,
+        "con": 1,
+        "junction": 1,
+        "lf": 1,
+        "dause": 1,
+        "us": 1,
+        "assif": 1,
+        "assifii": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFI  )\n\n\n\n\nanyone, anybody. Each of these usually is written as one word (except in the sense of \"any one of\na group\"). They take singular verbs and singular pronoun references. If you have trouble remember-\ning that these words are singular, try thinking of them as \"any-single-one\" and \"any-single-body.\"\napparent, evident. These words share a sense of \"obvious\" or \"open to view\" but differ slightly:\napparent suggests use of reasoning: IMdent suggests a basis of facts or external signs. Apparent also\nmeans \"seeming but not necessarily true.\" Before a noun that meaning is clear (\"her apparent\nconcern\"): however. after a form of to be, apparent can mean either \"obvious\" or \"seeming.\" so the\ncontext needs to be worded to make the meaning clear.\napparently. See qualifiers.\napproximately, about, roughly, some. Do not use any word of approximation with an exact\nnumber: \"approximately S.600M but not \"approximately S.613.\" See also about, around.\napt, Hable. Although these words are interchanged in Informal usage, their meanings remain distinct.\nReserve apt for instances in which the subject has a natural tendency: \"He is apt to settle the issue\nwithout consultation.\" In this sense. liable means \"susceptible~ and suggests a probability for something\nunwanted or burdensome: \"Temperatures are liable to drop below freezing in higher elevations.\"\narch-, arched·. ~can be used with shaped in a unit modifier: \"an arch-shaped structure.\"\nModifiers in names of structural components use arched- (\"arched-roof segments\"), whereas the\nname of the completed structure uses arch- (\"an arch-roofed bunker\").\naround. See about. around.\nas, because, for, since. Because is the strongest of these conjunctions expressing cause or reason:\nsince, the next most strong; and as. the weakest. Use caution with since, which may be read as mean-\ning \"from a specific time.\" As works best with a dependent clause that ends a sentence; a comma\nprecedes it when as appears as a conjunction showing a causal relationship. For, a coordinating con-\njunction, shows a causal relationship between independent clauses.\nas If, as though, like. Both os if and as though are acceptable as conjunctions (for example, \"The exterior\nof the building looked as if it had been raked by gunfire\"). Either is preferable to like for introducing a dause.\nas per, as regards. Replace these with oc.cording to, concerning. or about\nassess. See access. assess.\nas such. As such requires an antecedent, as in \"Applicants will not be treated as U.S. persons unless\nidentified as such ft [identified as U.S. persons]. Avoid using os such to mean \"therefore\": don't write \"As\nsuch, we expect a dropoff in applicants.\"\nassure, ensure, insure. Similar in the sense of making certain, these words require different usages. Assure\nrefers to a person-setting that person's mind at ease by making him or her certain of something. Use ensure\nfor the sense of making a thing certain. Reserve insure for guaranteeing life or property &om risk.\nas to. This phrase should be replaced or deleted. In a sentence such as \"She was uncertain as to the\nproper answer,\" replace os to with about In expressions such as os to whether. os to where, or os to which,\nthe as to is unnecessary.\nas well as. See along with.\nattributive nouns. See nouns os adjectives.\naverage, median, mean. Ayemge is that which is midway between two extremes. Common usage has\nmade it synonymous with an arithmetic mean (the result of dividing the sum of a series of figures by the\nnumber of figures). Mean is a more precise term when you actually want to refer to a mathematical result.\n\n\n\n\n                                        93                               UNC ASSIFI   )",
+  "tesseract_ocr": "anyone, anybody. Each of these usually is written as one word (except in the sense of “any one of\na group”). They take singular verbs and singular pronoun references. If you have trouble remember-\ning that these words are singular, try thinking of them as “any-single-one” and “any-single-body.”\n\napparent, evident. These words share a sense of “obvious” or “open to view” but differ slightly:\napparent suggests use of reasoning; evident suggests a basis of facts or external signs. Apparent also\nmeans “seeming but not necessarily true.” Before a noun that meaning is clear (\"her apparent\nconcern”); however, after a form of to be, apparent can mean either “obvious” or “seeming,” so the\ncontext needs to be worded to make the meaning clear.\n\napparently. See qualifiers.\n\napproximately, about, roughly, some. Do not use any word of approximation with an exact\nnumber: “approximately 5,600” but not “approximately 5,613.” See also about, around.\n\napt, lable. Although these words are interchanged in informal usage, their meanings remain distinct.\nReserve apt for instances in which the subject has a natural tendency: “He is apt to settle the issue\nwithout consultation.” In this sense, liable means “susceptible” and suggests a probability for something\nunwanted or burdensome: “Temperatures are liable to drop below freezing in higher elevations.”\n\narch-, arched-. Arct- can be used with shaped in a unit modifier: “an arch-shaped structure.”\nModifiers in names of structural components use arched- (“arched-roof segments”), whereas the\nname of the completed structure uses arch- (“an arch-roofed bunker”).\n\naround. See about, around.\n\nas, because, for, since. Because is the strongest of these conjunctions expressing cause or reason;\nsince, the next most strong; and as, the weakest. Use caution with since, which may be read as mean-\ning “from a specific time.” As works best with a dependent clause that ends a sentence, a comma\nprecedes it when as appears as a conjunction showing a causal relationship. For, a coordinating con-\njunction, shows a causal relationship between independent clauses.\n\nas lf, as though, like. Both as if and as though are acceptable as conjunctions (for example, “The exterior\nof the building looked as if it had been raked by gunfire”). Either is preferable to like for introducing a dause.\n\nas per, as regards. Replace these with according to, concerning, or about.\nassess. See access, assess.\n\nas such. As such requires an antecedent, as in “Applicants will not be treated as U.S. persons unless\nidentified as such” [Identified as US. persons]. Avoid using as such to mean “therefore”; don’t write “As\nsuch, we expect a dropoff in applicants.”\n\nassure, ensure, insure. Similar in the sense of making certain, these words require different usages. Assure\nrefers to a person—setting that person's mind at ease by making him or her certain of something. Use ensure\nfor the sense of making a thing certain. Reserve insure for guaranteeing life or property from risk.\n\nas to. This phrase should be replaced or deleted. In a sentence such as “She was uncertain as to the\n\nproper answer,” replace as to with about. In expressions such as as to whether, as to where, or as to which,\nthe as to is unnecessary.\n\nas well as. See along with.\nattributive nouns. See nouns as adjectives.\n\naverage, median, mean. Average is that which Is midway between two extremes. Common usage has\nmade it synonymous with an arithmetic mean (the result of dividing the sum of a series of figures by the\nnumber of figures). Mean is a more precise term when you actually want to refer to a mathematical result,\n\n93\n\nUNC ASSIF! >\n\nUNC ASSIFIi >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2635,
+    "total_tokens": 5962,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 373.0592956542969
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 24.33,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    106,
+    107,
+    108
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "dause": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8807,
+      "completion_tokens": 373,
+      "total_tokens": 9180,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 275.7502136230469
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

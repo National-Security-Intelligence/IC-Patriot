@@ -1,0 +1,78 @@
+{
+  "pdf_page": 181,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "1. Top-left header: \"UNCLASSIFIED\"\n2. Centered chapter heading: \"CHAPTER 7\"\n3. Three-column word list, read column by column left to right:\n   - Left column: \"cave-dwelling (um)\" through \"charcoal\"\n   - Middle column: \"charge-coupled (um)\" through \"all one word\"\n   - Right column: \"chiseled, -ing\" through \"clay-colored (um)\"\n4. Bottom-left footer: \"UNCLASSIFIED\"\n5. Bottom-center page number: \"168\"",
+  "text": "UNCLASSIFIED\nCHAPTER 7\ncave-dwelling (um)\ncave-in (adj, n)\ncaviled, -er, -ing\ncease-fire (adj, n)\ncease fire (v)\ncell phone\ncement-covered (um)\ncementmaking\ncensus taker\ncensus-taking (um)\ncenter field\ncenter-left\ncenterline\ncentermost\ncenterpiece\ncenterpole\ncenter-right\ncenti (cf)\ncentimeter-gram-second\nrest one word\ncentri (cf)\nall one word\ncentro (cf)\nall one word\ncephalo (cf)\nall one word\ncerebro (cf)\ncerebro-ocular\nrest one word\ncesarean\ncesspit\ncesspool\nchain-driven (um)\nchain link\nchain of command\nchainsmoke (v)\nchainsmoker (n)\nchairman\nchairperson\nchair-shaped (um)\nchairwoman\nchalkboard\nchalk-white (um)\nchancellery\nchancellor\nchangeable\nchangeover (adj, n)\nchange over (v)\nchanneled, -ing\nchaperon\ncharcoal\ncharge-coupled (um)\nchargé d'affaires,\nchargés d'affaires\nchargeout (adj, n)\nchartroom\nchassis (singular and plural)\nchâteau\nchat room\ncheapskate\ncheckbook\ncheckbox\ncheck-clearing\ncheck-in (adj, n)\ncheck in (v)\nchecklist\ncheckmark\ncheckoff (adj, n)\ncheckout (adj, n)\ncheck out (v)\ncheckpoint\ncheckpost\nchecksheet\ncheckup (adj, n)\ncheck up (v)\ncheck valve\ncheekbone\nchemical-weapons-free (um)\nchemico (cf)\nall one word\nchemo (cf)\nall one word\ncherrypick (v)\nchickenfeed\nchickenpox\nchicken yard\nchief justice\nchief-justiceship\nchief mate\nchief of staff\nchiefs of staff\nchildbearing\nchildbirth\nchild care\nchildhood\nchildlike\nchill-cast (um, v)\nchina shop\nchin-high (um)\nchinstrap\nchiro (cf)\nall one word\nchiseled, -ing\nchitchat\nchloro (cf)\nchlorophyll\nrest one word\nchockablock\nchock-full (adj)\nchocolate-brown (um)\nchokepoint\nchole (cf)\nall one word\nchopstick\nchromo (cf)\nall one word\nchrono (cf)\nall one word\nchuckwagon\nchurchgoer\ncigarette\ncigar-shaped (um)\ncine (cf)\nall one word\ncirca\ncircuit breaker\ncircum (pref)\ncircumarctic\ncircumpacific\nrest one word\ncirro (cf)\nall one word\ncis (pref)\ncisalpine\ncisatlantic\nrest one word\ncity-born (um)\ncity-bred (um)\ncity dweller\ncityfolk\ncityscape\ncitywide\ncivil defense (adj, n)\ncivil society (adj, n)\nclambake\nclamor\nclampdown (adj, n)\nclamshell\nclass-conscious (um)\nclaw-footed (um)\nclawhammer\nclaybank\nclay-colored (um)\nUNCLASSIFIED\n168",
+  "word_count": 321,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 326,
+      "token_recall": 0.9171779141104295,
+      "token_precision": 0.9314641744548287,
+      "missing_tokens": {
+        "a": 8,
+        "lone": 7,
+        "uncl": 2,
+        "al": 2,
+        "assll": 1,
+        "if": 1,
+        "charge": 1,
+        "d": 1,
+        "charges": 1,
+        "chateau": 1,
+        "assif": 1,
+        "lf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 322,
+      "token_recall": 0.984472049689441,
+      "token_precision": 0.9875389408099688,
+      "missing_tokens": {
+        "unclassieif": 1,
+        "uncl": 1,
+        "assififd": 1,
+        "chateau": 1,
+        "oll": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSll If )\n\n      CHAPTER 7\n\n\n                 cave-dwelling (um)               charge-coupled (um)               chiseled, -ing\n                  cave-in (adj, n)                   charge d'affaires,                   chitchat\n                    caviled, -er, -ing                    charges d'affaires               chloro (cf)\n                   cease-fire (adj, n)                 chargeout (adj, n)                    chlorophyll\n                cease fire (v)                   chartroom                                rest one word\n                      cell phone                          chassis (singular and plural)       chockablock\n                cement-covered (um)             chateau                             chock-full (adj)\n               cementmaking                    chat room                      chocolate-brown (um)\n                census taker                     cheapskate                     chokepoint\n                  census-taking (um)              checkbook                      chole (cf)\n                 center field                     checkbox                            a/lone word\n                   center-left                         check-clearing                    chopstick\n                  centerline                         check-in (adj, n)               chromo (cf)\n                centermost                     check in (v)                                     all one word\n                 centerpiece                         checklist                      chrono (cf)\n                 centerpole                    checkmark                          a/lone word\n                  center-right                      checkoff (adj, n)                chuckwagon\n                   centi (cf)                        checkout (adj, n)                 churchgoer\n                  centimeter-gram-second        check out (v)                       cigarette\n                        rest one word                    checkpoint                       cigar-shaped (um)\n                   centri (cf)                       checkpost                        cine (cf)\n                    a/lone word                    checksheet                           al/one word\n                 centro (cf)                     checkup (adj, n)                     circa\n                     a/lone word                    check up (v)                           circuit breaker\n                cephalo (cf)                     check valve                      circum (pref)\n                     al/one word                   cheekbone                          circumarctic\n                cerebro (cf)                     chemical-weapons-free (um)         circumpacific\n                  cerebro-ocular                chemico (cf)                              rest one word\n                        rest one word                       a/lone word                        cirro (cf)\n                 cesarean                    chemo (cf)                           a/lone word\n                  cesspit                          a\"one word                           cis (pref)\n                 cesspool                         cherrypick (v)                         cisalpine\n                  chain-driven (um)                 chickenfeed                             cisatlantic\n                  chain link                        chickenpox                               rest one word\n                 chain of command                chicken yard                      city-born (um)\n               chainsmoke (v)                     chief justice                       city-bred (um)\n                chainsmoker (n)                     chief-justiceship                      city dweller\n                chairman                           chief mate                            cityfolk\n                 chairperson                        chief of staff                       cityscape\n                 chair-shaped (um)                    chiefs of staff                   citywide\n               chairwoman                       childbearing                                civil defense (adj, n)\n                 chalkboard                          childbirth                                  civil society (adj, n)\n                  chalk-white (um)                     child care                      clambake\n                  chancellery                      childhood                      clamor\n                 ·chancellor                            childlike                     clampdown (adj, n)\n                 changeable                            chill-cast (um, v)                   clamshell\n                changeover (adj, n)                china shop                         class-conscious (um)\n                change over (v)                    chin-high (um)                    claw-footed (um)\n                 channeled. -ing                    chinstrap                    clawhammer\n                chaperon                          chiro (cf)                        claybank\n                  charcoal                             a/lone word                      clay-colored (um)\n\n\n\n\nUNCl ASSIF lf D                                         168",
+  "tesseract_ocr": "UNCLASSIEIF >\n\nCHAPTER 7\n\nUNCL ASSIFIFD\n\ncave-dwelling (um)\ncave-in (adj, n)\ncaviled, -er, -ing\ncease-fire (adj, n)\ncease fire (v)\ncell phone\ncement-covered (um)\ncementmaking\ncensus taker\ncensus-taking (um)\ncenter field\ncenter-left\ncenterline\ncentermost\ncenterpiece\ncenterpole\ncenter-right\ncenti (cf)\n\ncentimeter-gram-second\n\nrest one word\ncentri (cf)\n\nall one word\ncentro (cf)\n\nall one word\ncephalo (cf)\n\nall one word\ncerebro (cf)\n\ncerebro-ocular\n\nrest one word\ncesarean\ncesspit\ncesspool\nchain-driven (um)\nchain link\nchain of command\nchainsmoke (v)\nchainsmoker (n)\nchairman\nchairperson\nchair-shaped (um)\nchairwoman\nchalkboard\nchalk-white (um)\nchancellery\n\n‘chancellor\n\nchangeable\nchangeover (adj, n)\nchange over (v)\nchanneled, -ing\nchaperon\n\ncharcoal\n\ncharge-coupled (um)\nchargé d'affaires,\n\nchargés d'affaires\nchargeout (adj, n)\nchartroom\nchassis (singular and plural)\nchateau\nchat room\ncheapskate\ncheckbook\ncheckbox\ncheck-clearing\ncheck-in (adj, n)\ncheck in (v)\nchecklist\ncheckmark\ncheckoff (adj, n)\ncheckout (adj, n)\ncheck out (v)\ncheckpoint\ncheckpost\nchecksheet\ncheckup (adj, n)\ncheck up (v)\ncheck valve\ncheekbone\nchemical-weapons-free (um)\nchemico (cf)\n\nall one word\nchemo (cf)\n\nall one word\ncherrypick (v)\nchickenfeed\nchickenpox\nchicken yard\nchief justice\nchief-justiceship\nchief mate\nchief of staff\n\nchiefs of staff\nchildbearing\nchildbirth\nchild care\nchildhood\nchildlike\nchill-cast (um, v)\nchina shop\nchin-high (um)\nchinstrap\nchiro (cf)\n\nall one word\n\n168\n\nchiseled, -ing\nchitchat\nchloro (cf)\n\nchlorophyll\n\nrest one word\nchockablock\nchock-full (adj)\nchocolate-brown (um)\nchokepoint\nchole (cf)\n\nall one word\nchopstick\nchromo (cf)\n\nall one word\nchrono (cf)\n\noll one word\nchuckwagon\nchurchgoer\ncigarette\ncigar-shaped (um)\ncine (cf)\n\nall one word\ncirca\ncircuit breaker\ncircum (pref)\ncircumarctic\ncircumpacific\nrest one word\ncirro (cf)\nall one word\ncis (pref)\ncisalpine\ncisatlantic\nrest one word\ncity-born (um)\ncity-bred (um)\ncity dweller\ncityfolk\ncityscape\ncitywide\ncivil defense (adj, n)\ncivil society (adj, n)\nclambake\nclamor\nclampdown (adj, n)\nclamshell\nclass-conscious (um)\nclaw-footed (um)\nclawhammer\nclaybank\nclay-colored (um)",
+  "layout_usage": {
+    "prompt_tokens": 1103,
+    "completion_tokens": 116,
+    "total_tokens": 1219,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "neurons": 42.736366271972656
+  },
+  "transcription_usage": {
+    "prompt_tokens": 1362,
+    "completion_tokens": 713,
+    "total_tokens": 2075,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 109.79563903808594
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 9.27,
+  "original_vision_text": "UNCLASSIFIED\nCHAPTER 7\ncave-dwelling (um)\ncave-in (adj, n)\ncaviled, -er, -ing\ncease-fire (adj, n)\ncease fire (v)\ncell phone\ncement-covered (um)\ncementmaking\ncensus taker\ncensus-taking (um)\ncenter field\ncenter-left\ncenterline\ncentermost\ncenterpiece\ncenterpole\ncenter-right\ncenti (cf)\ncentimeter-gram-second\nrest one word\ncentri (cf)\nall one word\ncentro (cf)\nall one word\ncephalo (cf)\nall one word\ncerebro (cf)\ncerebro-ocular\nrest one word\ncesarean\ncesspit\ncesspool\nchain-driven (um)\nchain link\nchain of command\nchainsmoke (v)\nchainsmoker (n)\nchairman\nchairperson\nchair-shaped (um)\nchairwoman\nchalkboard\nchalk-white (um)\nchancellery\nchancellor\nchangeable\nchangeover (adj, n)\nchange over (v)\nchanneled, -ing\nchaperon\ncharcoal\ncharge-coupled (um)\nchargé d'affaires,\nchargés d'affaires\nchargeout (adj, n)\nchartroom\nchassis (singular and plural)\nchâteau\nchat room\ncheapskate\ncheckbook\ncheckbox\ncheck-clearing\ncheck-in (adj, n)\ncheck in (v)\nchecklist\ncheckmark\ncheckoff (adj, n)\ncheckout (adj, n)\ncheck out (v)\ncheckpoint\ncheckpost\nchecksheet\ncheckup (adj, n)\ncheck up (v)\ncheck valve\ncheekbone\nchemical-weapons-free (um)\nchemico (cf)\nall one word\nchemo (cf)\nall one word\ncherrypick (v)\nchickenfeed\nchickenpox\nchicken yard\nchief justice\nchief-justiceship\nchief mate\nchief of staff\nchiefs of staff\nchildbearing\nchildbirth\nchild care\nchildhood\nchildlike\nchill-cast (um, v)\nchina shop\nchin-high (um)\nchinstrap\nchiro (cf)\nall one word\nchiseled, -ing\nchitchat\nchloro (cf)\nchlorophyll\nrest one word\nchockablock\nchock-full (adj)\nchocolate-brown (um)\nchokepoint\nchole (cf)\nall one word\nchopstick\nchromo (cf)\nall one word\nchrono (cf)\nall one word\nchuckwagon\nchurchgoer\ncigarette\ncigar-shaped (um)\ncine (cf)\nall one word\ncirca\ncircuit breaker\ncircum (pref)\ncircumartic\ncircumpacific\nrest one word\ncirro (cf)\nall one word\ncis (pref)\ncisalpine\ncisatlantic\nrest one word\ncity-born (um)\ncity-bred (um)\ncity dweller\ncityfolk\ncityscape\ncitywide\ncivil defense (adj, n)\ncivil society (adj, n)\nclambake\nclamor\nclampdown (adj, n)\nclamshell\nclass-conscious (um)\nclaw-footed (um)\nclawhammer\nclaybank\nclay-colored (um)\nUNCLASSIFIED\n168",
+  "visual_corrections": [
+    {
+      "before": "circumartic",
+      "after": "circumarctic",
+      "basis": "Direct inspection of source PDF page 181 rendered at 144 DPI"
+    }
+  ],
+  "spot_checked": true,
+  "ocr_consensus_missing_tokens": {}
+}

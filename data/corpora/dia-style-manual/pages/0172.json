@@ -1,0 +1,79 @@
+{
+  "pdf_page": 172,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with header, footer, and a vertical sidebar on the right. Text flows top to bottom with indented examples.",
+  "text": "UNC ASSIFI D\n\nUse a hyphen between elements of a fraction, whether the fraction is a noun or an adjective.\n    two-thirds of the vote    a two-thirds majority\n\nOther Compounds\nDo not use hyphens in a compound title denoting a single civil or military office, but use a hyphen in a double title.\n    ambassador at large    manager-director\n    commander in chief    minister-counselor\n    vice president    secretary-treasurer\n    but under-secretaryship, vice-presidency\n\nExcept for titles, hyphens appear in some—but not all—noun compounds containing a prepositional phrase.\n    government-in-exile    but    next of kin\n    grant-in-aid    prisoner of war\n    man-of-war    state of the art\n    mother-in-law    state of war\n\nUse hyphens in improvised compounds.\n    first-come, first-served basis    roll-on/roll-off ship\n    hard-and-fast rule    stick-in-the-mud\n    know-it-alls    technical know-how\n\nHyphenate the verb form of compound nouns that are written as two words.\n    to blue-pencil galley proofs (but proof with a blue pencil)\n    to cold-shoulder an idea (but turn a cold shoulder)\n    to cross-brace a structure (but a structure with a cross brace)\n    to flight-test a missile (but a missile in flight test)\n\nJoin a single capital letter to a noun or participle with a hyphen.\n    H-bomb    V-necked\n    I-beam    X-ray, X-raying\n    T-shaped    X-ed out\n    but I band, K band, P band, L band, etc.\n\nUsing the Spelling and Compounding List\nThe following list contains both preferred spellings and preferred formations for compounds (multi-ple words, hyphenated words, or solid words).\n\nThe following abbreviations appear in the list:\n    adj (adjective)    masc (masculine)\n    adv (adverb)    n (noun)\n    cf (combining form)    pref (prefix)\n    etc (and so on)    um (unit modifier)\n    fem (feminine)    v (verb)\n\nFrequently the abbreviations indicate that a compound appears in the form shown only for the spe-cific function or functions shown. For example:\n\nSpelling and\nCompounding\n\n159    UNC ASSIFI D",
+  "word_count": 326,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 321,
+      "token_recall": 0.9937694704049844,
+      "token_precision": 0.9785276073619632,
+      "missing_tokens": {
+        "ooun": 1,
+        "assifji": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 319,
+      "token_recall": 0.9905956112852664,
+      "token_precision": 0.9693251533742331,
+      "missing_tokens": {
+        "assife": 1,
+        "tide": 1,
+        "1s9": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFI   )\n\n\n\n\nUse a hyphen between elements of a fraction, whether the fraction is a noun or an adjective.\n    two-thirds of the vote                       a two-thirds majority\nOther Compounds\nDo not use hyphens in a compound title denoting a single civil or military office, but use a hyphen in\na double title.\n   ambassador at large                        manager-director\n   commander in chief                          minister-counselor\n    vice president                                secretary-treasurer\n    but under-secretaryship, vice-presidency\nExcept for titles, hyphens appear in some-but not all--ooun compounds containing a prepositional phrase.\n    government-in-exile                           but   next of kin\n    grant-in-aid                                 prisoner of war\n    man-of-war                                    state of the art\n    mother-in-law                                  state of war\nUse hyphens In improvised compounds.\n    first-come, first-served basis                    roll-on/roll-off ship\n    hard-and-fast rule                            stick-in-the-mud\n    know-it-alls                                     technical know-how\nHyphenate the verb form of compound nouns that are written as two words.\n   to blue-pencil galley proofs (but proof with a blue pencil)\n   to cold-shoulder an idea (but turn a cold shoulder)\n   to cross-brace a structure (but a structure with a cross brace)\n    to flight-test a missile (but a missile in flight test)\nJoin a single capital letter to a noun or participle with a hyphen.\n   H-bomb                                 V-necked\n    I-beam                                        X-ray, X-raying\n    T-shaped                              X-ed out\n    but I band. K band, P band, L band, etc.\n\nUsing the Spelling and Compounding List\nThe following list contains both preferred spellings and preferred formations for compounds (multi-\nple words, hyphenated words. or solid words).\nThe following abbreviations appear in the list:\n    adj (adjective)                           masc (masculine)\n    adv (adverb)                           n (noun)\n   d (combining form)                          pref (prefix)\n    etc (and so on)                    um (unit modifier)\n   fem (feminine)                              v (verb)\nFrequently the abbreviations indicate that a compound appears in the form shown only for the spe-\ncific function or functions shown. For example:\n\n\n\n\n\n                                        159                              UNC ASSIFJI  )",
+  "tesseract_ocr": "UNC ASSIFE >\n\nUse a hyphen between elements of a fraction, whether the fraction is a noun or an adjective.\ntwo-thirds of the vote a two-thirds majority\n\nOther Compounds\n\nDo not use hyphens in a compound title denoting a single civil or military office, but use a hyphen in\na double tide.\n\nambassador at large manager-director\ncommander in chief minister-counselor\nvice president secretary-treasurer\n\nbut under-secretaryship, vice-presidency\nExcept for titles, hyphens appear in some—but not all—noun compounds containing a prepositional phrase.\n\ngovernment-in-exile but next of kin\ngrant-in-aid prisoner of war\nman-of-war state of the art\nmother-in-law state of war\n\nUse hyphens in improvised compounds.\n\nfirst-come, first-served basis roll-on/roll-off ship\nhard-and-fast rule stick-in-the-mud\nknow-it-alls technical know-how\n\nHyphenate the verb form of compound nouns that are written as two words.\n\nto blue-pencil galley proofs (but proof with a blue pencil)\n\nto cold-shoulder an idea (but turn a cold shoulder)\n\nto cross-brace a structure (but a structure with a cross brace)\nto flight-test a missile (but a missile in flight test)\n\nJoin a single capital letter to a noun or participle with a hyphen.\n\nH-bomb V-necked\n|-beam X-ray, X-raying\nT-shaped X-ed out\n\nbut | band, K band, P band, L band, etc.\n\nUsing the Spelling and Compounding List\nThe following list contains both preferred spellings and preferred formations for compounds (multi-\nple words, hyphenated words, or solid words).\n\nThe following abbreviations appear in the list:\n\nadj (adjective) masc (masculine)\nadv (adverb) n (noun)\n\ncf (combining form) pref (prefix)\n\netc (and so on) um (unit modifier)\nfem (feminine) v (verb) .\n\nFrequently the abbreviations indicate that a compound appears in the form shown only for the spe-\ncific function or functions shown. For example:\n\n1S9 UNC ASSIFI! >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1720,
+    "total_tokens": 5047,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 271.53057861328125
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.45,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    172,
+    173,
+    174
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "multiple": 1,
+    "specific": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 7460,
+      "completion_tokens": 136,
+      "total_tokens": 7596,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 213.15928649902344
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

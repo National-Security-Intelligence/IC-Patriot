@@ -1,0 +1,107 @@
+{
+  "pdf_page": 222,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list; header top right; footer page number bottom center; vertical sidebar label on right edge.",
+  "text": "UNC ASSIFI D\n\nsunup\nsuper (pref)\n  supercharger\n  super-Christian (etc)\n  superegoist\n  superhigh frequency (n)\n  superhigh-frequency (um)\n  superhighway\n  supermarket\n  superpower\n  supersensitive\n  super-superlative\n  rest one word\nsupra (pref)\n  supra-auditory\n  supra-Christian (etc)\n  supranational\n  rest one word\nsur (pref)\n  all one word\nsure-fire (um)\nsure-footed (um)\nsure thing\nsurface ship (adj, n)\nsurface water\nsurveil, -led, -ling\nsurveillance\nsurvivability\nswallow-tailed (um)\nswandive\nswansong\nswapout (adj, n)\nswayback (adj, n)\nsway-backed (um)\nsway-brace (v)\nswearing-in (adj, n)\nsweatband\nsweepback (aviation) (adj, n)\nsweepforward (aviation) (adj, n)\nsweepstakes\nsweepthrough (adj, n)\nsweptback (n, um)\nsweptforward (n, um)\nsweptwing (n, um)\nswift-footed (um)\nswift-running (um)\nswimsuit\nswingbar\nswing shift\nswingstock\nswingwing\n\nswitchback\nswitchblade\nswitchboard\nswitch box\nswitchgear\nswitchplate\nswitch tower\nswitchyard\nswiveled, -ing\nswiveleye\nswivel-eyed (um)\nswordplay\nS-wrench\nsyllabus, syllabuses\nsymposium,\n  symposiums\nsylvan\nsyn (pref)\n  all one word\nsync, -ed, -ing\nsynchrocyclotron\nsynchromesh\nsynchrotron\nsynopsis, synopses\nSyro-Arabian (etc)\nsyrup\n\nT\ntableau, tableaus\ntablecloth\ntable-shaped (um)\ntablespoon\ntabletop\ntaboo\ntailfirst\ntailgate\ntail-heavy (um)\ntailhook\ntailormade\ntailpipe\ntailrace\ntailspin\ntailstock\ntail-up (n, um)\ntailwheel\ntailwind\ntake-all (n)\ntakeaway (adj, n)\ntake away (v)\ntakedown (adj, n)\ntake down (v)\n\ntake-home (adj, n)\ntake home (v)\ntake-in (adj, n)\ntake in (v)\ntakeoff (adj, n)\ntake off (v)\ntakeout (adj, n)\ntake out (v)\ntakeover (adj, n)\ntake over (v)\ntakeup (adj, n)\ntake up (v)\ntaleteller\ntalking-to (n)\ntally board\ntally room\ntank car\ntankship\ntapdance\ntape-record (v)\ntape-tied (um)\ntaproot\ntap-tap\ntargeted, -ing\ntargetable\ntargeter\ntariff-protected (um)\ntarp-covered (um)\ntar-paved (um)\ntarpot\ntask force\ntaskmaster\ntasseled, -ing\ntattletale\ntax collector\ntax dodger\ntax-exempt (um)\ntax form\ntax-free (um)\ntaxi, taxis\ntaxibus\ntaxicab\ntaxied, -ing\ntaximeter\ntaxistand\ntaxpayer\ntaxpaying\ntax-supported (um)\nT-beam\nT-boat\nT-bone\n\nSpelling and\nCompounding\n\n209\nUNC ASSIFI D",
+  "word_count": 316,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 318,
+      "token_recall": 0.9465408805031447,
+      "token_precision": 0.9525316455696202,
+      "missing_tokens": {
+        "tail": 3,
+        "a": 2,
+        "lone": 2,
+        "assif": 1,
+        "ie": 1,
+        "tap": 1,
+        "dance": 1,
+        "hook": 1,
+        "ta": 1,
+        "i": 1,
+        "bus": 1,
+        "race": 1,
+        "stock": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 311,
+      "token_recall": 0.9935691318327974,
+      "token_precision": 0.9778481012658228,
+      "missing_tokens": {
+        "assifie": 1,
+        "assifip": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIF IE )\n\n\n\nsunup                           switchback                    take-home (adj, n)\nsuper (pref)                      switchblade                      take home (v)\n  supercharger                  switchboard                        take-in (adj, n)\n  super-Christian (etc)            switch box                       take in (v)\n  superegoist                    switchgear                        takeoff (adj, n)\n  superhigh frequency (n)          switchplate                       take off (v)\n  superhigh-frequency (um)       switch tower                    takeout (adj, n)\n  superhighway                   switchyard                       take out (v)\n  supermarket                    swiveled, -ing                    takeover (adj, n)\n  superpower                    swiveleye                        take over (v)\n  supersensitive                  swivel-eyed (um)                takeup (adj, n)\n  super-superlative              swordplay                        take up (v)\n  rest one word                  S-wrench                             taleteller\nsupra (pref)                         syllabus, syllabuses                  talking-to (n)\n  supra-auditory                symposium,                             tally board\n  supra-Christian (etc)            symposiums                           tally room\n  supranational                    sylvan                           tank car\n  rest one word                   syn (pref)                        tankship\nsur (pref)                            a/lone word                     tap dance\n  a/lone word                       sync, -ed. -ing                   tape-record (v)\nsure-fire (um)                    synchrocyclotron                  tape-tied (um)\nsure-footed (um)               synchromesh                    taproot\nsure thing                       synchrotron                      tap-tap\nsurface ship (adj, n)                 synopsis, synopses                 targeted, -ing\nsurface water                    Syro-Arabian (etc)                 targetable\nsurveil, -led, -ling                 syrup                             targeter\nsurveillance                                                             tariff-protected (um)\nsurvivability                                                     tarp-covered (um)\nswallow-tailed (um)      T                               tar-paved (um)\nswandive                          tableau, tableaus                 tarpot\nswansong                          tablecloth                        task force\nswapout (adj, n)                  table-shaped (um)               taskmaster\nswayback (adj, n)                 tablespoon                         tasseled, -ing\nsway-backed (um)                 tabletop                              tattletale\nsway-brace (v)                 taboo                            tax collector\nswearing-in (adj, n)                     tailfirst                           tax dodger\nsweatband                            tailgate                        tax-exempt (um)\nsweepback (aviation) (adj, n)       tail-heavy (um)                   tax form\nsweepforward (aviation) (adj, n)       tail hook                           tax-free (um)\nsweepstakes                     tailormade                                   ta)(i, taxis\nsweepthrough (adj, n)               tailpipe                              taxi bus\nsweptback (n, um)                        tail race                           taxicab\nsweptforward (n, um)                tailspin                             taxied, -ing\nsweptwing (n, um)                       tail stock                         taximeter\nswift-footed (um)                    tail-up (n, um)                     taxistand\nswift-running (um)                 tailwheel                        taxpayer\nswimsuit                            tailwind                          taxpaying\nswingbar                             take-all (n)                       tax-supported (um)\nswing shift                     takeaway (adj, n)              T-beam\nswingstock                       take away (v)                    T-boat\nswingwing                    takedown (adj, n)               T-bone\n                                 take down (v)\n\n\n\n                                     209                              UNC ASSIFI   )",
+  "tesseract_ocr": "sunup\n\nsuper (pref)\nsupercharger\nsuper-Christian (etc)\nsuperegoist\nsuperhigh frequency (n)\nsuperhigh-frequency (um)\nsuperhighway\nsupermarket\nsuperpower\nsupersensitive\nsuper-superlative\nrest one word\n\nsupra (pref)\nsupra-auditory\nsupra-Christian (etc)\nsupranational\nrest one word\n\nsur (pref)\nall one word\n\nsure-fire (um)\n\nsure-footed (um)\n\nsure thing\n\nsurface ship (adj, n)\n\nsurface water\n\nsurveil, -led, -ling\n\nsurveillance\n\nsurvivability\n\nswallow-tailed (um)\n\nswandive\n\nswansong\n\nswapout (adj, n)\n\nswayback (adj, n)\n\nsway-backed (um)\n\nsway-brace (v)\n\nswearing-in (adj, n)\n\nsweatband\n\nsweepback (aviation) (adj, n)\n\nsweepforward (aviation) (adj, n)\n\nsweepstakes\n\nsweepthrough (adj, n)\n\nsweptback (n, um)\n\nsweptforward (n, um)\n\nsweptwing (n, um)\n\nswift-footed (um)\n\nswift-running (um)\n\nswimsuit\n\nswingbar\n\nswing shift\n\nswingstock\n\nswingwing\n\nswitchback\nswitchblade\nswitchboard\nswitch box\nswitchgear\nswitchplate\nswitch tower\nswitchyard\nswiveled, -ing\nswiveleye\nswivel-eyed (um)\nswordplay\nS-wrench\nsyllabus, syllabuses\nsymposium,\n\nsymposiums\nsylvan\nsyn (pref)\n\nall one word\nsync, -ed, -ing\nsynchrocyclotron\nsynchromesh\nsynchrotron\nsynopsis, synopses\nSyro-Arabian (etc)\nsyrup\n\nT\n\ntableau, tableaus\ntablecloth\ntable-shaped (um)\ntablespoon\ntabletop\n\ntaboo\n\ntailfirst\n\ntailgate\ntail-heavy (um)\ntailhook\ntailormade\ntailpipe\n\ntailrace\n\ntailspin\n\ntailstock\n\ntail-up (n, um)\ntailwheel\ntailwind\n\ntake-all (n)\ntakeaway (adj, n)\ntake away (v)\ntakedown (adj, n)\ntake down (v)\n\ntake-home (adj, n)\ntake home (v)\ntake-in (adj, n)\ntake in (v)\ntakeoff (adj, n)\ntake off (v)\ntakeout (adj, n)\ntake out (v)\ntakeover (adj, n)\ntake over (v)\ntakeup (adj, n)\ntake up (v)\ntaleteller\ntalking-to (n)\ntally board\n\ntally room\n\ntank car\ntankship\ntapdance\ntape-record (v)\ntape-tied (um)\ntaproot\n\ntap-tap\ntargeted, -ing\ntargetable\ntargeter\ntariff-protected (um)\ntarp-covered (um)\ntar-paved (um)\ntarpot\n\ntask force\ntaskmaster\ntasseled, -ing\ntattletale\n\ntax collector\ntax dodger\ntax-exempt (um)\ntax form\ntax-free (um)\ntaxi, taxis\ntaxibus\n\ntaxicab\n\ntaxied, -ing\ntaximeter\ntaxistand\ntaxpayer\ntaxpaying\ntax-supported (um)\nT-beam\n\nT-boat\n\nT-bone\n\n209\n\nUNC ASSIFIE >\n\nUNC ASSIFIP >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2665,
+    "total_tokens": 5992,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 376.3320007324219
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 48.84,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    220,
+    221,
+    222
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNC ASSIFI D\n\nsunup\nsuper (pref)\n  supercharger\n  super-Christian (etc)\n  superegoist\n  superhigh frequency (n)\n  superhigh-frequency (um)\n  superhighway\n  supermarket\n  superpower\n  supersensitive\n  super-superlative\n  rest one word\nsupra (pref)\n  supra-auditory\n  supra-Christian (etc)\n  supranational\n  rest one word\nsur (pref)\n  all one word\nsure-fire (um)\nsure-footed (um)\nsure thing\nsurface ship (adj, n)\nsurface water\nsurveil, -led, -ling\nsurveillance\nsurvivability\nswallow-tailed (um)\nswandive\nswansong\nswapout (adj, n)\nswayback (adj, n)\nsway-backed (um)\nsway-brace (v)\nswearing-in (adj, n)\nsweatband\nsweepback (aviation) (adj, n)\nsweepforward (aviation) (adj, n)\nsweepstakes\nsweepthrough (adj, n)\nsweptback (n, um)\nsweptforward (n, um)\nsweptwing (n, um)\nswift-footed (um)\nswift-running (um)\nswimsuit\nswingbar\nswing shift\nswingstock\nswingwing\n\nswitchback\nswitchblade\nswitchboard\nswitch box\nswitchgear\nswitchplate\nswitch tower\nswitchyard\nswiveled, -ing\nswiveleye\nswivel-eyed (um)\nswordplay\nS-wrench\nsyllabus, syllabuses\nsymposium,\n  symposiums\nsylvan\nsyn (pref)\n  all one word\nsync, -ed, -ing\nsynchroncyclotron\nsynchronmesh\nsynchronotron\nsynopsis, synopses\nSyro-Arabian (etc)\nsyrup\n\nT\ntableau, tableaus\ntablecloth\ntable-shaped (um)\ntablespoon\ntabletop\ntaboo\ntailfirst\ntailgate\ntail-heavy (um)\ntailhook\ntailormade\ntailpipe\ntailrace\ntailspin\ntailstock\ntall-up (n, um)\ntailwheel\ntailwind\ntake-all (n)\ntakeaway (adj, n)\ntake away (v)\ntakedown (adj, n)\ntake down (v)\n\ntake-home (adj, n)\ntake home (v)\ntake-in (adj, n)\ntake in (v)\ntakeoff (adj, n)\ntake off (v)\ntakeout (adj, n)\ntake out (v)\ntakeover (adj, n)\ntake over (v)\ntakeup (adj, n)\ntake up (v)\ntaleteller\ntalking-to (n)\ntally board\ntally room\ntank car\ntankship\ntapdance\ntape-record (v)\ntape-tied (um)\ntaproot\ntap-tap\ntargeted, -ing\ntargetable\ntargeter\ntariff-protected (um)\ntarp-covered (um)\ntar-paved (um)\ntarpot\ntask force\ntaskmaster\ntasseled, -ing\ntattletale\ntax collector\ntax dodger\ntax-exempt (um)\ntax form\ntax-free (um)\ntaxi, taxis\ntaxibus\ntaxicab\ntaxied, -ing\ntaximeter\ntaxistand\ntaxpayer\ntaxpaying\ntax-supported (um)\nT-beam\nT-boat\nT-bone\n\nSpelling and\nCompounding\n\n209\nUNC ASSIFI D",
+  "before_proofread_text": "UNC ASSIFI D\n\nsunup\nsuper (pref)\n  supercharger\n  super-Christian (etc)\n  superegoist\n  superhigh frequency (n)\n  superhigh-frequency (um)\n  superhighway\n  supermarket\n  superpower\n  supersensitive\n  super-superlative\n  rest one word\nsupra (pref)\n  supra-auditory\n  supra-Christian (etc)\n  supranational\n  rest one word\nsur (pref)\n  all one word\nsure-fire (um)\nsure-footed (um)\nsure thing\nsurface ship (adj, n)\nsurface water\nsurveil, -led, -ling\nsurveillance\nsurvivability\nswallow-tailed (um)\nswandive\nswansong\nswapout (adj, n)\nswayback (adj, n)\nsway-backed (um)\nsway-brace (v)\nswearing-in (adj, n)\nsweatband\nsweepback (aviation) (adj, n)\nsweepforward (aviation) (adj, n)\nsweepstakes\nsweepthrough (adj, n)\nsweptback (n, um)\nsweptforward (n, um)\nsweptwing (n, um)\nswift-footed (um)\nswift-running (um)\nswimsuit\nswingbar\nswing shift\nswingstock\nswingwing\n\nswitchback\nswitchblade\nswitchboard\nswitch box\nswitchgear\nswitchplate\nswitch tower\nswitchyard\nswiveled, -ing\nswiveleye\nswivel-eyed (um)\nswordplay\nS-wrench\nsyllabus, syllabuses\nsymposium,\n  symposiums\nsylvan\nsyn (pref)\n  all one word\nsync, -ed, -ing\nsynchroncyclotron\nsynchronmesh\nsynchronotron\nsynopsis, synopses\nSyro-Arabian (etc)\nsyrup\n\nT\ntableau, tableaus\ntablecloth\ntable-shaped (um)\ntablespoon\ntabletop\ntaboo\ntailfirst\ntailgate\ntail-heavy (um)\ntailhook\ntailormade\ntailpipe\ntailrace\ntailspin\ntailstock\ntall-up (n, um)\ntailwheel\ntailwind\ntake-all (n)\ntakeaway (adj, n)\ntake away (v)\ntakedown (adj, n)\ntake down (v)\n\ntake-home (adj, n)\ntake home (v)\ntake-in (adj, n)\ntake in (v)\ntakeoff (adj, n)\ntake off (v)\ntakeout (adj, n)\ntake out (v)\ntakeover (adj, n)\ntake over (v)\ntakeup (adj, n)\ntake up (v)\ntaleteller\ntalking-to (n)\ntally board\ntally room\ntank car\ntankship\ntapdance\ntape-record (v)\ntape-tied (um)\ntaproot\ntap-tap\ntargeted, -ing\ntargetable\ntargeter\ntariff-protected (um)\ntarp-covered (um)\ntar-paved (um)\ntarpot\ntask force\ntaskmaster\ntasseled, -ing\ntattletale\ntax collector\ntax dodger\ntax-exempt (um)\ntax form\ntax-free (um)\ntaxi, taxis\ntaxibus\ntaxicab\ntaxied, -ing\ntaximeter\ntaxistand\ntaxpayer\ntaxpaying\ntax-supported (um)\nT-beam\nT-boat\nT-bone\n\nSpelling and\nCompounding\n\n209\nUNC ASSIFI D",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "synchroncyclotron",
+        "new": "synchrocyclotron",
+        "reason": "Image shows 'synchrocyclotron' (no extra n)."
+      },
+      {
+        "old": "synchronmesh",
+        "new": "synchromesh",
+        "reason": "Image shows 'synchromesh'."
+      },
+      {
+        "old": "synchronotron",
+        "new": "synchrotron",
+        "reason": "Image shows 'synchrotron'."
+      },
+      {
+        "old": "tall-up (n, um)",
+        "new": "tail-up (n, um)",
+        "reason": "Image shows 'tail-up'."
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8141,
+      "completion_tokens": 4286,
+      "total_tokens": 12427,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "neurons": 682.748779296875
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

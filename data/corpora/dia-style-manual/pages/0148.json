@@ -1,0 +1,88 @@
+{
+  "pdf_page": 148,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column body text with a right-margin vertical sidebar tab; header and footer marks at top-right and bottom.",
+  "text": "UNC ASSIFIED\n\nEllipsis\nAn ellipsis—three spaced periods (. . .)—marks an omission of a word or words within a direct quotation. When a quotation clearly is not a complete sentence, you do not need an ellipsis to show that material has been left out at the beginning or end of the quotation. No ellipsis is needed with the following quotation because must avoid hostilities obviously does not constitute a complete sentence:\n    The minister said his nation “must avoid hostilities.”\nHowever, when your editing results in what appears to be a complete sentence, use an ellipsis at the beginning, end, or both (depending on where you cut material) to show that you have modified the original. Consider the following source paragraph:\n    Writing in 1890 about Custer’s defeat on the Little Bighorn River in 1876, Charles King described three factors that appeared to have contributed to Custer’s mistakes. Dividing his command into columns to converge on the Indian village from different directions was a tactic that had worked for Custer and the 7th U.S. Cavalry at the Battle of Washita River against the Southern Cheyenne in 1868. The terrain Custer’s force was passing through toward the Little Bighorn River hid much of the Sioux encampment from sight, making the village appear smaller than it was. Finally, when he saw evidence of heavy activity where he expected the Sioux village to be, Custer interpreted actions taken to get the Indian women and children to safety as a sign that the Indians were rapidly fleeing, justifying an immediate attack.\nUsing “Custer interpreted actions taken to get the Indian women and children to safety as a sign that the Indians were rapidly fleeing” from that source passage would appear to quote a complete sentence, so the quotation would need an ellipsis at the beginning and one at the end to make clear that the quotation truncates the original:\n    In analyzing Custer’s mistakes at the Little Bighorn, Charles King indicated that “. . . Custer interpreted actions taken to get the Indian women and children to safety as a sign that the Indians were rapidly fleeing. . . .” For that reason he attacked without conducting thorough reconnaissance of the battle area. Unfortunately for Custer and the 7th Cavalry, the Sioux were preparing to fight rather than retreating.\nThis sample also demonstrates the two primary format styles associated with using an ellipsis:\n•   When an omission occurs inside a sentence or at the beginning, the result looks like the following or like the first ellipsis in the preceding sample.\n    “Tin and lead . . . are the primary exports.”\n•   When an omission occurs at the end of a sentence, use four spaced periods without a space in front of the first period (a period for the sentence plus the three spaced periods for the ellipsis).\n    “Exports are primarily tin and lead. . . . Imports include copper and zinc.”\n\nExclamation Point\nBecause of the impartial tone that characterizes intelligence writing, the exclamation point normally is not useful for DIA products.\n\nPunctuation\n\n135\nUNC ASSIFIED",
+  "word_count": 499,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 500,
+      "token_recall": 0.978,
+      "token_precision": 0.9799599198396793,
+      "missing_tokens": {
+        "assifie": 2,
+        "dearly": 1,
+        "nmust": 1,
+        "ncuster": 1,
+        "utde": 1,
+        "m": 1,
+        "inter": 1,
+        "preted": 1,
+        "mexports": 1,
+        "characteri2es": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 499,
+      "token_recall": 0.9879759519038076,
+      "token_precision": 0.9879759519038076,
+      "missing_tokens": {
+        "assifie": 2,
+        "dearly": 1,
+        "bate": 1,
+        "inter": 1,
+        "preted": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFIE )\n\n\n\nEllipsis\nAn ellipsis-three spaced periods( ... )-marks an omission of a word or words within a direct quotation.\nWhen a quotation dearly is not a complete sentence, you do not need an ellipsis to show that material has\nbeen left out at the beginning or end of the quotation. No ellipsis is needed with the following quotation\nbecause must avoid hostilities obviously does not constitute a complete sentence:\n   The minister said his nation Nmust avoid hostilities.\"\nHowever, when your editing results in what appears to be a complete sentence, use an ellipsis at the\nbeginning. end, or both (depending on where you cut material) to show that you have modified the\noriginal. Consider the following source paragraph:\n   Writing in 1890 about Custer's defeat on the Little Bighorn River in 1876, Charles King described\n   three factors that appeared to have contributed to Custer's mistakes. Dividing his command into\n   columns to converge on the Indian village from different directions was a tactic that had worked\n    for Custer and the 7th U.S. Cavalry at the Battle of Washita River against the Southern Cheyenne\n    in 1868. The terrain Custer's force was passing through toward the Little Bighorn River hid much\n   of the Sioux encampment from sight. making the village appear smaller than it was. Finally. when\n   he saw evidence of heavy activity where he expected the Sioux village to be. Custer interpreted\n    actions taken to get the Indian women and children to safety as a sign that the Indians were rapidly\n    fleeing, justifying an immediate attack.\nUsing NCuster interpreted actions taken to get the Indian women and children to safety as a sign\nthat the Indians were rapidly fleeing\" from that source passage would appear to quote a complete\nsentence. so the quotation would need an ellipsis at the beginning and one at the end to make clear\nthat the quotation truncates the original:\n    In analyzing Custer's mistakes at the Utde Bighorn, Charles King indicated that M.. . Custer inter-\n   preted actions taken to get the Indian women and children to safety as a sign that the Indians were\n    rapidly fleeing .... \" For that reason he attacked without conducting thorough reconnaissance of the\n    battle area. Unfortunately for Custer and the 7th Cavalry, the Sioux were preparing to fight rather\n    than retreating.\nThis sample also demonstrates the two primary format styles associated with using an ellipsis:\n• When an omission occurs inside a sentence or at the beginning, the result looks like the following or\n   like the first ellipsis in the preceding sample.\n    \"Tin and lead ... are the primary exports.\"\n• When an omission occurs at the end of a sentence, use four spaced periods without a space in front\n  of the first period (a period for the sentence plus the three spaced periods for the ellipsis).\n    MExports are primarily tin and lead ..•. Imports include copper and zinc.\"\n\nExclamation Point\nBecause of the impartial tone that characteri2es intelligence writing, the exclamation point normally\nis not useful for DIA products.\n\n\n\n\n\n                                         135                             UNC ASSIFIE  )",
+  "tesseract_ocr": "Ellipsis\nAn ellipsis—three spaced periods (...)—marks an omission of a word or words within a direct quotation.\nWhen a quotation dearly is not a complete sentence, you do not need an ellipsis to show that material has\n\nbeen left out at the beginning or end of the quotation. No ellipsis is needed with the following quotation\nbecause must avoid hostilities obviously does not constitute a complete sentence:\n\nThe minister said his nation “must avoid hostilities.”\n\nHowever, when your editing results in what appears to be a complete sentence, use an ellipsis at the\nbeginning, end, or both (depending on where you cut material) to show that you have modified the\noriginal. Consider the following source paragraph:\n\nWriting in 1890 about Custer’s defeat on the Little Bighorn River in 1876, Charles King described\nthree factors that appeared to have contributed to Custer’s mistakes. Dividing his command into\ncolumns to converge on the Indian village from different directions was a tactic that had worked\nfor Custer and the 7th U.S. Cavalry at the Bate of Washita River against the Southern Cheyenne\nin 1868. The terrain Custer's force was passing through toward the Little Bighorn River hid much\nof the Sioux encampment from sight, making the village appear smaller than it was. Finally, when\nhe saw evidence of heavy activity where he expected the Sioux village to be, Custer interpreted\nactions taken to get the Indian women and children to safety as a sign that the Indians were rapidly\nfleeing, justifying an immediate attack.\n\nUsing “Custer interpreted actions taken to get the Indian women and children to safety as a sign\nthat the Indians were rapidly fleeing” from that source passage would appear to quote a complete\nsentence, so the quotation would need an ellipsis at the beginning and one at the end to make clear\nthat the quotation truncates the original:\n\nIn analyzing Custer's mistakes at the Little Bighorn, Charles King indicated that “... Custer inter-\npreted actions taken to get the Indian women and children to safety as a sign that the Indians were\nrapidly fleeing...” For that reason he attacked without conducting thorough reconnaissance of the\nbattle area. Unfortunately for Custer and the 7th Cavalry, the Sioux were preparing to fight rather\nthan retreating.\n\nThis sample also demonstrates the two primary format styles associated with using an ellipsis:\n\n* When an omission occurs inside a sentence or at the beginning, the result looks like the following or\nlike the first ellipsis in the preceding sample.\n\n“Tin and lead ... are the primary exports.”\n\n* When an omission occurs at the end of a sentence, use four spaced periods without a space in front\nof the first period (a period for the sentence plus the three spaced periods for the ellipsis).\n\n“Exports are primarily tin and lead.... Imports include copper and zinc.”\n\nExclamation Point\nBecause of the impartial tone that characterizes intelligence writing, the exclamation point normally\nis not useful for DIA products.\n\n135\n\nUNC ASSIFIE >\n\nUNC ASSIFIE >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1807,
+    "total_tokens": 5134,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 282.7320251464844
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 17.81,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    148,
+    149,
+    150
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "dearly": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 6859,
+      "completion_tokens": 191,
+      "total_tokens": 7050,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "neurons": 201.05783081054688
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

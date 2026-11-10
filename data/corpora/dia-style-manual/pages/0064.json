@@ -1,0 +1,113 @@
+{
+  "pdf_page": 64,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation list with a right-side vertical tab labeled 'Abbreviations'; header and footer text at top and bottom.",
+  "text": "UNC ASSIFI [ILLEGIBLE]\n\nS&T\tscientific and technical; science and technology\nSTANAG\tstandardization agreement [NATO]\nSTAR\tsystem threat assessment report\nSTAR*\tStrategic Arms Reduction Treaty\nS&TI\tscientific and technical intelligence\nSTO\tspecial technical operation\nSTOL\tshort takeoff and landing\nSTOVL\tshort takeoff and vertical landing\nSTP\tStrategic Transition Plan [South Korea]\nSTSS\tspace tracking and surveillance system\nSTU\tsecure telephone unit\nSUBROC\tsubmarine rocket\nSUW\tsurface warfare\nSVBIED\tsuicide vehicle-borne improvised explosive device\nSVIED\tsuicide vest improvised explosive device\nSVR\tForeign Intelligence Service [Russia]\nSWAPO\tSouthwest Africa People's Organization\nSWC\tspecial warfare craft\nSWCL\tspecial warfare craft, light\nSWCM\tspecial warfare craft, medium\nSWHQ\tstatic war headquarters\nSWIR\tshort-wavelength infrared\n\nT\nt*\tmetric ton(s) (tonne[s])\nT2\ttechnology transfer [see also TT]\nTA\ttank army\nTAA\ttactical air army\nTACAN*\ttactical air navigation\nTARE\ttelegraph automation relay equipment\nTARM\ttactical antiradiation missile\nTASM\ttactical air-to-surface missile\nTASMO\ttactical air support for maritime operations\nTBA*\tto be announced\nTBD*\tto be determined\nTBM\ttheater ballistic missile; tactical ballistic missile; tunnel-boring machine\nTBMD\ttheater ballistic missile defense\nTCM\ttactical cruise missile\nTCP/IP\ttransmission control protocol/Internet protocol\nTD-2\tTaepo Dong 2\nTDM\ttime-division multiplexed\nTDMA\ttime-division multiple access\nTDY*\ttemporary duty\nT&E\ttest and evaluation\nTECHINT\ttechnical intelligence\nTEL\ttransporter-erector-launcher\nTELAR\ttransporter-erector-launcher and radar\nTELINT\ttelemetry intelligence\nTFG\tTransitional Federal Government [Somalia]\nTFLIR\ttargeting forward-looking infrared\nTFR\tterrain-following radar\ntgt\ttarget\n\nAbbreviations\n\n51\nUNC ASSIFI [ILLEGIBLE]",
+  "word_count": 253,
+  "review_required": true,
+  "review_flags": [
+    "illegible_text",
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 249,
+      "token_recall": 0.9036144578313253,
+      "token_precision": 0.8893280632411067,
+      "missing_tokens": {
+        "i": 2,
+        "ljnc": 1,
+        "assif": 1,
+        "stan": 1,
+        "ag": 1,
+        "tankanny": 1,
+        "starp": 1,
+        "anny": 1,
+        "rso": 1,
+        "detennined": 1,
+        "lntemet": 1,
+        "tom": 1,
+        "toma": 1,
+        "toy": 1,
+        "tech": 1,
+        "int": 1,
+        "intelligenceswcl": 1,
+        "launcherswcm": 1,
+        "radarswhq": 1,
+        "intelligenceswir": 1,
+        "govemment": 1,
+        "si": 1,
+        "assl": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 247,
+      "token_recall": 0.9676113360323887,
+      "token_precision": 0.9446640316205533,
+      "missing_tokens": {
+        "start": 1,
+        "qti": 1,
+        "swe": 1,
+        "tcpaip": 1,
+        "tpyy": 1,
+        "tre": 1,
+        "eget": 1,
+        "3": 1
+      }
+    }
+  },
+  "embedded_ocr": "lJNC ASSIF I  )\n\n\nS&T                 scientific and technical;      T                  science and technology\n                                                                   t*                metric ton(s) (tonne[s])STAN AG         standardization\n                agreement (NATO]              T2              technology transfer\n                                                                                  [see also TT]STAR           system threat\n                 assessment report             TA            tankanny\nSTARP           Strategic Arms               TAA                tactical air anny\n                 Reduction Treaty                                     TACAN•           tactical air navigation\nS&TI                scientific and                                       TARE            telegraph automation\n                   technical intelligence                                                                                 relay equipment\nSTO               special technical operation                                    TARM              tactical antiradiation missile\nSTOL           short takeoff and landing                                     TASM              tactical air-to-surface missile\nSTOVL          short takeoff and                                  TASMO            tactical air support for\n                    vertical landing                                                                   maritime operations\nSTP               Strategic Transition                                          TBA•             to be announced\n                  Plan (South Korea]              rso·            to be detennined\nSTSS            space tracking and\n                                    TBM             theater ballistic missile;                   surveillance system\n                                                                                   tactical ballistic missile;\nSTU             secure telephone unit                                 tunnel-boring machine\nSUBROC        submarine rocket                                  TBMD           theater ballistic\nsuw            surface warfare                                            missile defense\nSVBIED           suicide vehicle-borne          TCM                tactical cruise missile\n                 improvised explosive device                                             TCP/IP           transmission control\nSVIED            suicide vest improvised                             protocol/lntemet protocol\n                  explosive device               TD-2          Taepo Dong 2\nSVR              Foreign Intelligence          TOM              time-division multiplexed\n                  Service [Russia)\n                                TOMA            time-division multiple access\nSWAPO        Southwest Africa\n                                         TOY•           temporary duty                   People's Organization\nswc              special warfare craft            T&E               test and evaluation\n                                    TECH INT        technical intelligenceSWCL             special warfare craft. light\n                                          TEL              transporter-erector-launcherSWCM            special warfare craft.\n              medium                    TELAR           transporter-erector-launcher\n                                                                and radarSWHQ            static war headquarters\n                                         TELINT          telemetry intelligenceSWIR            short-wavelength infrared\n                                      TFG              Transitional federal\n                                                    Govemment [Somalia]\n                                               TfLIR             targeting forward-\n                                                                        looking infrared\n                                        TFR               terrain-following radar\n                                                           tgt                target\n\n\n\n\n                                              SI                               UNC ASSl~I  ')",
+  "tesseract_ocr": "S&T\n\nSTANAG\n\nSTAR\n\nSTART*\n\nS&qTi\n\nsTO\nSTOL\nSTOVL\n\nSTP\n\nSTSS\n\nsTU\nSUBROC\nSUW\nSVBIED\n\nSVIED\n\nSVR\n\nSWAPO\n\nswe\nSWCL\nSWCM\n\nSWHQ\nSWIR\n\nscientific and technical;\nscience and technology\n\nstandardization\nagreement [NATO]\n\nsystem threat\nassessment report\n\nStrategic Arms\nReduction Treaty\n\nscientific and\ntechnical intelligence\n\nspecial technical operation\nshort takeoff and landing\n\nshort takeoff and\nvertical landing\n\nStrategic Transition\nPlan [South Korea]\n\nspace tracking and\nsurveillance system\n\nsecure telephone unit\nsubmarine rocket\nsurface warfare\n\nsuicide vehicle-borne\nimprovised explosive device\n\nsuicide vest improvised\nexplosive device\n\nForeign Intelligence\nService [Russia]\n\nSouthwest Africa\nPeople’s Organization\n\nspecial warfare craft\nspecial warfare craft, light\n\nspecial warfare craft,\nmedium\n\nstatic war headquarters\n\nshort-wavelength infrared\n\n51\n\n%\n\nT2\n\nTA\n\nTAA\nTACAN®\nTARE\n\nTARM\nTASM\nTASMO\n\nTBA*\nTBD*\nTBM\n\nTBMD\n\nTCM\nTCPAIP\n\nTD-2\nTDM\nTDMA\nTpyY\nTRE\nTECHINT\n\nTEL\nTELAR\n\nTELINT\nTFG\n\nTFLIR\n\nTFR\neget\n\nmetric ton(s) (tonne(s))\n\ntechnology transfer\n[see also TT}\n\ntank army\ntactical air army\ntactical air navigation\n\ntelegraph automation\nrelay equipment\ntactical antiradiation missile\n\ntactical air-to-surface missile\n\ntactical air support for\nmaritime operations\n\nto be announced\nto be determined\n\ntheater ballistic missile;\ntactical ballistic missile;\ntunnel-boring machine\n\ntheater ballistic\nmissile defense\n\ntactical cruise missile\n\ntransmission control\nprotocol/Internet protocol\n\nTaepo Dong 2\n\ntime-division multiplexed\ntime-division multiple access\ntemporary duty\n\ntest and evaluation\n\ntechnical intelligence\ntransporter-erector-launcher\n\ntransporter-erector-launcher\nand radar\n\ntelemetry intelligence\n\nTransitional Federal\nGovernment [Somalia]\n\ntargeting forward-\nlooking infrared\n\nterrain-following radar\n\ntarget\n\nUNC ASSIFI >\n\nUNC ASSIFI \"3",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1658,
+    "total_tokens": 4985,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 264.7669372558594
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 20.45,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    64,
+    65,
+    66
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "forwardlooking": 1
+  },
+  "original_vision_text": "UNC ASSIFI [ILLEGIBLE]\n\nS&T\tscientific and technical; science and technology\nSTANAG\tstandardization agreement [NATO]\nSTAR\tsystem threat assessment report\nSTART*\tStrategic Arms Reduction Treaty\nS&TI\tscientific and technical intelligence\nSTO\tspecial technical operation\nSTOL\tshort takeoff and landing\nSTOVL\tshort takeoff and vertical landing\nSTP\tStrategic Transition Plan [South Korea]\nSTSS\tspace tracking and surveillance system\nSTU\tsecure telephone unit\nSUBROC\tsubmarine rocket\nSUW\tsurface warfare\nSVBIED\tsuicide vehicle-borne improvised explosive device\nSVIED\tsuicide vest improvised explosive device\nSVR\tForeign Intelligence Service [Russia]\nSWAPO\tSouthwest Africa People's Organization\nSWC\tspecial warfare craft\nSWCL\tspecial warfare craft, light\nSWCM\tspecial warfare craft, medium\nSWHQ\tstatic war headquarters\nSWIR\tshort-wavelength infrared\n\nT\nt*\tmetric ton(s) (tonne[s])\nT2\ttechnology transfer [see also TT]\nTA\ttank army\nTAA\ttactical air army\nTACAN*\ttactical air navigation\nTARE\ttelegraph automation relay equipment\nTARM\ttactical antiradiation missile\nTASM\ttactical air-to-surface missile\nTASMO\ttactical air support for maritime operations\nTBA*\tto be announced\nTBD*\tto be determined\nTBM\ttheater ballistic missile; tactical ballistic missile; tunnel-boring machine\nTBMD\ttheater ballistic missile defense\nTCM\ttactical cruise missile\nTCP/IP\ttransmission control protocol/Internet protocol\nTD-2\tTaepo Dong 2\nTDM\ttime-division multiplexed\nTDMA\ttime-division multiple access\nTDY*\ttemporary duty\nT&E\ttest and evaluation\nTECHINT\ttechnical intelligence\nTEL\ttransporter-erector-launcher\nTELAR\ttransporter-erector-launcher and radar\nTELINT\ttelemetry intelligence\nTFG\tTransitional Federal Government [Somalia]\nTFLIR\ttargeting forward-looking infrared\nTFR\tterrain-following radar\ntgt\ttarget\n\nAbbreviations\n\n51\nUNC ASSIFI [ILLEGIBLE]",
+  "before_proofread_text": "UNC ASSIFI [ILLEGIBLE]\n\nS&T\tscientific and technical; science and technology\nSTANAG\tstandardization agreement [NATO]\nSTAR\tsystem threat assessment report\nSTART*\tStrategic Arms Reduction Treaty\nS&TI\tscientific and technical intelligence\nSTO\tspecial technical operation\nSTOL\tshort takeoff and landing\nSTOVL\tshort takeoff and vertical landing\nSTP\tStrategic Transition Plan [South Korea]\nSTSS\tspace tracking and surveillance system\nSTU\tsecure telephone unit\nSUBROC\tsubmarine rocket\nSUW\tsurface warfare\nSVBIED\tsuicide vehicle-borne improvised explosive device\nSVIED\tsuicide vest improvised explosive device\nSVR\tForeign Intelligence Service [Russia]\nSWAPO\tSouthwest Africa People's Organization\nSWC\tspecial warfare craft\nSWCL\tspecial warfare craft, light\nSWCM\tspecial warfare craft, medium\nSWHQ\tstatic war headquarters\nSWIR\tshort-wavelength infrared\n\nT\nt*\tmetric ton(s) (tonne[s])\nT2\ttechnology transfer [see also TT]\nTA\ttank army\nTAA\ttactical air army\nTACAN*\ttactical air navigation\nTARE\ttelegraph automation relay equipment\nTARM\ttactical antiradiation missile\nTASM\ttactical air-to-surface missile\nTASMO\ttactical air support for maritime operations\nTBA*\tto be announced\nTBD*\tto be determined\nTBM\ttheater ballistic missile; tactical ballistic missile; tunnel-boring machine\nTBMD\ttheater ballistic missile defense\nTCM\ttactical cruise missile\nTCP/IP\ttransmission control protocol/Internet protocol\nTD-2\tTaepo Dong 2\nTDM\ttime-division multiplexed\nTDMA\ttime-division multiple access\nTDY*\ttemporary duty\nT&E\ttest and evaluation\nTECHINT\ttechnical intelligence\nTEL\ttransporter-erector-launcher\nTELAR\ttransporter-erector-launcher and radar\nTELINT\ttelemetry intelligence\nTFG\tTransitional Federal Government [Somalia]\nTFLIR\ttargeting forward-looking infrared\nTFR\tterrain-following radar\ntgt\ttarget\n\nAbbreviations\n\n51\nUNC ASSIFI [ILLEGIBLE]",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "START*\tStrategic Arms Reduction Treaty",
+        "new": "STAR*\tStrategic Arms Reduction Treaty",
+        "reason": "The image shows STAR* (no T) as the abbreviation."
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 7682,
+      "completion_tokens": 200,
+      "total_tokens": 7882,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 226.1956329345703
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

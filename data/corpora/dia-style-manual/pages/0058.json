@@ -1,0 +1,103 @@
+{
+  "pdf_page": 58,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation list with a right-side vertical tab labeled 'Abbreviations'. Header and footer text present.",
+  "text": "UNC ASSIFI D\n\nAbbreviations\n\nNTO\tnitrogen tetroxide [N2O4; also shown as dinitrogen tetroxide]\nNUCINT\tnuclear intelligence\nNVD\tnight-vision device\nNVG\tnight-vision goggles\nNWFP\tNorth-West Frontier Province [Pakistan] [now Khyber Pakhtunkhwa]\nNWFZ\tnuclear-weapons-free zone\nNWSS\tnuclear weapon storage site\n\nO\nOAS\tOrganization of American States\nOB\torder of battle\nOBE*\tovertaken by events\nOCA\toffensive counterair\nOCONUS*\toutside the continental United States\nOCU\toperational conversion unit\nODNI*\tOffice of the Director of National Intelligence\nOECD\tOrganization for Economic Cooperation and Development\nOEF\tOperation ENDURING FREEDOM\nOHCHR\tOffice of the High Commissioner for Human Rights\nOHR\tOffice of the High Representative\nOIC\tofficer in charge; Organization of the Islamic Conference\nOIF\tOperation IRAQI FREEDOM\nOJT\ton-the-job training\nO&M\toperations and maintenance\nOMG\toperational maneuver group\n\nOMLT\toperational mentoring and liaison team\nOMS\tOffice of the Martyr Sadr\nONI\tOffice of Naval Intelligence\nONIR\toverhead nonimaging infrared\nOOA\tout of area\nOPCW\tOrganization for the Prohibition of Chemical Weapons\nOPEC*\tOrganization of Petroleum-Exporting Countries\nOPFOR\topposing force(s)\nOPI\toffice of primary interest\nOPIR\toverhead persistent infrared\nOPLAN\toperation plan\nOPR\toffice of primary responsibility\nOPSEC*\toperations security\nOPTEMPO*\toperational tempo\nOPTINT\toptical intelligence\nOSC\tOpen Source Center [formerly FBIS—Foreign Broadcast Information Service]\nOSCE\tOrganization for Security and Cooperation in Europe\nOSD\tOffice of the Secretary of Defense\nOSINT*\topen-source intelligence\nOT&E\toperational test and evaluation\nOTH\tover-the-horizon\nOTH-B\tover-the-horizon backscatter [radar]\nOTHR\tover-the-horizon radar\nOTHT\tover-the-horizon targeting\nOTU\toperational training unit\nOUSD(I)\tOffice of the Under Secretary of Defense for Intelligence\n\noz*\tounce(s)\n\n45\nUNC ASSIFI D",
+  "word_count": 278,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 278,
+      "token_recall": 0.9388489208633094,
+      "token_precision": 0.9388489208633094,
+      "missing_tokens": {
+        "1": 2,
+        "assll": 1,
+        "n204": 1,
+        "overtiead": 1,
+        "for": 1,
+        "0": 1,
+        "offke": 1,
+        "obp": 1,
+        "ops": 1,
+        "ec": 1,
+        "merly": 1,
+        "ooni": 1,
+        "osinp": 1,
+        "offker": 1,
+        "intelligenceo": 1,
+        "asslf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 278,
+      "token_recall": 0.9532374100719424,
+      "token_precision": 0.9532374100719424,
+      "missing_tokens": {
+        "odoni": 1,
+        "orc": 1,
+        "0am": 1,
+        "n204": 1,
+        "for": 1,
+        "on": 1,
+        "orpcw": 1,
+        "ose": 1,
+        "e": 1,
+        "s": 1,
+        "merty": 1,
+        "a": 1,
+        "an": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSll 1   )\n\n\n\n\nNTO             nitrogen tetroxide {N204; also     OMLT            operational mentoring\n                shown as dinitrogen tetroxide]                         and liaison team\nNUCINT        nuclear intelligence          OMS             Office of the Martyr Sadr\nNVD              night-vision device            ONI              Office of Naval Intelligence\nNVG              night-vision goggles            ONIR            overtiead nonimaging infrared\nNWFP         North-West Frontier        OOA           out of area\n                 Province {Pakistan] [now                             OPCW          Organization for\n                 Khyber Pakhtunkhwa]                                                                       the Prohibition of\nNWFZ          nuclear-weapons-free zone                         Chemical Weapons\nNWSS           nuclear weapon storage site      OPEC•          Organization of Petroleum-\n                                                                     Exporting Countries\n                                   OPFOR         opposing force(s)\n0                                         OPI                office of primary interest\nOAS             Organization of                OPIR           overhead persistent infrared\n               American States\n                                 OPLAN         operation plan\nOB             order of battle\n                                  OPR             offke of primary responsibility\nOBP           overtaken by events                                     OPS EC•         operations security\nOCA             offensive counterair\n                                    OPTEMPO\"      operational tempo\nOCONUS•      outside the continental\n                                     OPTINT          optical intelligence\n                United States\n                                  osc         Open Source Center [for-ocu             operational conversion unit                                                                          merly FBIS-Foreign Broadcast\nOONI•           Office of the Director of                                 Information Service]\n                  National Intelligence\n                                    OSCE           Organization for Security\nOECD           Organization for                                 and Cooperation in Europe\n               Economic Cooperation\n                                 OSD             Office of the Secretary\n                and Development\n                                                                    of Defense\nOEF            Operation                                 OSINP         open-source intelligence\n            ENDURING FREEDOM\n                                    OT&E            operational test and evaluation\nOHCHR         Office of the High\n               Commissioner for           OTH            over-the-horizon\n             Human Rights               OTH-B           over-the-horizon\nOHR             Office of the                                           backscatter [radar]\n                High Representative          OTHR           over-the-horizon radar\nOIC             offker in charge: Organization     OTHT           over-the-horizon targeting\n                 of the Islamic Conference                                 OTU             operational training unit\nOIF             Operation IRAQI FREEDOM                                           OUSD(I)         Office of the Under\nOJT              on-the-job training                                   Secretary of Defense\n                                                                           for IntelligenceO&M            operations and maintenance\n                                                oz•              ounce(s)OMG            operational maneuver group\n\n\n\n\n\n                                       45                               UNC  ASSlf-1  ')",
+  "tesseract_ocr": "NTO\n\nNUCINT\nNVD\nNVG\nNWFP\n\nNWFZ\nNWSS\n\nO\n\nOAS\n\nOB\n\nOBE*\nOCA\nOCONUS*\n\nocu\nODONI*\n\nOECD\n\nOEF\n\nOHCHR\n\nOHR\norc\n\nOIF\nOjT\n\n0am\nOMG\n\nnitrogen tetroxide [N204; also\nshown as dinitrogen tetroxide]\n\nnuclear intelligence\nnight-vision device\nnight-vision goggles\nNorth-West Frontier\n\nProvince [Pakistan] [now\nKhyber Pakhtunkhwa]\n\nnuclear-weapons-free zone\n\nnuclear weapon storage site\n\nOrganization of\nAmerican States\n\norder of battle\novertaken by events\noffensive counterair\n\noutside the continental\nUnited States\n\nOperational conversion unit\n\nOffice of the Director of\nNational intelligence\n\nOrganization for\nEconomic Cooperation\nand Development\n\nOperation\nENDURING FREEDOM\n\nOffice of the High\nCommissioner for\nHuman Rights\n\nOffice of the\nHigh Representative\n\nofficer in charge; Organization\nof the Islamic Conference\n\nOperation IRAQI FREEDOM\non-the-job training\noperations and maintenance\n\noperational maneuver group\n\n45\n\nOMLT\n\nOMS\nON!\nONIR\nOOA\norpcw\n\nOPEC*\n\nOPFOR\nOPI\n\nOPIR\nOPLAN\nOPR\nOPSEC*\nOPTEMPO”*\nOPTINT\nose\n\nOSCE\n\nOsD\n\nOSINT*\nOT&E\nOTH\nOTH-B\n\nOTHR\nOTHT\noTU\nOUSD(})\n\noperational mentoring\nand liaison team\n\nOffice of the Martyr Sadr\nOffice of Naval Intelligence\noverhead nonimaging infrared\nout of area\n\nOrganization for\nthe Prohibition of\nChemical Weapons\n\nOrganization of Petroleum-\nExporting Countries\n\nopposing force(s)\n\noffice of primary interest\noverhead persistent infrared\noperation plan\n\noffice of primary responsibility\nOperations security\noperational tempo\n\noptical intelligence\n\nOpen Source Center [for-\nmerty FBIS—Foreign Broadcast\nInformation Service}\n\nOrganization for Security\nand Cooperation in Europe\n\nOffice of the Secretary\nof Defense\n\nopen-source intelligence\noperational test and evaluation\nover-the-horizon\n\nover-the-horizon\nbackscatter [radar]\n\nover-the-horizon radar\nover-the-horizon targeting\noperational training unit\n\nOffice of the Under\nSecretary of Defense\nfor intelligence\n\nounce(s)\n\nUNC ASSIFI >\n\nUNC ASSIFI\n\n>\no\ne\na\n<.\nS\nan",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 3761,
+    "total_tokens": 7088,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 495.8956604003906
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 28.72,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    58,
+    59,
+    60
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "n204": 1,
+    "petroleumexporting": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 6710,
+      "completion_tokens": 57,
+      "total_tokens": 6767,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 184.0865478515625
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

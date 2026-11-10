@@ -1,0 +1,118 @@
+{
+  "pdf_page": 39,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation-definition list. Header at top left, page number at bottom center, footer at bottom left. Left column runs AX through BONUCA; right column runs BRAC through CANUKUS.",
+  "text": "UNCI ASSIFI D\n\nCHAPTER 2\n\nAX\tmiscellaneous auxiliary [ship]\nAXT\ttraining ship\n\nB\nb\tbarrel(s)\nBACRIM\tcriminal band [from banda criminal]\nBAG\tbattalion artillery group\nBAI\tbattlefield air interdiction\nbcm\tbillion cubic meters\nb/d*\tbarrel(s) per day\nBDA\tbattle damage assessment\nbde\tbrigade\nBE*\tBasic Encyclopedia\nBENELUX\tBelgium, Netherlands, Luxembourg\nBGN\tBoard on Geographic Names\nb/h\tbarrel(s) per hour\nBICES\tBattlefield Information Collection and Exploitation System\nBINUB\tUnited Nations Integrated Office in Burundi\nBIOS\tbasic input/output system\nbit/s\tbit(s) per second\nbldg\tbuilding\nBLOS\tbeyond line of sight\nBLT\tbattalion landing team\nBMD\tballistic missile defense\nBMDS\tballistic missile defense system\nBMEWS\tballistic missile early warning system\nbn\tbattalion\nBOA\tbroad ocean area\nBONUCA\tUnited Nations Peacebuilding Support Office in the Central African Republic\n\nBRAC\tBase Realignment and Closure\nBRICS\tBrazil, Russia, India, China, and South Africa\nBTADS\tBorder Tunneling Activity Detection System\nbty\tbattery\nbu\tbushel(s)\nBVR\tbeyond visual range\nBW\tbiological warfare; biological weapon\nBWC\tBiological Weapons Convention\n\nC\nC*\tCelsius\nC2*\tcommand and control\nC3*\tcommand, control, and communications\nC4*\tcommand, control, communications, and computers\nC3CM\tcommand, control, and communication countermeasures\nC3I*\tcommand, control, communications, and intelligence\nC4I*\tcommand, control, communications, computers, and intelligence\nC4ISR*\tcommand, control, com- munications, computers, intelligence, surveillance, and reconnaissance\nCAA\tcombined-arms army\nCAC*\tcommon access card\nCACM\tCentral American Common Market\nCAG\tcarrier air group\ncal*\tcaliber\nCANUKUS\tCanada-United Kingdom-United States\n\nUNCI ASSIFI D\t26",
+  "word_count": 245,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 252,
+      "token_recall": 0.8928571428571429,
+      "token_precision": 0.9183673469387755,
+      "missing_tokens": {
+        "commu": 3,
+        "nications": 3,
+        "c": 2,
+        "uncl": 1,
+        "ass": 1,
+        "ii": 1,
+        "buy": 1,
+        "bacrih": 1,
+        "bonda": 1,
+        "criminofj": 1,
+        "aw": 1,
+        "4": 1,
+        "com": 1,
+        "munication": 1,
+        "c31": 1,
+        "41": 1,
+        "c41sr": 1,
+        "cat": 1,
+        "canu": 1,
+        "kus": 1,
+        "assiflf": 1,
+        "i": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 232,
+      "token_recall": 0.9137931034482759,
+      "token_precision": 0.8653061224489796,
+      "missing_tokens": {
+        "nications": 3,
+        "cr": 2,
+        "ca": 2,
+        "commu": 2,
+        "unclass": 1,
+        "if": 1,
+        "bem": 1,
+        "bidg": 1,
+        "unc": 1,
+        "assifie": 1,
+        "i": 1,
+        "2q": 1,
+        "c41sr": 1,
+        "com": 1,
+        "munication": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASS!   II  )\n\n      CHAPTER 2\n\n\n           AX              miscellaneous auxiliary [ship]      BRAC          Base Realignment and\n                                                                                  Closure           AXT               training ship\n                                                          BRICS              Brazil, Russia, India, China,\n                                                                              and South Africa\n      B                                     BTADS         Border Tunneling Activity\n                                                                                   Detection System\n               b                   barrel(s)\n                                                     buy              battery             BACRIH          criminal band\n                                      [from bonda criminofj               bu                bushel(s)\n           BAG              battalion artillery group         BVR           beyond visual range\n               BAI                 battlefield air interdiction      aw                biological warfare;\n                                                                                                    biological weapon\n             bcm                 billion cubic meters\n                                        BWC              Biological Weapons\n                b/d•               barrel(s) per day                                                                                  Convention\n           BDA              battle damage assessment\n               bde              brigade\n               BE•               Basic Encyclopedia      c\n            BENELUX        Belgium, Netherlands,         c                 Celsius\n                              Luxembourg                   c2•          command and control\n           BGN           Board on Geographic                                                         C3•           command, control, and\n                          Names                                                                                communications\n               b/h                barrel(s) per hour                                                                            C'4*           command, control, commu-\n               BICES               Battlefield Information                                     nications. and computers\n                                       Collection and Exploitation                                             C3CM         command, control, and com-\n                                  System                                                                                      munication countermeasures\n             BINUB          United Nations Integrated                                                                  c31•           command, control, commu-\n                                     Office in Burundi                                                                                                     nications, and intelligence\n              BIOS             basic input/ output system                                                                                      C-41*           command, control, commu-\n                    bit/s                bit(s) per second                                          nications, computers.\n                                                                              and intelligence                  bldg               building\n                                                               C41SR•         command, control, com·             BLOS          beyond line of sight\n                                                                                          munications. computers,\n              BLT               battalion landing team                                                                                                         intelligence, surveillance,\n           BMD                 ballistic missile defense                           and reconnaissance\n            BMDS                ballistic missile defense system     CAA           combined-arms army\n           BMEWS            ballistic missile early           CAC*        common access card\n                                 warning system                                           CACM           Central American\n                bn                 battalion                             Common Market\n           BOA           broad ocean area           CAG              carrier air group\n           BONUCA       United Nations Peacebuilding         cat•                caliber\n                                 Support Office in the Central                                          CANU KUS      Canada-United\n                                      African Republic                                                                                Kingdom-United States\n\n\n\n\n UNCI ASSIFlf I)                                         26",
+  "tesseract_ocr": "UNCLASS! IF >\n\nCHAPTER 2\n\nAX\nAXT\n\nBACRIM\n\nBAG\n\nBAI\n\nbem\n\nb/d*\n\nBDA\n\nbde\n\nBE’\nBENELUX\n\nBGN\n\nb/h\nBICES\n\nBINUB\n\nBIOS\nbit/s\nbidg\nBLOS\nBLT\nBMD\nBMDS\nBMEWS\n\nBOA\nBONUCA\n\nUNC! ASSIFIE I>\n\nmiscellaneous auxiliary [ship]\ntraining ship\n\nbarrel(s)\n\ncriminal band\n\n[from banda criminal}\nbattalion artillery group\nbattlefield air interdiction\nbillion cubic meters\nbarrel(s) per day\n\nbattle damage assessment\nbrigade\n\nBasic Encyclopedia\n\nBelgium, Netherlands,\nLuxembourg\n\nBoard on Geographic\nNames\n\nbarrel(s) per hour\n\nBattlefield Information\nSystem\n\nUnited Nations Integrated\nOffice in Burundi\n\nbasic input/output system\nbit(s) per second\n\nbuilding\n\nbeyond line of sight\nbattalion landing team\nballistic missile defense\nballistic missile defense system\nballistic missile early\nwarning system\n\nbattalion\n\nbroad ocean area\n\nUnited Nations Peacebuilding\nSupport Office in the Central\nAfrican Republic\n\n26\n\nBRAC\n\nBRICS\n\nBTADS\n\n2Q\n\ncr\nca\nc3CM\ncr\n\nca\n\nC41SR*\n\nCAA\nCAC\nCACM\nCAG\n\ncal*\nCANUKUS\n\nBase Realignment and\nClosure\n\nBrazil, Russia, India, China,\nand South Africa\n\nBorder Tunneling Activity\nDetection System\nbattery\n\nbushel(s)\n\nbeyond visual range\nbiological warfare;\nbiological weapon\n\nBiological Weapons\nConvention\n\nCelsius\ncommand and control\n\ncommand, control, and\ncommunications\n\nnications, and computers\n\ncommand, control, and com-\nmunication countermeasures\n\ncommand, control, commu-\nnications, and intelligence\n\ncommand, control, commu-\nnications, computers,\nand intelligence\n\ncommand, control, com-\nmunications, computers,\nintelligence, surveillance,\nand reconnaissance\n\ncombined-arms army\ncommon access card\n\nCentral American\nCommon Market\n\ncarrier air group\ncaliber\n\nCanada-United\nKingdom-United States",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1808,
+    "total_tokens": 5135,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 282.8410949707031
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 25.17,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    37,
+    38,
+    39
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "c41sr": 1
+  },
+  "original_vision_text": "UNCI ASSIFI D\n\nCHAPTER 2\n\nAX\tmiscellaneous auxiliary [ship]\nAXT\ttraining ship\n\nB\nb\tbarrel(s)\nBACRIM\tcriminal band [from banda criminal]\nBAG\tbattalion artillery group\nBAI\tbattlefield air interdiction\nbcm\tbillion cubic meters\nb/d*\tbarrel(s) per day\nBDA\tbattle damage assessment\nbde\tbrigade\nBE*\tBasic Encyclopedia\nBENELUX\tBelgium, Netherlands, Luxembourg\nBGN\tBoard on Geographic Names\nb/h\tbarrel(s) per hour\nBICES\tBattlefield Information Collection and Exploitation System\nBINUB\tUnited Nations Integrated Office in Burundi\nBIOS\tbasic input/output system\nbit/s\tbit(s) per second\nbldg\tbuilding\nBLOS\tbeyond line of sight\nBLT\tbattalion landing team\nBMD\tballistic missile defense\nBMDS\tballistic missile defense system\nBMEWS\tballistic missile early warning system\nbn\tbattalion\nBOA\tbroad ocean area\nBONUCA\tUnited Nations Peacebuilding Support Office in the Central African Republic\n\nBRAC\tBase Realignment and Closure\nBRICS\tBrazil, Russia, India, China, and South Africa\nBTADS\tBorder Tunneling Activity Detection System\nbty\tbattery\nbu\tbushel(s)\nBVR\tbeyond visual range\nBW\tbiological warfare; biological weapon\nBWC\tBiological Weapons Convention\n\nC\nC*\tCelsius\nC2*\tcommand and control\nC3*\tcommand, control, and communications\nC4*\tcommand, control, communications, and computers\nC3CM\tcommand, control, and communication countermeasures\nC3I*\tcommand, control, communications, and intelligence\nC4I*\tcommand, control, communications, computers, and intelligence\nC4ISR*\tcommand, control, communications, computers, intelligence, surveillance, and reconnaissance\nCAA\tcombined-arms army\nCAC*\tcommon access card\nCACM\tCentral American Common Market\nCAG\tcarrier air group\ncal*\tcaliber\nCANUKUS\tCanada-United Kingdom-United States\n\nUNCI ASSIFI D\t26",
+  "before_proofread_text": "UNCI ASSIFI D\n\nCHAPTER 2\n\nAX\tmiscellaneous auxiliary [ship]\nAXT\ttraining ship\n\nB\nb\tbarrel(s)\nBACRIM\tcriminal band [from banda criminal]\nBAG\tbattalion artillery group\nBAI\tbattlefield air interdiction\nbcm\tbillion cubic meters\nb/d*\tbarrel(s) per day\nBDA\tbattle damage assessment\nbde\tbrigade\nBE*\tBasic Encyclopedia\nBENELUX\tBelgium, Netherlands, Luxembourg\nBGN\tBoard on Geographic Names\nb/h\tbarrel(s) per hour\nBICES\tBattlefield Information Collection and Exploitation System\nBINUB\tUnited Nations Integrated Office in Burundi\nBIOS\tbasic input/output system\nbit/s\tbit(s) per second\nbldg\tbuilding\nBLOS\tbeyond line of sight\nBLT\tbattalion landing team\nBMD\tballistic missile defense\nBMDS\tballistic missile defense system\nBMEWS\tballistic missile early warning system\nbn\tbattalion\nBOA\tbroad ocean area\nBONUCA\tUnited Nations Peacebuilding Support Office in the Central African Republic\n\nBRAC\tBase Realignment and Closure\nBRICS\tBrazil, Russia, India, China, and South Africa\nBTADS\tBorder Tunneling Activity Detection System\nbty\tbattery\nbu\tbushel(s)\nBVR\tbeyond visual range\nBW\tbiological warfare; biological weapon\nBWC\tBiological Weapons Convention\n\nC\nC*\tCelsius\nC2*\tcommand and control\nC3*\tcommand, control, and communications\nC4*\tcommand, control, communications, and computers\nC3CM\tcommand, control, and communication countermeasures\nC3I*\tcommand, control, communications, and intelligence\nC4I*\tcommand, control, communications, computers, and intelligence\nC4ISR*\tcommand, control, communications, computers, intelligence, surveillance, and reconnaissance\nCAA\tcombined-arms army\nCAC*\tcommon access card\nCACM\tCentral American Common Market\nCAG\tcarrier air group\ncal*\tcaliber\nCANUKUS\tCanada-United Kingdom-United States\n\nUNCI ASSIFI D\t26",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "C4ISR*\tcommand, control, communications, computers, intelligence, surveillance, and reconnaissance",
+        "new": "C4ISR*\tcommand, control, com- munications, computers, intelligence, surveillance, and reconnaissance",
+        "reason": "Image shows 'com-' at end of line and 'munications' on next line."
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 6644,
+      "completion_tokens": 179,
+      "total_tokens": 6823,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 195.59564208984375
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "pdf_page": 193,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header and footer; left column read first, then middle, then right.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 7\n\nfreelancer\nfreeloader\nfree market (adj, n)\nfree-market-\n  oriented (um)\nfreemasonry\nfree port\nfree-spoken (um)\nfreestanding (um)\nfreethinker\nfreethinking\nfree trade (adj, n)\nfreeway (highway)\nfreewheel (um, v)\nfreewheeling\nfree will (n)\nfreewill (adj)\nfreeze-dry (v)\nfreezeout (adj, n)\nfreezeup (adj, n)\nfreight car\nfreight room\nfresh-looking (um)\nfresh-painted (um)\nfreshwater (adj)\nfresh water (n)\nfront-end (adj)\nfrontline\nfront-loading (um)\nfront man\nfronto (cf)\n  fronto-occipital\n  fronto-orbital\n  rest one word\nfront page\nfrontrunner\nfrontrunning\nfrontseat\nfront-wheel (um)\nfrostbite\nfrost-free (um)\nfrost-killed (um)\nfrostline\nfrostproof\nfruitcake\nfruit fly\nfruit-growing\nfrying pan\nfueled, fueling\nfueler\nfuel line\nfuel oil\n\nfullback\nfull-bellied (um)\nfullblooded\nfuller's earth\nfullface\nfulfill, -ed, -ing, -ment\nfull-fledged\nfull-grown (um)\nfull load\nfull-speed (adj, adv)\nfull-strength (adj, adv)\nfull-time (adj, adv)\nfundraiser\nfundraising\nfungus, fungi\nfunneled, -ing\nfunnel-shaped (um)\nfur-clad (um)\nfurcoat\nfur-lined (um)\nfur-trimmed (um)\nfuse\n  fuze (mechanical or electrical)\nfuselage\nfuseplug\n\nG\ngainsay\ngalact(o) (cf)\n  all one word\ngallbladder\ngalley proof (printing)\ngalvano (cf)\n  all one word\ngamboled, -ing\ngame changer\ngame-changing (um)\ngame plan\ngangboss\ngangplank\ngarrote\ngasbomb\ngas-driven (um)\ngases\ngasfield\n  but oil and gas fields,\n  natural gas field\ngas-fired (um)\ngas-flow (adj)\ngas-heated (um)\n\ngaslamp\ngaslight\ngaslit\ngasline (machine)\n  gas line (queue)\ngaslock\ngas main\ngas mask\ngasmeter\ngastro (cf)\n  gastro-omental\n  rest one word\ngas well\ngasworker\ngasworks\ngatekeeper\ngatepost\ngauge\nGaullist policies (etc)\ngauss\ngearbox\ngearcase\ngear-driven (um)\ngear-operated (um)\ngearshift\ngearwheel\ngelatin\ngemcutter\ngem-set (um)\ngemstone\ngeneral purpose (adj, n)\ngenius, geniuses\ngeo (cf)\n  geolocation\n  geopolitics\n  geotag\n  all one word\ngerman silver\ngerm-free (um)\ngerrymander\ngetaway (adj, n)\ngetoff (adj, n)\nget-together (adj, n)\ngetup (adj, n)\nghetto(s)\nghostwrite\nghostwriter\ngigabyte\ngilt-edge (um)\ngive-and-take (adj, n)\ngive away (v)\ngiveaway (adj, n)\n\nUNCLASSIFIED\n\n180",
+  "word_count": 323,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 330,
+      "token_recall": 0.9484848484848485,
+      "token_precision": 0.9690402476780186,
+      "missing_tokens": {
+        "uncl": 2,
+        "gas": 2,
+        "a": 2,
+        "lone": 2,
+        "ass": 1,
+        "if": 1,
+        "lamp": 1,
+        "full": 1,
+        "blooded": 1,
+        "lock": 1,
+        "an": 1,
+        "assifie": 1,
+        "d": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 325,
+      "token_recall": 0.9846153846153847,
+      "token_precision": 0.9907120743034056,
+      "missing_tokens": {
+        "unclass": 1,
+        "if": 1,
+        "frostiine": 1,
+        "uncl": 1,
+        "assified": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASS!  If  )\n\n      CHAPTER 7\n\n\n                  freelancer                           fullback                          gas lamp\n                 freeloader                             full-bellied (um)                     gaslight\n                  free market (adj, n)                       full blooded                            gaslit\n                 free-market-                           fuller's earth                        gasline (machine)\n                   oriented (um)                       fullface                             gas line (queue)\n                freemasonry                                   fulfill, -ed, -ing, -ment             gas lock\n                  free port                             full-fledged                       gas main\n                 free-spoken (um)                  full-grown (um)                   gas mask\n                  freestanding (um)                         full load                       gasmeter\n                  freethinker                          full-speed (adj, adv)                gastro (cf)\n                  freethinking                         full-strength (adj, adv)              gastro-omental\n                  free trade (adj, n)                    full-time (adj, adv)                        rest one word\n                freeway (highway)                 fundraiser                        gas well\n                 freewheel (um, v)                   fundraising                     gasworker\n                 freewheeling                       fungus, fungi                    gasworks\n                  free will (n)                        funneled, ·ing                   gatekeeper\n                    freewill (adj)                      funnel-shaped (um)               gatepost\n                 freeze-dry (v)                       fur-clad (um)                    gauge\n                 freezeout (adj. n)                  furcoat                              Gaullist policies (etc)\n                 freezeup (adj, n)                     fur-lined (um)                    gauss\n                    freight car                       fur-trimmed (um)               gearbox\n                    freight room                       fuse                             gearcase\n                  fresh-looking (um)                   fuze (mechanical or electrical)     gear-driven (um)\n                  fresh-painted (um)                 fuselage                         gear-operated (um)\n                 freshwater (adj)                   fuseplug                            gearshift\n                  fresh water (n)                                                gearwheel\n                 front-end (adj)                                                             gelatin\n                   frontline         G                           gemcutter\n                  front-loading (um)                 gainsay                        gem-set (um)\n                  front man                           galact(o) (cf)                  gemstone\n                  fronto (cf)                            a/lone word                     general purpose (adj, n)\n                     fronto-occipital                  gallbladder                         genius, geniuses\n                    fronto-orbital                     galley proof (printing)            geo (cf)\n                        rest one word                    galvano (cf)                        geolocation\n                  front page                          an one word                         geopolitics\n                 frontrunner                    gamboled, -ing                    geotag\n                  frontrunning                 game changer                        a/lone word\n                  frontseat                       game-changing (um)            german silver\n                 front-wheel (um)              game plan                       germ-free (um)\n                   frostbite                        gangboss                      gerrymander\n                    frost-free (um)                   gangplank                      getaway (adj, n)\n                     frost-killed (um)                  garrote                            getoff (adj, n)\n                    frostline                     gasbomb                         get-together (adj, n)\n                  frostproof                        gas-driven (um)                  getup (adj, n)\n                   fruitcake                         gases                              ghetto(s)\n                      fruit fly                               gasfield                          ghostwrite\n                  fruit-growing                        but oil and gas fields,            ghostwriter\n                    frying pan                            natural gas field                  gigabyte\n                   fueled, fueling                       gas-fired (um)                       gilt-edge (um)\n                   fueler                            gas-flow (adj)                     give-and-take (adj, n)\n                     fuel line                          gas-heated (um)                    give away (v)\n                     fuel oil                                                         giveaway (adj, n)\n\n\n\n\n UNCl ASSIFIE D                                         180",
+  "tesseract_ocr": "UNCLASS! If '>\n\nCHAPTER 7\n\nfreelancer\nfreeloader\nfree market (adj, n)\nfree-market-\noriented (um)\nfreemasonry\nfree port\nfree-spoken (um)\nfreestanding (um)\nfreethinker\nfreethinking\nfree trade (adj, n)\nfreeway (highway)\nfreewheel (um, v)\nfreewheeling\nfree will (n)\nfreewill (adj)\nfreeze-dry (v)\nfreezeout (adj, n)\nfreezeup (adj, n)\nfreight car\nfreight room\nfresh-looking (um)\nfresh-painted (um)\nfreshwater (adj)\nfresh water (n)\nfront-end (adj)\nfrontline\nfront-loading (um)\nfront man\nfronto (cf)\nfronto-occipital\nfronto-orbital\nrest one word\nfront page\nfrontrunner\nfrontrunning\nfrontseat\nfront-wheel (um)\nfrostbite\nfrost-free (um)\nfrost-killed (um)\nfrostiine\nfrostproof\nfruitcake\nfruit fly\nfruit-growing\nfrying pan\nfueled, fueling\nfueler\nfuel line\nfuel oil\n\nUNCL ASSIFIED\n\nfullback\nfull-bellied (um)\nfullblooded\nfuller’s earth\nfullface\nfulfill, -ed, -ing, -ment\nfull-fledged\nfull-grown (um)\nfull load\nfull-speed (adj, adv)\nfull-strength (adj, adv)\nfull-time (adj, adv)\nfundraiser\nfundraising\nfungus, fungi\nfunneled, -ing\nfunnel-shaped (um)\nfur-clad (um)\nfurcoat\nfur-lined (um)\nfur-trimmed (um)\nfuse\n\nfuze (mechanical or electrical)\nfuselage\nfuseplug\n\nG\n\ngainsay\ngalact(o) (cf)\nall one word\ngallbladder\ngalley proof (printing)\ngalvano (cf)\nall one word\ngamboled, -ing\ngame changer\ngame-changing (um)\ngame plan\ngangboss\ngangplank\ngarrote\ngasbomb\ngas-driven (um)\ngases\ngasfield\nbut oil and gas fields,\nnatural gas field\ngas-fired (um)\ngas-flow (adj)\ngas-heated (um)\n\n180\n\ngaslamp\ngaslight\ngaslit\ngasline (machine)\ngas line (queue)\ngaslock\ngas main\ngas mask\ngasmeter\ngastro (cf)\ngastro-omental\nrest one word\ngas well\ngasworker\ngasworks\ngatekeeper\ngatepost\ngauge\nGaullist policies (etc)\ngauss\ngearbox\ngearcase\ngear-driven (um)\ngear-operated (um)\ngearshift\ngearwheel\ngelatin\ngemcutter\ngem-set (um)\ngemstone\ngeneral purpose (adj, n)\ngenius, geniuses\ngeo (cf)\ngeolocation\ngeopolitics\ngeotag\nall one word\ngerman silver\ngerm-free (um)\ngerrymander\ngetaway (adj, n)\ngetoff (adj, n)\nget-together (adj, n)\ngetup (adj, n)\nghetto(s)\nghostwrite\nghostwriter\ngigabyte\ngilt-edge (um)\ngive-and-take (adj, n)\ngive away (v)\ngiveaway (adj, n)",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2502,
+    "total_tokens": 5829,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 356.83966064453125
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.36,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    193,
+    194,
+    195
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

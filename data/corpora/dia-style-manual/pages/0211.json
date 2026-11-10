@@ -1,0 +1,73 @@
+{
+  "pdf_page": 211,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header and footer; left column first, then middle, then right; sidebar-style note 'Q' heading in right column.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 7\n\nprécis (singular and plural)\nprecision-guided (um)\nprefer, -red, -ing\npreferable\npreference\npremier (first in status)\n  premiere (first performance)\npresent-day (um)\npresident-elect\npresident pro tempore\npress agent\npress-forge (v)\npress-gang (n, v)\npress-made (um)\npressplate\npress proof (printing)\npresstime\npretense\npreter (pref)\n  all one word\npreventive\nprice-cutting (um)\nprice-fixing (um)\npricelist\nprice-sharing (um)\nprice-support (um)\npricetag\nprima facie\nprime minister\nprime-minister-\n  designate\n  but Prime Minister-\n  designate Jones (etc)\nprime-ministerial\nprime-ministership\nprime-ministry\nprime mover\nprime-time (um)\nprintout (n)\nprintshop\nprisoner of war (n)\nprisoner-of-war (um)\nprivate-sector (um)\nprizefighter\nprizewinner\nprizewinning\npro (cf)\n  pro-African (etc)\n  pro forma\n  progovernment\n  pro-opposition\n\npro rata\nproreform\nproregime\npro-state\npro tem\npro tempore\nprowar\n  as prefix, one word\nproffer, -ed, -ing\nprofit-and-loss (um)\nprofited, -ing\nprofitmaking\nprofit-sharing (um)\nprogram, -med, -ming\nprogrammer\nprogrammable\nprogrammatic\nprologue\nproof of life (n)\nproof-of-life (um)\nproofread\nproofsheet\npropel, -led, -ling\npropellant (n)\n  propellent (adj)\nprophecy (n)\n  prophesy (v)\npropjet\npropwash\nprotector\nprotege\nprotester\nproto (cf)\n  proto-Egyptian (etc)\n  rest one word\nprovincewide\npseudo (cf)\n  pseudo-official\n  pseudo-owner\n  pseudo-peace-loving\n  rest one word\npsycho (cf)\n  psycho-organic\n  rest one word\npublicity-conscious (um)\npublicly\npublic-minded (um)\npublic-sector (um)\npublic-spirited (um)\npublic works\npullback (adj, n)\n\npull-down (adj)\npull down (v)\npull-in (adj, n)\npulloff (adj, n)\npull-on (adj, n)\npullout (adj, n)\npull-push (um)\npullthrough (adj, n)\npullup (adj, n)\npulse Doppler\npulsewidth\npummeled, -ing\npump house\npump-priming (adj)\npump station\npurebred\npure line (biological)\npurse strings\npushbutton\npushcart\npushoff (adj, n)\npushover (adj, n)\npush-pull (um)\npush-to-talk (adj, n)\npushup (adj, n)\nputback (n, um)\nputoff (n, um)\nput-on (n, um)\nputout (n, um)\nput-up (n, um)\npyro (cf)\n  all one word\n\nQ\nQ-boat\nQ-fever\nquadri (cf)\n  quadri-invariant\n  rest one word\nquality control (adj, n)\nquality-of-life (um)\nquandary\nquarreled, -ing\nquarterback\nquarter-cut (um)\nquarterdeck\nquartermaster\nquartermaster general\nquarter-miler\nquarter-phase (um)\nquarterstaff\n\nUNCLASSIFIED\n\n198",
+  "word_count": 353,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 358,
+      "token_recall": 0.9497206703910615,
+      "token_precision": 0.9631728045325779,
+      "missing_tokens": {
+        "uncl": 2,
+        "assi": 1,
+        "if": 1,
+        "d": 1,
+        "precis": 1,
+        "reform": 1,
+        "protem": 1,
+        "protempore": 1,
+        "os": 1,
+        "al": 1,
+        "price": 1,
+        "list": 1,
+        "prop": 1,
+        "jet": 1,
+        "proforma": 1,
+        "assiflf": 1,
+        "i": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 356,
+      "token_recall": 0.9859550561797753,
+      "token_precision": 0.9943342776203966,
+      "missing_tokens": {
+        "unclassi": 1,
+        "1fd": 1,
+        "uncl": 1,
+        "assifhe": 1,
+        "id": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSI  IF D\n\n      CHAPTER 7\n\n\n                   precis (singular and plural)          pro rata                       pull-down (adj)\n                  precision-guided (um)             pro reform                          pull down (v)\n                    prefer, -red, -Ing                  proregime                          pull-in (adj, n)\n                  preferable                          pro-state                          pulloff (adj, n)\n                 preference                    protem                          pull-on (adj, n)\n                premier (first in status)           protempore                    pullout (adj, n)\n                  premiere (first performance)     prowar                          pull-push (um)\n                 present-day (um)                    os prefix, one word                pullthrough (adj, n)\n                  president-elect                      proffer, -ed, -ing                   pullup (adj, n)\n                  president pro tempore             profit-and-loss (um)               pulse Doppler\n                 press agent                         profited, -ing                     pulsewidth\n                  press-forge (v)                    profitmaking                  pummeled, -Ing\n                 press-gang (n, v)                    profit-sharing (um)            pump house\n                press-made (um)                program. -med, -ming           pump-priming (adj)\n                  pressplate                    programmer                pump station\n                 press proof (printing)            programmable                  purebred\n                 presstime                      programmatic                   pure line (biological)\n                 pretense                        prologue                        purse strings\n                 preter (pref)                    proof of life (n)                  pushbutton\n                     al/one word                         proof-of-life (um)                 pushcart\n                 preventive                      proofread                       pushoff (adj, n)\n                   price-cutting (um)                proofsheet                     pushover (adj, n)\n                    price-fixing (um)                   propel, ·led, -ling                  push-pull (um)\n                   price list                           propellant (n)                      push-to-talk (adj. n)\n                  price-sharing (um)                   propellent (adj)               pushup (adj, n)\n                 price-support (um)              prophecy (n)                    putback (n, um)\n                  pricetag                         prophesy (v)                    putoff (n, um)\n                prima facie                     prop jet                         put-on (n, um)\n               prime minister                 propwash                      putout (n. um)\n                  prime-minister-                  protector                       put-up (n, um)\n                   designate                      protege                        pyro (cf)\n                   but Prime Minister·              protester                                      all one word\n                   designate Jones (etc)            proto (cf)\n                                                    proto-Egyptian                  prime-ministerial                                                                                    (etc)    Q                                                    one word                  prime-ministership                     rest\n                 prime-ministry                  provincewide                 Q-boat\n                prime mover                   pseudo (cf)                     Q-fever\n                 prime-time (um)                     pseudo-official                  quadri (cf)\n                  printout (n)                     pseudo-owner                     quadri-invariant\n                 printshop                         pseudo-peace-loving                 rest one word\n                  prisoner of war (n)                      rest one word                       quality control (adj, n)\n                 prisoner-of-war (um)             psycho (cf)                            quality-of-life (um)\n                  private-sector (um)                 psycho-organic               quandary\n                   prizefighter                              rest one word                     quarreled, -ing\n                 prizewinner                        publicity-conscious (um)          quarterback\n                  prizewinning                        publicly                          quarter-cut (um)\n                pro (cf)                          public-minded (um)              quarterdeck\n                   pro-African (etc)                 public-sector (um)               quartermaster\n                proforma                         public-spirited (um)              quartermaster general\n                 progovernment                  public works                     quarter-miler\n                   pro-opposition                  pullback (adj, n)                  quarter-phase (um)\n                                                                                        quarterstaff\n\n\n\n\n UNCl ASSIFlf I)                                         198",
+  "tesseract_ocr": "UNCLASSI 1FD\n\nCHAPTER 7\n\nUNCL ASSIFHE ID\n\nprécis (singular and plural)\nprecision-guided (um)\nprefer, -red, -ing\npreferable\npreference\npremier (first in status)\npremiere (first performance)\npresent-day (um)\npresident-elect\npresident pro tempore\npress agent\npress-forge (v)\npress-gang (n, v)\npress-made (um)\npressplate\nPress proof (printing)\npresstime\npretense\npreter (pref)\nall one word\nPreventive\nprice-cutting (um)\nprice-fixing (um)\npricelist\nprice-sharing (um)\nprice-support (um)\npricetag\nprima facie\nprime minister\nprime-minister-\ndesignate\nbut Prime Minister-\ndesignate Jones (etc)\nprime-ministerial\nprime-ministership\nprime-ministry\nprime mover\nprime-time (um)\nprintout (n)\nprintshop\nprisoner of war (n)\nprisoner-of-war (um)\nprivate-sector (um)\nprizefighter\nprizewinner\nprizewinning\npro (cf)\npro-African (etc)\npro forma\nprogovernment\n\npro-opposition\n\npro rata\nproreform\nproregime\npro-state\npro tem\npro tempore\nprowar\nas prefix, one word\nproffer, -ed, -ing\nprofit-and-loss (um)\nprofited, -ing\nprofitmaking\nprofit-sharing (um)\nprogram, -med, -ming\nprogrammer\nprogrammable\nprogrammatic\nprologue\nproof of life (n)\nproof-of-life (um)\nproofread\nproofsheet\npropel, -led, -ling\npropellant (n)\npropellent (adj)\nprophecy (n)\nprophesy (v)\npropjet\npropwash\nprotector\nProtege\nprotester\nproto (cf)\nproto-Egyptian (etc)\nrest one word\nprovincewide\npseudo (cf)\npseudo-official\npseudo-owner\npseudo-peace-loving\nrest one word\npsycho (cf)\npsycho-organic\nrest one word\npublicity-conscious (um)\npublicly\npublic-minded (um)\npublic-sector (um)\npublic-spirited (um)\npublic works\npullback (adj, n)\n\n198\n\npull-down (adj)\npull down (v)\npull-in (adj, n)\npulloff (adj, n)\npull-on (adj, n)\npullout (adj, n)\npull-push (um)\npullthrough (adj, n)\npullup (adj, n)\npulse Doppler\npulsewidth\npummeled, -ing\npump house\npump-priming (adj)\npump station\npurebred\npure line (biological)\npurse strings\npushbutton\npushcart\npushoff (adj, n)\npushover (adj, n)\npush-pull (um)\npush-to-talk (adj, n)\npushup (adj, n)\nputback (n, um)\nputoff (n, um)\nput-on (n, um)\nputout (n, um)\nput-up (n, um)\npyro (cf)\n\nall one word\n\nQ\n\nQ-boat\nQ-fever\nquadri (cf)\nquadri-invariant\nrest one word\nquality control (adj, n)\nquality-of-life (um)\nquandary\nquarreled, -ing\nquarterback\nquarter-cut (um)\nquarterdeck\nquartermaster\nquartermaster general\nquarter-miler\nquarter-phase (um)\nquarterstaff",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2424,
+    "total_tokens": 5751,
+    "prompt_tokens_details": {
+      "cached_tokens": 2112
+    },
+    "neurons": 298.7247314453125
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 312.11,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    211,
+    212,
+    213
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

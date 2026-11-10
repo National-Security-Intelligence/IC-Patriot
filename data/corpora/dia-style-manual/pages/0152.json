@@ -1,0 +1,103 @@
+{
+  "pdf_page": 152,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "single column with sidebar, header and footer",
+  "text": "UNC ASSIFIED\n\nSubordinate to Algeria’s Ministry of National Defense is its Department of Intelligence and Security, or DRS (Departement de Renseignement et de Securite).\n\nIn addition, do not italicize the original language or English translation of names of geographic features (mountains, rivers, islands, etc.) or place names.\n\n At the time of the Bay of Pigs invasion, the large island off the southwest coast of Cuba was named the Isla de Pinos (Isle of Pines), but in 1978 it was renamed the Isla de la Juventud (Isle of Youth).\n\n• When citing a letter as a letter, a word as a word, or a phrase as a phrase. That is, these items are italicized when they are being used not for their meanings but as things or terms.\n\n For the possessive, add an apostrophe and a lowercase s.\n Do not confuse the possessive its with the contraction it’s.\n Along with other phrases such as as well as, in addition to, like, and together with frequently follow immediately after a subject of a sentence.\n\n• For the proper name (but not the type or class) of a ship, aircraft, or spacecraft.\n\n seizure of the Pueblo\tbut\tthe Dolgorukiy class SSBN Yuriy Dolgorukiy\nthe USS Wisconsin\t\tthe Chinese Shang class SSN\nthe Spirit of St Louis\t\tthe Indian Talwar II class FFG\nlaunched the Soyuz-3\t\ta Soyuz-series space launch vehicle\n\n• For a plant or animal genus and species. The genus also has initial capitalization, though the species does not. After first use of a genus, it can be abbreviated, though it still is uppercase and in italics. Higher divisions of plants and animals—phylum, class, order, and family—have initial capitalization but appear in roman type.\n\n Clostridium botulinum; C. botulinum\tEscherichia coli; E. coli\n but Anthropoda [phylum]\tMammals; Mammalia [class]\n Rodentia [order]\tHominidae [family]\n\n• To mark the family name with the first use of a person’s name (such as one in Spanish) for which the family name may not be obvious. This is not a style for general use in most intelligence products but is intended for special use in products such as military leadership profiles or papers with a protocol function, as this presentation device indicates the name to be used to refer to the person. If only a first name and family name are cited, no italics are required, since the family name then is obvious. Subsequent use of a family name should not continue the italic face.\n\n One trafficking organization reportedly employed Juan Carlos Martinez to pilot several illegal flights. Carlos and a companion, Pedro Rodriguez, also were reported to be dealing with ranchers to establish runways on their properties.\n\nWhen the format for a product calls for italic type for a portion and you need to use italics for an element within that portion, make that “italic” element roman instead. For example, the following passage might occur in the opening paragraph of a report for which the product format requires the first paragraph to be in italic type; the reference to Escherichia coli within the paragraph then appears in roman type (the reverse of italic type):\n\n Dr. Harriet Smith has studied the effects of exposure to pathogenic Escherichia coli from contaminated food. This research may prove useful for developing foodborne biological agents.\n\nPunctuation\n\n139\nUNC ASSIFIED",
+  "word_count": 550,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 554,
+      "token_recall": 0.9638989169675091,
+      "token_precision": 0.9709090909090909,
+      "missing_tokens": {
+        "inum": 2,
+        "asslf": 1,
+        "hd": 1,
+        "and": 1,
+        "securlte": 1,
+        "weh": 1,
+        "likl": 1,
+        "pijeb": 1,
+        "o": 1,
+        "y": 1,
+        "miy": 1,
+        "wrsconsin": 1,
+        "j": 1,
+        "oostridium": 1,
+        "boflj": 1,
+        "botlj": 1,
+        "witalicw": 1,
+        "foodbome": 1,
+        "assifif": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 540,
+      "token_recall": 0.987037037037037,
+      "token_precision": 0.9690909090909091,
+      "missing_tokens": {
+        "and": 1,
+        "thatis": 1,
+        "wel": 1,
+        "fora": 1,
+        "famity": 1,
+        "farnily": 1,
+        "assifie": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSlf HD\n\n\n\n\n   Subordinate to Algeria's Ministry of National Defense is its Department of Intelligence and Security,\n       or DRS (Departement de Renseignement et de Securlte}.\n  In addition, do not italicize the original language or English translation of names of geographic features\n  (mountains, rivers, islands, etc.) or place names.\n   At the time of the Bay of Pigs invasion, the large island off the southwest coast of Cuba was named\n   the Isla de Pinos (Isle of Pines), but in 1978 it was renamed the Isla de la Juventud (Isle of Youth}.\n• When citing a letter as a letter. a word as a word, or a phrase as a phrase. That is, these items are\n  italicized when they are being used not for their meanings but as things or terms.\n   For the possessive, add an apostrophe and a lowercase s.\n  Do not confuse the possessive its with the contraction it's.\n   Along with and other phrases such as as weH as, in addition to, likl!, and together with frequently follow\n        immediately after a subject of a sentence.\n• For the proper name (but not the type or class} of a ship, aircraft. or spacecraft.\n    seizure of the PIJeb/o                           but   the Dolgorukiy class SSBN Y!Miy Dolgorukiy\n    the USS Wrsconsin                                 the Chinese Shang class SSN\n    the Spirit of St Louis                              the Indian Talwar II class FFG\n    launched the ~-J                            a Soyuz-series space launch vehicle\n• For a plant or animal genus and species. The genus also has initial capitalization, though the species\n  does not. After first use of a genus, it can be abbreviated, though it still is uppercase and in italics.\n  Higher divisions of plants and animals-phylum. class. order, and family-have initial capitalization but\n  appear in roman type.\n    Oostridium boflJ/inum; C. botlJ/inum                 Escherichia coli; E coli\n    but  Anthropoda [phylum)                Mammals; Mammalia [class]\n         Rodentia [order]                     Hominidae [family]\n• To mark the family name with the first use of a person's name (such as one in Spanish} for which the\n  family name may not be obvious. This is not a style for general use in most intelligence products but\n   is intended for special use in products such as military leadership profiles or papers with a protocol\n  function, as this presentation device indicates the name to be used to refer to the person. If only a\n   first name and family name are cited. no italics are required, since the family name then is obvious.\n  Subsequent use of a family name should not continue the italic face.\n  One trafficking organization reportedly employed Juan Carlos Martinez to pilot several illegal flights.\n   Carlos and a companion, Pedro Rodriguez, also were reported to be dealing with ranchers to\n         establish runways on their properties.\nWhen the format for a product calls for italic type for a portion and you need to use italics for an element\nwithin that portion. make that witalicw element roman instead. For example, the following passage might\noccur in the opening paragraph of a report for which the product format requires the first paragraph to be\nin italic type; the reference to Escherichia coli within the paragraph then appears in roman type (the reverse\nof italic type):\n     Dr. Harriet Smith has studied the effects of exposure to pathogenic Escherichia coli from contaminated\n     food. This research may prove useful for developing foodbome biological agents.\n\n\n\n\n\n                                        139                             UNC ASSIFIF  )",
+  "tesseract_ocr": "Subordinate to Algeria's Ministry of National Defense is its Department of Intelligence and Security,\nor DRS (Departement de Renseignement et de Securite).\n\nIn addition, do not italicize the original language or English translation of names of geographic features\n(mountains, rivers, islands, etc.) or place names.\n\nAt the time of the Bay of Pigs invasion, the large island off the southwest coast of Cuba was named\nthe Isla de Pinos (Isle of Pines), but in 1978 it was renamed the Isla de la Juventud (Isle of Youth).\n\n« When citing a letter as a letter, a word as a word, or a phrase as a phrase. Thatis, these items are\nitalicized when they are being used not for their meanings but as things or terms.\n\nFor the possessive, add an apostrophe and a lowercase s.\n\nDo not confuse the possessive its with the contraction it’s.\n\nAlong with and other phrases such as as wel as, in addition to, like, and together with frequently follow\nimmediately after a subject of a sentence.\n\n* For the proper name (but not the type or class) of a ship, aircraft, or spacecraft.\n\nseizure of the Pueblo but the Dolgorukiy class SSBN Yuriy Dolgorukiy\nthe USS Wisconsin the Chinese Shang class SSN\n\nthe Spirit of St Louis the Indian Talwar II class FFG\n\nlaunched the Soyuz-3 a Soyuz-series space launch vehicle\n\n¢ Fora plant or animal genus and species. The genus also has initial capitalization, though the species\ndoes not. After first use of a genus, it can be abbreviated, though it still is uppercase and in italics.\nHigher divisions of plants and animals—phylum, class, order, and family—have initial capitalization but\nappear in roman type.\n\nbut Anthropoda [phylum] Mammals; Mammalia [class]\nRodentia [order] Hominidae [famity]\n\n* To mark the family name with the first use of a person’s name (such as one in Spanish) for which the\nfarnily name may not be obvious. This is not a style for general use in most intelligence products but\nis intended for special use in products such as military leadership profiles or papers with a protocol\nfunction, as this presentation device indicates the name to be used to refer to the person. If only a\nfirst name and family name are cited, no italics are required, since the family name then is obvious.\nSubsequent use of a family name should not continue the italic face.\n\nOne trafficking organization reportedly employed Juan Carlos Martinez to pilot several illegal flights.\nCarlos and a companion, Pedro Rodriguez, also were reported to be dealing with ranchers to\nestablish runways on their properties.\n\nWhen the format for a product calls for italic type for a portion and you need to use italics for an element\nwithin that portion, make that “italic” element roman instead. For example, the following passage might\noccur in the opening paragraph of a report for which the product format requires the first paragraph to be\nin italic type; the reference to Escherichia coli within the paragraph then appears in roman type (the reverse\nof italic type):\nDr. Harriet Smith has studied the effects of exposure to pathogenic Escherichia coli from contaminated\nfood. This research may prove useful for developing foodborne biological agents.\n\n139\n\nUNC ASSIFIED\n\nUNC ASSIFIE >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2169,
+    "total_tokens": 5496,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 320.51239013671875
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 30.89,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    151,
+    152,
+    153
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNC ASSIFIED\n\nSubordinate to Algeria’s Ministry of National Defense is its Department of Intelligence and Security, or DRS (Departement de Renseignement et de Securite).\n\nIn addition, do not italicize the original language or English translation of names of geographic features (mountains, rivers, islands, etc.) or place names.\n\n At the time of the Bay of Pigs invasion, the large island off the southwest coast of Cuba was named the Isla de Pinos (Isle of Pines), but in 1978 it was renamed the Isla de la Juventud (Isle of Youth).\n\n• When citing a letter as a letter, a word as a word, or a phrase as a phrase. That is, these items are italicized when they are being used not for their meanings but as things or terms.\n\n For the possessive, add an apostrophe and a lowercase s.\n Do not confuse the possessive its with the contraction it’s.\n Along with other phrases such as as well as, in addition to, like, and together with frequently follow immediately after a subject of a sentence.\n\n• For the proper name (but not the type or class) of a ship, aircraft, or spacecraft.\n\n seizure of the Pueblo\tbut\tthe Dolgorukiy class SSBN Yuriy Dolgorukiy\nthe USS Wisconsin\t\tthe Chinese Shang class SSN\nthe Spirit of St Louis\t\tthe Indian Talwar II class FFG\nlaunched the Soyuz-3\t\ta Soyuz-series space launch vehicle\n\n• For a plant or animal genus and species. The genus also has initial capitalization, though the species does not. After first use of a genus, it can be abbreviated, though it still is uppercase and in italics. Higher divisions of plants and animals—phylum, class, order, and family—have initial capitalization but appear in roman type.\n\n Clostridium botulinum; C. botulinum\tEscherichia coli; E. coli\n but Arthropoda [phylum]\tMammals; Mammalia [class]\n Rodentia [order]\tHominidae [family]\n\n• To mark the family name with the first use of a person’s name (such as one in Spanish) for which the family name may not be obvious. This is not a style for general use in most intelligence products but is intended for special use in products such as military leadership profiles or papers with a protocol function, as this presentation device indicates the name to be used to refer to the person. If only a first name and family name are cited, no italics are required, since the family name then is obvious. Subsequent use of a family name should not continue the italic face.\n\n One trafficking organization reportedly employed Juan Carlos Martinez to pilot several illegal flights. Carlos and a companion, Pedro Rodriguez, also were reported to be dealing with ranchers to establish runways on their properties.\n\nWhen the format for a product calls for italic type for a portion and you need to use italics for an element within that portion, make that “italic” element roman instead. For example, the following passage might occur in the opening paragraph of a report for which the product format requires the first paragraph to be in italic type; the reference to Escherichia coli within the paragraph then appears in roman type (the reverse of italic type):\n\n Dr. Harriet Smith has studied the effects of exposure to pathogenic Escherichia coli from contaminated food. This research may prove useful for developing foodborne biological agents.\n\nPunctuation\n\n139\nUNC ASSIFIED",
+  "before_proofread_text": "UNC ASSIFIED\n\nSubordinate to Algeria’s Ministry of National Defense is its Department of Intelligence and Security, or DRS (Departement de Renseignement et de Securite).\n\nIn addition, do not italicize the original language or English translation of names of geographic features (mountains, rivers, islands, etc.) or place names.\n\n At the time of the Bay of Pigs invasion, the large island off the southwest coast of Cuba was named the Isla de Pinos (Isle of Pines), but in 1978 it was renamed the Isla de la Juventud (Isle of Youth).\n\n• When citing a letter as a letter, a word as a word, or a phrase as a phrase. That is, these items are italicized when they are being used not for their meanings but as things or terms.\n\n For the possessive, add an apostrophe and a lowercase s.\n Do not confuse the possessive its with the contraction it’s.\n Along with other phrases such as as well as, in addition to, like, and together with frequently follow immediately after a subject of a sentence.\n\n• For the proper name (but not the type or class) of a ship, aircraft, or spacecraft.\n\n seizure of the Pueblo\tbut\tthe Dolgorukiy class SSBN Yuriy Dolgorukiy\nthe USS Wisconsin\t\tthe Chinese Shang class SSN\nthe Spirit of St Louis\t\tthe Indian Talwar II class FFG\nlaunched the Soyuz-3\t\ta Soyuz-series space launch vehicle\n\n• For a plant or animal genus and species. The genus also has initial capitalization, though the species does not. After first use of a genus, it can be abbreviated, though it still is uppercase and in italics. Higher divisions of plants and animals—phylum, class, order, and family—have initial capitalization but appear in roman type.\n\n Clostridium botulinum; C. botulinum\tEscherichia coli; E. coli\n but Arthropoda [phylum]\tMammals; Mammalia [class]\n Rodentia [order]\tHominidae [family]\n\n• To mark the family name with the first use of a person’s name (such as one in Spanish) for which the family name may not be obvious. This is not a style for general use in most intelligence products but is intended for special use in products such as military leadership profiles or papers with a protocol function, as this presentation device indicates the name to be used to refer to the person. If only a first name and family name are cited, no italics are required, since the family name then is obvious. Subsequent use of a family name should not continue the italic face.\n\n One trafficking organization reportedly employed Juan Carlos Martinez to pilot several illegal flights. Carlos and a companion, Pedro Rodriguez, also were reported to be dealing with ranchers to establish runways on their properties.\n\nWhen the format for a product calls for italic type for a portion and you need to use italics for an element within that portion, make that “italic” element roman instead. For example, the following passage might occur in the opening paragraph of a report for which the product format requires the first paragraph to be in italic type; the reference to Escherichia coli within the paragraph then appears in roman type (the reverse of italic type):\n\n Dr. Harriet Smith has studied the effects of exposure to pathogenic Escherichia coli from contaminated food. This research may prove useful for developing foodborne biological agents.\n\nPunctuation\n\n139\nUNC ASSIFIED",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "but Arthropoda [phylum]",
+        "new": "but Anthropoda [phylum]",
+        "reason": "The image shows 'Anthropoda' (with an n), matching the suspect word."
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 7873,
+      "completion_tokens": 192,
+      "total_tokens": 8065,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 230.53199768066406
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

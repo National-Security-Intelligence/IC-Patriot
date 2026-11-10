@@ -1,0 +1,61 @@
+{
+  "pdf_page": 133,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column; faint header at top-left, faint footer at bottom-left; rest of page blank.",
+  "text": "[ILLEGIBLE]\n\n[ILLEGIBLE]",
+  "word_count": 2,
+  "review_required": true,
+  "review_flags": [
+    "illegible_text"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 9,
+      "token_recall": 0.0,
+      "token_precision": 0.0,
+      "missing_tokens": {
+        "i": 2,
+        "l": 2,
+        "ljm": 1,
+        "assi": 1,
+        "11": 1,
+        "linci": 1,
+        "assl": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 1,
+      "token_recall": 0.0,
+      "token_precision": 0.0,
+      "missing_tokens": {
+        "re": 1
+      }
+    }
+  },
+  "embedded_ocr": "LJM:I ASSI    11 [)\n\n\n\n\n\nLiNCI ASSl~    l  l I)",
+  "tesseract_ocr": "re |",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 230,
+    "total_tokens": 3557,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 108.98509979248047
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 11.11,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    133,
+    134,
+    135
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

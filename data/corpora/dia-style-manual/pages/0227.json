@@ -1,0 +1,96 @@
+{
+  "pdf_page": 227,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with chapter header and footer.",
+  "text": "UNC ASSIFI D\nCHAPTER 7\n\nundercover (um)\nunder cultivation (being tilled)\nundercultivation (insufficient)\nunderdog\nundergo\nunderground\nunder-ice (adj)\nundermanned\nunder oath\nunder obligation\nunder orders\nunderpriced\nunder secretary\nunder-secretaryship\nunderstrength (adj)\nunder suspicion\nunder-the-counter (um)\nunder way\nunderway (ship)\nunder-ice (um)\n   as prefix, one word\nuni (cf)\n   unicellular\n   unilateral\n   uni-univalent\n   rest one word\nunion-made (um)\nunion shop\nup-anchor (um, v)\nup-and-comer\nup-and-coming (um)\nup and up\nupbeat\nupcountry\nupdate\nup-echelon (adj)\nupend (v)\nup-front (um)\nupgrade\nupgradient\nupkeep\nuplift\nup-link\nupload\nuppercase (printing)\nupper-class (um)\nupperclassman\nuppercrust (adj, n)\nuppercut\nupper hand\nupper-income (um)\nupper-middle-class (um)\nuppermost\nuprange\nuprate\nupriver\nupstairs\nupstate\nupstream\nupswing\nuptake\nuptight (adj, n)\nup-to-date\nuptown\nuptrend\nupturn\nupward\nupwind\nU-rail\nused-car (um)\nuser-friendly (um)\nuser name\nU-shaped\nutopia\nU-tube\nU-turn\n\nV\nvalue added (n)\nvalue-added (um)\nvalve-grinding (um)\nvandriver\nvanguard\nvanpool\nvapor-filled (um)\nvariable rate mortgage\nvaseline\nvase-shaped (um)\nV-connection\nV-curve\nvector-borne\nV-E Day\nveld\nV-engine\nventhole\nventuri tube\nveranda\nverbatim\nvermilion\nvertebra, vertebrae\nvery-high frequency (n)\nvery-high-frequency (adj)\nvery-low frequency (n)\nvery-low-frequency (adj)\nvice admiral\nvice-admiralty\nvice chairman\nvice-chairmanship\nvice chancellor\nvice consul\nvice-consulate\nvice-consulship\nvice governor\nvice-governorship\nvice minister\nvice-ministry\nvice-presidency\nvice president\nvice-president-elect\n   but Vice President-elect Smith\nvice-presidential\nvice regent\nvice versa\nvideotape (n, v)\nvideotape recording\nvideo teleconference\nviewfinder\nviewpoint\nvine-covered (um)\nvirtuoso, virtuosos\nvisa, -ed, -ing\nvis-a-vis\nV-neck\nvoicemail\nvoltammeter\nvolt-ampere\nvoltmeter\nvoltohmmeter\nvolt-second\nvortex, vortexes\nvotable\nvote-casting (um)\nvotegetter\nvote-getting (um)\nvote-rigging (um)\nvowbreaker\nV-shaped\nV-type\nvulcanize\n\nUNC ASSIFI D\n214",
+  "word_count": 306,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 306,
+      "token_recall": 0.9673202614379085,
+      "token_precision": 0.9673202614379085,
+      "missing_tokens": {
+        "uncl": 1,
+        "assifll": 1,
+        "underway": 1,
+        "tum": 1,
+        "van": 1,
+        "pool": 1,
+        "vase": 1,
+        "line": 1,
+        "unci": 1,
+        "assifh": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 304,
+      "token_recall": 0.9868421052631579,
+      "token_precision": 0.9803921568627451,
+      "missing_tokens": {
+        "unclassified": 1,
+        "unc1": 1,
+        "assifie": 1,
+        "id": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSIFll D\n\n      CHAPTER 7\n\n\n                  undercover (um)              upper hand                       vertebra, vertebrae\n                 under cultivation (being tilled)   upper-income (um)               very-high frequency (n)\n                    undercultivation (insufficient)    upper-middle-class (um)          very-high-frequency (adj)\n                 underdog                   uppermost                     very-low frequency (n)\n                 undergo                      uprange                         very-low-frequency (adj)\n                 underground                  uprate                             vice admiral\n                   under-ice (adj)                  upriver                           vice-admiralty\n                undermanned                    upstairs                            vice chairman\n                 under oath                     upstate                          vice-chairmanship\n                 under obligation              upstream                           vice chancellor\n                 under orders                 upswing                            vice consul\n                  underpriced                   uptake                            vice-consulate\n                 under secretary                 uptight (adj, n)                     vice-consulship\n                   under-secretaryship            up-to-date                         vice governor\n                  understrength (adj)           uptown                          vice-governorship\n                 under suspicion                uptrend                            vice minister\n                  under-the-counter (um)        upturn                            vice-ministry\n                underway                  upward                          vice-presidency\n                underway (ship)              upwind                             vice president\n                   under-ice (um)                   U-rail                             vice-president-elect\n                    as prefix, one word               used-car (um)                       but Vice President-elect Smith\n                  uni (cf)                             user-friendly (um)                  vice-presidential\n                      unicellular                     user name                         vice regent\n                      unilateral               U -shaped                          vice versa\n                    uni-univalent                   utopia                          videotape (n, v)\n                        rest one word                  U-tube                         videotape recording\n               union-made (um)             U-tum                          video teleconference\n                 union shop                                                       viewfinder\n                up-anchor (um, v)                                                viewpoint               up-and-comer       v                             vine-covered (um)\n                up-and-coming (um)              value added (n)                    virtuoso. virtuosos\n               up and up                       value-added (um)                     visa, -ed, -ing\n                upbeat                            valve-grinding (um)                   vis-a-vis\n                upcountry                        vandriver                      V-neck\n                update                         vanguard                         voicemail\n                up-echelon (adj)                 van pool                       voltammeter\n               upend (v)                           vapor-filled (um)                 volt-ampere\n                  up-front (um)                      variable rate mortgage           voltmeter\n                upgrade                         vase line                      voltohmmeter\n                 upgradient                      vase-shaped (um)                 volt-second\n               upkeep                         V-connection                     vortex, vortexes\n                      uplift                           V-curve                          votable\n                   up-link                         vector-borne                     vote-casting (um)\n                upload                        V-E Day                          votegetter\n                uppercase (printing)               veld                               vote-getting (um)\n                  upper-class (um)                 V-engine                           vote-rigging (um)\n                upperclassman                   venthole                      vowbreaker\n                 uppercrust (adj, n)                 venturi tube                    V-shaped\n                uppercut                       veranda                        V-type\n                                                 verbatim                          vulcanize\n                                                    vermilion\n\n\n\n\nUNCI ASSIFH ')                                        214",
+  "tesseract_ocr": "UNCLASSIFIED\n\nCHAPTER 7\n\nUNC1 ASSIFIE ID\n\nundercover (um)\nunder cultivation (being tilled)\nundercultivation (insufficient)\nunderdog\nundergo\nunderground\nunder-ice (adj)\nundermanned\nunder oath\nunder obligation\nunder orders\nunderpriced\nunder secretary\nunder-secretaryship\nunderstrength (adj)\nunder suspicion\nunder-the-counter (um)\nunder way\nunderway (ship)\nunder-ice (um)\nas prefix, one word\nuni (cf)\nunicellular\nunilateral\nuni-univalent\nrest one word\nunion-made (um)\nunion shop\nup-anchor (um, v)\nup-and-comer\nup-and-coming (um)\nup and up\nupbeat\nupcountry\nupdate\nup-echelon (adj)\nupend (v)\nup-front (um)\nupgrade\nupgradient\nupkeep\nuplift\nup-link\nupload\nuppercase (printing)\nupper-class (um)\nupperclassman\nuppercrust (adj, n)\nuppercut\n\nupper hand\nupper-income (um)\nupper-middle-class (um)\nuppermost\nuprange\n\nuprate\n\nupriver\n\nupstairs\n\nupstate\n\nupstream\nupswing\n\nuptake\n\nuptight (adj, n)\nup-to-date\nuptown\n\nuptrend\n\nupturn\n\nupward\n\nupwind\n\nU-rail\n\nused-car (um)\nuser-friendly (um)\nuser name\nU-shaped\n\nutopia\n\nU-tube\n\nU-turn\n\nV\n\nvalue added (n)\nvalue-added (um)\nvalve-grinding (um)\nvandriver\nvanguard\nvanpool\nvapor-filled (um)\nvariable rate mortgage\nvaseline\nvase-shaped (um)\nV-connection\nV-curve\nvector-borne\nV-E Day\n\nveld\n\nV-engine\nventhole\n\nventuri tube\nveranda\nverbatim\nvermilion\n\nvertebra, vertebrae\n\nvery-high frequency (n)\n\nvery-high-frequency (adj)\n\nvery-low frequency (n)\n\nvery-low-frequency (adj)\n\nvice admiral\n\nvice-admiralty\n\nvice chairman\n\nvice-chairmanship\n\nvice chancellor\n\nvice consul\n\nvice-consulate\n\nvice-consulship\n\nvice governor\n\nvice-governorship\n\nvice minister\n\nvice-ministry\n\nvice-presidency\n\nvice president\n\nvice-president-elect\nbut Vice President-elect Smith\n\nvice-presidential\n\nvice regent\n\nvice versa\n\nvideotape (n, v)\n\nvideotape recording\n\nvideo teleconference\n\nviewfinder\n\nviewpoint\n\nvine-covered (um)\n\nvirtuoso, virtuosos\n\nvisa, -ed, -ing\n\nvis-a-vis\n\nV-neck\n\nvoicemail\n\nvoltammeter\n\nvolt-ampere\n\nvoltmeter\n\nvoltohmmeter\n\nvolt-second\n\nvortex, vortexes\n\nvotable\n\nvote-casting (um)\n\nvotegetter\n\nvote-getting (um)\n\nvote-rigging (um)\n\nvowbreaker\n\nV-shaped\n\nV-type\n\nvulcanize\n\n214",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2489,
+    "total_tokens": 5816,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 357.13201904296875
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 94.37,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    226,
+    227,
+    228
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNC ASSIFI D\nCHAPTER 7\n\nundercover (um)\nunder cultivation (being tilled)\nundercultivation (insufficient)\nunderdog\nundergo\nunderground\nunder-ice (adj)\nundermanned\nunder oath\nunder obligation\nunder orders\nunderpriced\nunder secretary\nunder-secretaryship\nunderstrength (adj)\nunder suspicion\nunder-the-counter (um)\nunder way\nunderway (ship)\nunder-ice (um)\n   as prefix, one word\nuni (cf)\n   unicellular\n   unilateral\n   uni-univalent\n   rest one word\nunion-made (um)\nunion shop\nup-anchor (um, v)\nup-and-comer\nup-and-coming (um)\nup and up\nupbeat\nupcountry\nupdate\nup-echelon (adj)\nupend (v)\nup-front (um)\nupgrade\nupgradient\nupkeep\nuplift\nup-link\nupload\nuppercase (printing)\nupper-class (um)\nupperclassman\nuppercrust (adj, n)\nuppercut\nupper hand\nupper-income (um)\nupper-middle-class (um)\nuppermost\nuprange\nuprate\nupriver\nupstairs\nupstate\nupstream\nupswing\nuptake\nuptight (adj, n)\nup-to-date\nuptown\nuptrend\nupturn\nupward\nupwind\nU-rail\nused-car (um)\nuser-friendly (um)\nuser name\nU-shaped\nutopia\nU-tube\nU-turn\n\nV\nvalue added (n)\nvalue-added (um)\nvalve-grinding (um)\nvandriver\nvanguard\nvanpool\nvapor-filled (um)\nvariable rate mortgage\nvaseline\nvase-shaped (um)\nV-connection\nV-curve\nvector-borne\nV-E Day\nveld\nV-engine\nventhole\nventuri tube\nveranda\nverbatim\nvermilion\nvertebra, vertebrae\nvery-high frequency (n)\nvery-high-frequency (adj)\nvery-low frequency (n)\nvery-low-frequency (adj)\nvice admiral\nvice-admiralty\nvice chairman\nvice-chairmanship\nvice chancellor\nvice consul\nvice-consulate\nvice-consulship\nvice governor\nvice-governorship\nvice minister\nvice-ministry\nvice-presidency\nvice president\nvice-president-elect\n   but Vice President-elect Smith\nvice-presidential\nvice regent\nvice versa\nvideotape (n, v)\nvideotape recording\nvideo teleconference\nviewfinder\nviewpoint\nvine-covered (um)\nvirtuoso, virtuosos\nvisa, -ed, -ing\nvis-a-vis\nV-neck\nvoicemail\nvoltmeter\nvolt-ampere\nvoltmeter\nvoltohmmeter\nvolt-second\nvortex, vortexes\notable\nvote-casting (um)\nvotegetter\nvote-getting (um)\nvote-rigging (um)\nvowbreaker\nV-shaped\nV-type\nvulcanize\n\nUNC ASSIFI D\n214",
+  "before_proofread_text": "UNC ASSIFI D\nCHAPTER 7\n\nundercover (um)\nunder cultivation (being tilled)\nundercultivation (insufficient)\nunderdog\nundergo\nunderground\nunder-ice (adj)\nundermanned\nunder oath\nunder obligation\nunder orders\nunderpriced\nunder secretary\nunder-secretaryship\nunderstrength (adj)\nunder suspicion\nunder-the-counter (um)\nunder way\nunderway (ship)\nunder-ice (um)\n   as prefix, one word\nuni (cf)\n   unicellular\n   unilateral\n   uni-univalent\n   rest one word\nunion-made (um)\nunion shop\nup-anchor (um, v)\nup-and-comer\nup-and-coming (um)\nup and up\nupbeat\nupcountry\nupdate\nup-echelon (adj)\nupend (v)\nup-front (um)\nupgrade\nupgradient\nupkeep\nuplift\nup-link\nupload\nuppercase (printing)\nupper-class (um)\nupperclassman\nuppercrust (adj, n)\nuppercut\nupper hand\nupper-income (um)\nupper-middle-class (um)\nuppermost\nuprange\nuprate\nupriver\nupstairs\nupstate\nupstream\nupswing\nuptake\nuptight (adj, n)\nup-to-date\nuptown\nuptrend\nupturn\nupward\nupwind\nU-rail\nused-car (um)\nuser-friendly (um)\nuser name\nU-shaped\nutopia\nU-tube\nU-turn\n\nV\nvalue added (n)\nvalue-added (um)\nvalve-grinding (um)\nvandriver\nvanguard\nvanpool\nvapor-filled (um)\nvariable rate mortgage\nvaseline\nvase-shaped (um)\nV-connection\nV-curve\nvector-borne\nV-E Day\nveld\nV-engine\nventhole\nventuri tube\nveranda\nverbatim\nvermilion\nvertebra, vertebrae\nvery-high frequency (n)\nvery-high-frequency (adj)\nvery-low frequency (n)\nvery-low-frequency (adj)\nvice admiral\nvice-admiralty\nvice chairman\nvice-chairmanship\nvice chancellor\nvice consul\nvice-consulate\nvice-consulship\nvice governor\nvice-governorship\nvice minister\nvice-ministry\nvice-presidency\nvice president\nvice-president-elect\n   but Vice President-elect Smith\nvice-presidential\nvice regent\nvice versa\nvideotape (n, v)\nvideotape recording\nvideo teleconference\nviewfinder\nviewpoint\nvine-covered (um)\nvirtuoso, virtuosos\nvisa, -ed, -ing\nvis-a-vis\nV-neck\nvoicemail\nvoltmeter\nvolt-ampere\nvoltmeter\nvoltohmmeter\nvolt-second\nvortex, vortexes\notable\nvote-casting (um)\nvotegetter\nvote-getting (um)\nvote-rigging (um)\nvowbreaker\nV-shaped\nV-type\nvulcanize\n\nUNC ASSIFI D\n214",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "voltmeter\nvolt-ampere",
+        "new": "voltammeter\nvolt-ampere",
+        "reason": "The image shows voltammeter (double m) as the first entry."
+      },
+      {
+        "old": "vortex, vortexes\notable",
+        "new": "vortex, vortexes\nvotable",
+        "reason": "The image shows votable, not 'otable'."
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8059,
+      "completion_tokens": 204,
+      "total_tokens": 8263,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 236.91383361816406
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "pdf_page": 184,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header, footer, and a vertical sidebar on the right.",
+  "text": "UNC ASSIFI D\n\ncrash-land (v)\ncrash landing (n)\ncrawfish\ncream-colored (um)\ncredit card\ncreditworthiness\ncreekbed\ncreekside\ncrestfallen\ncrewcut\ncrewmember\ncrew-served (um)\ncrew station\ncrew training\ncrimefighter\ncrimewave\ncrisis, crises\ncrisscross\ncriterion, criteria\ncritique\ncrook (cf)\n   all one word\ncrop index\ncrop-year\ncross-appeal\ncrossarm\ncross baffle\ncrossband\ncrossbar\ncrossbeam\ncrossbones\ncross-border\ncross-brace\ncrossbred\ncross-bridge (v)\ncross-channel\ncross-check\ncross-claim\ncross-compound (v)\ncross-connect\ncross-country (adj)\ncross-cultivate (v)\ncrosscurrent\ncrosscut, -ting\ncross-echelon\ncross-examination\ncross-examine\ncross-eyed (adj)\ncrossfeed\ncross-fertile (um)\ncross-fertilize (v)\ncrossfire\n\ncrossflow\ncross-grained (um)\ncrosshair\ncrosshatch\ncross-immunity\ncross-index (um)\ncross-interrogate (v)\ncrosslegged\ncross-level (v)\ncross-license (v)\ncrossmark\ncrossmember\ncross-national (adj)\ncrossover (adj, n)\ncrosspath\ncross-pollinate (v)\ncross-pressure\ncross-purpose (n)\ncross-question\ncrossrange\ncross-reaction\ncross-refer (v)\ncross-reference\ncrossroad\ncross section\ncross-sectional (um)\ncross-service\ncross-stone\ncross-sue (v)\ncrosstalk\ncross-target\ncrosstie\ncrosstown\ncrosstrack\ncross-train\ncrossunder (adj, n)\ncross-vote\ncrosswalk\ncrosswind\ncrosswise\ncrossword\ncrowbar\ncrowd control\ncrow's-foot (nonliteral)\ncrow's-nest (nonliteral)\ncruise missile\ncryptanalysis\ncrypto (cf)\n   crypto-Christian (etc)\n   rest one word\ncrystal-clear (um)\ncrystalline\n\ncrystallize\ncubbyhole\ncudgeled, -ing\ncum laude\ncumulo (cf)\n   all one word\ncupful\ncurbside\ncure-all (adj, n)\ncurrent account (adj, n)\ncurriculum, curriculums\ncurveball\ncustom-built (um)\ncustom-made (um)\ncustom-tailored (um)\ncut and fill (adj, n)\ncutaway\ncutback (n)\ncut back (v)\ncutglass\ncut-in (n)\ncutoff (n, um)\ncutout (n, um)\ncutover (adj)\ncutrate (adj)\ncutthroat\ncutting-edge (um)\ncut-under (um)\ncut-up (n, um)\ncyano (cf)\n   all one word\ncyber activist\ncyberactivity\ncyberactor\ncyber adversary\ncyberanalysis\ncyber analyst\ncyberanalytic\ncyber arena\ncyberattack\ncyberattack signature\n   development (etc)\ncyber authority\ncyber battlefield\ncybercafe\ncyber campaign\ncyber capability\ncyberchallenge\ncyber coalition\ncyber cognitive\n   analytic tools\ncyber collection\n\nSpelling and\nCompounding\n\n171\nUNC ASSIFI D",
+  "word_count": 319,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 320,
+      "token_recall": 0.946875,
+      "token_precision": 0.9498432601880877,
+      "missing_tokens": {
+        "cross": 6,
+        "asslfl": 1,
+        "flow": 1,
+        "legged": 1,
+        "mark": 1,
+        "curve": 1,
+        "ball": 1,
+        "path": 1,
+        "range": 1,
+        "al": 1,
+        "tie": 1,
+        "cyberarena": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 315,
+      "token_recall": 0.9904761904761905,
+      "token_precision": 0.9780564263322884,
+      "missing_tokens": {
+        "71": 1,
+        "assifii": 1,
+        "9": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSlfl   )\n\n\n\ncrash-land (v)                     cross flow                             crystallize\ncrash landing (n)                   cross-grained (um)               cubbyhole\ncrawfish                           crosshair                         cudgeled, -ing\ncream-colored (um)               crosshatch                  cum laude\ncredit card                      cross-immunity                cumulo (cf)\ncreditworthiness                  cross-index (um)                              all one word\ncreekbed                          cross-interrogate (v)               cupful\ncreekside                         cross legged                      curbside\ncrestfallen                           cross-level (v)                       cure-all (adj, n)\ncrewcut                            cross-license (v)                  current account (adj, n)\ncrewmember                     cross mark                        curriculum, curriculums\ncrew-served (um)              crossmember                   curve ball\ncrew station                       cross-national (adj)               custom-built (um)\ncrew training                     crossover (adj, n)               custom-made (um)\ncrimefighter                       cross path                        custom-tailored (um)\ncrimewave                          cross-pollinate (v)                cut and fill (adj, n)\ncrisis, crises                       cross-pressure                  cutaway\ncrisscross                        cross-purpose (n)                cutback (n)\ncriterion, criteria                  cross-question                   cut back (v)\ncritique                           cross range                         cutglass\ncrook (cf)                         cross-reaction                       cut-in (n)\n   all one word                       cross-refer (v)                     cutoff (n, um)\ncrop index                        cross-reference                  cutout (n, um)\ncrop-year                       crossroad                       cutover (adj)\ncross-appeal                      cross section                      cutrate (adj)\ncrossarm                           cross-sectional (um)               cutthroat\ncross baffle                        cross-service                     cutting-edge (um)\ncrossband                        cross-stone                      cut-under (um)\ncrossbar                          cross-sue (v)                     cut-up (n, um)\ncrossbeam                         crosstalk                      cyano (cf)\ncrossbones                        cross-target                          al/one word\ncross-border                     cross tie                        cyber activist\ncross-brace                     crosstown                         cyberactivity\ncrossbred                         crosstrack                      cyberactor\ncross-bridge (v)                     cross-train                      cyber adversary\ncross-channel                   crossunder (adj, n)                 cyberanalysis\ncross-check                       cross-vote                      cyber analyst\ncross-claim                      crosswalk                         cyberanalytic\ncross-compound (v)              crosswind                     cyberarena\ncross-connect                    crosswise                        cyberattack\ncross-country (adj)              crossword                       cyberattack signature\ncross-cultivate (v)               crowbar                        development (etc)\ncrosscurrent                  crowd control                  cyber authority\ncrosscut, -ting                    crow's-foot (nonliteral)           cyber battlefield\ncross-echelon                    crow's-nest (nonliteral)           cybercafe\ncross-examination                 cruise missile                   cyber campaign\ncross-examine                     cryptanalysis                    cyber capability\ncross-eyed (adj)                  crypto (cf)                       cyberchallenge\ncrossfeed                           crypto-Christian (etc)          cyber coalition\ncross-fertile (um)                       rest one word                  cyber cognitive\ncross-fertilize (v)                    crystal-clear (um)                     analytic tools\ncrossfire                             crystalline                      cyber collection\n\n\n\n                                     171                             UNC ASSIFI   )",
+  "tesseract_ocr": "crash-land (v)\ncrash landing (n)\ncrawfish\ncream-colored (um)\ncredit card\ncreditworthiness\ncreekbed\ncreekside\ncrestfallen\ncrewcut\ncrewmember\ncrew-served (um)\ncrew station\ncrew training\ncrimefighter\ncrimewave\ncrisis, crises\ncrisscross\ncriterion, criteria\ncritique\ncrook (cf)\n\nall one word\ncrop index\ncrop-year\ncross-appeal\ncrossarm\ncross baffle\ncrossband\ncrossbar\ncrossbeam\ncrossbones\ncross-border\ncross-brace\ncrossbred\ncross-bridge (v)\ncross-channel\ncross-check\ncross-claim\ncross-compound (v)\ncross-connect\ncross-country (adj)\ncross-cultivate (v)\ncrosscurrent\ncrosscut, -ting\ncross-echelon\ncross-examination\ncross-examine\ncross-eyed (adj)\ncrossfeed\ncross-fertile (um)\ncross-fertilize (v)\ncrossfire\n\ncrossflow\ncross-grained (um)\ncrosshair\ncrosshatch\ncross-immunity\ncross-index (um)\ncross-interrogate (v)\ncrosslegged\ncross-level (v)\ncross-license (v)\ncrossmark\ncrossmember\ncross-national (adj)\ncrossover (adj, n)\ncrosspath\ncross-pollinate (v)\ncross-pressure\ncross-purpose (n)\ncross-question\ncrossrange\ncross-reaction\ncross-refer (v)\ncross-reference\ncrossroad\ncross section\ncross-sectional (um)\ncross-service\ncross-stone\ncross-sue (v)\ncrosstalk\ncross-target\ncrosstie\ncrosstown\ncrosstrack\ncross-train\ncrossunder (adj, n)\ncross-vote\ncrosswalk\ncrosswind\ncrosswise\ncrossword\ncrowbar\ncrowd control\ncrow’'s-foot (nonliteral)\ncrow’s-nest (nonliteral)\ncruise missile\ncryptanalysis\ncrypto (cf)\ncrypto-Christian (etc)\nrest one word\ncrystal-clear (um)\ncrystalline\n\n(71\n\ncrystallize\ncubbyhole\ncudgeled, -ing\ncum laude\ncumulo (cf)\nall one word\ncupful\ncurbside\ncure-all (adj, n)\ncurrent account (adj, n)\ncurriculum, curriculums\ncurveball\ncustom-built (um)\ncustom-made (um)\ncustom-tailored (um)\ncut and fill (adj, n)\ncutaway\ncutback (n)\ncut back (v)\ncutglass\ncut-in (n)\ncutoff (n, um)\ncutout (n, um)\ncutover (adj)\ncutrate (adj)\ncutthroat\ncutting-edge (um)\ncut-under (um)\ncut-up (n, um)\ncyano (cf)\nall one word\ncyber activist\ncyberactivity\ncyberactor\ncyber adversary\ncyberanalysis\ncyber analyst\ncyberanalytic\ncyber arena\ncyberattack\ncyberattack signature\ndevelopment (etc)\ncyber authority\ncyber battlefield\ncybercafe\ncyber campaign\ncyber capability\ncyberchallenge\ncyber coalition\ncyber cognitive\nanalytic tools\ncyber collection\n\nUNC ASSIFIi >\n\nUNC ASSIFi 9",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2477,
+    "total_tokens": 5804,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 355.8229064941406
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 23.42,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    184,
+    185,
+    186
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

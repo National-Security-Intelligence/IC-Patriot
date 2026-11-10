@@ -1,0 +1,102 @@
+{
+  "pdf_page": 54,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation list with a right-side vertical tab labeled 'Abbreviations'. Header at top right, footer with page number at bottom center and header text at bottom right.",
+  "text": "UNC ASSESS\n\nAbbreviations\n\nM\nμ\tmicro [one-millionth]\nμm\tmicrometer(s)\nμs\tmicrosecond(s)\nm*\tmeter(s)\nm2*\tsquare meter(s)\nm3*\tcubic meter(s)\nMAAG\tMilitary Assistance Advisory Group\nMAD\tmagnetic anomaly detector\nMAGTF\tMarine Air-Ground Task Force\nMANPADS*\tman-portable air defense system(s)\nMAP\tmembership action plan [NATO]\nMARV\tmaneuverable reentry vehicle\nMASINT\tmeasurement and signature intelligence\nMAT\tmedium assault transport\nmax\tmaximum\nMB\tmegabyte(s)\nMBT\tmain battle tank\nMCFI\tMultinational Coalition Forces–Iraq\nMC&G\tmapping, charting, and geodesy\nMCIA\tMarine Corps Intelligence Activity\nMCM\tmine countermeasures; mine countermeasures ship\nMCP\tmobile command post\nMCS\tmine countermeasures support ship\nMD\tmilitary district\nMDA\tMissile Defense Agency\nMDCI\tmultidisciplinary counterintelligence\nmdm\tmedium\n\nMEADS\tmedium extended air defense system\nmedevac†\tmedical evacuation [abbreviation accepted as a standard English word]\nMEDINT\tmedical intelligence\nMEF\tMarine expeditionary force\nMEK\tMujahedin-e Khalq\nMEL\tmobile erector-launcher\nMEO\tmedium Earth orbit\nMEPED\tMilitary Equipment Parametrics and Engineering Database\nMERCOSUR\tSouthern Cone Common Market\nMERSHIP\tmerchant ship\nMESF\tMiddle East Stability Force\nMETSAT\tmeteorological satellite\nMEU\tMarine expeditionary unit\nMF\tmedium frequency\nMFO\tMultinational Force and Observers\nmg*\tmilligram(s)\nMGRS\tMilitary Grid Reference System\nMHC\tcoastal minehunter\nMHCA\tair-cushion coastal minehunter\nMHS\tminehunting ship\nMHWN\tmean high water neaps\nMHWS\tmean high water springs\nMHz*\tmegahertz\nmi*\t(statute) mile(s)\nmi2*\tsquare mile(s)\nMIA*\tmissing in action\nMIB\tMilitary Intelligence Board\nMIBN\tmilitary intelligence battalion\nMICV\tmechanized infantry combat vehicle\nMIDB\tModernized Integrated Database\n\n41\nUNC ASSESS",
+  "word_count": 250,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 245,
+      "token_recall": 0.9183673469387755,
+      "token_precision": 0.9,
+      "missing_tokens": {
+        "nt": 2,
+        "lnc": 1,
+        "asslfl": 1,
+        "airm": 1,
+        "medevact": 1,
+        "ijm": 1,
+        "medi": 1,
+        "intelligencem": 1,
+        "launchermaag": 1,
+        "engineeringmagtf": 1,
+        "coneman": 1,
+        "pads": 1,
+        "shipmap": 1,
+        "vehide": 1,
+        "masi": 1,
+        "systemmcfi": 1,
+        "mir": 1,
+        "mic": 1,
+        "assifi": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 247,
+      "token_recall": 0.9554655870445344,
+      "token_precision": 0.944,
+      "missing_tokens": {
+        "assifi": 2,
+        "ym": 1,
+        "us": 1,
+        "mary": 1,
+        "mcf": 1,
+        "mdc": 1,
+        "4l": 1,
+        "medevact": 1,
+        "khaiq": 1,
+        "9": 1
+      }
+    }
+  },
+  "embedded_ocr": "LNC ASSlfl   )\n\n\n\n\n                                   MEADS        medium extended airM                                                                   defense system\nµ               micro (one-millionth]                                             medevact        medical evacuation\nIJm              micrometer(s)                                               [abbreviation accepted as a\nµs               microsecond(s)                                            standard English word)\n                                        MEDI NT         medical intelligencem'               meter(s)\nm2•             square meter(s)               MEF            Marine expeditionary force\nm]•              cubic meter(s)               MEK            Mujahedin-e Khalq\n                                      MEL            mobile erector-launcherMAAG            Military Assistance\n                 Advisory Group            MEO          medium Earth orbit\nMAD            magnetic anomaly detector       MEPED            Military Equipment\n                                                                      Parametrics and EngineeringMAGTF         Marine Air-Ground\n                                                                Database                 Task Force\n                                   MERCOSUR     Southern ConeMAN PADS*     man-portable air\n                                              Common Market                 defense system(s)\n                                        MERSHIP       merchant shipMAP           membership action\n                  plan [NATO]                  MESF           Middle East Stability Force\nMARV          maneuverable reentry vehide      METSAT         meteorological satellite\nMASI NT        measurement and signature      MEU            Marine expeditionary unit\n                    intelligence                                    MF           medium frequency\nMAT          medium assault transport                                MFO             Multinational Force\nmax          maximum                                       and Observers\nMB              megabyte(s)                   mg*               milligram(s)\nMBT            main battle tank             MGRS             Military Grid Reference\n                                                               SystemMCFI             Multinational Coalition\n                  Forces-Iraq              MHC              coastal minehunter\nMC&G           mapping. charting. and geodesy    MHCA            air-cushion coastal minehunter\nMCIA           Marine Corps              MHS            minehunting ship\n                    Intelligence Activity                           MHWN       mean high water neaps\nMCM           mine countermeasures; mine                             MHWS        mean high water springs\n                countermeasures ship\n                                       MHz•           megahertz\nMCP            mobile command post\n                                                   mi•                (statute) mile(s)\nMCS           mine countermeasures\n                                    mir             square mile(s)                 support ship\n                                             MIA\"             missing in action\nMD                military district\n                                           MIB                Military Intelligence Board\nMDA              Missile Defense Agency\n                                      MIBN              military intelligence battalion\nMDCI             multidisciplinary\n                   counterintelligence                MIC\\/           mechanized infantry\n                                                           combat vehicle\nmdm          medium\n                                       MIDB           Modernized Integrated\n                                                                Database\n\n\n\n                                              41                               UNC ASSIFI   )",
+  "tesseract_ocr": "ym\n\nus\n\nm2*\nm?*\n\nMAAG\n\nMAD\nMAGTF\n\nMANPADS*\n\nMAP\n\nMARY\nMASINT\n\nMAT\nmax\nMB\nMBT\nMCF\n\nMC&G\nMCIA\n\nMCM\n\nMCP\nMCS\n\nMD\nMDA\nMDC!\n\nmdm\n\nmicro [one-millionth]\nmicrometer(s)\nmicrosecond(s)\nmeter(s)\n\nsquare meter(s)\ncubic meter(s)\n\nMilitary Assistance\nAdvisory Group\n\nmagnetic anomaly detector\n\nMarine Air-Ground\nTask Force\n\nman-portable air\ndefense system(s)\n\nmembership action\nplan [NATO]\nmaneuverable reentry vehicle\n\nmeasurement and signature\nintelligence\n\nmedium assault transport\nmaximum\n\nmegabyte(s)\n\nmain battle tank\n\nMultinational Coalition\nForces—iraq\n\nmapping, charting, and geodesy\nMarine Corps\nIntelligence Activity\n\nmine countermeasures; mine\ncountermeasures ship\n\nmobile command post\n\nmine countermeasures\nsupport ship\n\nmilitary district\n\nMissile Defense Agency\n\nmultidisciplinary\ncounterintelligence\n\nmedium\n\n4l\n\nMEADS\n\nmedevact\n\nMEDINT\nMEF\nMEK\nMEL\nMEO\nMEPED\n\nMERCOSUR\n\nMERSHIP\nMESF\nMETSAT\nMEU\n\nMF\n\nMFO\n\nmg*\nMGRS\n\nMHC\nMHCA\nMHS\nMHWN\nMHWS\nMHz*\nmi*\nmi2*\nMIA*\nMIB\nMIBN\nMICV\n\nMIDB\n\nmedium extended air\ndefense system\n\nmedical evacuation\n[abbreviation accepted as a\nstandard English word]\nmedical intelligence\nMarine expeditionary force\nMujahedin-e Khaiq\n\nmobile erector-launcher\nmedium Earth orbit\n\nMilitary Equipment\nParametrics and Engineering\nDatabase\n\nSouthern Cone\nCommon Market\n\nmerchant ship\n\nMiddle East Stability Force\nmeteorological satellite\nMarine expeditionary unit\nmedium frequency\n\nMultinational Force\nand Observers\n\nmilligram(s)\n\nMilitary Grid Reference\nSystem\n\ncoastal minehunter\nair-cushion coastal minehunter\nminehunting ship\n\nmean high water neaps\nmean high water springs\nmegahertz\n\n(statute) mile(s)\n\nsquare mile(s)\n\nmissing in action\n\nMilitary Intelligence Board\nmilitary intelligence battalion\n\nmechanized infantry\ncombat vehicle\n\nModernized Integrated\nDatabase\n\nUNC ASSIFI 9\n\nUNC ASSIFI >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1786,
+    "total_tokens": 5113,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 280.44110107421875
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 17.57,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    52,
+    53,
+    54
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "medevact": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 6557,
+      "completion_tokens": 174,
+      "total_tokens": 6731,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "neurons": 197.80911254882812
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 288,
+    "human_verified": false
+  }
+}

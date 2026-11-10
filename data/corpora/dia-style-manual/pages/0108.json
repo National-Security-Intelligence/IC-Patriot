@@ -1,0 +1,83 @@
+{
+  "pdf_page": 108,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column of dictionary-style entries with a right-margin sidebar tab; header and footer present.",
+  "text": "UNC ASSIFI D\n\nborder. When identifying the border between two countries, use the noun rather than the adjective form of the countries' names: Libya-Tunisia border instead of Libyan-Tunisian border.\n\nborn, borne. Both of these words are correct spellings for the past participle of the verb bear. However, born is used only as a passive construction in relation to birth: \"She was born in the former Soviet Union.\" Borne is used for the active voice in relation to birth (\"She had borne three children before entering politics.\"), as well as for all other senses of to bear (\"a vehicle-borne improvised explosive device\").\n\nboth. In sentences such as \"Both sides have reached agreement on the plan,\" both is redundant; use \"The two sides have reached agreement....\"\n\nboycott, embargo. A boycott is a refusal to buy or use a product or service. An embargo, a legal restriction on trade, can apply to either buying or selling.\n\nbut also. See not only ... but also.\n\ncadre, cohort. A cadre is a core of trained personnel around which a larger unit is to be built or a member of such a group. A cohort can be a united band or group, or it can be a companion or associate. Current usage no longer restricts these terms to just groups rather than individuals.\n\ncapability, capacity. See ability, capability, capacity.\n\ncapital, capitol. Capitol, a noun, has only one meaning—the building in which a legislature meets. As a noun, capital has to do with wealth or resources, an uppercase letter, or a town or city that is the seat of government; the latter meaning, of course, is the one that generates confusion with capitol.\n\ncapital standing for nation. In intelligence writing we commonly substitute the name of a nation's capital for the name of the nation and use either to represent the national government. For example, we might write either \"The United Kingdom anticipates withdrawing....\" or \"London anticipates withdrawing....\"\n\n• A notable exception is Israel. Avoid using either Tel Aviv or Jerusalem to represent Israel.\n\ncasualty. A casualty could be injured, captured, missing in action, or killed.\n\ncement, concrete. Cement as a powder is a component used in making concrete. Concrete is made from aggregate (sand, gravel, and so forth), cement, and water (and possibly additives to enhance the concrete properties). The concrete gains its strength from a chemical reaction between the cement and the water.\n\ncensor, censure. To censor is to examine and remove objectionable material. To censure is to find fault or condemn.\n\ncenter around. Because it is a point, center can be paired with on, upon, in, or at—but not with around.\n\ncertain, some. Certain means \"fixed\" or \"definite.\" In some instances it equates more generally to \"some.\" Problems come with the general sense in an expression such as \"modifications of certain procedures.\" This statement begs for an explanation of just what procedures are to be modified. Replacing certain with some reduces the strength of the expression but does not totally eliminate the need for further explanation. If you do not intend to define which procedures are to be modified, omitting the adjective may be a better choice.\n\nChina, Chinese, Taiwan, Taiwanese. China and Chinese refer to the mainland country and its people. The offshore island is Taiwan; its adjective form also is Taiwan. Chinese is the noun and adjective for people on Taiwan in general; Taiwanese refers only to the indigenous inhabitants of the island. To distinguish the people on Taiwan from those on the mainland, use people \"on Taiwan,\" \"from Taiwan,\" or \"of Taiwan.\"\n\nCurrent Usage\n\n95\nUNC ASSIFI D",
+  "word_count": 601,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 603,
+      "token_recall": 0.9635157545605307,
+      "token_precision": 0.9667221297836939,
+      "missing_tokens": {
+        "o": 2,
+        "bolder": 2,
+        "assif": 1,
+        "ljb": 1,
+        "bom": 1,
+        "bome": 1,
+        "chhdren": 1,
+        "poli": 1,
+        "tics": 1,
+        "ra": 1,
+        "bo": 1,
+        "tt": 1,
+        "associ": 1,
+        "ate": 1,
+        "capito": 1,
+        "capitdi": 1,
+        "cjflxlld": 1,
+        "ftxed": 1,
+        "certdin": 1,
+        "oriy": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 599,
+      "token_recall": 0.9799666110183639,
+      "token_precision": 0.9767054908485857,
+      "missing_tokens": {
+        "tunision": 1,
+        "bom": 1,
+        "poli": 1,
+        "tics": 1,
+        "pian": 1,
+        "associ": 1,
+        "ate": 1,
+        "copacity": 1,
+        "tn": 1,
+        "anotable": 1,
+        "assif": 1,
+        "assifii": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIF    )\n\n\n\nborder. When identifying the border between two countries, use the noun rather than the adjective\nform of the countries' names: LJb)'o-Tunisia bolder Instead of Libyan-Tunisian bolder.\nbom, bome. Both of these words are correct spellings for the past participle of the verb bear. However,\nborn is used only as a passive construction in relation to birth: \"She was born in the former Soviet Union.\"\nBorne is used for the active voice in relation to birth (\"She had borne three chHdren before entering poli-\ntics.), as well as for all other senses of to bear ra vehicle-borne improvised explosive device\").\nboth. In sentences such as \"Both sides have reached agreement on the plan,\" both is redundant; use\n\"The two sides have reached agreement .... \"\nboycott, embargo. A bo)o>tt is a refusal to buy or use a product or service. An embargo, a legal\nrestriction on trade, can apply to either buying or selling.\nbut also. See not only ... but also.\ncadre, cohort. A cadre is a core of trained personnel around which a larger unit is to be built or a\nmember of such a group. A cohort can be a united band or group. or it can be a companion or associ-\nate. Current usage no longer restricts these terms to just groups rather than individuals.\ncapability, capacity. See ability. capability. capacity.\ncapital, capitol. Capito/, a noun, has only one meaning-the building in which a legislature meets. As a\nnoun, capitDI has to do with wealth or resources. an uppercase letter. or a town or city that is the seat of\ngovernment; the latter meaning. of course, is the one that generates confusion with capitol.\ncapital standing for nation. In intelligence writing we commonly substitute the name of a nation's\ncapital for the name of the nation and use either to represent the national government. For example,\nwe might write either \"The United Kingdom anticipates withdrawing .... \" or \"London anticipates\nwithdrawing .... \"\n• A notable exception is Israel. Avoid using either Tel Aviv or Jerusalem to represent Israel.\ncasualty. A casualty could be injured, captured. missing in action, or killed.\ncement, concrete. Cement as a powder is a component used in making concrete. Concrete is made\nfrom aggregate (sand, gravel, and so forth), cement, and water (and possibly additives to enhance\nthe concrete properties). The concrete gains its strength from a chemical reaction between the\ncement and the water.\ncensor, censure. To censor is to examine and remove objectionable material. To censure is to find\nfault or condemn.\ncenter around. Because It is a point. center can be paired with on, upon, in, or at-but not with CJflXlld.\ncertain, some. Certain means \"ftxed\" or \"definite.\" In some instances it equates more generally to\n\"some.\" Problems come with the general sense in an expression such as \"modifications of certain\nprocedures.\" This statement begs for an explanation of just what procedures are to be modified.\nReplacing certDin with some reduces the strength of the expression but does not totally eliminate the\nneed for further explanation. If you do not intend to define which procedures are to be modified.\nomitting the adjective may be a better choice.\nChina. Chinese, Taiwan, Taiwanese. China and Chinese refer to the mainland country and its people.\nThe offshore island is Taiwan; its adjective form also is Taiwan. Chinese is the noun and adjective for people on\nTaiwan in general: Taiwanese refers oriy to the indigenous inhabitants of the Island. To distinguish the people\non Taiwan from those on the mainland, use people \"on Taiwan,\" \"from Taiwan,\" or \"of Taiwan.\"\n\n\n\n\n\n                                       95                              UNC ASSIFI D",
+  "tesseract_ocr": "border. When identifying the border between two countries, use the noun rather than the adjective\nform of the countries’ names: Libya-Tunisia border instead of Libyan-Tunision border.\n\nborn, borne. Both of these words are correct spellings for the past participle of the verb bear. However,\nbom is used only as a passive construction in relation to birth: “She was born in the former Soviet Union.”\nBorne is used for the active voice in relation to birth (“She had borne three children before entering poli-\ntics.), as well as for all other senses of to bear (“a vehicle-borne improvised explosive device”).\n\nboth. In sentences such as “Both sides have reached agreement on the pian,” both is redundant; use\n“The two sides have reached agreement....”\n\nboycott, embargo. A boycott is a refusal to buy or use a product or service. An embargo, a legal\nrestriction on trade, can apply to either buying or selling.\n\nbut also. See not only ... but also.\n\ncadre, cohort. A cadre is a core of trained personnel around which a larger unit is to be built or a\nmember of such a group. A cohort can be a united band or group, or It can be a companion or associ-\nate. Current usage no longer restricts these terms to just groups rather than individuals.\n\ncapability, capacity. See ability, capability, copacity.\n\ncapital, capitol. Capitol, a noun, has only one meaning—the building in which a legislature meets. As a\nNoun, capital has to do with wealth or resources, an uppercase letter, or a town or city that is the seat of\ngovernment; the latter meaning, of course, is the one that generates confusion with capitol.\n\ncapital standing for nation. tn intelligence writing we commonly substitute the name of a nation's\ncapital for the name of the nation and use either to represent the national government. For example,\nwe might write either “The United Kingdom anticipates withdrawing. ...” or “London anticipates\nwithdrawing...”\n\n¢ Anotable exception is Israel. Avoid using either Tel Aviv or Jerusalem to represent Israel.\ncasualty. A casualty could be injured, captured, missing in action, or killed.\n\ncement, concrete. Cement as a powder is a component used in making concrete. Concrete is made\nfrom aggregate (sand, gravel, and so forth), cement, and water (and possibly additives to enhance\nthe concrete properties). The concrete gains its strength from a chemical reaction between the\ncement and the water.\n\ncensor, censure. To censor is to examine and remove objectionable material. To censure is to find\nfault or condemn.\n\nCenter around. Because it is a point, center can be paired with on, upon, in, or at—but not with around.\n\ncertain, some. Certain means “fixed” or “definite.” in some instances it equates more generally to\n“some.” Problems come with the general sense in an expression such as “modifications of certain\nprocedures.” This statement begs for an explanation of just what procedures are to be modified.\nReplacing certain with some reduces the strength of the expression but does not totally eliminate the\nneed for further explanation. If you do not intend to define which procedures are to be modified.\nomitting the adjective may be a better choice.\n\nChina, Chinese, Taiwan, Taiwanese. China and Chinese refer to the mainland country and its people.\nThe offshore island is Taiwan; its adjective form also is Taiwan. Chinese is the noun and adjective for people on\nTaiwan in general: Taiwanese refers only to the indigenous inhabitants of the island. To distinguish the people\non Taiwan from those on the mainland, use people “on Taiwan,” “from Taiwan,” or “of Taiwan.”\n\n95\n\nUNC ASSIF. >\n\nUNC ASSIFII D",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2635,
+    "total_tokens": 5962,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 373.0592956542969
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 24.33,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    106,
+    107,
+    108
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

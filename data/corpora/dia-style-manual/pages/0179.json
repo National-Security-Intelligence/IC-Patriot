@@ -1,0 +1,158 @@
+{
+  "pdf_page": 179,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Header; left column top to bottom; middle column top to bottom; right column top to bottom; side tab and footer.",
+  "text": "UNC ASSIFI[O]\nCHAPTER 7\n\nbottom land\nbottom-line (adj)\nbottom-up (um)\nbouillon (soup)\n  bullion (metal)\nboulder\nbowie knife\nbowknot\nbowlegged\nbowsprit\nbowstring\nboxcar\nboxlike\nbrachio (cf)\n  all one word\nbrachy (cf)\n  all one word\nbraille\nbrainchild\nbrainstorm\nbrain trust\nbrainwash\nbrakedrum\nbrassworks\nbreach (gap)\n  breech (lower part)\nbread-and-butter (adj)\nbreadbasket\nbreadcrumb\nbreadfruit\nbreadwinner\nbreakaway (adj, n)\nbreakbulk\nbreakdown (adj, n)\nbreak down (v)\nbreak-even (um)\nbreakfront\nbreak-in (adj, n)\nbreak in (v)\nbreakneck\nbreakoff (adj, n)\nbreakout (adj, n)\nbreak out (v)\nbreakpoint\nbreakthrough\nbreakup (adj, n)\nbreak up (v)\nbreastbone\nbreastplate\nbreathtaking\nbreechblock\n\nbreechloader\nbreech-loading (um)\nbreechlock\nbribe-free (um)\nbribegiver\nbribetaker\nbric-a-brac\nbrick-built (um)\nbrick-colored (um)\nbricklayer\nbrick-red (um)\nbridgebuilder\nbridgehead\nbridgeway\nbridgework\nbriefcase\nbrier\nbrigade-centric (adj)\nbright-colored (um)\nbright-eyed (um)\nbrilliant-cut (um)\nbrilliant-green (um)\nbrinkmanship\nbroadacre\nbroad-area (um)\nbroadax\nbroadband (adj, n)\nbroad-based (um)\nbroad-beamed (um)\nbroadcast\nbroadcloth\nbroad gauge (adj, n)\nbroadleaf (n)\nbroad-leaved (um)\nbroadleg (adj, n)\nbroadloom\nbroadminded\nbroadside\nbroadsword\nbroken-down (um)\nbroken-legged (um)\nbroncho (cf)\n  all one word\nbronze-clad (um)\nbroomstick\nbrotherhood\nbrother-in-law\nbrowbeat\nbrown bag (adj, n)\nbrown-eyed (um)\nbrownout (adj, n)\n\nbrush holder\nbrushoff (adj, n)\nbucketful\nbucket-shaped (um)\nbucksaw\nbuckshot\nbug bite\nbuildingways (singular and plural)\nbuilding-block (adj)\nbuildup (adj, n)\nbuild up (v)\nbuildout (adj, n)\nbuilt-in (um)\nbuilt-up (um)\nbulkhead\nbulldog\nbulldoze\nbulletproof\nbullfight\nbullpen\nbullring\nbull's-eye (nonliteral)\nbullwhip\nbunghole\nbureau, bureaus\nburdensharing\nburned\nburned-out (um)\nburned-up (um)\nburn-in (adj, n)\nburnout (adj, n)\nburn-through (adj, n)\nburnup (adj, n)\nbus, bused, buses,\n  busing\nbusdriver\n  but schoolbus driver\nbus fare\nbushwhacker\nbusinesslike\nbusline\nbusload\nbusybody\nbusywork\nbutter-yellow (um)\nbuttondown (adj, n)\nbuttonhole\nbuttonhook\nbutt-weld (v)\nbuyback (adj, n)\nbuy-in (adj, n)\n\nUNC ASSIFI[O]\n166",
+  "word_count": 317,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 317,
+      "token_recall": 0.9526813880126183,
+      "token_precision": 0.9526813880126183,
+      "missing_tokens": {
+        "al": 3,
+        "assiflf": 2,
+        "uncl": 1,
+        "bridgeworl": 1,
+        "s": 1,
+        "brake": 1,
+        "drum": 1,
+        "brassworl": 1,
+        "breakin": 1,
+        "dad": 1,
+        "unci": 1,
+        "i": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 312,
+      "token_recall": 0.9807692307692307,
+      "token_precision": 0.9652996845425867,
+      "missing_tokens": {
+        "unclassifie": 1,
+        "uinci": 1,
+        "assififid": 1,
+        "broadioom": 1,
+        "bugbite": 1,
+        "busfare": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSIFlf  )\n\n      CHAPTER 7\n\n\n               bottom land                     breechloader                    brush holder\n                 bottom-line (adj)                 breech-loading (um)              brushoff (adj, n)\n               bottom-up (um)                  breechlock                        bucketful\n                  bouillon (soup)                     bribe-free (um)                  bucket-shaped (um)\n                      bullion (metal)                   bribegiver                    bucksaw\n                boulder                          bribetaker                      buckshot\n               bowie knife                        bric-a-brac                    bug bite\n              bowknot                             brick-built (um)                    buildingways (singular and plural)\n               bowlegged                        brick-colored (um)                 building-block (adj)\n                bowsprit                           bricklayer                        buildup (adj, n)\n                bowstring                         brick-red (um)                      build up (v)\n                boxcar                            bridgebuilder                     buildout (adj, n)\n                  boxlike                          bridgehead                            built-in (um)\n                 brachio (cf)                     bridgeway                           built-up (um)\n                     al/one word                      bridgeworl<                     bulkhead\n                brachy (cf)                         briefcase                         bulldog\n                     al/one word                       brier                             bulldoze\n                     braille                             brigade-centric (adj)               bulletproof\n                   brainchild                         bright-colored (um)                  bullfight\n                 brainstorm                        bright-eyed (um)                  bullpen\n                  brain trust                             brilliant-cut (um)                    bullring\n                brainwash                            brilliant-green (um)                  bull's-eye (nonliteral)\n                brake drum                      brinkmanship                     bullwhip\n                  brassworl<s                     broadacre                      bunghole\n                breach (gap)                     broad-area (um)                  bureau, bureaus\n                  breech (lower part)            broadax                        burdensharing\n                 bread-and-butter (adj)           broadband (adj. n)              burned\n                breadbasket                    broad-based (um)               burned-out (um)\n               breadcrumb                   broad-beamed (um)             burned-up (um)\n                  breadfruit                       broadcast                        burn-in (adj, n)\n                breadwinner                     broadcloth                     burnout (adj, n)\n                breakaway (adj. n)               broad gauge (adj. n)              burn-through (adj, n)\n                 breakbulk                        broadleaf (n)                   burnup (adj, n)\n               breakdown (adj, n)                broad-leaved (um)                 bus, bused, buses,\n                break down (v)                   broadleg (adj, n)                    busing\n                 break-even (um)                broadloom                       busdriver\n                 breakfront                    broadminded                       but schoolbus driver\n                  break-in (adj, n)                  broadside                      bus fare\n                breakin (v)                    broadsword                   bushwhacker\n                breakneck                    broken-down (um)                 businesslike\n                 breakoff (adj, n)                  broken-legged (um)                busline\n                breakout (adj, n)                broncho (cf)                     busload\n                break out (v)                         al/one word                   busybody\n                 breakpoint                     bronze-dad (um)               busywork\n                breakthrough                   broomstick                       butter-yellow (um)\n                breakup (adj, n)                 brotherhood                  buttondown (adj, n)\n                break up (v)                       brother-in-law                  buttonhole\n                breastbone                   browbeat                     buttonhook\n                  breastplate                  brown bag (adj. n)                butt-weld (v)\n                  breathtaking                   brown-eyed (um)               buyback (adj, n)\n                breechblock                  brownout (adj, n)                  buy-in (adj, n)\n\n\n\n\n\nUNCI ASSIFlf I)                                         166",
+  "tesseract_ocr": "UNCLASSIFIE >\n\nCHAPTER 7\n\nbottom land\nbottom-line (adj)\nbottom-up (um)\nbouillon (soup)\n\nbullion (metal)\nboulder\nbowie knife\nbowknot\nbowlegged\nbowsprit\nbowstring\nboxcar\nboxlike\nbrachio (cf)\n\nall one word\nbrachy (cf)\n\nall one word\nbraille\nbrainchild\nbrainstorm\nbrain trust\nbrainwash\nbrakedrum\nbrassworks\nbreach (gap)\n\nbreech (lower part)\nbread-and-butter (adj)\nbreadbasket\nbreadcrumb\nbreadfruit\nbreadwinner\nbreakaway (adj, n)\nbreakbulk\nbreakdown (adj, n)\nbreak down (v)\nbreak-even (um)\nbreakfront\nbreak-in (adj, n)\nbreak in (v)\nbreakneck\nbreakoff (adj, n)\nbreakout (adj, n)\nbreak out (v)\nbreakpoint\nbreakthrough\nbreakup (adj, n)\nbreak up (v)\nbreastbone\nbreastplate\nbreathtaking\nbreechblock\n\nUINCI ASSIFIFID\n\nbreechloader\nbreech-loading (um)\nbreechlock\nbribe-free (um)\nbribegiver\nbribetaker\nbric-a-brac\nbrick-built (um)\nbrick-colored (um)\nbricklayer\nbrick-red (um)\nbridgebuilder\nbridgehead\nbridgeway\nbridgework\nbriefcase\nbrier\nbrigade-centric (adj)\nbright-colored (um)\nbright-eyed (um)\nbrilliant-cut (um)\nbrilliant-green (um)\nbrinkmanship\nbroadacre\nbroad-area (um)\nbroadax\nbroadband (adj, n)\nbroad-based (um)\nbroad-beamed (um)\nbroadcast\nbroadcloth\nbroad gauge (adj, n)\nbroadleaf (n)\nbroad-leaved (um)\nbroadleg (adj, n)\nbroadioom\nbroadminded\nbroadside\nbroadsword\nbroken-down (um)\nbroken-legged (um)\nbroncho (cf)\n\nall one word\nbronze-clad (um)\nbroomstick\nbrotherhood\nbrother-in-law\nbrowbeat\nbrown bag (adj. n)\nbrown-eyed (um)\nbrownout (adj, n)\n\n166\n\nbrush holder\nbrushoff (adj, n)\nbucketful\nbucket-shaped (um)\nbucksaw\nbuckshot\nbugbite\nbuildingways (singular and plural)\nbuilding-block (adj)\nbuildup (adj, n)\nbuild up (v)\nbuildout (adj, n)\nbuilt-in (um)\nbuilt-up (um)\nbulkhead\nbulldog\nbulldoze\nbulletproof\nbullfight\nbullpen\nbullring\nbull’s-eye (nonliteral)\nbullwhip\nbunghole\nbureau, bureaus\nburdensharing\nburned\nburned-out (um)\nburned-up (um)\nburn-in (adj, n)\nburnout (adj, n)\nburn-through (adj, n)\nburnup (adj, n)\nbus, bused, buses,\n\nbusing\nbusdriver\n\nbut schoolbus driver\nbusfare\nbushwhacker\nbusinesslike\nbusline\nbusload\nbusybody\nbusywork\nbutter-yellow (um)\nbuttondown (adj, n)\nbuttonhole\nbuttonhook\nbutt-weld (v)\nbuyback (adj, n)\nbuy-in (adj, n)",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2485,
+    "total_tokens": 5812,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 356.6956481933594
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.22,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    178,
+    179,
+    180
+  ],
+  "usage_shared_across_batch": true,
+  "original_vision_text": "UNC ASSIFI[O]\nCHAPTER 7\n\nbottom land\tbreechloader\tbrush holder\nbottom-line (adj)\tbreech-loading (um)\tbrushoff (adj, n)\nbottom-up (um)\tbreechlock\tbucketful\nbouillon (soup)\tbribe-free (um)\tbucket-shaped (um)\n   bullion (metal)\tbribegiver\tbucksaw\nboulder\tbribetaker\tbuckshot\nbowie knife\tbric-a-brac\tbugbite\nbowknot\tbrick-built (um)\tbuildingways (singular and plural)\nbowlegged\tbrick-colored (um)\tbuilding-block (adj)\nbowsprint\tbricklayer\tbuildup (adj, n)\nbowstring\tbrick-red (um)\tbuild up (v)\nboxcar\tbridgebuilder\tbuildout (adj, n)\nboxlike\tbridgehead\tbuilt-in (um)\nbrachio (cf)\tbridgeway\tbuilt-up (um)\n   all one word\tbridgework\tbulkhead\nbrachy (cf)\tbriefcase\tbulldog\n   all one word\tbrier\tbulldoze\nbraille\tbrigade-centric (adj)\tbulletproof\nbrainchild\tbright-colored (um)\tbullfight\nbrainstorm\tbright-eyed (um)\tbullpen\nbrain trust\tbrilliant-cut (um)\tbullring\nbrainwash\tbrilliant-green (um)\tbull's-eye (nonliteral)\nbrakedrum\tbrinkmanship\tbullwhip\nbrassworks\tbroadacre\tbunghole\nbreach (gap)\tbroad-area (um)\tbureau, bureaus\n   breech (lower part)\tbroadax\tburdensharing\nbread-and-butter (adj)\tbroadband (adj, n)\tburned\nbreadbasket\tbroad-based (um)\tburned-out (um)\nbreadcrumb\tbroad-beamed (um)\tburned-up (um)\nbreadfruit\tbroadcast\tburn-in (adj, n)\nbreadwinner\tbroadcloth\tburnout (adj, n)\nbreakaway (adj, n)\tbroad gauge (adj, n)\tburn-through (adj, n)\nbreakbulk\tbroadleaf (n)\tburnup (adj, n)\nbreakdown (adj, n)\tbroad-leaved (um)\tbus, bused, buses,\nbreak down (v)\tbroadleg (adj, n)\t   busing\nbreak-even (um)\tbroadloom\tbusdriver\nbreakfront\tbroadminded\t   but schoolbus driver\nbreak-in (adj, n)\tbroadside\tbusfare\nbreak in (v)\tbroadsword\tbushwhacker\nbreakneck\tbroken-down (um)\tbusinesslike\nbreakoff (adj, n)\tbroken-legged (um)\tbusline\nbreakout (adj, n)\tbroncho (cf)\tbusload\nbreak out (v)\t   all one word\tbusybody\nbreakpoint\tbronze-clad (um)\tbusywork\nbreakthrough\tbroomstick\tbutter-yellow (um)\nbreakup (adj, n)\tbrotherhood\tbuttondown (adj, n)\nbreak up (v)\tbrother-in-law\tbuttonhole\nbreastbone\tbrowbeat\tbuttonhook\nbreastplate\tbrown bag (adj, n)\tbutt-weld (v)\nbreathtaking\tbrown-eyed (um)\tbuyback (adj, n)\nbreechblock\tbrownout (adj, n)\tbuy-in (adj, n)\n\nUNC ASSIFI[O]\n166",
+  "before_column_repair_text": "UNC ASSIFI[O]\nCHAPTER 7\n\nbottom land\tbreechloader\tbrush holder\nbottom-line (adj)\tbreech-loading (um)\tbrushoff (adj, n)\nbottom-up (um)\tbreechlock\tbucketful\nbouillon (soup)\tbribe-free (um)\tbucket-shaped (um)\n   bullion (metal)\tbribegiver\tbucksaw\nboulder\tbribetaker\tbuckshot\nbowie knife\tbric-a-brac\tbugbite\nbowknot\tbrick-built (um)\tbuildingways (singular and plural)\nbowlegged\tbrick-colored (um)\tbuilding-block (adj)\nbowsprint\tbricklayer\tbuildup (adj, n)\nbowstring\tbrick-red (um)\tbuild up (v)\nboxcar\tbridgebuilder\tbuildout (adj, n)\nboxlike\tbridgehead\tbuilt-in (um)\nbrachio (cf)\tbridgeway\tbuilt-up (um)\n   all one word\tbridgework\tbulkhead\nbrachy (cf)\tbriefcase\tbulldog\n   all one word\tbrier\tbulldoze\nbraille\tbrigade-centric (adj)\tbulletproof\nbrainchild\tbright-colored (um)\tbullfight\nbrainstorm\tbright-eyed (um)\tbullpen\nbrain trust\tbrilliant-cut (um)\tbullring\nbrainwash\tbrilliant-green (um)\tbull's-eye (nonliteral)\nbrakedrum\tbrinkmanship\tbullwhip\nbrassworks\tbroadacre\tbunghole\nbreach (gap)\tbroad-area (um)\tbureau, bureaus\n   breech (lower part)\tbroadax\tburdensharing\nbread-and-butter (adj)\tbroadband (adj, n)\tburned\nbreadbasket\tbroad-based (um)\tburned-out (um)\nbreadcrumb\tbroad-beamed (um)\tburned-up (um)\nbreadfruit\tbroadcast\tburn-in (adj, n)\nbreadwinner\tbroadcloth\tburnout (adj, n)\nbreakaway (adj, n)\tbroad gauge (adj, n)\tburn-through (adj, n)\nbreakbulk\tbroadleaf (n)\tburnup (adj, n)\nbreakdown (adj, n)\tbroad-leaved (um)\tbus, bused, buses,\nbreak down (v)\tbroadleg (adj, n)\t   busing\nbreak-even (um)\tbroadloom\tbusdriver\nbreakfront\tbroadminded\t   but schoolbus driver\nbreak-in (adj, n)\tbroadside\tbusfare\nbreak in (v)\tbroadsword\tbushwhacker\nbreakneck\tbroken-down (um)\tbusinesslike\nbreakoff (adj, n)\tbroken-legged (um)\tbusline\nbreakout (adj, n)\tbroncho (cf)\tbusload\nbreak out (v)\t   all one word\tbusybody\nbreakpoint\tbronze-clad (um)\tbusywork\nbreakthrough\tbroomstick\tbutter-yellow (um)\nbreakup (adj, n)\tbrotherhood\tbuttondown (adj, n)\nbreak up (v)\tbrother-in-law\tbuttonhole\nbreastbone\tbrowbeat\tbuttonhook\nbreastplate\tbrown bag (adj, n)\tbutt-weld (v)\nbreathtaking\tbrown-eyed (um)\tbuyback (adj, n)\nbreechblock\tbrownout (adj, n)\tbuy-in (adj, n)\n\nUNC ASSIFI[O]\n166",
+  "column_repair": {
+    "method": "three_independent_image_crops",
+    "columns": [
+      {
+        "column": 1,
+        "text": "bottom land\nbottom-line (adj)\nbottom-up (um)\nouillon (soup)\n  bullion (metal)\nboulder\nbowie knife\nbowknot\nbowlegged\nbowsprint\nbowstring\nboxcar\nboxlike\nbrachio (cf)\n  all one word\nbrachy (cf)\n  all one word\nbraille\nbrainchild\nbrainstorm\nbrain trust\nbrainwash\nbrakedrum\nbrassworks\nbreach (gap)\n  breech (lower part)\nbread-and-butter (adj)\nbreadbasket\nbreadcrumb\nbreadfruit\nbreadwinner\nbreakaway (adj, n)\nbreakbulk\nbreakdown (adj, n)\nbreak down (v)\nbreak-even (um)\nbreakfront\nbreak-in (adj, n)\nbreak in (v)\nbreakneck\nbreakoff (adj, n)\nbreakout (adj, n)\nbreak out (v)\nbreakpoint\nbreakthrough\nbreakup (adj, n)\nbreak up (v)\nbreastbone\nbreastplate\nbreathtaking\nbreechblock"
+      },
+      {
+        "column": 2,
+        "text": "breechloader\nbreech-loading (um)\nbreechlock\nbribe-free (um)\nbribegiver\nbribetaker\nbric-a-brac\nbrick-built (um)\nbrick-colored (um)\nbricklayer\nbrick-red (um)\nbridgebuilder\nbridgehead\nbridgeway\nbridgework\nbriefcase\nbrier\nbrigade-centric (adj)\nbright-colored (um)\nbright-eyed (um)\nbrilliant-cut (um)\nbrilliant-green (um)\nbrinkmanship\nbroadacre\nbroad-area (um)\nbroadax\nbroadband (adj, n)\nbroad-based (um)\nbroad-beamed (um)\nbroadcast\nbroadcloth\nbroad gauge (adj, n)\nbroadleaf (n)\nbroad-leaved (um)\nbroadleg (adj, n)\nbroadloom\nbroadminded\nbroadside\nbroadsword\nbroken-down (um)\nbroken-legged (um)\nbroncho (cf)\n  all one word\nbronze-clad (um)\nbroomstick\nbrotherhood\nbrother-in-law\nbrowbeat\nbrown bag (adj, n)\nbrown-eyed (um)\nbrownout (adj, n)"
+      },
+      {
+        "column": 3,
+        "text": "brush holder\nbrushoff (adj, n)\nbucketful\nbucket-shaped (um)\nbucksaw\nbuckshot\nbugbite\nbuildingways (singular and plural)\nbuilding-block (adj)\nbuildup (adj, n)\nbuild up (v)\nbuildout (adj, n)\nbuilt-in (um)\nbuilt-up (um)\nbulkhead\nbulldog\nbulldoze\nbulletproof\nbullfight\nbullpen\nbullring\nbull's-eye (nonliteral)\nbullwhip\nbunghole\nbureau, bureaus\nburdensharing\nburned\nburned-out (um)\nburned-up (um)\nburn-in (adj, n)\nburnout (adj, n)\nburn-through (adj, n)\nburnup (adj, n)\nbus, bused, buses,\n  busing\nbusdriver\n  but schoolbus driver\nbusfare\nbushwhacker\nbusinesslike\nbusline\nbusload\nbusybody\nbusywork\nbutter-yellow (um)\nbuttondown (adj, n)\nbuttonhole\nbuttonhook\nbutt-weld (v)\nbuyback (adj, n)\nbuy-in (adj, n)"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2809,
+      "completion_tokens": 819,
+      "total_tokens": 3628,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "neurons": 165.9545440673828
+    },
+    "finish_reason": "stop",
+    "crop_boxes": [
+      [
+        108,
+        85,
+        248,
+        700
+      ],
+      [
+        248,
+        85,
+        378,
+        700
+      ],
+      [
+        378,
+        85,
+        562,
+        700
+      ]
+    ]
+  },
+  "ocr_consensus_missing_tokens": {},
+  "before_proofread_text": "UNC ASSIFI[O]\nCHAPTER 7\n\nbottom land\nbottom-line (adj)\nbottom-up (um)\nouillon (soup)\n  bullion (metal)\nboulder\nbowie knife\nbowknot\nbowlegged\nbowsprint\nbowstring\nboxcar\nboxlike\nbrachio (cf)\n  all one word\nbrachy (cf)\n  all one word\nbraille\nbrainchild\nbrainstorm\nbrain trust\nbrainwash\nbrakedrum\nbrassworks\nbreach (gap)\n  breech (lower part)\nbread-and-butter (adj)\nbreadbasket\nbreadcrumb\nbreadfruit\nbreadwinner\nbreakaway (adj, n)\nbreakbulk\nbreakdown (adj, n)\nbreak down (v)\nbreak-even (um)\nbreakfront\nbreak-in (adj, n)\nbreak in (v)\nbreakneck\nbreakoff (adj, n)\nbreakout (adj, n)\nbreak out (v)\nbreakpoint\nbreakthrough\nbreakup (adj, n)\nbreak up (v)\nbreastbone\nbreastplate\nbreathtaking\nbreechblock\n\nbreechloader\nbreech-loading (um)\nbreechlock\nbribe-free (um)\nbribegiver\nbribetaker\nbric-a-brac\nbrick-built (um)\nbrick-colored (um)\nbricklayer\nbrick-red (um)\nbridgebuilder\nbridgehead\nbridgeway\nbridgework\nbriefcase\nbrier\nbrigade-centric (adj)\nbright-colored (um)\nbright-eyed (um)\nbrilliant-cut (um)\nbrilliant-green (um)\nbrinkmanship\nbroadacre\nbroad-area (um)\nbroadax\nbroadband (adj, n)\nbroad-based (um)\nbroad-beamed (um)\nbroadcast\nbroadcloth\nbroad gauge (adj, n)\nbroadleaf (n)\nbroad-leaved (um)\nbroadleg (adj, n)\nbroadloom\nbroadminded\nbroadside\nbroadsword\nbroken-down (um)\nbroken-legged (um)\nbroncho (cf)\n  all one word\nbronze-clad (um)\nbroomstick\nbrotherhood\nbrother-in-law\nbrowbeat\nbrown bag (adj, n)\nbrown-eyed (um)\nbrownout (adj, n)\n\nbrush holder\nbrushoff (adj, n)\nbucketful\nbucket-shaped (um)\nbucksaw\nbuckshot\nbugbite\nbuildingways (singular and plural)\nbuilding-block (adj)\nbuildup (adj, n)\nbuild up (v)\nbuildout (adj, n)\nbuilt-in (um)\nbuilt-up (um)\nbulkhead\nbulldog\nbulldoze\nbulletproof\nbullfight\nbullpen\nbullring\nbull's-eye (nonliteral)\nbullwhip\nbunghole\nbureau, bureaus\nburdensharing\nburned\nburned-out (um)\nburned-up (um)\nburn-in (adj, n)\nburnout (adj, n)\nburn-through (adj, n)\nburnup (adj, n)\nbus, bused, buses,\n  busing\nbusdriver\n  but schoolbus driver\nbusfare\nbushwhacker\nbusinesslike\nbusline\nbusload\nbusybody\nbusywork\nbutter-yellow (um)\nbuttondown (adj, n)\nbuttonhole\nbuttonhook\nbutt-weld (v)\nbuyback (adj, n)\nbuy-in (adj, n)\n\nUNC ASSIFI[O]\n166",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "bottom-up (um)\nouillon (soup)",
+        "new": "bottom-up (um)\nbouillon (soup)",
+        "reason": "Image shows 'bouillon (soup)'."
+      },
+      {
+        "old": "bowsprint",
+        "new": "bowsprit",
+        "reason": "Image shows 'bowsprit'."
+      },
+      {
+        "old": "bugbite",
+        "new": "bug bite",
+        "reason": "Image shows 'bug bite' as two words."
+      },
+      {
+        "old": "busfare",
+        "new": "bus fare",
+        "reason": "Image shows 'bus fare' as two words."
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 7954,
+      "completion_tokens": 212,
+      "total_tokens": 8166,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "neurons": 233.21237182617188
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

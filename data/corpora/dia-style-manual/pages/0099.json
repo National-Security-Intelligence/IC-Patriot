@@ -1,0 +1,74 @@
+{
+  "pdf_page": 99,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with header, section heading, body text, bulleted list, and indented examples; footer with page number.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 4\n\nQuantities and Numbers as Subjects\nWhen a number is the subject of a clause, the number is singular or plural (and takes a corresponding singular or plural verb) depending on whether it designates a quantity (something measured as a unit, as in length, area, volume, mass, temperature, or time) or a number of things (things counted individually).\n\n• Quantities, which are measured, are singular and are the most common numerical subjects.\n\nFour gallons of milk was all the machine would hold. [Four gallons in this passage is a measure of volume and is singular because it represents a single unit.]\n\n• A number of individual things is plural.\n\nFour gallons of milk were sitting in the dairy case. [The four gallons in this passage are being discussed as individual things—four 1-gallon containers of milk—making the subject plural.]\n\nBeware of becoming confused by the seemingly plural nature of the unit of measure (gallons in the samples above). Although the measure sounds plural, it designates a unit—a single thing.\n\nTwenty kilometers of track was all the crew could lay in 8 hours.\nNearly 2 million barrels of capacity was destroyed in the first attacks.\nOver 2 metric tons of cocaine was seized in the drug raid.\n\nIn each of these sentences, the unit of measure sounds plural (kilometers, barrels, and metric tons) but actually indicates the amount of a single thing—length, volume, and mass.\n\nDo not confuse quantities and numbers as subjects with words that express a portion of a whole—words such as percent or half (and other fractions). These words can take either a singular or a plural verb, depending on the sense of the rest of the sentence (or of surrounding sentences):\n\nThirty percent of the forest was destroyed by yearend. [The 30 percent is singular in this passage because it is being discussed as a single unit.]\nThirty percent of the trees were loaded onto trucks. [Because the trees would be loaded individually, or perhaps in multiple small groups, this 30 percent of the trees is plural.]\n\nFor further discussion, see all, any, half (and other fractions), more, most, none, part, percent, percentage, some in Chapter 5.\n\nUNCLASSIFIED\t86",
+  "word_count": 367,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 370,
+      "token_recall": 0.9540540540540541,
+      "token_precision": 0.9618528610354223,
+      "missing_tokens": {
+        "his": 2,
+        "slngular": 2,
+        "uncl": 1,
+        "asst": 1,
+        "if": 1,
+        "foui": 1,
+        "i": 1,
+        "go": 1,
+        "ions": 1,
+        "boltels": 1,
+        "slngle": 1,
+        "jo": 1,
+        "nt": 1,
+        "unci": 1,
+        "assifh": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 368,
+      "token_recall": 0.9782608695652174,
+      "token_precision": 0.9809264305177112,
+      "missing_tokens": {
+        "uncl": 1,
+        "ass": 1,
+        "if": 1,
+        "unc": 1,
+        "assifie": 1,
+        "anumber": 1,
+        "haif": 1,
+        "ail": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSt  If  )\n\n      CHAPTER 4\n\n            Quantities and Numbers as Subjects\n            When a number Is the subject of a clause, the number is singular or plural (and takes a corresponding\n                    singular or plural verb) depending on whether it designates a quantity (something measured as a unit, as\n                       in length, area, volume, mass, temperature, or time) or a number of things (things counted individually).\n                      • Quantities, which are measured, are singular and are the most common numerical subjects.\n                   Four gallons of milk was all the machine would hold. [Four gallons in !his passage is a measure of volume and\n                                     is slngular because It represents a single unit.)\n                      • A number of individual things is plural.\n                   Four gallons of milk were sitting in the dairy case. [The fOUI gallons in this passage are being discussed as\n                            indiVidual things-four I-gallon containers of milk-making the subject plural.)\n               Beware of becoming confused by the seemingly plural nature of the unit of measure (go/Ions in the\n                samples above). Although the measure sounds plural, it designates a unit-a single thing.\n                  Twenty kilometers of track was all the crew could lay in 8 hours.\n                    Nearly 2 million barrels of capacity was destroyed in the first attacks.\n                 Over 2 metric tons of cocaine was seized in the drug raid.\n                     In each of these sentences, the unit of measure sounds plural (kilometers, bolTels. and metric tons) but\n                   actually indicates the amount of a single thing-length, volume, and mass.\n            Do not confuse quantities and numbers as subjects with words that express a portion of a~\n               words such as percent or half (and other fractions). These words can take either a singular or a plural\n                   verb, depending on the sense of the rest of the sentence (or of surrounding sentences):\n                      Thirty percent of the forest was destroyed by yearend. [The 30 percent is slngular in !his passage\n                           because It is being discussed as a slngle unit.]\n                      Thirty percent of the trees were loaded onto trucks. [Because the treeS would\n                        be loaded individually. or perhaps in multiple small groups, this JO ~nt of the trees is plural.)\n                For further discussion, see all, any, half (and other fractions). more, most, none, part, percent,\n                  percentage, some in Chapter 5.\n\n\n\n\n\nUNCI ASSIFH [)                                       86",
+  "tesseract_ocr": "UNCL ASS! IF >\n\nCHAPTER 4\n\nUNC ASSIFIE (>\n\nQuantities and Numbers as Subjects\n\nWhen a number is the subject of a clause, the number is singular or plural (and takes a corresponding\nsingular or plural verb) depending on whether it designates a quantity (something measured as a unit, as\nin length, area, volume, mass, temperature, or time) or a number of things (things counted individually).\n\n* Quantities, which are measured, are singular and are the most common numerical subjects.\nFour gallons of milk was all the machine would hold. [Four gallons in this passage is a measure of volume and\nis singular because it represents a single unit.]\n\n¢ Anumber of individual things is plural.\nFour gallons of milk were sitting in the dairy case. [The four gallons in this passage are being discussed as\nindividual things—four |-gallon containers of milk—making the subject plural.]\n\nBeware of becoming confused by the seemingly plural nature of the unit of measure (gallons in the\nsamples above). Although the measure sounds plural, it designates a unit—a single thing.\n\nTwenty kilometers of track was all the crew could lay in 8 hours.\nNearly 2 million barrels of capacity was destroyed in the first attacks.\nOver 2 metric tons of cocaine was seized in the drug raid.\n\nIn each of these sentences, the unit of measure sounds plural (kilometers, barrels, and metric tons) but\nactually indicates the amount of a single thing—length, volume, and mass.\n\nDo not confuse quantities and numbers as subjects with words that express a portion of a whole—\nwords such as percent or haif (and other fractions). These words can take either a singular or a plural\nverb, depending on the sense of the rest of the sentence (or of surrounding sentences):\n\nThirty percent of the forest was destroyed by yearend. [The 30 percent is singular in this passage\nbecause it is being discussed as a single unit,]\n\nThirty percent of the trees were loaded onto trucks. [Because the trees would\nbe loaded individually, or perhaps in multiple small groups, this 30 percent of the trees is plural.)\n\nFor further discussion, see ail, any, half (and other fractions), more, most, none, part, percent,\npercentage, some in Chapter 5.\n\n86",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1671,
+    "total_tokens": 4998,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 266.18511962890625
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 20.34,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    97,
+    98,
+    99
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

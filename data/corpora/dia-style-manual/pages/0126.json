@@ -1,0 +1,86 @@
+{
+  "pdf_page": 126,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Title and introductory paragraph at top, followed by a two-column table (For / Try) with a right-margin vertical sidebar; header and footer at top and bottom right.",
+  "text": "UNC ASSIFI D\n\nEconomy of Words\nConcise wording makes reading easier. The key is compression, not omission. In particular, watch for unnecessarily wordy phrases that have become habitual in our writing. One small connecting word often can do the work of several. In addition, watch for redundancies—eliminating the duplicative idea compresses and sharpens the expression.\n\nFor\tTry\nabortive coup attempt\tabortive coup\nabsence of\tno\nabsolutely essential\tessential\nacute crisis\tcrisis\nadequate enough\tadequate\na distance of 14 kilometers\t14 kilometers\nadvance planning\tplanning\nafford an opportunity\tlet, permit, allow\nafter the conclusion of\tafter\naggregate total\ttotal\na large portion of\tmany, much of\nall-time record\trecord\nalong the lines of\tlike, such as\nam (is, are) going to\twill\na myriad of details\tmyriad details\nappear to be\tappear\nappointed to the post of\tappointed\naround the world\tworldwide\nat a later date\tlater\nat the present time\tnow, currently, at present\nat this point in time\tnow, currently, at present\nback up\tback\nbefore long\tsoon\nblue in color [also applies to other colors]\tblue [or other named color]\nbring an end to\tend\nbuilt a new\tbuilt a\nby means of\tby, with\nby the time\twhen\nclose confidant\tconfidant\nclose proximity\tclose, near, proximity\nclose scrutiny\tscrutiny\ncollaborate together\tcollaborate\ncombat environment\twar, battlefield\ncombine together\tcombine\ncome in contact with\tmeet\ncommented to the effect that\tcommented that\ncompletely unanimous\tunanimous\ncompletely untrue\tuntrue\n\nCurrent Usage\n\n113\nUNC ASSIFI D",
+  "word_count": 248,
+  "review_required": true,
+  "review_flags": [
+    "unapplied_proofread_suggestions",
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 244,
+      "token_recall": 0.9877049180327869,
+      "token_precision": 0.9717741935483871,
+      "missing_tokens": {
+        "assifie": 1,
+        "wor": 1,
+        "assifif": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 244,
+      "token_recall": 0.9877049180327869,
+      "token_precision": 0.9717741935483871,
+      "missing_tokens": {
+        "assified": 1,
+        "ime": 1,
+        "assifif": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFIE )\n\n\n\nEconomy of Words\nConcise wording makes reading easier. The key is compression. not omission. In particular, watch for\nunnecessarily wordy phrases that have become habitual in our writing. One small connecting word\noften can do the wor* of several. In addition, watch for redundancies-eliminating the duplicative\nidea compresses and sharpens the expression.\n\n   For                                Try\n    abortive coup attempt                       abortive coup\n   absence of                            no\n    absolutely essential                             essential\n    acute crisis                                             crisis\n    adequate enough                          adequate\n   a distance of 14 kilometers                   14 kilometers\n    advance planning                             planning\n    afford an opportunity                                 let, permit. allow\n     after the conclusion of                          after\n    aggregate total                                    total\n   a large portion of                          many, much of\n     all-time record                             record\n    along the lines of                                      like, such as\n   am (is, are) going to                                  will\n    a myriad of details                         myriad details\n    appear to be                             appear\n    appointed to the post of                    appointed\n    around the world                         worldwide\n     at a later date                                    later\n    at the present time                       now, currently, at present\n     at this point In time                      now, currently, at present\n    back up                                  back\n    before long                             soon\n    blue in color (also applies to other colors]        blue [or other named color]\n     bring an end to                          end\n     built a new                                         built a\n    by means of                                       by, with\n    by the time                          when\n     close confidant                               confidant\n     close proximity                                  close, near, proximity\n     close scrutiny                                  scrutiny\n     collaborate together                          collaborate\n    combat environment                         war, battlefield\n    combine together                       combine\n    come in contact with                    meet\n    commented to the effect that             commented that\n     completely unanimous                    unanimous\n     completely untrue                          untrue\n\n\n\n                                          113                              UNC ASSIFIF  )",
+  "tesseract_ocr": "UNC ASSIFIED\n\nEconomy of Words\n\nConcise wording makes reading easier. The key is compression, not omission. In particular, watch for\nunnecessarily wordy phrases that have become habitual in our writing. One small connecting word\noften can do the work of several. in addition, watch for redundancies—eliminating the duplicative\nidea compresses and sharpens the expression.\n\nFor Try\n\nabortive coup attempt abortive coup\nabsence of no\n\nabsolutely essential essential\n\nacute crisis crisis\n\nadequate enough adequate\n\na distance of 14 kilometers 14 kilometers\nadvance planning planning\n\nafford an opportunity let, permit, allow\nafter the conclusion of after\n\naggregate total total\n\na large portion of many, much of\nall-time record record\n\nalong the lines of like, such as\n\nam (is, are) going to will\n\na myriad of details myriad details\n\nappear to be : appear\n\nappointed to the post of appointed\n\naround the world worldwide\n\nat a later date later\n\nat the present time now, currently, at present\nat this point in ime now, currently, at present\nback up back\n\nbefore long soon\n\nblue in color [also applies to other colors) blue [or other named color]\nbring an end to end\n\nbuilt a new built a\n\nby means of by, with\n\nby the time when\n\nclose confidant confidant\n\nclose proximity close, near, proximity\nclose scrutiny scrutiny\n\ncollaborate together collaborate\n\ncombat environment war, battlefield\ncombine together combine\n\ncome in contact with meet\n\ncommented to the effect that commented that\ncompletely unanimous unanimous\ncompletely untrue untrue\n\n113\n\nUNC ASSIFIF >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2176,
+    "total_tokens": 5503,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 321.2760314941406
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 23.02,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    124,
+    125,
+    126
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "assifif": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [
+      {
+        "old": "UNC ASSIFI D",
+        "new": "UNC ASSIFI D",
+        "reason": "Footer matches image."
+      }
+    ],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 7579,
+      "completion_tokens": 272,
+      "total_tokens": 7851,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 231.24110412597656
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

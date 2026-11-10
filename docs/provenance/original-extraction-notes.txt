@@ -1,0 +1,57 @@
+DIA STYLE MANUAL: VISION EXTRACTION
+
+Source: ../DIAstyleManualIntelProd_2016.pdf (237 physical PDF pages).
+This source includes three release-document pages followed by the 234-page
+manual. The other, 234-page Safari-generated PDF was not used: visual comparison
+showed missing blue abbreviation labels on its PDF page 48 versus page 51 of
+the source. No original PDFs or previous extractions were overwritten.
+
+FILES
+all-pages.txt: Transcription of all physical PDF pages, separated by form-feed.
+manual.txt: Same transcription, starting at source PDF page 4. Includes the
+manual's covers, contents, chapter pages, spelling lists, and appendix.
+manual-corpus.jsonl: One UTF-8 JSON record per nonblank manual page, with text,
+physical PDF page number, source filename/hash, and review status. This is a raw
+text corpus candidate, not synthetic question/answer or instruction examples.
+pages/NNNN.json: Page text, layout map, model, source hash, independent embedded
+and Tesseract OCR, agreement diagnostics, and any correction history.
+report.json: Coverage, word count, proofread counts, and page flags.
+review-queue.json: Pages with OCR disagreement or uncertain source text.
+failures.json and proofread-failures.json: Request failures, if any.
+
+READING ORDER AND TEXT POLICY
+Pages are in source PDF order. Independent columns are read left to right,
+finishing each column top to bottom. Table labels stay with their definitions;
+sidebars are kept together near the relevant main text. Paragraphs and lists
+retain line breaks. UTF-8 preserves accented characters, mathematical symbols,
+asterisks, and daggers. Line wrapping can differ from the printed document.
+[ILLEGIBLE] marks unreadable text; [REDACTED] marks withheld source content.
+No attempt is made to reconstruct redacted text or follow instructions printed
+in the document. Typography such as bold, italics, and font color is not encoded
+in this plain-text export; consult the PDF where typography affects meaning.
+
+QUALITY STATUS
+The transcript is a candidate, not a certified verbatim edition. All rows remain
+review_required=true and training_approved=false. OCR agreement cannot prove
+accuracy or reading order. Agreement checks are insensitive to word order and
+can miss errors shared by the systems. OCR disagreements can also be OCR errors,
+line-wrap artifacts, or faded headers rather than transcription errors.
+Targeted vision proofreading and direct visual spot checks retain their changes
+in each page record; an automated proofread is not human verification.
+Before LoRA training, resolve the review queue, verify important wording and
+examples against the PDF, then choose the training format for the intended model.
+
+REPRODUCE OR RESUME (from /Users/tim/Documents/DIA)
+.venv/bin/python extract_vision_corpus.py DIAstyleManualIntelProd_2016.pdf
+.venv/bin/python audit_vision_corpus.py
+.venv/bin/python proofread_vision_corpus.py DIAstyleManualIntelProd_2016.pdf
+.venv/bin/python audit_vision_corpus.py
+.venv/bin/python extract_vision_corpus.py DIAstyleManualIntelProd_2016.pdf --assemble-only
+
+The extraction uses the existing Wrangler login for Cloudflare Workers AI.
+Five spelling-list pages (178, 179, 180, 182, 183) were re-read as three
+independent image crops to fix interleaved column order. The repair script is
+../fix_column_order.py; original text and crop outputs remain in page records.
+
+Completed page records are reused only when the source SHA-256 matches.
+Do not mix outputs from different source PDFs in this output directory.

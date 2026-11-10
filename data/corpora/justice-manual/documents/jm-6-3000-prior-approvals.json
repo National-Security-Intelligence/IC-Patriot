@@ -1,0 +1,25 @@
+{
+  "id": "jm-6-3000-prior-approvals",
+  "title": "6-3.000 - Prior Approvals",
+  "source_url": "https://www.justice.gov/jm/jm-6-3000-prior-approvals",
+  "retrieved_at_utc": "2026-11-10T00:54:15.500788+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "945f60df734dd2074ae90f3ccf93d79ea199e8bfb95285d7a2fb361683363867",
+  "raw_file": "raw/jm-6-3000-prior-approvals.html",
+  "http_last_modified": "Mon, 09 Nov 2026 01:50:37 GMT",
+  "sections": [
+    {
+      "heading": "6-3.000 - Prior Approvals",
+      "section_id": "6-3.000",
+      "source_url": "https://www.justice.gov/jm/jm-6-3000-prior-approvals",
+      "blocks": [
+        "[Reserved]"
+      ],
+      "parent_section_heading": "6-3.000 - Prior Approvals",
+      "source_update_notes": []
+    }
+  ],
+  "outgoing_references": [],
+  "text": "6-3.000 - Prior Approvals\n\n[Reserved]"
+}

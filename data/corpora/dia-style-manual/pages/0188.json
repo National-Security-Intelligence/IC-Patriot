@@ -1,0 +1,63 @@
+{
+  "pdf_page": 188,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list; header at top right, footer with page number at bottom center, vertical sidebar label at right edge.",
+  "text": "UNC ASSIFI D\n\ndressup (adj, n)\ndriftmeter\ndrift-mining (um)\ndrill down\ndrill-like\ndrinking water\ndrip-dry (um, v)\ndriveaway (adj, n)\ndrive-by (adj, n)\ndrive by (v)\ndrive-in (adj, n)\ndrive shaft\ndrive-through (adj, n)\ndrive-up (adj)\ndropaway (adj, n)\ndrop-down (adj)\ndropkick\ndropleaf (adj, n)\ndropleg\ndropoff (adj, n)\ndrop off (v)\ndropout (adj, n)\ndrop out (v)\ndrop text\ndrought\ndroughtlike\ndrought-stricken (um)\ndrug-addicted (um)\ndrugpusher\ndrug trafficker\ndrug trafficking\ndrumbeat\ndrumhead\ndrumstick\ndrum-up (adj, n)\ndryclean\ndrycleaning\ndry-cure (v)\ndrydock\ndry-farm (v)\ndry-packed (um, v)\ndry rot\ndry-rotted (um)\ndry-salt (v)\ndry-season (adj)\ndrywash\ndual-gauge (um)\ndual-hatted (adj)\ndual-purpose (um)\ndual-track (um)\ndual-use (um)\n\nduck-billed (um)\nduckblind\nduckpond\ndue date\ndue-in (n, um)\ndueled, -ing\ndueout (n, um)\ndues-paying (um)\nduffelbag\ndug-in (um)\ndugout (n)\ndug-up (um)\ndull-edged (um)\ndull-looking (um)\ndullness\ndumbbell\ndumbwaiter\ndumbfound\ndumpsite\nduo (cf)\n  all one word\ndustbin\ndustcloth\ndust-covered (um)\ndustpan\nduststorm\ndutybound\nduty-free (um)\ndwelt\ndyeing (coloring)\n  dying (death)\ndys (pref)\n  all one word\n\nE\nearache\nearbud\neardrum\nearflap\nearful\nearly-1960s-vintage\n  (adj) (etc)\nearly-June (etc) (um)\nearly-model (adj)\nearly or mid-March (etc)\nearly- to mid-March\n  figures (etc)\nearly warning (adj, n)\nearmark\nearphone\near-piercing (um)\n\nearplug\nearring\nearshot\nearsplitting\nearthfill\nearthmover\nearthmoving\nearthquake\nearth-shaking (um)\nearthwall\neast-central (um)\nEast European (um)\n  Eastern Europe (n)\neasternmost\neastgoing\neast-northeast\neast-southeast\neastward\neasygoing\neavesdrop\nEbola\nedge plane\nedgewise\neditor in chief\neggbeater\negg-shaped (um)\neggshell\neightfold\neight-ply (um)\neight-wheeler\nelan\nelbowroom\nelectro (cf)\n  electrochemical\n  electromagnetic\n  electro-optical\n  electro-osmosis\n  electro-ultrafiltration\n  rest one word\nelicited, -ing\nelite\nellipsis, ellipses\nemail\nembargo(es)\nembarrass\nembed\nembellish\nembryo (cf)\n  all one word\nemigrant (go from)\n  immigrant (go into)\n\nSpelling and\nCompounding\n\n175\n\nUNC ASSIFI D",
+  "word_count": 323,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 318,
+      "token_recall": 0.9811320754716981,
+      "token_precision": 0.9659442724458205,
+      "missing_tokens": {
+        "dry": 1,
+        "drougntlike": 1,
+        "wash": 1,
+        "ollonewwd": 1,
+        "assif": 1,
+        "1": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 320,
+      "token_recall": 0.98125,
+      "token_precision": 0.9721362229102167,
+      "missing_tokens": {
+        "droughtike": 1,
+        "ad": 1,
+        "eggsheil": 1,
+        "9": 1,
+        "assifii": 1,
+        "1d": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFI   )\n\n\n\n\ndressup (adj, n)                     duck-billed (um)                  earplug\ndriftmeter                       duckblind                         earring\ndrift-mining (um)               duckpond                       earshot\ndrill down                     due date                            earsplitting\ndrill-like                          due-in (n, um)                         earthfill\ndrinking water                    dueled, -ing                    earthmover\ndrip-dry (um, v)                dueout (n, um)                  earthmoving\ndriveaway (adj, n)                 dues-paying (um)                earthquake\ndrive-by (adj, n)                    duffelbag                         earth-shaking (um)\ndrive by (v)                        dug-in (um)                       earthwall\ndrive-in (adj, n)                 dugout (n)                          east-central (um)\ndrive shaft                      dug-up (um)                       East European (um)\ndrive-through (adj, n)              dull-edged (um)                    Eastern Europe (n)\ndrive-up (adj)                      dull-looking (um)                easternmost\ndropaway (adj, n)                   dullness                          eastgoing\ndrop-down (adj)                dumbbell                         east-northeast\ndropkick                      dumbwaiter                      east-southeast\ndropleaf (adj, n)                dumbfound                     eastward\ndropleg                        dumpsite                        easygoing\ndropoff (adj. n)                duo (cf)                        eavesdrop\ndrop off (v)                                    all one word                     Ebola\ndropout (adj, n)                   dustbin                        edge plane\ndrop out (v}                       dustcloth                       edgewise\ndrop text                        dust-covered (um)                 editor in chief\ndrought                        dustpan                        eggbeater\ndrougntlike                     duststorm                      egg-shaped (um)\ndrought-stricken (um)           dutybound                         eggshell\ndrug-addicted (um)                duty-free (um)                      eightfold\ndrugpusher                     dwelt                               eight-ply (um)\ndrug trafficker                    dyeing (coloring)                  eight-wheeler\ndrug trafficking                     dying (death}                     elan\ndrumbeat                        dys (pref)                    elbowroom\ndrumhead                                      all one word                      electro (cf)\ndrumstick                                                           electrochemical\ndrum-up (adj, n)                                                    electromagnetic\ndryclean         E                                   electro-optical\ndrycleaning                     earache                           electro-osmosis\ndry-cure (v)                    earbud                                 electro-ultrafiltration\ndrydock                      eardrum                                   rest one word\ndry-farm (v)                        earflap                                 elicited, -ing\ndry-packed (um, v)                  earful                                   elite\ndry rot                            early-1960s-vintage                    ellipsis, ellipses\ndry-rotted (um)                         (adj) (etc)                      email\ndry-salt (v)                         early-June (etc} (um)             embargo(es)\ndry-season (adj}                  early-model (adj}                embarrass\ndry wash                           early or mid-March (etc)        embed\ndual-gauge (um)                     early· to mid-March               embellish\ndual-hatted (adj}                      figures (etc)                 embryo (cf)\ndual-purpose (um)                 early warning (adj, n)              ollonewwd\ndual-track (um)                earmark                        emigrant (go from)\ndual-use (um)                  earphone                        immigrant (go into)\n                                    ear-piercing (um)\n\n\n\n                                         175                              UNC ASSIF-1  ')",
+  "tesseract_ocr": "dressup (adj, n)\ndriftmeter\ndrift-mining (um)\ndrill down\ndrill-like\n\ndrinking water\ndrip-dry (um, v)\ndriveaway (adj, n)\ndrive-by (adj, n)\ndrive by (v)\ndrive-in (adj, n)\ndrive shaft\ndrive-through (adj, n)\ndrive-up (adj)\ndropaway (adj, n)\ndrop-down (adj)\ndropkick\ndropleaf (adj, n)\ndropleg\n\ndropoff (adj, n)\ndrop off (v)\ndropout (adj, n)\ndrop out (v)\ndrop text\ndrought\ndroughtike\ndrought-stricken (um)\ndrug-addicted (um)\ndrugpusher\n\ndrug trafficker\ndrug trafficking\ndrumbeat\ndrumhead\ndrumstick\ndrum-up (adj, n)\ndryclean\ndrycleaning\ndry-cure (v)\ndrydock\ndry-farm (v)\ndry-packed (um, v)\ndry rot\ndry-rotted (um)\ndry-salt (v)\ndry-season (adj)\ndrywash\ndual-gauge (um)\ndual-hatted (adj)\ndual-purpose (um)\ndual-track (um)\ndual-use (um)\n\nduck-billed (um)\nduckblind\nduckpond\ndue date\ndue-in (n, um)\ndueled, -ing\ndueout (n, um)\ndues-paying (um)\nduffelbag\ndug-in (um)\ndugout (n)\ndug-up (um)\ndull-edged (um)\ndull-looking (um)\ndullness\ndumbbell\ndumbwaiter\ndumbfound\ndumpsite\nduo (cf)\n\nall one word\ndustbin\ndustcloth\ndust-covered (um)\ndustpan\nduststorm\ndutybound\nduty-free (um)\ndwelt\ndyeing (coloring)\n\ndying (death)\ndys (pref)\n\nall one word\n\nE\n\nearache\n\nearbud\n\neardrum\n\nearflap\n\nearful\n\nearly-1960s-vintage\n(ad) (etc)\n\nearly-June (etc) (um)\n\nearly-model (adj)\n\nearly or mid-March (etc)\n\nearly- to mid-March\nfigures (etc)\n\nearly warning (adj, n)\n\nearmark\n\nearphone\n\near-piercing (um)\n\n175\n\nearplug\n\nearring\n\nearshot\n\nearsplitting\n\nearthfill\n\nearthmover\n\nearthmoving\n\nearthquake\n\nearth-shaking (um)\n\nearthwall\n\neast-central (um)\n\nEast European (um)\nEastern Europe (n)\n\neasternmost\n\neastgoing\n\neast-northeast\n\neast-southeast\n\neastward\n\neasygoing\n\neavesdrop\n\nEbola\n\nedge plane\n\nedgewise\n\neditor in chief\n\neggbeater\n\negg-shaped (um)\n\neggsheil\n\neightfold\n\neight-ply (um)\n\neight-wheeler\n\nelan\n\nelbowroom\n\nelectro (cf)\nelectrochemical\nelectromagnetic\nelectro-optical\nelectro-osmosis\nelectro-ultrafiltration\nrest one word\n\nelicited, -ing\n\nelite\n\nellipsis, ellipses\n\nemail\n\nembargo(es)\n\nembarrass\n\nembed\n\nembellish\n\nembryo (cf)\nall one word\n\nemigrant (go from)\nimmigrant (go into)\n\nUNC ASSIFI 9\n\nUNC ASSIFIi 1D",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2583,
+    "total_tokens": 5910,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 365.676025390625
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 25.79,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    187,
+    188,
+    189
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

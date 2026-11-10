@@ -1,0 +1,78 @@
+{
+  "pdf_page": 118,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column reference page with a main left column of alphabetical usage entries, a light-blue sidebar box in the upper right, a vertical dark-blue tab on the right edge, and header/footer text.",
+  "text": "UNC ASSIFI D\n\nmedia. Media is the plural of medium (medi-\nums also is an acceptable plural) and usually\ntakes a plural verb. However, when media is\nused with the, it is a collective noun equating\nroughly to \"the press\" or \"the press and other\nmass communication entities.\" As a collective\nnoun, media can take either a singular or plural\nverb, depending on whether the collective\ngroup is acting as a unit (singular) or as sep-\narate parts (plural): \"The national media has\nconsistently supported the prime minister, but\nthe local media have begun to demonstrate\ndifferences, with some supporting the prime\nminister and some supporting the opposition.\"\n\nmedian, mean. See average, median, mean.\n\nmerely. See only.\n\nmethodology. If you mean method, means, or\nsystem, use one of those words rather than meth-\nodology (the study of the science of methods or\na group of procedures or rules for an inquiry or\nbranch of study). For example, change \"The oil\ncompany has not found an effective methodology for cleaning the spilled oil from the beaches\" to \"The oil\ncompany has not found an effective means for cleaning the spilled oil from the beaches.\" However, meth-\nodology is appropriate in \"The professor explained his students' methodology for surveying the people's\nsatisfaction with the wage supplement.\"\n\nmight. See could, may, might and qualifiers.\n\nmilitate, mitigate. Militate means \"to have weight or effect\" for or against: \"The facts militate\nagainst your interpretation.\" Mitigate means \"to moderate or alleviate\": \"The new social order will\nmitigate the suffering of the poor.\"\n\nmonetary. See financial, fiscal, monetary.\n\nmore. See all, any, half (and other fractions), more, most, none, part, percent, percentage, some.\n\nmore important. See important.\n\nmore than one. Although plural in sense, this phrase almost always takes a singular verb: \"More\nthan one factor was involved in her decision.\"\n\nMoslem. See Islamist, Islamicist, Moslem, Muslim.\n\nmost. See all, any, half (and other fractions), more, most, none, part, percent, percentage, some; majority; and only.\n\nmost important. See important.\n\nmost, mostly. Most is not an appropriate substitute for almost: \"almost everyone\" rather than \"most\neveryone.\" Most rather than mostly is the correct word to mean \"to the greatest degree\": \"those most\naffected\" rather than \"those mostly affected.\" Mostly means \"for the greatest part\" or \"usually\": \"The\nattacks were mostly unplanned.\"\n\nMuslim. See Islamist, Islamicist, Moslem, Muslim.\n\nnation. See country, nation.\n\nNot Only ... But Also\nThe difficulty in using these correlative conjunc-\ntions is maintaining the parallel structure of the\npieces that follow them: specifically, the part of\nspeech or grammatical construction following but\nalso should parallel the part of speech or con-\nstruction following not only. For example, a noun\nshould parallel a noun; an infinitive, an infinitive;\na clause, a clause. Therefore, \"The unit not only\nsent the message to its higher headquarters but\nalso to the main directorate\" should be changed\nto \"The unit sent the message not only to its\nhigher headquarters but also to the main direc-\ntorate.\" Here \"to the main directorate,\" following\nbut also, parallels \"to its higher headquarters,\"\nfollowing not only. The sentence also could be\nchanged so that the parallel pieces are \"sent the\nmessage to its higher headquarters\" and \"sent the\nmessage to the main directorate.\" In addition, also\nis optional, especially when the pieces following\nthe correlative conjunctions are short.\n\nCurrent Usage\n\n105\n\nUNC ASSIFI D",
+  "word_count": 560,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 560,
+      "token_recall": 0.9535714285714286,
+      "token_precision": 0.9535714285714286,
+      "missing_tokens": {
+        "i": 2,
+        "fi": 2,
+        "octions": 2,
+        "ls": 2,
+        "asslf": 1,
+        "changedthe": 1,
+        "itsdifferences": 1,
+        "fouowing": 1,
+        "oyettjge": 1,
+        "bemerely": 1,
+        "quo": 1,
+        "rs": 1,
+        "mllltate": 1,
+        "mifrtate": 1,
+        "lnanclal": 1,
+        "lscol": 1,
+        "au": 1,
+        "slamist": 1,
+        "amidst": 1,
+        "mosdy": 1,
+        "amist": 1,
+        "lslomicist": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 557,
+      "token_recall": 0.9910233393177738,
+      "token_precision": 0.9857142857142858,
+      "missing_tokens": {
+        "medic": 1,
+        "paralfe": 1,
+        "iskamicist": 1,
+        "assifii": 1,
+        "5": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSlf I  )\n\n\n\nmedia. Media is the plural of medium (medi-\nums also is an acceptable plural) and usually                                      Not Only .•. But Also\ntakes a plural verb. However, when media is                                           The difficulty in using these correlative conjunc-\nused with the, it is a collective noun equating                                                            tions is maintaining the parallel structure of the\nroughly to \"the press\" or \"the press and other                                                        pieces that follow them: specifically, the part of\nmass communication entities.\" As a collective       speech or grammatical construction following but\nnoun. media can take either a singular or plural        also should parallel the part of speech or con-\nverb, depending on whether the collective            struction following not only. For example. a noun\ngroup is acting as a unit (singular) or as sep-         should parallel a noun; an infinitive, an infinitive;\narate parts (plural): \"The national media has        a clause. a clause. Therefore, \"The unit not only\nconsistently supported the prime minister, but       sent the message to its higher headquarters but\n                                                            also to the main directorate\" should be changedthe local media have begun to demonstrate\n                                                     to \"The unit sent the message not only to itsdifferences, with some supporting the prime\n                                                        higher headquarters but also to the main direc-minister and some supporting the opposition.\"                                                            torate.• Here \"to the main directorate,• foUowing\nmedian, mean. See OYettJge. median, mean.          but also, parallels \"to its higher headquarters.\"\n                                                         following not only. The sentence also could bemerely. See only.                                                 changed so that the parallel pieces are \"sent the\nmethodology. If you mean method, means. or       message to its higher headquarters\" and \"sent the\nsystem, use one of those words rather than meth-      message to the main directorate.\" In addition, also\nodology (the study of the science of methods or           is optional, especially when the pieces following\na group of procedures or rules for an inquiry or       the correlative conjunctions are short.\nbranch of study). For example, change \"The oil\ncompany has not found an effective methodology for cleaning the spilled oil from the beaches\" to \"The oil\ncompany has not found an effective means for cleaning the spilled oil from the beaches.\" However, meth-\nodology is appropriate in \"The professor explained his students' methodology for surveying the people's\nsatisfaction with the wage supplement.\"\nmight. See could, may. might and quo/i~rs.\nmllltate, mitigate. Mifrtate means \"to have weight or effect\" for or against: \"The facts militate\nagainst your interpretation.\" Mitigate means \"to moderate or alleviate\": \"The new social order will\nmitigate the suffering of the poor.\"\nmonetary. See (lnanclal, (lscol, monetary.\nmore. See aU, any, half (and other fi'octions), more, most, none. part, percent. percentage, some.\nmore Important. See important\nmore than one. Although plural in sense, this phrase almost always takes a singular verb: \"More\nthan one factor was involved in her decision.\"\nMoslem. See /slamist, ls/amidst, Moslem, Muslim.\nmost. See all, any. half (and other fi'octions), more, most. none, part, percent, percentage, some; majority; and only.\nmost important. See important\nmost, mostly. Most is not an appropriate substitute for almost \"almost everyone\" rather than \"most\neveryone.\" Most rather than mostly is the correct word to mean \"to the greatest degree\": \"those most\naffected\" rather than \"those mosdy affected.\" Mostly means \"for the greatest part\" or \"usually\": \"The\nattacks were mostly unplanned.\"\nMuslim. See ls/amist, lslomicist, Moslem, Muslim.\nnation. See country. nation.\n\n\n\n\n                                         105                              UNC ASSIFI   )",
+  "tesseract_ocr": "media. Medic is the plural of medium (medi-\nums also is an acceptable plural) and usually\ntakes a plural verb. However, when media is\nused with the, it is a collective noun equating\nroughly to “the press” or “the press and other\nmass communication entities.” As a collective\nnoun, media can take either a singular or plural\nverb, depending on whether the collective\ngroup is acting as a unit (singular) or as sep-\narate parts (plural): “The national media has\nconsistently supported the prime minister, but\nthe local media have begun to demonstrate\ndifferences, with some supporting the prime\nminister and some supporting the opposition.”\n\nmedian, mean. See average, median, mean.\nmerely. See only.\n\nmethodology. If you mean method, means, or\nsystem, use one of those words rather than meth-\nodology (the study of the science of methods or\na group of procedures or rules for an inquiry or\nbranch of study). For example, change “The oil\n\nNot Only ... But Also\n\nThe difficulty in using these correlative conjunc-\ntions is maintaining the parallel structure of the\npieces that follow them: specifically, the part of\nspeech or grammatical construction following but\nalso should parallel the part of speech or con-\nstruction following not only. For example, a noun\nshould paralfe! a noun; an infinitive, an infinitive;\n\na clause, a clause. Therefore, “The unit not only\nsent the message to its higher headquarters but\nalso to the main directorate” should be changed\nto “The unit sent the message not only to its\nhigher headquarters but also to the main direc-\ntorate.” Here “to the main directorate,” following\nbut also, parallels “to its higher headquarters,”\nfollowing not only, The sentence also could be\nchanged so that the parallel pieces are “sent the\nmessage to its higher headquarters” and “sent the\nmessage to the main directorate.” In addition, also\nis optional, especially when the pieces following\nthe correlative conjunctions are short.\n\ncompany has not found an effective methodology for cleaning the spilled oil from the beaches” to “The oil\ncompany has not found an effective means for cleaning the spilled oil from the beaches.” However, meth-\nodology is appropriate in “The professor explained his students’ methodology for surveying the people's\n\nsatisfaction with the wage supplement.”\nmight. See could, may, might and qualifiers.\n\nmilitate, mitigate. Militate means “to have weight or effect” for or against: “The facts militate\nagainst your interpretation.” Mitigate means “to moderate or alleviate”: “The new social order will\n\nmitigate the suffering of the poor.”\n\nmonetary. See financial, fiscal, monetary.\n\nmore. See all, any, half (and other fractions), more, most, none, part, percent, percentage, some.\n\nmore important. See important.\n\nmore than one. Although plural in sense, this phrase almost always takes a singular verb: “More\n\nthan one factor was involved in her decision.”\n\nMoslem. See Islamist, Islamicist, Moslem, Muslim.\n\nmost. See all, any, half (and other fractions), more, most, none, part, percent, percentage, some; majority; and only.\n\nmost important. See important.\n\nmost, mostly. Most is not an appropriate substitute for almost: “almost everyone” rather than “most\neveryone.” Most rather than mostly is the correct word to mean “to the greatest degree”: “those most\naffected” rather than “those mostly affected.” Mostly means “for the greatest part” or “usually”: “The\n\nattacks were mostly unplanned.”\nMuslim. See Islamist, Iskamicist, Moslem, Muslim.\nnation. See country, nation.\n\n105\n\nUNC ASSIFI >\n\nUNC ASSIFII 5",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2730,
+    "total_tokens": 6057,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 383.42291259765625
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 25.88,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    118,
+    119,
+    120
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

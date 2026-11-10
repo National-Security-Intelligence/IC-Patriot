@@ -1,0 +1,29 @@
+{
+  "id": "jm-9-1000-department-justice-policy-and-responsibilities",
+  "title": "9-1.000 - Department Of Justice Policy And Responsibilities",
+  "source_url": "https://www.justice.gov/jm/jm-9-1000-department-justice-policy-and-responsibilities",
+  "retrieved_at_utc": "2026-11-10T00:54:18.464880+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "5a494c950612f341c2e4830a23053b94fdd86c6909a3ce942c383756fe47b6a1",
+  "raw_file": "raw/jm-9-1000-department-justice-policy-and-responsibilities.html",
+  "http_last_modified": "Mon, 09 Nov 2026 01:51:05 GMT",
+  "sections": [
+    {
+      "heading": "9-1.000 - Department Of Justice Policy And Responsibilities",
+      "section_id": "9-1.000",
+      "source_url": "https://www.justice.gov/jm/jm-9-1000-department-justice-policy-and-responsibilities",
+      "blocks": [
+        "The Criminal Division supervises the enforcement of all federal criminal laws except those that are specifically assigned to other divisions. However, the scope of the Criminal Division's jurisdiction is not limited to criminal matters but extends to civil matters as well.",
+        "The Criminal Division will provide assistance to a U.S. Attorney in any matter within the jurisdiction of the Division. The Division will also attempt to assist a U.S. Attorney in any matter related to the Federal Rules of Criminal Procedure or Speedy Trial Problems. Finally, the Division will serve as a conduit for a U.S. Attorney to a higher authority within or without the Department on matters within its jurisdiction.",
+        "[updated October 2018]"
+      ],
+      "parent_section_heading": "9-1.000 - Department Of Justice Policy And Responsibilities",
+      "source_update_notes": [
+        "[updated October 2018]"
+      ]
+    }
+  ],
+  "outgoing_references": [],
+  "text": "9-1.000 - Department Of Justice Policy And Responsibilities\n\nThe Criminal Division supervises the enforcement of all federal criminal laws except those that are specifically assigned to other divisions. However, the scope of the Criminal Division's jurisdiction is not limited to criminal matters but extends to civil matters as well.\n\nThe Criminal Division will provide assistance to a U.S. Attorney in any matter within the jurisdiction of the Division. The Division will also attempt to assist a U.S. Attorney in any matter related to the Federal Rules of Criminal Procedure or Speedy Trial Problems. Finally, the Division will serve as a conduit for a U.S. Attorney to a higher authority within or without the Department on matters within its jurisdiction.\n\n[updated October 2018]"
+}

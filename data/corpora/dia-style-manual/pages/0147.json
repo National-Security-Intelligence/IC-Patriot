@@ -1,0 +1,83 @@
+{
+  "pdf_page": 147,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single main column. Header at top left, footer at bottom left and page number at bottom center.",
+  "text": "UNCLAS SIF IED\n\nCHAPTER 6\n\nDo not use an em-dash as a substitute for a semicolon simply to connect two independent clauses. Clauses\nconnected with an em-dash should have a stronger connection than the following example demonstrates:\n    The minister traveled to Rome—later he continued to Istanbul.\n• As with a colon, at the end of a sentence to point to material that summarizes or expands on the\nmaterial in the preceding portion of the sentence. A word or phrase, a series of words or phrases,\na dependent clause, or an independent clause can follow the dash. Unlike the colon, however, a dash\nwould not precede a series of sentences.\n    The foreign delegation visited three cities in the United States—New York, Chicago, and Los Angeles.\n• Like a colon, between a title and a subtitle.\n    “Russia—Outlook for Key Military Reforms”\nA colon is more common for that purpose. However, if you need to join elements associated with a\ncomplex title and subtitle, use a colon for one punctuation mark and an em-dash for the other rather\nthan using two colons or two em-dashes.\n    “Captives: A Month With the Taliban—What They Saw and Heard”\n\nEn-Dash\nUse an en-dash (–) for the following:\n• To connect two parts of continuing or inclusive numbers, whether page references, dates, or time.\nWhen continuing numbers are joined in this manner, the range means “to and including” or “through.”\n    pages 1214–33                          August–September 2010\n    1400–1430 hours                        13 December 2009–5 January 2010\nHowever, do not use an en-dash (or a hyphen) to replace to in “from x to y” or and in “between x and y”:\n    not from 10–12 August                 but   from 10 to 12 August\n        between 2008–10                        between 2008 and 2010\n• To replace to in election results, scores, and directions. This is similar to the use above in continuing\nor inclusive numbers, but the en-dash no longer occurs in a numerical range.\n    The election resulted in a 153–13 vote.\n    The game ended in a 2–2 tie.\n    The Rome–Naples rail line was flooded 17 kilometers southeast of Rome.\n• In place of a hyphen to connect two parts of a compound term when one part of the compound is\nhyphenated or consists of more than one word. However, as the examples below illustrate, the width\ndifference between a hyphen and an en-dash is not dramatic, so using to may be preferable to using an\nen-dash to connect compound terms when one part is hyphenated.\n    first-stage–third-stage operations [better: first-stage to third-stage operations]\n    pages 6-3–6-5 [better: pages 6-3 to 6-5]\n    post–Operation ENDURING FREEDOM\n    Joint Intelligence Operations Center–Afghanistan\n    United States Forces–Iraq\n\nUNCLAS SIF IED\n134",
+  "word_count": 464,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 473,
+      "token_recall": 0.9281183932346723,
+      "token_precision": 0.9461206896551724,
+      "missing_tokens": {
+        "0": 6,
+        "i": 5,
+        "20": 3,
+        "uncl": 1,
+        "assll": 1,
+        "if": 1,
+        "causes": 1,
+        "erth": 1,
+        "ash": 1,
+        "refonns": 1,
+        "tide": 1,
+        "e": 1,
+        "n": 1,
+        "oash": 1,
+        "toy": 1,
+        "1": 1,
+        "ix": 1,
+        "tenn": 1,
+        "tenns": 1,
+        "s": 1,
+        "unci": 1,
+        "assiflf": 1,
+        "d": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 460,
+      "token_recall": 0.9804347826086957,
+      "token_precision": 0.9719827586206896,
+      "missing_tokens": {
+        "unclassified": 1,
+        "unci": 1,
+        "assififd": 1,
+        "dauses": 1,
+        "iater": 1,
+        "ttle": 1,
+        "repiace": 1,
+        "napies": 1,
+        "forcessiraq": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSll If  )\n\n      CHAPTER 6\n\n\n             Do not use an em-dash as a substitute for a semicolon simply to connect two independent clauses. Causes\n                   connected with an erTH!ash should have a stronger connection than the following example demonstrates:\n                 The minister traveled to Rome--later he continued to Istanbul.\n                     • As with a colon, at the end of a sentence to point to material that summarizes or expands on the\n                     material in the preceding portion of the sentence. A word or phrase, a series of words or phrases.\n                    a dependent clause, or an independent clause can follow the dash. Unlike the colon, however, a dash\n                 would not precede a series of sentences.\n                 The foreign delegation visited three cities In the United States-New York. Chicago, and Los Angeles.\n                      • Like a colon, between a title and a subtitle.\n                  \"Russia-Outlook for Key Military Refonns\"\n            A colon is more common for that purpose. However. if you need to join elements associated with a\n                 complex tide and subtitle. use a colon for one punctuation mark and an em-dash for the other rather\n                   than using two colons or two em-dashes.\n                      \"Captives: A Month With the Taliban-What They Saw and Heard\"\n\n                E.n-Oash\n              Use an en-dash(-) for the following:\n                       • To connect two parts of continuing or inclusive numbers, whether page references, dates, or time.\n              When continuing numbers are joined in this manner, the range means \"to and including\" or \"through.\"\n                     pages 1214-33                             August- September 20 I 0\n                   1400-1430 hours                           13 December 2009-5 January 20 I 0\n                  However, do not use an en-dash (or a hyphen) to replace to in \"from x toy\" or and in \"between x and y\":\n                       not from I 0-12 August                       but  from I 0 to 12 August\n                      between 2008-1 0                        between 2008 and 20 I 0\n                       • To replace IX> in election results, scores, and directions. This is similar to the use above in continuing\n                 or inclusive numbers, but the en-dash no longer occurs in a numerical range.\n                 The election resulted in a 153-13 vote.\n                 The game ended in a 2-2 tie.\n                 The Rome-Naples rail line was flooded 17 kilometers southeast of Rome.\n                       • In place of a hyphen to connect twO parts of a compound tenn when one part of the compound is\n                  hyphenated or consists of more than one word. However, as the examples below illustrate. the width\n                      difference between a hyphen and an en-dash is not dramatic, so using to may be preferable to using an\n                   en-dash to connect compound tenns when one part is hyphenated.\n                        first-stage-third-stage operations [better: first-stage to third-stage operations]\n                     pages 6-3-6-S [better: pages 6-3 to 6-5]\n                    post-Operation ENDURING FREEDOM\n                        Joint Intelligence Operations Center-Afghanistan\n                     United States Forces-Iraq\n\n\n\n\n\n UNCI ASSIFlf D                                          134",
+  "tesseract_ocr": "UNCLASSIFIED\n\nCHAPTER 6\n\nUNCI ASSIFIFD\n\nDo not use an em-dash as a substitute for a semicolon simply to connect two independent dauses. Clauses\nconnected with an em-dash should have a stronger connection than the following example demonstrates:\n\nThe minister traveled to Rome—iater he continued to Istanbul.\n\n* As with a colon, at the end of a sentence to point to material that summarizes or expands on the\nmaterial in the preceding portion of the sentence. A word or phrase, a series of words or phrases,\na dependent clause, or an independent clause can follow the dash. Unlike the colon, however, a dash\nwould not precede a series of sentences.\n\nThe foreign delegation visited three cities in the United States—New York, Chicago, and Los Angeles.\n* Like a colon, between a ttle and a subtitle.\n“Russia—Outlook for Key Military Reforms”\n\nA colon is more common for that purpose. However, if you need to join elements associated with a\ncomplex title and subtitle, use a colon for one punctuation mark and an em-dash for the other rather\nthan using two colons or two em-dashes.\n\n“Captives: A Month With the Taliban—What They Saw and Heard”\n\nEn-Dash\nUse an en-dash (—) for the following:\n\n* To connect two parts of continuing or inclusive numbers, whether page references, dates, or time.\nWhen continuing numbers are joined in this manner, the range means “to and including” or “through.”\n\npages 1214-33 August-September 2010\n1400-1430 hours 13 December 2009-5 January 2010\nHowever, do not use an en-dash (or a hyphen) to replace to in “from x to y” or and in “between x and y™:\nnot from 10-12 August but from 10 to 12 August\nbetween 2008-10 between 2008 and 2010\n\n* To repiace to in election results, scores, and directions. This is similar to the use above in continuing\nor inclusive numbers, but the en-dash no longer occurs in a numerical range.\n\nThe election resulted in a 153-13 vote.\nThe game ended in a 2-2 tie.\nThe Rome—Napies rail line was flooded 17 kilometers southeast of Rome.\n\n* In place of a hyphen to connect two parts of a compound term when one part of the compound is\nhyphenated or consists of more than one word. However, as the examples below illustrate, the width\ndifference between a hyphen and an en-dash is not dramatic, so using to may be preferable to using an\nen-dash to connect compound terms when one part is hyphenated.\n\nfirst-stage—third-stage operations [better: first-stage to third-stage operations]\npages 6-3—6-5 [better: pages 6-3 to 6-5]\n\npost-Operation ENDURING FREEDOM\n\nJoint Intelligence Operations Center—Afghanistan\n\nUnited States Forcessiraq\n\n134",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2262,
+    "total_tokens": 5589,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 332.3683776855469
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 30.59,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    145,
+    146,
+    147
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

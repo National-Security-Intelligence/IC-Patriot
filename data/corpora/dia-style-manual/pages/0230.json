@@ -1,0 +1,107 @@
+{
+  "pdf_page": 230,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header, footer, and a vertical sidebar tab on the right edge. Left column read top to bottom, then middle column, then right column; sidebar text placed after the right column.",
+  "text": "UNC ASSIFI D\n\nwhite-hot (um)\nwhite lie\nwhiteout (um, v)\nwhite paper\nwhitewash\nwhoever\nwholehearted\nwholesale\nwholesome\nwhomsoever\nwhosoever\nwide-angle (adj)\nwide-area (adj)\nwide-awake (adj)\nwideband (adj)\nwide-body (adj, n)\nwide gauge\nwidemouthed\nwide-open (um)\nwide-ranging (um)\nwide-scale (adj)\nwidespread\nwide-spreading (um)\nwidthwise\nWiFi\nwiki\nwild card\nwildcat\nwild-eyed (um)\nwildfire\nwild land\nwildlife\nwild man\nwillful\nwillpower\nwilly-nilly\nwindbag\nwindblown\nwindborne\nwindbreak\nwindbreaker\nwindchill\nwinddown (n, um)\nwind down (v)\nwindfall\nwindflow\nwindjammer\nwindlass\nwindmill\nwindow-cleaning (um)\nwindow-dressing (um)\n\nwindowpane\nwindowshopping\nwindowsill\nwindpipe\nwindpower\nwindproof\nwindrow\nwindscreen\nwindshield\nwindsock\nwindspeed\nwindstop\nwindstorm\nwindstream\nwindswept\nwindup (n, um)\nwind up (v)\nwindward\nwindworn\nwing flap\ningless\nwing-loading (um)\nwingnut\nwing-shaped (um)\nwingspan\nwingspread\nwingtip\nwingwalker\nwingwall\nwinterkill\nwinterproof\nwinter-sown (um)\nwintertime\nwinter wheat\nwire-caged (um)\nwire-cut (um)\nwirecutter\nwire-haired (um)\nwireless\nwire line\nwirephoto\nwirepuller\nwiretap\nwire-wound (um)\nwisecrack\nwise guy\nwise man\nwishbone\nwitch hunt\nwithdraw\nwithhold\n\nwithin\nwithout\nwithstand\nwoeful\nwolfhound\nwolfpack\nwoodblock\nwood-built (um)\nwoodcut\nwooden-hulled (um)\nwoodland\nwood-lined (um)\nwoodlot\nwood-paneled (um)\nwoodpile\nwood-planing (um)\nwoodprint\nwoodpulp\nwoodshed\nwoodside\nwoodstock\nwood-walled (um)\nwoodwork\nwoodworking\nwoolen\nwoolgatherer\nwoolgathering\nwool-lined (um)\nwoolly\nwoolshearing\nwoolworking\nwordbook\nwordbuilding\nword combination\nwordcraft\nword-for-word (adj, adv)\nwordlist\nword-of-mouth (adj, adv)\nword of mouth (n)\nword-perfect (um)\nwordplay\nword-processing (adj)\nword processing (n)\nworkaday (adj, n)\nworkaround (adj, n)\nworkbench\nworkday\nworkflow\nworkforce\nworkhorse\nwork hour\n\nSpelling and\nCompounding\n\n217\nUNC ASSIFI D",
+  "word_count": 263,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 266,
+      "token_recall": 0.9360902255639098,
+      "token_precision": 0.9467680608365019,
+      "missing_tokens": {
+        "wind": 3,
+        "asslf": 1,
+        "ie": 1,
+        "windows": 1,
+        "hopping": 1,
+        "power": 1,
+        "wood": 1,
+        "stream": 1,
+        "print": 1,
+        "wingless": 1,
+        "woods": 1,
+        "tock": 1,
+        "word": 1,
+        "building": 1,
+        "borne": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 268,
+      "token_recall": 0.9552238805970149,
+      "token_precision": 0.973384030418251,
+      "missing_tokens": {
+        "2": 2,
+        "wingless": 1,
+        "assified": 1,
+        "a": 1,
+        "9": 1,
+        "uu": 1,
+        "ej": 1,
+        "3": 1,
+        "cy": 1,
+        "pue": 1,
+        "zujjads": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSlf IE  )\n\n\n\nwhite-hot (um)                windowpane                      within\nwhite lie                     windows hopping                without\nwhiteout (um, v)                  windowsill                       withstand\nwhite paper                    windpipe                       woeful\nwhitewash                     wind power                    wolfhound\nwhoever                      windproof                      wolfpack\nwholehearted                 windrow                     woodblock\nwholesale                      windscreen                     wood-built (um)\nwholesome                      windshield                   woodcut\nwhomsoever                   windsock                      wooden-hulled (um)\nwhosoever                    windspeed                    woodland\nwide-angle (adj)                 windstop                      wood-lined (um)\nwide-area (adj)                 windstorm                    woodlot\nwide-awake (adj)               wind stream                   wood-paneled (um)\nwideband (adj)                 windswept                     woodpile\nwide-body (adj. n)              windup (n, um)                 wood-planing (um)\nwide gauge                    wind up (v)                 wood print\nwidemouthed                 windward                    woodpulp\nwide-open (um)               windworn                   woodshed\nwide-ranging (um)               wing flap                      woodside\nwide-scale (adj)                   wingless                    woods tock\nwidespread                       wing-loading (um)               wood-walled (um)\nwide-spreading (um)             wingnut                   woodwork\nwidthwise                      wing-shaped (um)              woodworking\nWiFi                           wingspan                     woolen\nwiki                            wingspread                     woolgatherer\nwild card                         wingtip                         woolgathering\nwildcat                         wingwalker                      wool-lined (um)\nwild-eyed (um)                   wingwall                        woolly\nwildfire                              winterkill                       woolshearing\nwild land                        winterproof                   woolworking\nwildlife                         winter-sown (um)             wordbook\nwild man                        wintertime                  word building\nwillful                           winter wheat                 word combination\nwillpower                       wire-caged (um)                 wordcraft\nwilly-nilly                        wire-cut (um)                  word-for-word (adj, adv)\nwindbag                         wirecutter                        wordlist\nwindblown                       wire-haired (um)               word-of-mouth (adj. adv)\nwind borne                        wireless                    word of mouth (n)\nwindbreak                      wire line                       word-perfect (um)\nwindbreaker                   wirephoto                     wordplay\nwindchill                          wirepuller                      word-processing (adj)\nwinddown (n, um)                wiretap                     word processing (n)\nwind down (v)                 wire-wound (um)              workaday (adj, n)\nwindfall                         wisecrack                    workaround (adj, n)\nwindflow                        wise guy                     workbench\nwindjammer                     wise man                     workday\nwindlass                      wishbone                     workflow\nwindmill                         witch hunt                     workforce\nwindow-cleaning (um)           withdraw                     workhorse\nwindow-dressing (um)            withhold                    work hour\n\n\n\n\n                                     217                              UNC ASSIFI   )",
+  "tesseract_ocr": "white-hot (um)\nwhite lie\nwhiteout (um, v)\nwhite paper\nwhitewash\nwhoever\nwholehearted\nwholesale\nwholesome\nwhomsoever\nwhosoever\nwide-angle (adj)\nwide-area (adj)\nwide-awake (adj)\nwideband (adj)\nwide-body (adj, n)\nwide gauge\nwidemouthed\nwide-open (um)\nwide-ranging (um)\nwide-scale (adj)\nwidespread\nwide-spreading (um)\nwidthwise\n\nWiFi\n\nwiki\n\nwild card\n\nwildcat\n\nwild-eyed (um)\nwildfire\n\nwild land\n\nwildlife\n\nwild man\n\nwillful\n\nwillpower\nwilly-nilly\nwindbag\nwindblown\nwindborne\nwindbreak\nwindbreaker\nwindchill\nwinddown (n, um)\nwind down (v)\nwindfall\n\nwindflow\nwindjammer\nwindlass\n\nwindmill\nwindow-cleaning (um)\nwindow-dressing (um)\n\nwindowpane\nwindowshopping\nwindowsill\nwindpipe\nwindpower\nwindproof\nwindrow\nwindscreen\nwindshield\nwindsock\nwindspeed\nwindstop\nwindstorm\nwindstream\nwindswept\nwindup (n, um)\nwind up (v)\nwindward\nwindworn\n\nwing flap\nwingless\nwing-loading (um)\nwingnut\nwing-shaped (um)\nwingspan\nwingspread\nwingtip\nwingwalker\nwingwall\nwinterkill\nwinterproof\nwinter-sown (um)\nwintertime\nwinter wheat\nwire-caged (um)\nwire-cut (um)\nwirecutter\nwire-haired (um)\nwireless\n\nwire line\nwirephoto\nwirepuller\nwiretap\nwire-wound (um)\nwisecrack\n\nwise guy\n\nwise man\nwishbone\n\nwitch hunt\nwithdraw\nwithhold\n\n217\n\nwithin\n\nwithout\n\nwithstand\n\nwoeful\n\nwolfhound\nwolfpack\nwoodblock\nwood-built (um)\nwoodcut\nwooden-hulled (um)\nwoodland\nwood-lined (um)\nwoodlot\nwood-paneled (um)\nwoodpile\nwood-planing (um)\nwoodprint\nwoodpulp\nwoodshed\nwoodside\nwoodstock\nwood-walled (um)\nwoodwork\nwoodworking\nwoolen\nwoolgatherer\nwoolgathering\nwool-lined (um)\nwoolly\nwoolshearing\nwoolworking\nwordbook\nwordbuilding\n\nword combination\nwordcraft\nword-for-word (adj, adv)\nwordlist\nword-of-mouth (adj, adv)\nword of mouth (n)\nword-perfect (um)\nwordplay\nword-processing (adj)\nword processing (n)\nworkaday (adj, n)\nworkaround (adj, n)\nworkbench\nworkday\n\nworkflow\nworkforce\nworkhorse\n\nwork hour\n\nUNC ASSIFIED\n\nUNC ASSIFi) 2\n\na\n9\n=|\nuu\n2)\nEj\n&\n3\ncy\n\npue Zujjads",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2095,
+    "total_tokens": 5422,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 314.15020751953125
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 52.32,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    229,
+    230,
+    231
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "wingless": 1
+  },
+  "original_vision_text": "UNC ASSIFI D\n\nwhite-hot (um)\nwhite lie\nwhiteout (um, v)\nwhite paper\nwhitewash\nwhoever\nwholehearted\nwholesale\nwholesome\nwhomsoever\nwhosoever\nwide-angle (adj)\nwide-area (adj)\nwide-awake (adj)\nwideband (adj)\nwide-body (adj, n)\nwide gauge\nwidemouthed\nwide-open (um)\nwide-ranging (um)\nwide-scale (adj)\nwidespread\nwide-spreading (um)\nwidthwise\nWiFi\nwiki\nwild card\nwildcat\nwild-eyed (um)\nwildfire\nwild land\nwildlife\nwild man\nwillful\nwillpower\nwilly-nilly\nwindbag\nwindblown\nwindborne\nwindbreak\nwindbreaker\nwindchill\nwinddown (n, um)\nwind down (v)\nwindfall\nwindflow\nwindjammer\nwindlass\nwindmill\nwindow-cleaning (um)\nwindow-dressing (um)\n\nwindowpane\nwindowshopping\nwindowsill\nwindpipe\nwindpower\nwindproof\nwindow\nwindscreen\nwindshield\nwindsock\nwindspeed\nwindstop\nwindstorm\nwindstream\nwindswept\nwindup (n, um)\nwind up (v)\nwindward\nwindworn\nwing flap\ningless\nwing-loading (um)\nwingnut\nwing-shaped (um)\nwingspan\nwingspread\nwingtip\nwingwalker\nwingwall\nwinterkill\nwinterproof\nwinter-sown (um)\nwintertime\nwinter wheat\nwire-caged (um)\nwire-cut (um)\nwirecutter\nwire-haired (um)\nwireless\nwire line\nwirephoto\nwirepuller\nwiretap\nwire-wound (um)\nwisecrack\nwise guy\nwise man\nwishbone\nwitch hunt\nwithdraw\nwithhold\n\nwithin\nwithout\nwithstand\nwoeful\nwolfhound\nwolfpack\nwoodblock\nwood-built (um)\nwoodcut\nwooden-hulled (um)\nwoodland\nwood-lined (um)\nwoodlot\nwood-paneled (um)\nwoodpile\nwood-planing (um)\nwoodprint\nwoodpulp\nwoodshed\nwoodside\nwoodstock\nwood-walled (um)\nwoodwork\nwoodworking\nwoolen\nwoolgatherer\nwoolgathering\nwool-lined (um)\nwoolly\nwoolshearing\nwoolworking\nwordbook\nwordbuilding\nword combination\nwordcraft\nword-for-word (adj, adv)\nwordlist\nword-of-mouth (adj, adv)\nword of mouth (n)\nword-perfect (um)\nwordplay\nword-processing (adj)\nword processing (n)\nworkaday (adj, n)\nworkaround (adj, n)\nworkbench\nworkday\nworkflow\nworkforce\nworkhorse\nwork hour\n\nSpelling and\nCompounding\n\n217\nUNC ASSIFI D",
+  "before_proofread_text": "UNC ASSIFI D\n\nwhite-hot (um)\nwhite lie\nwhiteout (um, v)\nwhite paper\nwhitewash\nwhoever\nwholehearted\nwholesale\nwholesome\nwhomsoever\nwhosoever\nwide-angle (adj)\nwide-area (adj)\nwide-awake (adj)\nwideband (adj)\nwide-body (adj, n)\nwide gauge\nwidemouthed\nwide-open (um)\nwide-ranging (um)\nwide-scale (adj)\nwidespread\nwide-spreading (um)\nwidthwise\nWiFi\nwiki\nwild card\nwildcat\nwild-eyed (um)\nwildfire\nwild land\nwildlife\nwild man\nwillful\nwillpower\nwilly-nilly\nwindbag\nwindblown\nwindborne\nwindbreak\nwindbreaker\nwindchill\nwinddown (n, um)\nwind down (v)\nwindfall\nwindflow\nwindjammer\nwindlass\nwindmill\nwindow-cleaning (um)\nwindow-dressing (um)\n\nwindowpane\nwindowshopping\nwindowsill\nwindpipe\nwindpower\nwindproof\nwindow\nwindscreen\nwindshield\nwindsock\nwindspeed\nwindstop\nwindstorm\nwindstream\nwindswept\nwindup (n, um)\nwind up (v)\nwindward\nwindworn\nwing flap\ningless\nwing-loading (um)\nwingnut\nwing-shaped (um)\nwingspan\nwingspread\nwingtip\nwingwalker\nwingwall\nwinterkill\nwinterproof\nwinter-sown (um)\nwintertime\nwinter wheat\nwire-caged (um)\nwire-cut (um)\nwirecutter\nwire-haired (um)\nwireless\nwire line\nwirephoto\nwirepuller\nwiretap\nwire-wound (um)\nwisecrack\nwise guy\nwise man\nwishbone\nwitch hunt\nwithdraw\nwithhold\n\nwithin\nwithout\nwithstand\nwoeful\nwolfhound\nwolfpack\nwoodblock\nwood-built (um)\nwoodcut\nwooden-hulled (um)\nwoodland\nwood-lined (um)\nwoodlot\nwood-paneled (um)\nwoodpile\nwood-planing (um)\nwoodprint\nwoodpulp\nwoodshed\nwoodside\nwoodstock\nwood-walled (um)\nwoodwork\nwoodworking\nwoolen\nwoolgatherer\nwoolgathering\nwool-lined (um)\nwoolly\nwoolshearing\nwoolworking\nwordbook\nwordbuilding\nword combination\nwordcraft\nword-for-word (adj, adv)\nwordlist\nword-of-mouth (adj, adv)\nword of mouth (n)\nword-perfect (um)\nwordplay\nword-processing (adj)\nword processing (n)\nworkaday (adj, n)\nworkaround (adj, n)\nworkbench\nworkday\nworkflow\nworkforce\nworkhorse\nwork hour\n\nSpelling and\nCompounding\n\n217\nUNC ASSIFI D",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "windpower\nwindproof\nwindow\nwindscreen",
+        "new": "windpower\nwindproof\nwindrow\nwindscreen",
+        "reason": "Image shows 'windrow' between windproof and windscreen; transcription omitted it"
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 4750,
+      "completion_tokens": 330,
+      "total_tokens": 5080,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 160.413818359375
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

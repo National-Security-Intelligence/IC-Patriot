@@ -1,0 +1,85 @@
+{
+  "pdf_page": 98,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with section headings, body text, and indented examples; sidebar tab on right; header and footer.",
+  "text": "UNC ASSIFIED\n\nMixed Numbers\nAvoid combinations of whole numbers and fractions by converting to decimal quantities whenever reasonable.\n\n5.5 percent [not \"5 1/2 percent\"]\n\nOtherwise, spell out phrases in nonstatistical contexts.\n\ntwo and a half years ago\ta two-and-a-half-year trial period\n\nIn statistical contexts, use mixes of whole numbers and fractions (5 1/2, 4 1/4) if converting to decimals is not appropriate.\n\nNumbers in Unit Modifiers\nUse hyphens with numerical unit modifiers.\n\n20-km march\t23-meter-wide river\n105-mm guns\televenth-hour decision\n7-meter limit\ttwo-story building; 10-story building\n3-million-member Army\t6-percent increase; 6- to 7-percent increase\n20-NM range\none- to two-story structure\n\nNumbers Side by Side\nTo avoid confusion, avoid placing cardinal numerals side by side.\n\nTwenty-five divisions were identified by 2006. [not \"In 2006 25 divisions were identified.\"]\n\nHowever, when the second number is part of a unit modifier, the hyphen of the unit modifier pre-vents misreading, so placement of numbers side by side is acceptable:\n\n14 152-mm guns\n\nSingular and Plural Units With Numbers\nWhen the word for a unit of measure is written out, use the singular form with a number less than or equal to 1.0; use the plural form with numbers, including fractions or decimals, greater than 1.0.\n\n0.75 meter\t1 meter\n1.25 meters\t7 meters\n\nHowever, when the unit of measure is in its abbreviated form, use only the singular form.\n\na 0.75-km road segment\ta 1-km road segment\na 1.25-km road segment\ta 7-km road segment\n\nNumbers\n\n85\tUNC ASSIFIED",
+  "word_count": 280,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 281,
+      "token_recall": 0.9430604982206405,
+      "token_precision": 0.9464285714285714,
+      "missing_tokens": {
+        "i": 6,
+        "assifi": 2,
+        "mmguns": 2,
+        "s": 1,
+        "pen": 1,
+        "ent1": 1,
+        "0": 1,
+        "si": 1,
+        "flllar": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 277,
+      "token_recall": 0.9855595667870036,
+      "token_precision": 0.975,
+      "missing_tokens": {
+        "assifi": 2,
+        "2": 1,
+        "0": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFI   )\n\n\n\n\nMixed Numbers\nAvoid combinations of whole numbers and fractions by converting to decimal quantities\nwhenever reasonable.\n    5.5 percent [not ·s I /2 pen:ent1\nOtherwise, spell out phrases in nonstatistical contexts.\n   two and a half years ago                    a two-and-a-half-year trial period\nIn statistical contexts, use mixes of whole numbers and fractions (5 I /2, 4 I /4)  if converting to\ndecimals Is not appropriate.\n\nNumbers in Unit Modifiers\nUse hyphens with numerical unit modifiers.\n   20-km march                             23-meter-wide river\n   105-mmguns                              eleventh-hour decision\n   7-meter limit                               two-story building; I 0-story building\n    3-million-member Army                    6-percent increase; 6- to 7-percent increase\n   20-NM range\n    one- to two-story structure\nNumbers Side by Side\nTo avoid confusion, avoid placing cardinal numerals side by side.\n    Twenty-five divisions were identified by 2006. [not \"In 2006 25 divisions were identified.1\nHowever, when the second number is part of a unit modifier. the hyphen of the unit modifier pre-\nvents misreading. so placement of numbers side by side is acceptable:\n    14 152-mmguns\n\nSi\"flllar and Plural Units With Numbers\nWhen the word for a unit of measure is written out, use the singular form with a number less than\nor equal to 1.0; use the plural form with numbers, including fractions or decimals. greater than 1.0.\n    0.75 meter                                            I meter\n    1.25 meters                            7 meters\nHowever, when the unit of measure is in its abbreviated form, use only the singular form.\n    a 0.75-km road segment                    a I -km road segment\n    a 1.25-km road segment                    a 7 -km road segment\n\n\n\n\n\n                                       85                              UNC ASSIFI   )",
+  "tesseract_ocr": "UNC ASSIFI >\n\nMixed Numbers\n\nAvoid combinations of whole numbers and fractions by converting to decimal quantities\nwhenever reasonable.\n\n5.5 percent [not “5 1/2 percent”)\nOtherwise, spell out phrases in nonstatistical contexts.\ntwo and a half years ago a two-and-a-half-year trial period\n\nIn statistical contexts, use mixes of whole numbers and fractions (5 1/2, 4 1/4) if converting to\ndecimals is not appropriate.\n\nNumbers in Unit Modifiers\n\nUse hyphens with numerical unit modifiers.\n\n20-km march 23-meter-wide river\n105-mm guns eleventh-hour decision\n7-meter limit two-story building; |0-story building\n3-million-member Army 6-percent increase; 6- to 7-percent increase\n20-NM range\none- to two-story structure\n\nNumbers Side by Side\n\nTo avoid confusion, avoid placing cardinal numerals side by side.\nTwenty-five divisions were identified by 2006. [not “In 2006 25 divisions were identified.\"]\n\nHowever, when the second number is part of a unit modifier, the hyphen of the unit modifier pre-\nvents misreading, so placement of numbers side by side is acceptable:\n\n14 152-mm guns\nSingular and Plural Units With Numbers\n\nWhen the word for a unit of measure is written out, use the singular form with a number less than\nor equal to |.0; use the plural form with numbers, including fractions or decimals, greater than 1.0.\n\n0.75 meter | meter\n1.25 meters 7 meters\n\nHowever, when the unit of measure is in its abbreviated form, use only the singular form.\n\na 0.75-km road segment a |-km road segment\na 1.25-km road segment a 7-km road segment\n\n85 UNC ASSIFI 2",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1671,
+    "total_tokens": 4998,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 266.18511962890625
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 20.34,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    97,
+    98,
+    99
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "prevents": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 7154,
+      "completion_tokens": 57,
+      "total_tokens": 7211,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 196.19564819335938
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

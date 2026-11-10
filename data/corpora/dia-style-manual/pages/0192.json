@@ -1,0 +1,72 @@
+{
+  "pdf_page": 192,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with footer and a vertical sidebar on the right.",
+  "text": "UNC ASSIFIED\n\nflowoff (adj, n)\nflowsheet\nflowthrough\nfluo (cf)\n    all one word\nfluoro (cf)\n    all one word\nflush-cut (um)\nflush-decked (um)\nfluvio (cf)\n    all one word\nflyaway\nflyback\nflyball\nflyblown\nfly-by-night (adj, n)\nflycatcher\nfly-fish (v)\nfly fishing\nflying boat\nflying fish\nflyleaf\nflypaper\nflytrap\nflyweight\nflywheel\nfocus, focuses\nfocused, -ing\nfog-hidden (um)\nfoghorn\nfold-in (adj, n)\nfoldout\nfoldup (adj, n)\nfolklore\nfolksong\nfollow-on (adj, n)\nfollowthrough (adj, n)\nfollowup (adj, n)\nfollow up (v)\nfoodborne\nfoodgrain\nfoodgrower\nfood-processing (adj)\nfoodstore\nfoodstuffs\nfoolhardy\nfoolproof\nfoot-and-mouth (adj)\nfootball\nfootbath\nfootbrake\nfootbridge\nfoot-candle\nfoot-dragging\nfootfall\nfootgear\nfoothill\nfoothold\nfootlocker\nfootloose\nfootnote (n, v)\nfootnoting\nfootpad\nfootpath\nfootplate\nfoot-pound\nfoot-pound-second\nfootprint\nfootrace\nfootrail\nfootrest\nfoot-second\nfoot soldier\nfootsore\nfootstep\nfootstool\nfoot trail\nfootwalk\nfootwall\nfor (pref)\n    all one word\nforbid, forbade, forbidding\nforced labor\nforce-on-force (adj)\nforce projection\nforce protection\nforcewide\nfore (cf)\n    fore-and-aft (n, um)\n    fore-edge\n    foresee\n    rest one word\nforeign exchange (adj, n)\nforest-covered (um)\nforest land\nforestside\nforgettable\nforgo (do without)\n    forego (precede)\nforegone conclusion\nforklift\nfork-tailed (um)\nformat, -ted, -ting\nformfitted\nformula, formulas\nforsake\nforswear, forswore\nforte\nforthcoming\nforthright\nforthwith\nfortuneteller\nforum, forums\nforward (ahead)\n    foreword (preface)\nforward-deploy (v)\nforward-leaning (um)\nforward-looking (um)\nfoul-looking (um)\nfoulmouthed\nfoulup (adj, n)\nfountainhead\nfourfold\nfour-footed (um)\nfour-masted (um)\nfour-master\nfour-ply (um)\nfourscore\nfoursome\nfoursquare\nfour-star (adj)\nfourth-quarter (adj)\nfour-wheel drive (n)\nfour-wheel-drive (um)\nfour-wheeled\nfoxhole\nfoxhound\nfoxtailed\nfracto (cf)\n    all one word\nframeup (adj, n)\nframework\nFrancophile\nFrancophone\nfreeborn\nfreedom fighter\nfree enterprise (adj, n)\nfree-fall\nfree-for-all\nfreehand (drawing)\nfreehanded\nfreehold\nfreelance\n\nSpelling and Compounding\n\n179\nUNC ASSIFIED",
+  "word_count": 297,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 301,
+      "token_recall": 0.9269102990033222,
+      "token_precision": 0.9393939393939394,
+      "missing_tokens": {
+        "al": 3,
+        "fly": 2,
+        "a": 2,
+        "lone": 2,
+        "food": 2,
+        "asslfl": 1,
+        "j": 1,
+        "ball": 1,
+        "trap": 1,
+        "fox": 1,
+        "tailed": 1,
+        "grain": 1,
+        "grower": 1,
+        "foods": 1,
+        "tore": 1,
+        "assiflf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 296,
+      "token_recall": 0.9831081081081081,
+      "token_precision": 0.9797979797979798,
+      "missing_tokens": {
+        "foliow": 1,
+        "assifi": 1,
+        "5": 1,
+        "assifie": 1,
+        "id": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSlfl  J\n\n\n\nflowoff (adj, n}                    footbridge                       format, -ted, -ting\nflowsheet                        foot-candle                       formfitted\nflowthrough                       foot-dragging                     formula, formulas\nfluo (cf}                                footfall                           forsake\n  al/one word                     footgear                          forswear, forswore\nfluoro (cf}                             foothill                            forte\n  al/one word                     foothold                        forthcoming\nflush-cut (um}                     footlocker                          forthright\nflush-decked (um}                footloose                         forthwith\nfluvio (cf}                        footnote (n, v)                     fortuneteller\n  al/one word                      footnoting                      forum, forums\nflyaway                          footpad                        forward (ahead)\nflyback                           footpath                        foreword (preface)\nfly ball                             footplate                       forward-deploy (v)\nflyblown                        foot-pound                      forward-leaning (um)\nfly-by-night (adj, n}               foot-pound-second              forward-looking (um)\nflycatcher                          footprint                          foul-looking (um)\nfly-fish (v)                        footrace                       foulmouthed\nfly fishing                             footrail                           foulup (adj, n}\nflying boat                        footrest                         fountainhead\nflying fish                        foot-second                       fourfold\nflyleaf                            foot soldier                      four-footed (um)\nflypaper                         footsore                        four-masted (um)\nfly trap                            footstep                        four-master\nflyweight                          footstool                          four-ply (um)\nflywheel                          foot trail                         fourscore\nfocus, focuses                    footwalk                      foursome\nfocused, -ing                       footwall                         foursquare\nfog-hidden (um)                    for (pref}                          four-star (adj}\nfoghorn                              a/lone word                     fourth-quarter (adj)\nfold-in (adj, n)                       forbid, forbade, forbidding        four-wheel drive (n)\nfoldout                          forced labor                      four-wheel-drive (um)\nfoldup (adj, n)                     force-on-force (adj)              four-wheeled\nfolklore                           force projection                  foxhole\nfolksong                          force protection                foxhound\nfollow-on (adj, n}                 forcewide                        fox tailed\nfollowthrough (adj, n)              fore (cf}                           fracto (cf}\nfollowup (adj, n)                     fore-and-aft (n, um)                a/lone word\nfollow up (v)                       fore-edge                    frameup (adj, n)\nfoodborne                         foresee                     framework\nfood grain                                 rest one word                    Francophile\nfood grower                        foreign exchange (adj, n)         Francophone\nfood-processing (adj}             forest-covered (um)              freeborn\nfoods tore                         forest land                    freedom fighter\nfoodstuffs                          forestside                          free enterprise (adj. n}\nfoolhardy                          forgettable                            free-fall\nfoolproof                        forgo (do without)                   free-for-all\nfoot-and-mouth (adj}               forego (precede)               freehand (drawing)\nfootball                         foregone conclusion             freehanded\nfootbath                                forklift                           freehold\nfootbrake                           fork-tailed (um)                   freelance\n\n\n\n\n                                        179                             UNC ASSIFlf  )",
+  "tesseract_ocr": "flowoff (adj, n)\nflowsheet\nflowthrough\nfluo (cf)\n\nall one word\nfluoro (cf)\n\nall one word\nflush-cut (um)\nflush-decked (um)\nfluvio (cf)\n\nall one word\nflyaway\nflyback\nflyball\nflyblown\nfly-by-night (adj, n)\nflycatcher\nfly-fish (v)\nfly fishing\nflying boat\nflying fish\nflyleaf\nflypaper\nflytrap\nflyweight\nflywheel\nfocus, focuses\nfocused, -ing\nfog-hidden (um)\nfoghorn\nfold-in (adj, n)\nfoldout\nfoldup (adj, n)\nfolklore\nfolksong\nfollow-on (adj, n)\nfollowthrough (adj, n)\nfollowup (adj, n)\nfoliow up (v)\nfoodborne\nfoodgrain\nfoodgrower\nfood-processing (adj)\nfoodstore\nfoodstuffs\nfoolhardy\nfoolproof\nfoot-and-mouth (adj)\nfootball\nfootbath\nfootbrake\n\nfootbridge\nfoot-candle\nfoot-dragging\nfootfall\nfootgear\nfoothill\nfoothold\nfootlocker\nfootloose\nfootnote (n, v)\nfootnoting\nfootpad\nfootpath\nfootplate\nfoot-pound\nfoot-pound-second\nfootprint\nfootrace\nfootrail\nfootrest\nfoot-second\nfoot soldier\nfootsore\nfootstep\nfootstool\nfoot trail\nfootwalk\nfootwall\nfor (pref)\nall one word\nforbid, forbade, forbidding\nforced labor\nforce-on-force (adj)\nforce projection\nforce protection\nforcewide\nfore (cf)\nfore-and-aft (n, um)\nfore-edge\nforesee\nrest one word\nforeign exchange (adj, n)\nforest-covered (um)\nforest land\nforestside\nforgettable\nforgo (do without)\nforego (precede)\nforegone conclusion\nforklift\nfork-tailed (um)\n\n179\n\nformat, -ted, -ting\nformfitted\nformula, formulas\nforsake\nforswear, forswore\nforte\nforthcoming\nforthright\nforthwith\nfortuneteller\nforum, forums\nforward (ahead)\nforeword (preface)\nforward-deploy (v)\nforward-leaning (um)\nforward-looking (um)\nfoul-looking (um)\nfoulmouthed\nfoulup (adj, n)\nfountainhead\nfourfold\nfour-footed (um)\nfour-masted (um)\nfour-master\nfour-ply (um)\nfourscore\nfoursome\nfoursquare\nfour-star (adj)\nfourth-quarter (adj)\nfour-wheel drive (n)\nfour-wheel-drive (um)\nfour-wheeled\nfoxhole\nfoxhound\nfoxtailed\nfracto (cf)\nall one word\nframeup (adj, n)\nframework\nFrancophile\nFrancophone\nfreeborn\nfreedom fighter\nfree enterprise (adj, n)\nfree-fall\nfree-for-all\nfreehand (drawing)\nfreehanded\nfreehold\nfreelance\n\nUNC ASSIFI 5\n\nUNC. ASSIFIE ID",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2391,
+    "total_tokens": 5718,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 344.7305603027344
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 20.61,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    190,
+    191,
+    192
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

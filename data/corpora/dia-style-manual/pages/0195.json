@@ -1,0 +1,108 @@
+{
+  "pdf_page": 195,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header and footer; left column read first, then middle, then right.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 7\n\ngunfighting\ngunfire\ngun-for-hire (um)\ngunlock\ngunmaking\ngun mount\ngunplay\ngunpoint\ngunpowder\ngunrack\ngunrunner\ngunrunning\ngunship\ngunshot\ngun-shy (adj)\ngunsight\ngunsmith\ngunstock\ngunwale\ngutless\ngymno (cf)\n  all one word\ngyneco (cf)\n  all one word\ngypsy\ngyro (cf)\n  gyro horizon\n  gyro mechanism\n  rest one word\n\nH\nhabeas corpus\nhabitue\nhacksaw\nhadith\nhailstone\nhailstorm\nhairband\nhairbreadth\nhairbrush\nhaircut (n)\nhairdo\nhairdresser\nhairline\nhairpin\nhairsplitting\nhajj(es)\nhajji\nhalal\nhalf-and-half (n, um)\n\nhalf-afraid\nhalf-alive\nhalfback (football)\nhalf-baked (um)\nhalf-bound (um)\nhalf brother\nhalf-clear\nhalfcocked\nhalf-dark\nhalf-day (adj)\nhalf-dozen (adj)\nhalfhearted\nhalf hour\nhalf-hourly (um)\nhalf-life\nhalf load\nhalf-loaded (um)\nhalf-mast\nhalf measure\nhalf-mile (adj)\nhalf-miler\nhalf-monthly (um)\nhalf moon\nhalf-on (adj, n)\nhalfpace\nhalfpenny\nhalf-ripe (adj)\nhalf sister\nhalf-speed (adj)\nhalfstaff\nhalf-strength (adj)\nhalftime\nhalftone (printing)\nhalftrack\nhalf-true\nhalf-truth\nhalfway\nhalf-weekly (um)\nhalf-yearly (um)\nhallmark\nhalo(s)\nham-fisted (adj)\nham-handed (adj)\nhamstring\nhamstrung\nhammerhead\nhammerlock\nhammertoe\nhandbag\nhandball\nhandbill\n\nhandbook\nhand-bound (um)\nhandbrake\nhand-built (um)\nhand-carry (v)\nhandcart\nhand-carve (v)\nhandclap\nhandclasp\nhand-clean (v)\nhand-courier (v)\nhandcrank\nhandcuff\nhand-cut (v)\nhand-fed (v)\nhandgrenade\nhandgrip\nhandguard\nhandgun\nhand-held (um)\nhand-high (um)\nhandhold\nhandicap, -ped, -ping\nhand-in-hand (um)\nhandkerchief\nhand-knit (v)\nhandlebar\nhand-letter (v)\nhandmade\nhand-me-down (adj, n)\nhandmix (v)\nhandoff (adj, n)\nhand off (v)\nhandout (adj, n)\nhand out (v)\nhandover (n)\nhandpick (v)\nhandpicked\nhandprint\nhandrail\nhandsaw\nhand-selected\nhandset\nhandshake\nhands-off (adj)\nhands-on (adj)\nhandspring\nhandspun\nhand-stamp (v)\nhandstand\nhandstitch\n\nUNCLASSIFIED\n\n182",
+  "word_count": 282,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 288,
+      "token_recall": 0.9340277777777778,
+      "token_precision": 0.9539007092198581,
+      "missing_tokens": {
+        "uncl": 2,
+        "hand": 2,
+        "gun": 2,
+        "assi": 1,
+        "if": 1,
+        "d": 1,
+        "play": 1,
+        "handdap": 1,
+        "handdasp": 1,
+        "rack": 1,
+        "guard": 1,
+        "al": 1,
+        "strengthhalftime": 1,
+        "handmixhandoff": 1,
+        "print": 1,
+        "assiflf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 285,
+      "token_recall": 0.9824561403508771,
+      "token_precision": 0.9929078014184397,
+      "missing_tokens": {
+        "uncl": 1,
+        "ass": 1,
+        "ied": 1,
+        "uncli": 1,
+        "assififid": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSI  If D\n\n      CHAPTER 7\n\n\n                   gunfighting                            half-afraid                     handbook\n                  gunfire                                 half-alive                      hand-bound (um)\n                  gun-for-hire (um)                  halfback (football)               handbrake\n                gunlock                           half-baked (um)                    hand-built (um)\n               gunmaking                        half-bound (um)                  hand-carry (v)\n               gun mount                            half brother                     handcart\n               gun play                               half-clear                       hand-carve (v)\n                gunpoint                              halfcocked                    handdap\n              gunpowder                         half-dark                      handdasp\n               gun rack                             half-day (adj)                     hand-clean (v)\n               gunrunner                        half-dozen (adj)                  hand-courier (v)\n                gunrunning                        halfhearted                     handcrank\n                 gunship                               half hour                         handcuff\n                gunshot                             half-hourly (um)                  hand-cut (v)\n                gun-shy (adj)                             half-life                          hand-fed (v)\n                  gunsight                               half load                       handgrenade\n                gunsmith                           half-loaded (um)                  handgrip\n                gunstock                          half-mast                      hand guard\n               gunwale                              half measure                   handgun\n                  gutless                               half-mile (adj)                    hand-held (um)\n             gymno (cf)                           half-miler                        hand-high (um)\n                            all one word                      half-monthly (um)                handhold\n               gyneco (cf)                           half moon                         handicap, -ped, -ping\n                     al/one word                        half-on (adj, n)                   hand-in-hand (um)\n                gypsy                                  halfpace                         handkerchief\n                gyro (cf)                          halfpenny                         hand-knit (v)\n                 gyro horizon                       half-ripe (adj)                    handlebar\n                  gyro mechanism                   half sister                         hand-letter (v)\n                        rest one word                     half-speed (adj)                handmade\n                                                              halfstaff                     hand-me-down (adj. n)\n     H                                 half-strengthhalftime      (adj)               handmixhandoff (adj,(v)  n)\n                habeas corpus                     halftone (printing)               hand off (v)\n                 habitue                              halftrack                       handout (adj, n)\n               hacksaw                             half-true                       hand out (v)\n                  hadith                                half-truth                      handover (n)\n                  hailstone                         halfway                         handpick (v)\n                  hailstorm                          half-weekly (um)                 handpicked\n                 hairband                             half-yearly (um)                 hand print\n                 hairbreadth                       hallmark                           handrail\n                 hairbrush                             halo(s)                       handsaw\n                   haircut (n)                         ham-fisted (adj)                   hand-selected\n                 hairdo                        ham-handed (adj)                handset\n                  hairdresser                      hamstring                      handshake\n                    hairline                        hamstrung                       hands-off (adj)\n                   hairpin                      hammerhead                    hands-on (adj)\n                    hairsplitting                   hammerlock                     handspring\n                      hajj(es)                      hammertoe                    handspun\n                         hajji                           handbag                       hand-stamp (v)\n                     halal                               handball                        handstand\n                   half-and-half (n, um)                 handbill                            handstitch\n\n\n\n\nUNCl ASSIFlf [)                                           182",
+  "tesseract_ocr": "UNCL ASS! IED\n\nCHAPTER 7\n\nUNCLI ASSIFIFID\n\ngunfighting\ngunfire\ngun-for-hire (um)\ngunlock\ngunmaking\ngun mount\ngunplay\ngunpoint\ngunpowder\ngunrack\ngunrunner\ngunrunning\ngunship\ngunshot\ngun-shy (adj)\ngunsight\ngunsmith\ngunstock\ngunwale\ngutless\n\ngymno (cf)\nall one word\n\ngyneco (cf)\nall one word\ngypsy\ngyro (cf)\ngyro horizon\ngyro mechanism\nrest one word\n\nH\n\nhabeas corpus\nhabitue\nhacksaw\nhadith\nhailstone\nhailstorm\nhairband\nhairbreadth\nhairbrush\nhaircut (n)\nhairdo\nhairdresser\nhairline\nhairpin\nhairsplitting\nhajj(es)\n\nhajji\n\nhalal\nhalf-and-half (n, um)\n\nhalf-afraid\nhalf-alive\nhalfback (football)\nhalf-baked (um)\nhalf-bound (um)\nhalf brother\nhalf-clear\nhalfcocked\nhalf-dark\nhalf-day (adj)\nhalf-dozen (adj)\nhalfhearted\n\nhalf hour\nhalf-hourly (um)\nhalf-life\n\nhalf load\nhalf-loaded (um)\nhalf-mast\n\nhalf measure\nhalf-mile (adj)\nhalf-miler\nhalf-monthly (um)\nhalf moon\nhalf-on (adj, n)\nhalfpace\nhalfpenny\nhalf-ripe (adj)\nhalf sister\nhalf-speed (adj)\nhalfstaff\nhalf-strength (adj)\nhalftime\nhalftone (printing)\nhalftrack\nhalf-true\nhalf-truth\nhalfway\nhalf-weekly (um)\nhalf-yearly (um)\nhallmark\n\nhalo(s)\nham-fisted (adj)\nham-handed (adj)\nhamstring\nhamstrung\nhammerhead\nhammerlock\nhammertoe\nhandbag\nhandball\nhandbill\n\n182\n\nhandbook\nhand-bound (um)\nhandbrake\nhand-built (um)\nhand-carry (v)\nhandcart\nhand-carve (v)\nhandclap\nhandclasp\nhand-clean (v)\nhand-courier (v)\nhandcrank\nhandcuff\nhand-cut (v)\nhand-fed (v)\nhandgrenade\nhandgrip\nhandguard\nhandgun\nhand-held (um)\nhand-high (um)\nhandhold\nhandicap, -ped, -ping\nhand-in-hand (um)\nhandkerchief\nhand-knit (v)\nhandlebar\nhand-letter (v)\nhandmade\nhand-me-down (adj, n)\nhandmix (v)\nhandoff (adj, n)\nhand off (v)\nhandout (adj, n)\nhand out (v)\nhandover (n)\nhandpick (v)\nhandpicked\nhandprint\nhandrail\nhandsaw\nhand-selected\nhandset\nhandshake\nhands-off (adj)\nhands-on (adj)\nhandspring\nhandspun\nhand-stamp (v)\nhandstand\nhandstitch",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2502,
+    "total_tokens": 5829,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 356.83966064453125
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.36,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    193,
+    194,
+    195
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNCLASSIFIED\n\nCHAPTER 7\n\ngunfighting\ngunfire\ngun-for-hire (um)\ngunlock\ngunmaking\ngun mount\ngunplay\ngunpoint\ngunpowder\ngunrack\ngunrunner\ngunrunning\ngunship\ngunshot\ngun-shy (adj)\ngunsight\ngunsmith\ngunstock\ngunwale\ngutless\ngymno (cf)\n  all one word\ngyneco (cf)\n  all one word\ngypsy\ngyro (cf)\n  gyro horizon\n  gyro mechanism\n  rest one word\n\nH\nhabeas corpus\nhabitude\nhacksaw\nhadith\nhalistone\nhalistorm\nhairband\nhairbreadth\nhairbrush\nhaircut (n)\nhairdo\nhairdresser\nhairline\nhairpin\nhairsplitting\nhajj(es)\nhajji\nhalal\nhalf-and-half (n, um)\n\nhalf-afraid\nhalf-alive\nhalfback (football)\nhalf-baked (um)\nhalf-bound (um)\nhalf brother\nhalf-clear\nhalfcocked\nhalf-dark\nhalf-day (adj)\nhalf-dozen (adj)\nhalfhearted\nhalf hour\nhalf-hourly (um)\nhalf-life\nhalf load\nhalf-loaded (um)\nhalf-mast\nhalf measure\nhalf-mile (adj)\nhalf-miler\nhalf-monthly (um)\nhalf moon\nhalf-on (adj, n)\nhalfpace\nhalfpenny\nhalf-ripe (adj)\nhalf sister\nhalf-speed (adj)\nhalfstaff\nhalf-strength (adj)\nhalftime\nhalftone (printing)\nhalftrack\nhalf-true\nhalf-truth\nhalfway\nhalf-weekly (um)\nhalf-yearly (um)\nhallmark\nhalo(s)\nham-fisted (adj)\nham-handed (adj)\nhamstring\nhamstrung\nhammerhead\nhammerlock\nhammertoe\nhandbag\nhandball\nhandbill\n\nhandbook\nhand-bound (um)\nhandbrake\nhand-built (um)\nhand-carry (v)\nhandcart\nhand-carve (v)\nhandclap\nhandclasp\nhand-clean (v)\nhand-courier (v)\nhandcrank\nhandcuff\nhand-cut (v)\nhand-fed (v)\nhandgrenade\nhandgrip\nhandguard\nhandgun\nhand-held (um)\nhand-high (um)\nhandhold\nhandicap, -ped, -ping\nhand-in-hand (um)\nhandkerchief\nhand-knit (v)\nhandlebar\nhand-letter (v)\nhandmade\nhand-me-down (adj, n)\nhandmix (v)\nhandoff (adj, n)\nhand off (v)\nhandout (adj, n)\nhand out (v)\nhandover (n)\nhandpick (v)\nhandpicked\nhandprint\nhandrail\nhandsaw\nhand-selected\nhandset\nhandshake\nhands-off (adj)\nhands-on (adj)\nhandspring\nhandspun\nhand-stamp (v)\nhandstand\nhandstitch\n\nUNCLASSIFIED\n\n182",
+  "before_proofread_text": "UNCLASSIFIED\n\nCHAPTER 7\n\ngunfighting\ngunfire\ngun-for-hire (um)\ngunlock\ngunmaking\ngun mount\ngunplay\ngunpoint\ngunpowder\ngunrack\ngunrunner\ngunrunning\ngunship\ngunshot\ngun-shy (adj)\ngunsight\ngunsmith\ngunstock\ngunwale\ngutless\ngymno (cf)\n  all one word\ngyneco (cf)\n  all one word\ngypsy\ngyro (cf)\n  gyro horizon\n  gyro mechanism\n  rest one word\n\nH\nhabeas corpus\nhabitude\nhacksaw\nhadith\nhalistone\nhalistorm\nhairband\nhairbreadth\nhairbrush\nhaircut (n)\nhairdo\nhairdresser\nhairline\nhairpin\nhairsplitting\nhajj(es)\nhajji\nhalal\nhalf-and-half (n, um)\n\nhalf-afraid\nhalf-alive\nhalfback (football)\nhalf-baked (um)\nhalf-bound (um)\nhalf brother\nhalf-clear\nhalfcocked\nhalf-dark\nhalf-day (adj)\nhalf-dozen (adj)\nhalfhearted\nhalf hour\nhalf-hourly (um)\nhalf-life\nhalf load\nhalf-loaded (um)\nhalf-mast\nhalf measure\nhalf-mile (adj)\nhalf-miler\nhalf-monthly (um)\nhalf moon\nhalf-on (adj, n)\nhalfpace\nhalfpenny\nhalf-ripe (adj)\nhalf sister\nhalf-speed (adj)\nhalfstaff\nhalf-strength (adj)\nhalftime\nhalftone (printing)\nhalftrack\nhalf-true\nhalf-truth\nhalfway\nhalf-weekly (um)\nhalf-yearly (um)\nhallmark\nhalo(s)\nham-fisted (adj)\nham-handed (adj)\nhamstring\nhamstrung\nhammerhead\nhammerlock\nhammertoe\nhandbag\nhandball\nhandbill\n\nhandbook\nhand-bound (um)\nhandbrake\nhand-built (um)\nhand-carry (v)\nhandcart\nhand-carve (v)\nhandclap\nhandclasp\nhand-clean (v)\nhand-courier (v)\nhandcrank\nhandcuff\nhand-cut (v)\nhand-fed (v)\nhandgrenade\nhandgrip\nhandguard\nhandgun\nhand-held (um)\nhand-high (um)\nhandhold\nhandicap, -ped, -ping\nhand-in-hand (um)\nhandkerchief\nhand-knit (v)\nhandlebar\nhand-letter (v)\nhandmade\nhand-me-down (adj, n)\nhandmix (v)\nhandoff (adj, n)\nhand off (v)\nhandout (adj, n)\nhand out (v)\nhandover (n)\nhandpick (v)\nhandpicked\nhandprint\nhandrail\nhandsaw\nhand-selected\nhandset\nhandshake\nhands-off (adj)\nhands-on (adj)\nhandspring\nhandspun\nhand-stamp (v)\nhandstand\nhandstitch\n\nUNCLASSIFIED\n\n182",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "halistone",
+        "new": "hailstone",
+        "reason": "Image shows 'hailstone'."
+      },
+      {
+        "old": "halistorm",
+        "new": "hailstorm",
+        "reason": "Image shows 'hailstorm'."
+      },
+      {
+        "old": "habitude",
+        "new": "habitue",
+        "reason": "Image shows 'habitue'."
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8033,
+      "completion_tokens": 582,
+      "total_tokens": 8615,
+      "prompt_tokens_details": {
+        "cached_tokens": 7936
+      },
+      "neurons": 70.46505737304688
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

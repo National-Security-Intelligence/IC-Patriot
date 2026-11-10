@@ -1,0 +1,67 @@
+{
+  "pdf_page": 198,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list; header top right; footer bottom center and bottom right; vertical sidebar on right edge.",
+  "text": "UNC ASSIFIED\n\nhoneycomb\nhoneydew\nhoneymoon\nhoneypot\nhoneytrap\nhonorbound\nhoodwink\nhoofbeat\nhoofprint\nhook-nosed (um)\nhookup (adj, n)\nhop point\nhopscotch\nhorehound\nhormono (cf)\n  all one word\nhornbill\nhornblower\nhornpipe\nhorseback\nhorseflesh\nhorsehair\nhorsehead\nhorsehide\nhorsehoof\nhorsemeat\nhorseplay\nhorsepower-hour\nhorsepox\nhorserace\nhorse sense (n)\nhorseshoe\nhorsethief\nhorsetrading (nonliteral)\nhorsewhip\nhostage taker\nhostage taking\nhost country\nhost name\nhost nation\nhotbed\nhotblood\nhot-blooded (um)\nhot-cold\nhotdog\nhotfoot\nhothead (n)\nhotheaded\nhothouse\nhot-launched\nhotline (nonliteral)\n\nhotlink\nhot-mix (um)\nhotpatch\nhotplate\nhot-press (v)\nhot-pursuit (adj)\nhotrod (nonliteral)\nhot-roll (v)\nhot-rolled (um)\nhotspot\nhot-swap (v)\nhot swap (n)\nhotwork (v)\nhourglass\nhousebreaking\nhousebroken\nhousebuilder\nhousebuilding\nhouse call\nhousecleaner\nhouse-cleaning (adj)\nhouseguest\nhousehold\nhousekeeping\nhousetop\nhousetrailer\nhousewares\nhousewarming\nhousewife\nhousework\nhover craft\nhowever\nhowsoever\nhow-to (adj, n)\nH-piece\nhubcap\nhull-less\nhumanitarian assistance\nhumankind\nhuman rights (adj, n)\nhuman-source (adj)\nhumdrum\nhumpback\nHumvee\nhunchback\nhundredfold\nhundredweight\nhunger strike\nhung-up (um)\nhunter-killer (adj, n)\nhush-hush\n\nhush money\nhushup (adj, n)\nhydro (cf)\n  hydroelectric\n  hydroplant\n  hydropower\n  hydro station\n  rest one word\nhygro (cf)\n  all one word\nhyper (pref)\n  hyper-Dorian (etc)\n  hyperlink\n  rest one word\nhypo (cf)\n  all one word\nhypothesis, hypotheses\nhypotenuse\n\nI\nI band (etc) (adj, n)\nI-bar\nI-beam\niceberg\niceblind\nice blindness\niceblock\nicebound\nicebreaker\nicecap\nice-clad (um)\nice-cold (um)\nice-covered (um)\nice cream\nicefall\nicefield\nice fishing\nicefloe (island)\n  iceflow (current)\nice-free\nicemaking\nicemelt\nicepack\nice shelf\nice skate (n)\nice-skate (v)\nice-skating\nice storm\nice water\nID (n, v)\n\nSpelling and\nCompounding\n\n185\nUNC ASSIFIED",
+  "word_count": 267,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 265,
+      "token_recall": 0.9509433962264151,
+      "token_precision": 0.9438202247191011,
+      "missing_tokens": {
+        "a": 2,
+        "lone": 2,
+        "assifi": 1,
+        "al": 1,
+        "hombill": 1,
+        "homblower": 1,
+        "horse": 1,
+        "hoof": 1,
+        "hovercraft": 1,
+        "assifie": 1,
+        "d": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 261,
+      "token_recall": 0.9808429118773946,
+      "token_precision": 0.9588014981273408,
+      "missing_tokens": {
+        "rolied": 1,
+        "bunter": 1,
+        "bushup": 1,
+        "icefleld": 1,
+        "assift": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFI   )\n\n\n\nhoneycomb                        hotlink                        hush money\nhoneydew                       hot-mix (um)                   hushup (adj, n)\nhoneymoon                      hotpatch                       hydro (cf)\nhoneypot                         hotplate                            hydroelectric\nhoneytrap                        hot-press (v)                       hydroplant\nhonorbound                       hot-pursuit (adj)                 hydropower\nhoodwink                      hotrod (nonliteral)                hydro station\nhoofbeat                             hot-roll (v)                               rest one word\nhoofprint                           hot-rolled (um)                  hygro (cf}\nhook-nosed (um)                 hotspot                              a/lone word\nhookup (adj, n)                  hot-swap (v)                    hyper (pref)\nhop point                      hot swap (n)                      hyper-Dorian (etc)\nhopscotch                    hotwork (v)                         hyperlink\nhorehound                        hourglass                                 rest one word\nhormono (cf)                   housebreaking                 hypo (cf)\n  al/one word                   housebroken                         a/lone word\nhombill                          housebuilder                      hypothesis, hypotheses\nhomblower                      housebuilding                   hypotenuse\nhornpipe                      house call\nhorseback                       housecleaner\nhorseflesh                        house-cleaning (adj)             I\nhorsehair                       houseguest                                       I band (etc) (adj, n)\nhorsehead                      household                          I-bar\nhorsehide                      housekeeping                   I-beam\nhorse hoof                     housetop                         iceberg\nhorsemeat                        housetrailer                         iceblind\nhorseplay                      housewares                         ice blindness\nhorsepower-hour              housewarming                    iceblock\nhorsepox                       housewife                      icebound\nhorserace                     housework                       icebreaker\nhorse sense (n)                  hovercraft                        icecap\nhorseshoe                    however                            ice-clad (um)\nhorsethief                     howsoever                         ice-cold (um)\nhorsetrading (nonliteral)         how-to (adj, n)                   ice-covered (um)\nhorsewhip                      H-piece                              ice cream\nhostage taker                  hubcap                                    icefall\nhostage taking                        hull-less                               icefield\nhost country                     humanitarian assistance             ice fishing\nhost name                     humankind                          icefloe (island)\nhost nation                  human rights (adj, n)                 iceflow (current)\nhotbed                        human-source (adj)                 ice-free\nhotblood                   humdrum                       icemaking\nhot-blooded (um)              humpback                        icemelt\nhot-cold                   Humvee                          icepack\nhotdog                        hunchback                           ice shelf\nhotfoot                          hundredfold                         Ice skate (n)\nhothead (n)                     hundredweight                     ice-skate (v)\nhotheaded                     hunger strike                       ice-skating\nhothouse                      hung-up (um)                        ice storm\nhot-launched                        hunter-killer (adj, n)                 ice water\nhotline (nonliteral)               hush-hush                     ID (n, v)\n\n\n\n\n                                         185                              UNC ASSIFIE D",
+  "tesseract_ocr": "honeycomb\nhoneydew\nhoneymoon\nhoneypot\nhoneytrap\nhonorbound\nhoodwink\nhoofbeat\nhoofprint\nhook-nosed (um)\nhookup (adj, n)\nhop point\nhopscotch\nhorehound\nhormono (cf)\nall one word\nhornbill\nhornblower\nhornpipe\nhorseback\nhorseflesh\nhorsehair\nhorsehead\nhorsehide\nhorsehoof\nhorsemeat\nhorseplay\nhorsepower-hour\nhorsepox\nhorserace\nhorse sense (n)\nhorseshoe\nhorsethief\nhorsetrading (nonliteral)\nhorsewhip\nhostage taker\nhostage taking\nhost country\nhost name\nhost nation\nhotbed\nhotblood\nhot-blooded (um)\nhot-cold\nhotdog\nhotfoot\nhothead (n)\nhotheaded\nhothouse\nhot-launched\nhotline (nonliteral)\n\nhotlink\n\nhot-mix (um)\nhotpatch\n\nhotplate\n\nhot-press (v)\nhot-pursuit (adj)\nhotrod (nonliteral)\nhot-roll (v)\nhot-rolied (um)\nhotspot\n\nhot-swap (v)\n\nhot swap (n)\nhotwork (v)\nhourglass\nhousebreaking\nhousebroken\nhousebuilder\nhousebuilding\nhouse call\nhousecleaner\nhouse-cleaning (adj)\nhouseguest\nhousehold\nhousekeeping\nhousetop\nhousetrailer\nhousewares\nhousewarming\nhousewife\nhousework\n\nhover craft\nhowever\nhowsoever\nhow-to (adj, n)\nH-piece\n\nhubcap\n\nhull-less\nhumanitarian assistance\nhumankind\n\nhuman rights (adj, n)\nhuman-source (adj)\nhumdrum\nhumpback\nHumvee\nhunchback\nhundredfold\nhundredweight\nhunger strike\nhung-up (um)\nbunter-killer (adj, n)\nhush-hush\n\nhush money\nbushup (adj, n)\nhydro (cf)\nhydroelectric\nhydroplant\nhydropower\nhydro station\nrest one word\nhygro (cf)\nall one word\nhyper (pref)\nhyper-Dorian (etc)\nhyperlink\nrest one word\nhypo (cf)\nall one word\nhypothesis, hypotheses\nhypotenuse\n\nI\n\n| band (etc) (adj, n)\n\n\\-bar\n\n|-beam\n\niceberg\n\niceblind\n\nice blindness\n\niceblock\n\nicebound\n\nicebreaker\n\nicecap\n\nice-clad (um)\n\nice-cold (um)\n\nice-covered (um)\n\nice cream\n\nicefall\n\nicefleld\n\nice fishing\n\nicefloe (island)\niceflow (current)\n\nice-free\n\nicemaking\n\nicemelt\n\nicepack\n\nice shelf\n\nice skate (n)\n\nice-skate (v)\n\nice-skating\n\nice storm\n\nice water\nID (n, v)\n\n185\n\nUNC ASSIFt >\n\nUNC ASSIFIED",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2294,
+    "total_tokens": 5621,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 334.14874267578125
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.14,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    196,
+    197,
+    198
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

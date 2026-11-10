@@ -1,0 +1,93 @@
+{
+  "pdf_page": 125,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single main text column; header at top left, chapter title, footer at bottom left and page number at bottom center.",
+  "text": "UNC ASSIFI D\n\nCHAPTER 5\n\nwill not always improve the situation. The preferred fix is to clearly identify that the author does not know, with something like \"DIA does not know whether....\" or \"We do now know whether....\" Serious shortfalls in the knowledge base can be addressed in a tone box dealing with intelligence gaps.\n\nusage, use, employ, utilize. In the most basic sense, these terms are interchangeable; use, the shortest term, is the best choice except when you need the more specialized connotation of one of the other terms. Usage fits for the way a language or its elements are used, interrelated, or pronounced: \"She studied usage of French in Canada.\" Employ is particularly applicable for obtaining or maintaining the services of an individual or object: \"During World War II, U.S. companies employed many women in manufacturing.\" Utilize is suitable for something's being useful for a new function, including for an unintended purpose: \"He utilized a chair to reach the top shelf.\"\n\nvary. See range, vary.\n\nverbal. See oral, verbal.\n\nvery. As an adverb, very means \"in or to a high degree\" and often is used to intensify adjectives or other adverbs: \"very happy,\" \"very annoyed,\" \"very concerned,\" etc. The problem comes with overuse of very for this purpose, especially with terms for which degrees of intensity are questionable. Few people would argue with dropping very from a phrase such as \"very complete,\" as something either is or is not \"complete.\" However, what real meaning does very add if we write \"very nearly complete\"? Even if the author has a difference in mind between \"nearly complete\" and \"very nearly complete,\" are readers likely to understand that difference in intensity? When you see very modifying an adjective or another adverb, ask yourself whether very adds anything useful or should be deleted.\n\nvice, versus. See instead of, rather than, vice, versus.\n\nvirtual. See actual, real, virtual.\n\nvirtually. See qualifiers.\n\nway, ways. Use way: \"She was a long way from home.\"\n\nweapon, weapons. Both singular and plural forms are acceptable as modifiers, though the singular (weapon) is preferred in most instances, especially when using weapons would duplicate the s sound in both modifier and word modified: for example, nuclear weapon storage rather than nuclear weapons storage; chemical and biological weapon problems rather than chemical and biological weapons problems.\n\nwebsite. See cite, sight, site.\n\nwhere, in which, for which. Because where is associated with locations, in which and for which are better choices than where when the context of a passage has nothing to do with a place or places. \"In other cases, where U.S. involvement is not a factor, the working group recommends....\" would be better written as \"In other cases, in which U.S. involvement is not a factor, the working group recommends....\" Similarly, \"individuals involved in special assignments, where overtime requirements are likely to exist, should....\" would be better as \"individuals involved in special assignments, for which overtime requirements are likely to exist, should....\"\n\nwhether. See if, whether.\n\nwhich, who. See that, which, who.\n\nwhile. See although, though, even though, while.\n\nwith. Avoid using with as a conjunction similar to and. For example, write \"Attention has focused on maritime security, and the president has signed an order to create a coast guard\" instead of \"Attention has focused on maritime security, with the president signing an order to create a coast guard.\"\n\nwithin. See in, within.\n\nUNC ASSIFI D\n112",
+  "word_count": 572,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 579,
+      "token_recall": 0.9395509499136442,
+      "token_precision": 0.951048951048951,
+      "missing_tokens": {
+        "uncl": 2,
+        "assif": 2,
+        "kno": 2,
+        "n": 2,
+        "storoge": 2,
+        "lf": 1,
+        "dearly": 1,
+        "a1": 1,
+        "1thor": 1,
+        "in": 1,
+        "usa1e": 1,
+        "use": 1,
+        "utlllze": 1,
+        "pro": 1,
+        "nounced": 1,
+        "wiry": 1,
+        "over": 1,
+        "lice": 1,
+        "veisus": 1,
+        "ac": 1,
+        "11jal": 1,
+        "weopon": 1,
+        "biologicol": 1,
+        "dte": 1,
+        "bet": 1,
+        "ter": 1,
+        "require": 1,
+        "ments": 1,
+        "wid": 1,
+        "f": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 574,
+      "token_recall": 0.9773519163763066,
+      "token_precision": 0.9807692307692307,
+      "missing_tokens": {
+        "uncl": 2,
+        "assifif": 1,
+        "assififid": 1,
+        "use": 1,
+        "pro": 1,
+        "nounced": 1,
+        "il": 1,
+        "over": 1,
+        "bet": 1,
+        "ter": 1,
+        "require": 1,
+        "ments": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSIF lf )\n\n     CHAPTER 5\n\n\n                       will not always improve the situation. The preferred fix is to dearly identify that the a1.1thor does not know,\n                 with something like \"DIA does not knO'N whether.•..\" or \"We do now knO'N whether.... \" Serious shortfalls In\n                  the knowledge base can be addressed in a tone box dealing with intelligence gaps.\n               usa1e, use, employ, utlllze. In the most basic sense, these terms are interchangeable; use, the\n                 shortest term, is the best choice except when you need the more specialized connotation of one\n                of the other terms. Usage fits for the way a language or its elements are used, interrelated, or pro-\n                nounced: \"She studied usage of French in Canada.\" Employ is particularly applicable for obtaining or\n                  maintaining the services of an individual or object: \"During World War II, U.S. companies employed\n              many women in manufacturing.\" Utilize is suitable for something's being useful for a new function,\n                  including for an unintended purpose: \"He utilized a chair to reach the top shelf.\"\n                vary. See range. wiry.\n                verbal. See oral. verbal.\n               very. As an adverb, very means \"in or to a high degree\" and often is used to intensify adjectives or\n                other adverbs: \"very happy,\" \"very annoyed,\" \"very concerned,\" etc. The problem comes with over·\n                use of very for this purpose. especially with terms for which degrees of intensity are questionable.\n             Few people would argue with dropping very from a phrase such as \"very complete,\" as something\n                  either is or Is not ·complete.\" However. what real meaning does very add if we write \"very nearly\n                complete\"? Even if the author has a difference in mind between \"nearly complete\" and \"very nearly\n                 complete,\" are readers likely to understand that difference in intensity? When you see very modifying\n                an adjective or another adverb, ask yourself whether very adds anything useful or should be deleted.\n                 vice, versus. See instead of. rather than, \\lice, veisus.\n                 virtual. See ac:11Jal, real, virtual.\n                  virtually. See qualifiers.\n              way, ways. Use way. \"She was a long way from home.\"\n             weapon, weapons. Both singular and plural forms are acceptable as modifiers, though the singular\n                 (weapon) Is preferred in most Instances, especially when using weapons would duplicate the s sound\n                      in both modifier and word modified: for example, nuclear weopon storoge rather than nuclear weapons\n                     storoge; chemical and biological weapon problems rather than chemical and biologicol weapons problems.\n               website. See dte, sight. site.\n             where, In which, for which. Because where is associated with locations, in which and for which are bet·\n                  ter choices than ~when the context of a passage has nothing to do with a place or places. \"In other\n                   cases, where U.S. involvement is not a factor, the working group recommends .... \" would be better\n                  written as \"In other cases, in which U.S. involvement is not a factor. the working group recommends ....\"\n                      Similarly, \"individuals involved in special assignments, where overtime requirements are likely to exist.\n                 should ... .\" would be better as \"individuals involved in special assignments, for which overtime require-\n                ments are likely to exist, should .... •\n              whether. See if. whether.\n               which, who. See that, which, ~-\n                while. See although, though, even though, while.\n                with. Avoid using with as a conjunction similar to and. For example, write \"Attention has focused on\n                 maritime security, and the president has signed an order to create a coast guard\" instead of \"Attention has\n                 focused on maritime security, with the president signing an order to create a coast guard.\"\n                within. See in, wid!in.\n\n\n\nUNCl ASSIF\\f [)                                         112",
+  "tesseract_ocr": "UNCL ASSIFIF >\n\nCHAPTER 5\n\nUNCL ASSIFIFID\n\nwill not always improve the situation. The preferred fix is to clearly identify that the author does not know,\nwith something like “DIA does not know whether...” or “We do now know whether...” Serious shortfalls in\nthe knowledge base can be addressed in a tone box dealing with intelligence gaps.\n\nusage, use, employ, utilize. In the most basic sense, these terms are interchangeable; use, the\nshortest term, is the best choice except when you need the more specialized connotation of one\nof the other terms. Usage fits for the way a language or its elements are used, interrelated, or pro-\nnounced: “She studied usage of French in Canada.” Employ is particularly applicable for obtaining or\nmaintaining the services of an individual or object: “During World War Il, U.S. companies employed\nmany women in manufacturing.” Utilize is suitable for something's being useful for a new function,\nincluding for an unintended purpose: “He utilized a chair to reach the top shelf.”\n\nvary. See range, vary.\nverbal. See oral, verbal.\n\nvery. As an adverb, very means “in or to a high degree” and often is used to intensify adjectives or\nother adverbs: “very happy,” “very annoyed,” “very concerned,” etc. The problem comes with over-\nuse of very for this purpose, especially with terms for which degrees of intensity are questionable.\nFew people would argue with dropping very from a phrase such as “very complete,” as something\neither is or is not “complete.” However, what real meaning does very add if we write “very nearly\ncomplete”? Even if the author has a difference in mind between “nearly complete” and “very nearly\ncomplete,” are readers likely to understand that difference in intensity? When you see very modifying\nan adjective or another adverb, ask yourself whether very adds anything useful or should be deleted.\n\nvice, versus. See instead of, rather than, vice, versus.\nvirtual. See actual, real, virtual.\n\nvirtually. See qualifiers.\nway, ways. Use way: “She was a long way from home.”\n\nweapon, weapons. Both singular and plural forms are acceptable as modifiers, though the singular\n(weapon) Is preferred in most instances, especially when using weapons would duplicate the s sound\nin both modifier and word modified: for example, nuclear weapon storage rather than nuclear weapons\n\nstorage; chemical and biological weapon problems rather than chemical and biological weapons problems.\nwebsite. See cite, sight, site.\n\nwhere, in which, for which. Because where is associated with locations, in which and for which are bet-\nter choices than where when the context of a passage has nothing to do with a place or places. “In other\ncases, where U.S. involvement is not a factor, the working group recommends....” would be better\nwritten as “In other cases, in which U.S. involvement is not a factor, the working group recommends...”\nSimilarly, “individuals involved in special assignments, where overtime requirements are likely to exist,\nshould....” would be better as “individuals involved in special assignments, for which overtime require-\nments are likely to exist, should...”\n\nwhether. See if, whether.\nwhich, who. See that, which, who.\n\nwhile. See although, though, even though, while.\n\nwith. Avoid using with as a conjunction similar to and. For example, write “Attention has focused on\nmaritime security, and the president has signed an order to create a coast guard” instead of “Attention has\nfocused on maritime security, with the president signing an order to create a coast guard.”\n\nwithin. See in, within.\n\n112",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2176,
+    "total_tokens": 5503,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 321.2760314941406
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 23.02,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    124,
+    125,
+    126
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

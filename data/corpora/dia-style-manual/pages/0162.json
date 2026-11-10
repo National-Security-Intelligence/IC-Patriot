@@ -1,0 +1,108 @@
+{
+  "pdf_page": 162,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column body with heading, bulleted list, section heading, subsection, sidebar box on right, and vertical margin tab on right edge; header top right, footer page number bottom center, footer mark bottom right.",
+  "text": "UNC ASSIFIED\n\nCHAPTER 7: Spelling and Compounding\nThe spelling and compounding list that makes up the bulk of this chapter combines preferred spell-\nings (when alternative spellings exist) and spellings for compound words in their various functions in a sentence (as nouns, verbs, adjectives, unit modifiers, and so on). These words are combined into a single list with more than 10,000 entries.\n\nThe word list can help with the following types of spelling decisions:\n\n• Choosing between alternative spellings. (Should you use analog or analogue?)\n• Determining whether to double the consonant at the end of a word when you add a suffix. (Should you use canceled or cancelled?)\n• Determining whether to use an anglicized spelling of the plural of a Latin word or the Latin spelling. (Should you use forums or fora as the plural of forum?)\n• Choosing between possible spellings for a compound word or phrase: as two (or more) words, with a hyphen (or hyphens), or solid as a single word. (Should you use time consuming, time-con-suming, or timeconsuming?)\n\nThe following guidance includes points that cannot be covered adequately by entries in a word list. In addition, spelling and compounding rules are provided for users who need to understand the logic applied in the choices in the word list, especially for compounding.\n\nSpelling Rules\nGeographic Names\nThe authority for spellings of place names is the U.S. Board on Geographic Names (BGN). The National Geospatial-Intelligence Agency provides a text-based BGN search function on JWICS at <http://names.nga.ic.gov/namesgaz/> and on NIPRNET at <http://geonames.nga.mil/namesgaz/>. Another useful source is The World Factbook.\n\nThe National Geospatial-Intelligence Agency's Geographic Names Server reflects foreign place names sanctioned by the BGN. This database provides \"Approved\" spellings (which generally have diacritics and often special endings for some names), \"Variants\" (which normally will include a spelling without the diacritical marks), and, when they exist, \"Conventional\" spellings (which reflect the spelling commonly used in English).\n\nDiacritical Marks\nAlthough diacritical marks appear in the place names on some maps and sometimes in The World Factbook, we generally will not use them in text for intelligence publications. Diacritical marks indicate phonetic distinctions, whereas writing for which precise pronunciation is not particularly important normally uses conventional, commonly used spellings instead.\n\nNumerous spellings typically come up in a BGN search for a place name. Check the \"Feature Designation\" column first; \"primary administrative division\" generally indicates a province or governorate, and \"populated place\" indicates a city or town. In the appropriate row, look for either the \"Conventional\" or the \"Approved\" spelling.\n\n• If the search result shows a \"Conventional\" spelling for a place name, we generally will use that spelling. Thus, instead of Moskva, the \"Approved\" spelling, use the \"Conventional\" name of Moscow. Instead of the \"Approved\" spelling for North Korea's capital—P'yŏngyang—use the \"Conventional\" spelling of Pyongyang.\n• When an \"Approved\" spelling has diacritical marks, use that spelling without the diacritics. Thus, instead of Islāmabād, the \"Approved Short\" spelling for the capital territory in Pakistan, use Islamabad. Do not confuse apostrophes with diacritical marks; retain the apostrophe in place names such as N'Djamena.\n\nSpelling and\nCompounding\n\n149\nUNC ASSIFIED",
+  "word_count": 533,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 534,
+      "token_recall": 0.9531835205992509,
+      "token_precision": 0.9549718574108818,
+      "missing_tokens": {
+        "d": 3,
+        "lntelligence": 2,
+        "assif": 1,
+        "i0": 1,
+        "onologue": 1,
+        "concelled": 1,
+        "fonxns": 1,
+        "fore": 1,
+        "foctbook": 1,
+        "placedatabase": 1,
+        "faabook": 1,
+        "dlstlnctlons": 1,
+        "partiojlarly": 1,
+        "spetlng": 1,
+        "speling": 1,
+        "nort": 1,
+        "h": 1,
+        "ydngyong": 1,
+        "spelfing": 1,
+        "l": 1,
+        "assi": 1,
+        "f": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 531,
+      "token_recall": 0.9811676082862524,
+      "token_precision": 0.9774859287054409,
+      "missing_tokens": {
+        "assif": 2,
+        "d": 1,
+        "nationai": 1,
+        "ina": 1,
+        "yéngyang": 1,
+        "spelting": 1,
+        "iskamabad": 1,
+        "isamabad": 1,
+        "fd": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIF D\n\n\n\nCHAPTER 7: Spelling and Compounding\nThe spelling and compounding list that makes up the bulk of this chapter combines preferred spell-\nings (when alternative spellings exist) and spellings for compound words in their various functions in\na sentence (as nouns, verbs, adjectives, unit modifiers, and so on). These words are combined into a\nsingle list with more than I0.000 entries.\nThe word list can help with the following types of spelling decisions:\n• Choosing between alternative spellings. (Should you use analog or onologue?)\n• Determining whether to double the consonant at the end of a word when you add a suffix. (Should\n  you use canceled or concelled?)\n• Determining whether to use an anglicized spelling of the plural of a Latin word or the Latin spelling.\n  (Should you use fonxns or fore as the plural of forum?)\n• Choosing between possible spellings for a compound word or phrase: as two (or more) words,\n  with a hyphen (or hyphens). or solid as a single word. (Should you use time consuming. time-con-\n  suming, or timeconsuming?)\nThe following guidance includes points that cannot be covered adequately by entries in a word list.\nIn addition, spelling and compounding rules are provided for users who need to understand the logic\napplied in the choices in the word list, especially for compounding.\n\nSpelling Rules\nGeographic Names\nThe authority for spellings of place names is the U.S. Board on Geographic Names (BGN). The\nNational Geospatial-lntelligence Agency provides a text-based BGN search function on JWICS at\n<http://names.nga.ic.gov/namesgaz/> and on NIPRNET at <http://geonames.nga.mil/namesgaz/>.\nAnother useful source is The World Foctbook.\nThe National Geospatial-lntelligence Agency's\nGeographic Names Server reflects foreign                                                          Diacritical Marks\nplace names sanctioned by the BGN. This\n                                                  Although diacritical marks appear in the placedatabase provides \"Approved\" spellings                                             names on some maps and sometimes in The World\n(which generally have diacritics and often                                                     Faabook, we generally will not use them in text for\nspecial endings for some names), \"Variants\"                                                              intelligence publications. Diacritical marks indicate\n(which normally will include a spelling without      phonetic dlstlnctlons, whereas writing for which\nthe diacritical marks), and, when they exist.          precise pronunciation is not partiOJlarly important\n\"Conventional\" spellings (which reflect the         normally uses conventional, commonly used\nspelling commonly used in English).                     spellings Instead.\nNumerous spellings typically come up in a\nBGN search for a place name. Check the \"Feature Designation\" column first; \"primary administrative\ndivision\" generally indicates a province or governorate, and \"populated place\" indicates a city or\ntown. In the appropriate row, look for either the \"Conventional\" or the \"Approved\" spelling.\n •  If the search result shows a \"Conventional\" spelling for a place name. we generally will use that spelling.\n  Thus, instead of Moskva, the \"Approved\" spetlng, use the \"Conventional\" name of Moscow. Instead of the\n  \"Approved\" speling for Nort:h Korea's capital-P'ydngyong-use the \"Conventional\" spelling of Pyongyang.\n • When an \"Approved\" spelfing has diacritical marks, use that spelling without the diacritics. Thus, instead\n  of l~d. the \"Approved Short\" spelling for the capital territory in Pakistan, use Islamabad. Do not\n  confuse apostrophes with diacritical marks: retain the apostrophe In place names such as N'Djamena.\n\n\n\n\n\n                                                                                                    ASSI~  f D                                        149                              UNC",
+  "tesseract_ocr": "UNC ASSIF) D\n\nCHAPTER 7: Spelling and Compounding\n\nThe spelling and compounding list that makes up the bulk of this chapter combines preferred spell-\nings (when alternative spellings exist) and spellings for compound words in their various functions in\na sentence (as nouns, verbs, adjectives, unit modifiers, and so on). These words are combined into a\nsingle list with more than 10,000 entries.\n\nThe word list can help with the following types of spelling decisions:\n\n« Choosing between alternative spellings. (Should you use analog or analogue?)\n\n* Determining whether to double the consonant at the end of a word when you add a suffix. (Should\nyou use canceled or cancelled?)\n\n« Determining whether to use an anglicized spelling of the plural of a Latin word or the Latin spelling.\n(Should you use forums or fora as the plural of forum?)\n\n* Choosing between possible spellings for a compound word or phrase: as two (or more) words,\nwith a hyphen (or hyphens), or solid as a single word. (Should you use time consuming, time-con-\nsuming, or timeconsuming?)\n\nThe following guidance includes points that cannot be covered adequately by entries in a word list.\nIn addition, spelling and compounding rules are provided for users who need to understand the logic\napplied in the choices in the word list, especially for compounding.\n\nSpelling Rules\n\nGeographic Names\n\nThe authority for spellings of place names is the U.S. Board on Geographic Names (BGN). The\nNationai Geospatial-Intelligence Agency provides a text-based BGN search function on JWICS at\n<http: //names.nga.ic.gov/namesgaz/> and on NIPRNET at <http://geonames.nga.mil/namesgaz/>.\nAnother useful source is The World Factbook.\n\nThe National Geospatial-intelligence Agency's\nGeographic Names Server reflects foreign\nplace names sanctioned by the BGN. This\ndatabase provides “Approved” spellings\n(which generally have diacritics and often\n\nDiacritical Marks\n\nAlthough diacritical marks appear in the place\nnames on some maps and sometimes in The World\nFactbook, we generally will not use them in text for\n\nspecial endings for some names), “Variants” intelligence publications. Diacritical marks indicate\n(which normally will include a spelling without phonetic distinctions, whereas writing for which\nthe diacritical marks), and, when they exist, precise pronunciation is not particularly important\n“Conventional” spellings (which reflect the normally uses conventional, commonly used\nspelling commonly used in English). spellings instead.\n\nNumerous spellings typically come up ina\n\nBGN search for a place name. Check the “Feature Designation” column first; “primary administrative\ndivision” generally indicates a province or governorate, and “populated place” indicates a city or\ntown. In the appropriate row, look for either the “Conventional” or the “Approved” spelling.\n\n* If the search result shows a “Conventional” spelling for a place name, we generally will use that spelling.\nThus, instead of Moskva, the “Approved” spelling, use the “Conventional” name of Moscow. Instead of the\n“Approved” spelling for North Korea's capital—P ‘yéngyang—use the “Conventional” spelling of Pyongyang.\n\n* When an “Approved” spelting has diacritical marks, use that spelling without the diacritics. Thus, instead\nof iskamabad, the “Approved Short” spelling for the capital territory in Pakistan, use Isamabad. Do not\nconfuse apostrophes with diacritical marks; retain the apostrophe in place names such as N'Djamena.\n\n149 UNC. ASSIF FD",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1052,
+    "total_tokens": 4379,
+    "prompt_tokens_details": {
+      "cached_tokens": 3200
+    },
+    "neurons": 119.97270965576172
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 374.47,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    160,
+    161,
+    162
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNC ASSIFIED\n\nCHAPTER 7: Spelling and Compounding\nThe spelling and compounding list that makes up the bulk of this chapter combines preferred spell-ings (when alternative spellings exist) and spellings for compound words in their various functions in a sentence (as nouns, verbs, adjectives, unit modifiers, and so on). These words are combined into a single list with more than 10,000 entries.\n\nThe word list can help with the following types of spelling decisions:\n\n• Choosing between alternative spellings. (Should you use analog or analogue?)\n• Determining whether to double the consonant at the end of a word when you add a suffix. (Should you use canceled or cancelled?)\n• Determining whether to use an anglicized spelling of the plural of a Latin word or the Latin spelling. (Should you use forums or fora as the plural of forum?)\n• Choosing between possible spellings for a compound word or phrase: as two (or more) words, with a hyphen (or hyphens), or solid as a single word. (Should you use time consuming, time-con-suming, or timeconsuming?)\n\nThe following guidance includes points that cannot be covered adequately by entries in a word list. In addition, spelling and compounding rules are provided for users who need to understand the logic applied in the choices in the word list, especially for compounding.\n\nSpelling Rules\nGeographic Names\nThe authority for spellings of place names is the U.S. Board on Geographic Names (BGN). The National Geospatial-Intelligence Agency provides a text-based BGN search function on JWICS at <http://names.nga.ic.gov/namesgaz/> and on NIPRNET at <http://geonames.nga.mil/namesgaz/>. Another useful source is The World Factbook.\n\nThe National Geospatial-Intelligence Agency's Geographic Names Server reflects foreign place names sanctioned by the BGN. This database provides \"Approved\" spellings (which generally have diacritics and often special endings for some names), \"Variants\" (which normally will include a spelling without the diacritical marks), and, when they exist, \"Conventional\" spellings (which reflect the spelling commonly used in English).\n\nDiacritical Marks\nAlthough diacritical marks appear in the place names on some maps and sometimes in The World Factbook, we generally will not use them in text for intelligence publications. Diacritical marks indicate phonetic distinctions, whereas writing for which precise pronunciation is not particularly important normally uses conventional, commonly used spellings instead.\n\nNumerous spellings typically come up in a BGN search for a place name. Check the \"Feature Designation\" column first; \"primary administrative division\" generally indicates a province or governorate, and \"populated place\" indicates a city or town. In the appropriate row, look for either the \"Conventional\" or the \"Approved\" spelling.\n\n• If the search result shows a \"Conventional\" spelling for a place name, we generally will use that spelling. Thus, instead of Moskva, the \"Approved\" spelling, use the \"Conventional\" name of Moscow. Instead of the \"Approved\" spelling for North Korea's capital—P'yŏngyang—use the \"Conventional\" spelling of Pyongyang.\n• When an \"Approved\" spelling has diacritical marks, use that spelling without the diacritics. Thus, instead of Islāmabād, the \"Approved Short\" spelling for the capital territory in Pakistan, use Islamabad. Do not confuse apostrophes with diacritical marks; retain the apostrophe in place names such as N'Djamena.\n\nSpelling and\nCompounding\n\n149\nUNC ASSIFIED",
+  "before_proofread_text": "UNC ASSIFIED\n\nCHAPTER 7: Spelling and Compounding\nThe spelling and compounding list that makes up the bulk of this chapter combines preferred spell-ings (when alternative spellings exist) and spellings for compound words in their various functions in a sentence (as nouns, verbs, adjectives, unit modifiers, and so on). These words are combined into a single list with more than 10,000 entries.\n\nThe word list can help with the following types of spelling decisions:\n\n• Choosing between alternative spellings. (Should you use analog or analogue?)\n• Determining whether to double the consonant at the end of a word when you add a suffix. (Should you use canceled or cancelled?)\n• Determining whether to use an anglicized spelling of the plural of a Latin word or the Latin spelling. (Should you use forums or fora as the plural of forum?)\n• Choosing between possible spellings for a compound word or phrase: as two (or more) words, with a hyphen (or hyphens), or solid as a single word. (Should you use time consuming, time-con-suming, or timeconsuming?)\n\nThe following guidance includes points that cannot be covered adequately by entries in a word list. In addition, spelling and compounding rules are provided for users who need to understand the logic applied in the choices in the word list, especially for compounding.\n\nSpelling Rules\nGeographic Names\nThe authority for spellings of place names is the U.S. Board on Geographic Names (BGN). The National Geospatial-Intelligence Agency provides a text-based BGN search function on JWICS at <http://names.nga.ic.gov/namesgaz/> and on NIPRNET at <http://geonames.nga.mil/namesgaz/>. Another useful source is The World Factbook.\n\nThe National Geospatial-Intelligence Agency's Geographic Names Server reflects foreign place names sanctioned by the BGN. This database provides \"Approved\" spellings (which generally have diacritics and often special endings for some names), \"Variants\" (which normally will include a spelling without the diacritical marks), and, when they exist, \"Conventional\" spellings (which reflect the spelling commonly used in English).\n\nDiacritical Marks\nAlthough diacritical marks appear in the place names on some maps and sometimes in The World Factbook, we generally will not use them in text for intelligence publications. Diacritical marks indicate phonetic distinctions, whereas writing for which precise pronunciation is not particularly important normally uses conventional, commonly used spellings instead.\n\nNumerous spellings typically come up in a BGN search for a place name. Check the \"Feature Designation\" column first; \"primary administrative division\" generally indicates a province or governorate, and \"populated place\" indicates a city or town. In the appropriate row, look for either the \"Conventional\" or the \"Approved\" spelling.\n\n• If the search result shows a \"Conventional\" spelling for a place name, we generally will use that spelling. Thus, instead of Moskva, the \"Approved\" spelling, use the \"Conventional\" name of Moscow. Instead of the \"Approved\" spelling for North Korea's capital—P'yŏngyang—use the \"Conventional\" spelling of Pyongyang.\n• When an \"Approved\" spelling has diacritical marks, use that spelling without the diacritics. Thus, instead of Islāmabād, the \"Approved Short\" spelling for the capital territory in Pakistan, use Islamabad. Do not confuse apostrophes with diacritical marks; retain the apostrophe in place names such as N'Djamena.\n\nSpelling and\nCompounding\n\n149\nUNC ASSIFIED",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "combines preferred spell-ings",
+        "new": "combines preferred spell-\nings",
+        "reason": "The image shows the word broken across lines as 'spell-' at the end of the line and 'ings' at the start of the next."
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 7460,
+      "completion_tokens": 136,
+      "total_tokens": 7596,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 213.15928649902344
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

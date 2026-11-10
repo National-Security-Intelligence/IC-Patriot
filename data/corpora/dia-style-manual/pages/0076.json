@@ -1,0 +1,97 @@
+{
+  "pdf_page": 76,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with a right-margin vertical sidebar; header at top right, footer at bottom.",
+  "text": "UNC ASSIFI [ILLEGIBLE]\n\nA'amal Al Nashi Transportation Est.          A M Al Khorafi Est.\nAl-Arabiyah [television network]          Al Jazeera [television network]\nAl-Furat [television network]          Al-Furat [newspaper]\n\nArabic Names Occurring Within Sentences. When an Arabic name with al- as part of the name begins a sentence, the first letter of al- must be capitalized. However, when a name with al- as part of the name occurs within a sentence, keep the al- in its lowercase form. Of course, if Al has ini-tial capitalization, as in a place name, the Al will have initial capitalization whether it begins a sentence or occurs within the sentence.\n\n     Al-Qaida in Iraq had maintained a presence since....\n     When al-Qaida in Iraq sent fighters into....\n     Operations in Al Basrah began during....\n\nArabic Names in Titles or Headings. When an Arabic name with al- as part of the name appears in a title or heading, keep the al- in lowercase form unless the name begins the title/heading or appears immediately after a colon that connects a subtitle/subheading to a main title/heading:\n\n     Al-Qaida in the Arabian Peninsula Resizing Its Forces in the South\n     A Volatile South: Al-Qaida in the Arabian Peninsula Resizing Its Forces\n     Iraqi Government Operations Against al-Qaida Fighters\n\nOrganized Bodies\nGovernmental Bodies\nCapitalize the proper name of a national governmental body as well as the shortened form of the proper name. Use lowercase for generic equivalents of the proper names and for shortened forms of the names of administrative bodies.\n\n     the U.S. Congress; the Congress; a congressional delegation\n     the British Parliament; the Parliament; the British legislature\n     the Colombian Congress; the Congress; the Colombian legislature; the Colombian parliament\n     the Icelandic Althing; the Icelandic parliament; the Icelandic legislature\n     the Ecuadorian National Congress; the Congress; the legislature\n     the Austrian Federal Assembly; the congress; the parliament\n     but   the Pakistani Ministry of Law and Justice; the ministry\n               the Mexican National Public Safety Council; the council\n\nUse lowercase for government (except U.S. Government) or its equivalent and for administration.\n\n     the U.S. Government; the British government; the government of Italy;\n     the national government; the Brown\n     government; the government; the Obama\n     administration; the administration\n\nFor the United States only, use initial capital-ization for Cabinet.\n\n     the U.S. Cabinet; President Obama's\n     Cabinet; the Cabinet\n\n[Sidebar]\nCapitalization\nParliament\nCapitalize Parliament if it is the actual name of a country's legislature, but use lowercase parliament if the legislature actually has a different name. Check The World Factbook if you are uncertain about a legislature's proper name.\n\n63          UNC ASSIFI [ILLEGIBLE]",
+  "word_count": 431,
+  "review_required": true,
+  "review_flags": [
+    "illegible_text",
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 427,
+      "token_recall": 0.9601873536299765,
+      "token_precision": 0.951276102088167,
+      "missing_tokens": {
+        "aj": 4,
+        "networic": 2,
+        "asslf": 1,
+        "khorafl": 1,
+        "n": 1,
+        "netweric": 1,
+        "furot": 1,
+        "bas": 1,
+        "rah": 1,
+        "8odies": 1,
+        "administrotion": 1,
+        "ajrliament": 1,
+        "afor": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 421,
+      "token_recall": 0.9714964370546318,
+      "token_precision": 0.9489559164733179,
+      "missing_tokens": {
+        "ol": 2,
+        "5": 2,
+        "amai": 1,
+        "ai": 1,
+        "ot": 1,
+        "ties": 1,
+        "4": 1,
+        "legist": 1,
+        "lly": 1,
+        "assif": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSlf'   )\n\n\n\n\n    A'amal Al Nashi Transportation Est.      A M Al Khorafl Est.\n    Al-Arabiyah [television networic]         N Jazeera [television netweric]\n    Al-Furat [television networic)                       AJ-Furot [newspaper]\nArabic Names Occurring Within Sentences. When an Arabic name with al- as part of the\nname begins a sentence, the first letter of aJ. must be capitalized. However, when a name with al- as\npart of the name occurs within a sentence, keep the al- in its lowercase form. Of course. if AJ has ini-\ntial capitalization. as in a place name, the AJ will have initial capitalization whether it begins a sentence\nor occurs within the sentence.\n   Al-Qaida in Iraq had maintained a presence since ....\n  When al-Qaida in Iraq sent fighters into ... .\n   Operations in Al Bas rah began during ... .\n\nArabic Names in Titles or Headings. When an Arabic name with al- as part of the name\nappears in a title or heading, keep the al- in lowercase form unless the name begins the title/heading\nor appears immediately after a colon that connects a subtitle/subheading to a main title/heading:\n   Al-Qaida in the Arabian Peninsula Resizing Its Forces in the South\n  A Volatile South: Al-Qaida in the Arabian Peninsula Resizing Its Forces\n    Iraqi Government Operations Against al-Qaida Fighters\n\nOrganized Bodies\nGovernmental 8odies\nCapitalize the proper name of a national governmental body as well as the shortened form of the\nproper name. Use lowercase for generic equivalents of the proper names and for shortened forms\nof the names of administrative bodies.\n   the U.S. Congress; the Congress; a congressional delegation\n   the British Parliament; the Parliament; the British legislature\n   the Colombian Congress; the Congress; the Colombian legislature; the Colombian parliament\n    the Icelandic Althing; the Icelandic parliament; the Icelandic legislature\n    the Ecuadorian National Congress; the Congress; the legislature\n    the Austrian Federal Assembly; the congress; the parliament\n    but  the Pakistani Ministry of law and Justice; the ministry\n        the Mexican National Public Safety Council; the council\nUse lowercase for government (except U.S. Government) or its equivalent and for administrotion.\n    the U.S. Government; the British government; the government of Italy;\n    the national government; the Brown\n   government; the government; the Obama\n    administration; the administration               Parliament\n                                                           Capitalize AJrliament if it is the actual name of aFor the United States only, use initial capital-                                                        country's legislature, but use lowercase parliament\nization for Cabinet.                                                                              if the legislature actually has a different name.\n    the U.S. Cabinet; President Obama's           Check The World Factbook if you are uncertain\n    Cabinet; the Cabinet                          about a legislature's proper name.\n\n\n\n\n\n                                       63                              UNC ASSIFI   )",
+  "tesseract_ocr": "A‘amal Al Nashi Transportation Est. AMAI Khorafi Est.\nAl-Arabiyah [television network] Al Jazeera [television network]\nAl-Furat [television network] Al-Furat [newspaper]\n\nArabic Names Occurring Within Sentences. When an Arabic name with ol as part of the\nname begins a sentence, the first letter of ai- must be capitalized. However, when a name with ol- as\npart of the name occurs within a sentence, keep the ot in its lowercase form. Of course, if Al has ini-\ntial capitalization, as in a place name, the Al will have initial capitalization whether it begins a sentence\nor occurs within the sentence.\n\nAl-Qaida in Iraq had maintained a presence since....\nWhen al-Qaida in Iraq sent fighters into...\nOperations in Al Basrah began during....\n\nArabic Names in Titles or Headings. When an Arabic name with al as part of the name\nappears in a title or heading, keep the al- in lowercase form unless the name begins the title/heading\nor appears immediately after a colon that connects a subtitle/subheading to a main title/heading:\n\nAl-Qaida in the Arabian Peninsula Resizing Its Forces in the South\nA Volatile South: Al-Qaida in the Arabian Peninsula Resizing Its Forces\nIraqi Government Operations Against al-Qaida Fighters\n\nOrganized Bodies\n\nGovernmental Bodies\n\nCapitalize the proper name of a national governmental body as well as the shortened form of the\nproper name. Use lowercase for generic equivalents of the proper names and for shortened forms\nof the names of administrative bodies.\n\nthe U.S. Congress; the Congress: a congressional delegation\nthe British Parliament; the Parliament; the British legislature\nthe Colombian Congress; the Congress; the Colombian legislature; the Colombian parliament\nthe Icelandic Althing; the Icelandic parliament; the Icelandic legislature\nthe Ecuadorian National Congress; the Congress; the legislature\nthe Austrian Federal Assembly; the congress; the parliament\nbut the Pakistani Ministry of Law and justice; the ministry\nthe Mexican National Public Safety Council; the council\n\nUse lowercase for government (except U.S. Government) or its equivalent and for administration.\n\nthe U.S. Government: the British government; the government of Italy;\n\nthe national government; the Brown\n\ngovernment; the government; the Obama\n\nadministration; the administration Parliament\n\nCapitalize Parliament if it is the actual name of a\n\nFor the United States only, use initial capital- \"5 ties 4\n\nization for Cabinet. if the legist lly has a different {\nthe U.S. Cabinet; President Obama's Check The World Factbook If you are uncertain\nCabinet; the Cabinet about a legislature's proper name.\n\n63\n\nUNC ASSIF >\n\nUNC ASSIFI 5",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2142,
+    "total_tokens": 5469,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 317.5669250488281
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 21.48,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    76,
+    77,
+    78
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "initial": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 7682,
+      "completion_tokens": 200,
+      "total_tokens": 7882,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 226.1956329345703
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

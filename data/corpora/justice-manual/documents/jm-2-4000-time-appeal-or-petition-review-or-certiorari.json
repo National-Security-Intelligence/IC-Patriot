@@ -1,0 +1,234 @@
+{
+  "id": "jm-2-4000-time-appeal-or-petition-review-or-certiorari",
+  "title": "2-4.000 - Time To Appeal Or Petition For Review Or Certiorari: Criminal and Civil Cases",
+  "source_url": "https://www.justice.gov/jm/jm-2-4000-time-appeal-or-petition-review-or-certiorari",
+  "retrieved_at_utc": "2026-11-10T00:54:06.046610+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "4a2251520897ef5e7b83ff09e0f7551b482fd4c616872c2e9f4a3b196f0efa2f",
+  "raw_file": "raw/jm-2-4000-time-appeal-or-petition-review-or-certiorari.html",
+  "http_last_modified": "Sun, 08 Nov 2026 04:14:17 GMT",
+  "sections": [
+    {
+      "heading": "2-4.000 - Time To Appeal Or Petition For Review Or Certiorari: Criminal and Civil Cases",
+      "section_id": "2-4.000",
+      "source_url": "https://www.justice.gov/jm/jm-2-4000-time-appeal-or-petition-review-or-certiorari",
+      "blocks": [
+        "2-4.110\tCriminal Cases—Appeal by Government\n2-4.112\tCriminal Cases—Appeal by Defendant\n2-4.113\tCriminal Cases—Rehearing in Court of Appeals\n2-4.114\tCriminal Cases—Petitions for Writs of Certiorari\n2-4.121\tCriminal Cases—Collateral Relief—28 U.S.C. § 2255 and Habeas Corpus\n2-4.122\tCriminal Cases—Other\n2-4.123\tCriminal Cases—Mandamus\n2-4.211\tCivil Cases—Supreme Court Petitions for Certiorari\n2-4.212\tCivil Cases—Direct Appeals to the Supreme Court\n2-4.220\tCivil Cases—Appeals to Court of Appeals\n2-4.221\tCivil Cases—Appeals to the Federal Circuit from District Courts\n2-4.222\tCivil Cases—Cross-Appeals"
+      ],
+      "parent_section_heading": "2-4.000 - Time To Appeal Or Petition For Review Or Certiorari: Criminal and Civil Cases",
+      "source_update_notes": []
+    },
+    {
+      "heading": "2-4.110 - Criminal Cases—Appeal by Government",
+      "section_id": "2-4.110",
+      "source_url": "https://www.justice.gov/jm/jm-2-4000-time-appeal-or-petition-review-or-certiorari",
+      "blocks": [
+        "Criminal appeals by the government under 18 U.S.C. § 3731 must be taken within 30 days after entry of the judgment or order appealed from. See Fed. FRAP  App.  4(b). If the government seeks reconsideration of the adverse ruling within the 30-day period after the entry of the judgment or order, the 30-day period for filing the notice of appeals runs from the date of the entry of the order denying reconsideration. See United States v. Dieter , 429 U.S. 6 (1976).",
+        "If the appeal is from an order suppressing or excluding evidence or requiring the return of seized property in a criminal proceeding, the \"United States Attorney\" must certify to the district court \"that the appeal is not taken for purpose of delay and that the evidence is a substantial proof of a fact material in the proceeding.\" 18 U.S.C. § 3731 ¶ 2. The certification should be filed with the notice of appeal and it should be signed by the United States Attorney personally, or, if he or she is unavailable, by the attorney designated to act in his or her stead.",
+        "[updated July 2018]"
+      ],
+      "parent_section_heading": "2-4.110 - Criminal Cases—Appeal by Government",
+      "source_update_notes": [
+        "[updated July 2018]"
+      ]
+    },
+    {
+      "heading": "2-4.112 - Criminal Cases—Appeal by Defendant",
+      "section_id": "2-4.112",
+      "source_url": "https://www.justice.gov/jm/jm-2-4000-time-appeal-or-petition-review-or-certiorari",
+      "blocks": [
+        "Appeals by a convicted defendant must be taken within 14 days after entry of the judgment appealed from, unless a timely motion for new trial has been made—in which case an appeal may be taken within 14 days after entry of an order denying the motion. This time may be extended up to 30 days on a showing of excusable neglect. See Fed. R. App. P. 4(b).",
+        "[updated July 2018]"
+      ],
+      "parent_section_heading": "2-4.112 - Criminal Cases—Appeal by Defendant",
+      "source_update_notes": [
+        "[updated July 2018]"
+      ]
+    },
+    {
+      "heading": "2-4.113 - Criminal Cases—Rehearing in Court of Appeals",
+      "section_id": "2-4.113",
+      "source_url": "https://www.justice.gov/jm/jm-2-4000-time-appeal-or-petition-review-or-certiorari",
+      "blocks": [
+        "The time to petition for rehearing in courts of appeals generally is 14 days. See Fed. R. App. P.  40(a)(1). But see 11th Cir. R. 40-3 (a petition for rehearing must be filed within 21 days of entry of judgment in non-civil appeals); D.C. Cir. R. 35 (in all cases in which the United States is a party, the time within which any party may seek panel rehearing or rehearing en banc is 45 days after entry of judgment). If the United States attorney seeks to petition for rehearing en banc, a 30-day extension beyond the 14-day period should be requested in order for the request to be considered in the Department and for the Solicitor General to authorize a petition for rehearing en banc. See Fed. R. App. P. 26(b); 35; 40(a). Circuits differ in how quickly they rule on extension requests and how likely they are to grant such extensions.",
+        "[updated July 2018]"
+      ],
+      "parent_section_heading": "2-4.113 - Criminal Cases—Rehearing in Court of Appeals",
+      "source_update_notes": [
+        "[updated July 2018]"
+      ]
+    },
+    {
+      "heading": "2-4.114 - Criminal Cases—Petitions for Writs of Certiorari",
+      "section_id": "2-4.114",
+      "source_url": "https://www.justice.gov/jm/jm-2-4000-time-appeal-or-petition-review-or-certiorari",
+      "blocks": [
+        "Petitions for writs of certiorari to the Supreme Court by either party in a criminal case must be filed within 90 days after entry of judgment, but this time may be extended for a period not exceeding 60 days for good cause shown, provided the extension is requested at least 10 full days before the petition is otherwise due. See Rules 13.1, 13.5, Rules of the Supreme Court.",
+        "[updated July 2018]"
+      ],
+      "parent_section_heading": "2-4.114 - Criminal Cases—Petitions for Writs of Certiorari",
+      "source_update_notes": [
+        "[updated July 2018]"
+      ]
+    },
+    {
+      "heading": "2-4.121 - Criminal Cases—Collateral Relief—28 U.S.C. § 2255 and Habeas Corpus",
+      "section_id": "2-4.121",
+      "source_url": "https://www.justice.gov/jm/jm-2-4000-time-appeal-or-petition-review-or-certiorari",
+      "blocks": [
+        "Proceedings under 28 U.S.C. § 2255 and habeas corpus are treated as independent proceedings subject to the rules for civil cases for the purpose of computing time to appeal under the rules. This means that the time to appeal from the district court to the court of appeals is 60 days and the time to petition for a writ of certiorari is 90 days. See 28 U.S.C. § 2101(c); Rule 20.2, Rules of the Supreme Court.",
+        "[updated July 2018]"
+      ],
+      "parent_section_heading": "2-4.121 - Criminal Cases—Collateral Relief—28 U.S.C. § 2255 and Habeas Corpus",
+      "source_update_notes": [
+        "[updated July 2018]"
+      ]
+    },
+    {
+      "heading": "2-4.122 - Criminal Cases—Other",
+      "section_id": "2-4.122",
+      "source_url": "https://www.justice.gov/jm/jm-2-4000-time-appeal-or-petition-review-or-certiorari",
+      "blocks": [
+        "Other forms of relief, such as an application for a writ of error coram nobis, a motion to correct an illegal sentence, or a motion for a new trial based on newly discovered evidence, are deemed to be made in the criminal case, and are therefore subject to the time limitations for criminal cases set forth above.",
+        "[updated July 2018]"
+      ],
+      "parent_section_heading": "2-4.122 - Criminal Cases—Other",
+      "source_update_notes": [
+        "[updated July 2018]"
+      ]
+    },
+    {
+      "heading": "2-4.123 - Criminal Cases—Mandamus",
+      "section_id": "2-4.123",
+      "source_url": "https://www.justice.gov/jm/jm-2-4000-time-appeal-or-petition-review-or-certiorari",
+      "blocks": [
+        "While there are no statutory time limits on filing a petition for mandamus authorized by the Solicitor General, such petition should be filed within a 30-day period from the entry of the order from which relief is sought. The timeliness of mandamus is usually measured under the doctrine of laches.",
+        "[updated July 2018]"
+      ],
+      "parent_section_heading": "2-4.123 - Criminal Cases—Mandamus",
+      "source_update_notes": [
+        "[updated July 2018]"
+      ]
+    },
+    {
+      "heading": "2-4.211 - Civil Cases—Supreme Court Petitions for Certiorari",
+      "section_id": "2-4.211",
+      "source_url": "https://www.justice.gov/jm/jm-2-4000-time-appeal-or-petition-review-or-certiorari",
+      "blocks": [
+        "In all civil cases, petitions for writs of certiorari in cases to be taken to the Supreme Court from courts of appeals or from state courts must be filed within 90 days after the entry of judgment. See 28 U.S.C. §§ 1254, 1257, and 2101(c).",
+        "[updated July 2018]"
+      ],
+      "parent_section_heading": "2-4.211 - Civil Cases—Supreme Court Petitions for Certiorari",
+      "source_update_notes": [
+        "[updated July 2018]"
+      ]
+    },
+    {
+      "heading": "2-4.212 - Civil Cases—Direct Appeals to the Supreme Court",
+      "section_id": "2-4.212",
+      "source_url": "https://www.justice.gov/jm/jm-2-4000-time-appeal-or-petition-review-or-certiorari",
+      "blocks": [
+        "Direct appeal to the Supreme Court is the appropriate avenue of review of decisions of three-judge courts granting or denying an injunction. See 28 U.S.C. § 1253. The time for appealing a decision under 28 U.S.C. § 1253 holding unconstitutional an Act of Congress is 30 days. 28 U.S.C. § 2101(a). The time for the filing of other direct appeals in the Supreme Court is either 30 or 60 days. See 28 U.S.C. § 2101(b). However, special statutes that authorize direct appeals to the Supreme Court (see below) may specify shorter appeal periods.",
+        "If a United States Attorney is working on a case in which a three-judge district court is convened, it is important to maintain close contact with the appropriate division to determine how to proceed in the event of an adverse judgment, or an appeal by an opposing party from a favorable judgment.",
+        "From time to time Congress provides for direct Supreme Court review of district court judgments in a particular kind of case. See, e.g. , 47 U.S.C. § 555(c)(2) (Cable Act); 2 U.S.C. § 692(b) (Line Item Veto Act). If the United States Attorney is working on a case in which direct appeal to the Supreme Court is provided for by statute, the United States Attorney should consult closely with the appellate section of the appropriate division as to how to proceed after judgment is entered by the district court.",
+        "[updated July 2018]"
+      ],
+      "parent_section_heading": "2-4.212 - Civil Cases—Direct Appeals to the Supreme Court",
+      "source_update_notes": [
+        "[updated July 2018]"
+      ]
+    },
+    {
+      "heading": "2-4.220 - Civil Cases—Appeals to Court of Appeals",
+      "section_id": "2-4.220",
+      "source_url": "https://www.justice.gov/jm/jm-2-4000-time-appeal-or-petition-review-or-certiorari",
+      "blocks": [
+        "Appeals generally in civil actions, in which the United States or an officer or agency thereof is a party (including cases in which an officer of the United States is sued in his individual capacity), from judgments of the district courts to the courts of appeals, must be taken within 60 days after entry of the judgment or decree appealed from. See 28 U.S.C. § 2107; Rule 4(a)(1), Fed. R. App. P. In cases where the government is representing a non-government individual, such as a veteran, the 30-day time for appeal applicable to non-government parties, 28 U.S.C. § 2107; Fed. R. App. P. 4(a)(1), applies and should be followed.",
+        "[updated July 2018]"
+      ],
+      "parent_section_heading": "2-4.220 - Civil Cases—Appeals to Court of Appeals",
+      "source_update_notes": [
+        "[updated July 2018]"
+      ]
+    },
+    {
+      "heading": "2-4.221 - Civil Cases—Appeals to the Federal Circuit from District Courts",
+      "section_id": "2-4.221",
+      "source_url": "https://www.justice.gov/jm/jm-2-4000-time-appeal-or-petition-review-or-certiorari",
+      "blocks": [
+        "In some instances, a judgment of a district court is appealable only to the United States Court of Appeals for the Federal Circuit. See 28 U.S.C. § 1292(c), (d)(4); 1295(a). This includes all civil actions arising under the patent laws, 28 U.S.C. § 1295(a)(1), a category that has been held to include challenges to rules and decisions of the Patent and Trademark Office.  The United States Attorney should be particularly alert to the provisions of 28 U.S.C. § 1295(a)(2), pursuant to which a case in which the district court's jurisdiction is based in whole or in part on the Little Tucker Act (28 U.S.C. § 1346(a)(2)), must be appealed to the Federal Circuit. Little Tucker Act cases are those in which there is a non-tort claim for money damages not exceeding $10,000. If the United States Attorney has a case in which there is a claim for money damages not exceeding $10,000, the United States Attorney should consult with the appropriate division before a notice of appeal is filed.",
+        "If a plaintiff files a suit for money damages in excess of $10,000, the United States Attorney should consult with the appropriate division about seeking a transfer of the case to the Court of Federal Claims under 28 U.S.C. § 1631. An order granting or denying, in whole or in part, a motion to transfer to the Court of Federal Claims is immediately appealable as of right to the Federal Circuit. 28 U.S.C. § 1292(d)(4).",
+        "[updated July 2018]"
+      ],
+      "parent_section_heading": "2-4.221 - Civil Cases—Appeals to the Federal Circuit from District Courts",
+      "source_update_notes": [
+        "[updated July 2018]"
+      ]
+    },
+    {
+      "heading": "2-4.222 - Civil Cases—Cross-Appeals",
+      "section_id": "2-4.222",
+      "source_url": "https://www.justice.gov/jm/jm-2-4000-time-appeal-or-petition-review-or-certiorari",
+      "blocks": [
+        "In all civil cases in which the United States or an officer or agency thereof is a party, if a timely notice of appeal is filed by any other party in the case, a notice of appeal (cross-appeal) by the United States, or officer or agency thereof, may be filed within 14 days of the filing of the first notice of appeal or within the time otherwise prescribed for appeal (60 days from the entry of the judgment), whichever expires last ( Fed. R. App. P.  4(a)(3)). If the United States Attorney believes that a cross-appeal should be pursued, the United States Attorney should forward his or her recommendation to the appellate section of the appropriate division in the same manner as required for all other appeals.",
+        "[updated July 2018]"
+      ],
+      "parent_section_heading": "2-4.222 - Civil Cases—Cross-Appeals",
+      "source_update_notes": [
+        "[updated July 2018]"
+      ]
+    }
+  ],
+  "outgoing_references": [
+    {
+      "text": "2-4.110",
+      "url": "https://www.justice.gov/jm/jm-2-4000-time-appeal-or-petition-review-or-certiorari#2-4.110"
+    },
+    {
+      "text": "2-4.112",
+      "url": "https://www.justice.gov/jm/jm-2-4000-time-appeal-or-petition-review-or-certiorari#2-4.112"
+    },
+    {
+      "text": "2-4.113",
+      "url": "https://www.justice.gov/jm/jm-2-4000-time-appeal-or-petition-review-or-certiorari#2-4.113"
+    },
+    {
+      "text": "2-4.114",
+      "url": "https://www.justice.gov/jm/jm-2-4000-time-appeal-or-petition-review-or-certiorari#2-4.114"
+    },
+    {
+      "text": "2-4.121",
+      "url": "https://www.justice.gov/jm/jm-2-4000-time-appeal-or-petition-review-or-certiorari#2-4.121"
+    },
+    {
+      "text": "2-4.122",
+      "url": "https://www.justice.gov/jm/jm-2-4000-time-appeal-or-petition-review-or-certiorari#2-4.122"
+    },
+    {
+      "text": "2-4.123",
+      "url": "https://www.justice.gov/jm/jm-2-4000-time-appeal-or-petition-review-or-certiorari#2-4.123"
+    },
+    {
+      "text": "2-4.211",
+      "url": "https://www.justice.gov/jm/jm-2-4000-time-appeal-or-petition-review-or-certiorari#2-4.211"
+    },
+    {
+      "text": "2-4.212",
+      "url": "https://www.justice.gov/jm/jm-2-4000-time-appeal-or-petition-review-or-certiorari#2-4.212"
+    },
+    {
+      "text": "2-4.220",
+      "url": "https://www.justice.gov/jm/jm-2-4000-time-appeal-or-petition-review-or-certiorari#2-4.220"
+    },
+    {
+      "text": "2-4.221",
+      "url": "https://www.justice.gov/jm/jm-2-4000-time-appeal-or-petition-review-or-certiorari#2-4.221"
+    },
+    {
+      "text": "2-4.222",
+      "url": "https://www.justice.gov/jm/jm-2-4000-time-appeal-or-petition-review-or-certiorari#2-4.222"
+    }
+  ],
+  "text": "2-4.000 - Time To Appeal Or Petition For Review Or Certiorari: Criminal and Civil Cases\n\n2-4.110\tCriminal Cases—Appeal by Government\n2-4.112\tCriminal Cases—Appeal by Defendant\n2-4.113\tCriminal Cases—Rehearing in Court of Appeals\n2-4.114\tCriminal Cases—Petitions for Writs of Certiorari\n2-4.121\tCriminal Cases—Collateral Relief—28 U.S.C. § 2255 and Habeas Corpus\n2-4.122\tCriminal Cases—Other\n2-4.123\tCriminal Cases—Mandamus\n2-4.211\tCivil Cases—Supreme Court Petitions for Certiorari\n2-4.212\tCivil Cases—Direct Appeals to the Supreme Court\n2-4.220\tCivil Cases—Appeals to Court of Appeals\n2-4.221\tCivil Cases—Appeals to the Federal Circuit from District Courts\n2-4.222\tCivil Cases—Cross-Appeals\n\n2-4.110 - Criminal Cases—Appeal by Government\n\nCriminal appeals by the government under 18 U.S.C. § 3731 must be taken within 30 days after entry of the judgment or order appealed from. See Fed. FRAP  App.  4(b). If the government seeks reconsideration of the adverse ruling within the 30-day period after the entry of the judgment or order, the 30-day period for filing the notice of appeals runs from the date of the entry of the order denying reconsideration. See United States v. Dieter , 429 U.S. 6 (1976).\n\nIf the appeal is from an order suppressing or excluding evidence or requiring the return of seized property in a criminal proceeding, the \"United States Attorney\" must certify to the district court \"that the appeal is not taken for purpose of delay and that the evidence is a substantial proof of a fact material in the proceeding.\" 18 U.S.C. § 3731 ¶ 2. The certification should be filed with the notice of appeal and it should be signed by the United States Attorney personally, or, if he or she is unavailable, by the attorney designated to act in his or her stead.\n\n[updated July 2018]\n\n2-4.112 - Criminal Cases—Appeal by Defendant\n\nAppeals by a convicted defendant must be taken within 14 days after entry of the judgment appealed from, unless a timely motion for new trial has been made—in which case an appeal may be taken within 14 days after entry of an order denying the motion. This time may be extended up to 30 days on a showing of excusable neglect. See Fed. R. App. P. 4(b).\n\n[updated July 2018]\n\n2-4.113 - Criminal Cases—Rehearing in Court of Appeals\n\nThe time to petition for rehearing in courts of appeals generally is 14 days. See Fed. R. App. P.  40(a)(1). But see 11th Cir. R. 40-3 (a petition for rehearing must be filed within 21 days of entry of judgment in non-civil appeals); D.C. Cir. R. 35 (in all cases in which the United States is a party, the time within which any party may seek panel rehearing or rehearing en banc is 45 days after entry of judgment). If the United States attorney seeks to petition for rehearing en banc, a 30-day extension beyond the 14-day period should be requested in order for the request to be considered in the Department and for the Solicitor General to authorize a petition for rehearing en banc. See Fed. R. App. P. 26(b); 35; 40(a). Circuits differ in how quickly they rule on extension requests and how likely they are to grant such extensions.\n\n[updated July 2018]\n\n2-4.114 - Criminal Cases—Petitions for Writs of Certiorari\n\nPetitions for writs of certiorari to the Supreme Court by either party in a criminal case must be filed within 90 days after entry of judgment, but this time may be extended for a period not exceeding 60 days for good cause shown, provided the extension is requested at least 10 full days before the petition is otherwise due. See Rules 13.1, 13.5, Rules of the Supreme Court.\n\n[updated July 2018]\n\n2-4.121 - Criminal Cases—Collateral Relief—28 U.S.C. § 2255 and Habeas Corpus\n\nProceedings under 28 U.S.C. § 2255 and habeas corpus are treated as independent proceedings subject to the rules for civil cases for the purpose of computing time to appeal under the rules. This means that the time to appeal from the district court to the court of appeals is 60 days and the time to petition for a writ of certiorari is 90 days. See 28 U.S.C. § 2101(c); Rule 20.2, Rules of the Supreme Court.\n\n[updated July 2018]\n\n2-4.122 - Criminal Cases—Other\n\nOther forms of relief, such as an application for a writ of error coram nobis, a motion to correct an illegal sentence, or a motion for a new trial based on newly discovered evidence, are deemed to be made in the criminal case, and are therefore subject to the time limitations for criminal cases set forth above.\n\n[updated July 2018]\n\n2-4.123 - Criminal Cases—Mandamus\n\nWhile there are no statutory time limits on filing a petition for mandamus authorized by the Solicitor General, such petition should be filed within a 30-day period from the entry of the order from which relief is sought. The timeliness of mandamus is usually measured under the doctrine of laches.\n\n[updated July 2018]\n\n2-4.211 - Civil Cases—Supreme Court Petitions for Certiorari\n\nIn all civil cases, petitions for writs of certiorari in cases to be taken to the Supreme Court from courts of appeals or from state courts must be filed within 90 days after the entry of judgment. See 28 U.S.C. §§ 1254, 1257, and 2101(c).\n\n[updated July 2018]\n\n2-4.212 - Civil Cases—Direct Appeals to the Supreme Court\n\nDirect appeal to the Supreme Court is the appropriate avenue of review of decisions of three-judge courts granting or denying an injunction. See 28 U.S.C. § 1253. The time for appealing a decision under 28 U.S.C. § 1253 holding unconstitutional an Act of Congress is 30 days. 28 U.S.C. § 2101(a). The time for the filing of other direct appeals in the Supreme Court is either 30 or 60 days. See 28 U.S.C. § 2101(b). However, special statutes that authorize direct appeals to the Supreme Court (see below) may specify shorter appeal periods.\n\nIf a United States Attorney is working on a case in which a three-judge district court is convened, it is important to maintain close contact with the appropriate division to determine how to proceed in the event of an adverse judgment, or an appeal by an opposing party from a favorable judgment.\n\nFrom time to time Congress provides for direct Supreme Court review of district court judgments in a particular kind of case. See, e.g. , 47 U.S.C. § 555(c)(2) (Cable Act); 2 U.S.C. § 692(b) (Line Item Veto Act). If the United States Attorney is working on a case in which direct appeal to the Supreme Court is provided for by statute, the United States Attorney should consult closely with the appellate section of the appropriate division as to how to proceed after judgment is entered by the district court.\n\n[updated July 2018]\n\n2-4.220 - Civil Cases—Appeals to Court of Appeals\n\nAppeals generally in civil actions, in which the United States or an officer or agency thereof is a party (including cases in which an officer of the United States is sued in his individual capacity), from judgments of the district courts to the courts of appeals, must be taken within 60 days after entry of the judgment or decree appealed from. See 28 U.S.C. § 2107; Rule 4(a)(1), Fed. R. App. P. In cases where the government is representing a non-government individual, such as a veteran, the 30-day time for appeal applicable to non-government parties, 28 U.S.C. § 2107; Fed. R. App. P. 4(a)(1), applies and should be followed.\n\n[updated July 2018]\n\n2-4.221 - Civil Cases—Appeals to the Federal Circuit from District Courts\n\nIn some instances, a judgment of a district court is appealable only to the United States Court of Appeals for the Federal Circuit. See 28 U.S.C. § 1292(c), (d)(4); 1295(a). This includes all civil actions arising under the patent laws, 28 U.S.C. § 1295(a)(1), a category that has been held to include challenges to rules and decisions of the Patent and Trademark Office.  The United States Attorney should be particularly alert to the provisions of 28 U.S.C. § 1295(a)(2), pursuant to which a case in which the district court's jurisdiction is based in whole or in part on the Little Tucker Act (28 U.S.C. § 1346(a)(2)), must be appealed to the Federal Circuit. Little Tucker Act cases are those in which there is a non-tort claim for money damages not exceeding $10,000. If the United States Attorney has a case in which there is a claim for money damages not exceeding $10,000, the United States Attorney should consult with the appropriate division before a notice of appeal is filed.\n\nIf a plaintiff files a suit for money damages in excess of $10,000, the United States Attorney should consult with the appropriate division about seeking a transfer of the case to the Court of Federal Claims under 28 U.S.C. § 1631. An order granting or denying, in whole or in part, a motion to transfer to the Court of Federal Claims is immediately appealable as of right to the Federal Circuit. 28 U.S.C. § 1292(d)(4).\n\n[updated July 2018]\n\n2-4.222 - Civil Cases—Cross-Appeals\n\nIn all civil cases in which the United States or an officer or agency thereof is a party, if a timely notice of appeal is filed by any other party in the case, a notice of appeal (cross-appeal) by the United States, or officer or agency thereof, may be filed within 14 days of the filing of the first notice of appeal or within the time otherwise prescribed for appeal (60 days from the entry of the judgment), whichever expires last ( Fed. R. App. P.  4(a)(3)). If the United States Attorney believes that a cross-appeal should be pursued, the United States Attorney should forward his or her recommendation to the appellate section of the appropriate division in the same manner as required for all other appeals.\n\n[updated July 2018]"
+}

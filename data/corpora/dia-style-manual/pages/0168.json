@@ -1,0 +1,77 @@
+{
+  "pdf_page": 168,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single main text column with lists, a boxed sidebar in the middle, and a vertical sidebar tab on the right edge; header at top right, footer at bottom center and bottom right.",
+  "text": "UNC ASSIFI D\n\nNote that lower is the comparative of low, with lowest the corresponding superlative. However, lower also is the opposite of upper, which is not a comparative and has no superlative (uppest?). In its sense opposing upper, lower is joined (solid) or linked (with a hyphen) to the other words in a modifier.\n\nuppercase letters\tlowercase letters\nupper-class neighborhood\tlower-class neighborhood\nupper-middle-class housing\tlower-middle-class housing\n\nHyphens also are retained in many three-word modifiers that include a comparative or superlative.\n\nhigher-than-market price\tmost-favored-nation clause\nless-than-perfect solution\tmost-sought-after assignment\nlighter-than-air craft\n\nAdverbs Ending in -ly\nDo not use a hyphen in a two-word unit modifier when the first word is an adverb ending in -ly. (Do not confuse adjectives ending in -ly with adverbs.)\n\neagerly awaited moment\tbut\tonly-child complex\nrecently designed building\t\tlonely-hearts club\nwholly owned subsidiary\n\nSometimes a comparative or superlative needs to be combined with the word it precedes to ensure clarity. If we write \"older technology mines,\" the phrase can be misunderstood as indicating \"technology mines\" that are \"older.\" Adding a hyphen to connect older and technology—\"older-technology mines\"—makes clear that we mean mines employing older technology.\n\nThree-Word Modifiers\nDo not use hyphens in a three-word unit modifier when the first word is an adverb modifying the second word.\n\nunusually well preserved specimens\nvery well defined usage\n\nexceptions:\nvery-high-frequency broadcast\nvery-low-frequency transmission\n\nHowever, if the first word of a three-word modifying phrase modifies the other two words as a unit, use a hyphen between those two parts of the unit.\n\na nearly right-angle corner\na formerly well-known person\n\nForeign Phrases\nDo not use a hyphen in a unit modifier consisting of a phrase of foreign origin.\n\nbona fide transaction\tex officio member\ncarte blanche policy\tper capita tax\nad hoc tasking\n\nSpelling and Compounding\n\n155\nUNC ASSIFI D",
+  "word_count": 333,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 331,
+      "token_recall": 0.9667673716012085,
+      "token_precision": 0.960960960960961,
+      "missing_tokens": {
+        "j": 2,
+        "molder": 2,
+        "asslfle": 1,
+        "7": 1,
+        "periect": 1,
+        "recendy": 1,
+        "mtech": 1,
+        "nology": 1,
+        "comer": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 339,
+      "token_recall": 0.943952802359882,
+      "token_precision": 0.960960960960961,
+      "missing_tokens": {
+        "assifie": 2,
+        "fe": 2,
+        "a": 1,
+        "superiative": 1,
+        "4y": 1,
+        "y": 1,
+        "ty": 1,
+        "tech": 1,
+        "nology": 1,
+        "oder": 1,
+        "oo": 1,
+        "2": 1,
+        "3": 1,
+        "si": 1,
+        "ga": 1,
+        "pue": 1,
+        "3uijads": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSlflE J\n\n\n\n\nNote that lower is the comparative of low, with lowest the corresponding superlative. However, lower also\nIs the opposite of upper, which is not a comparative and has no superlative (uppest.7). In its sense opposing\nupper, lower is joined (solid) or linked (with a hyphen) to the other words in a modifier.\n    uppercase letters                           lowercase letters\n    upper-class neighborhood                    lower-class neighborhood\n    upper-middle-class housing                   lower-middle-class housing\n\nHyphens also are retained in many three-word modifiers that include a comparative or superlative.\n\n    higher-than-market price                     most-favored-nation clause\n    less-than-periect solution                     most-sought-after assignment\n    lighter-than-air craft\n\n\n  Adverbs Ending in -ly\n  Do not use a hyphen in a two·word unit modifier when the first word is an adverb ending in -#}(\n  (Do not confuse adjectives ending in -ly with adverbs.)\n        eagerly awaited moment                       but   only-child complex\n       recendy designed building                              lonely-hearts club\n       wholly owned subsidiary\n\n\nSometimes a comparative or superlative needs to be combined with the word it precedes to ensure\nclarity. If we write Molder technology mines,\" the phrase can be misunderstood as indicating Mtech-\nnology mines\" that are Molder.\" Adding a hyphen to connect older and technology--\"older-technology\nmines\"-makes clear that we mean mines employing older technology.\nThree-Word Modifiers\nDo not use hyphens in a three-word unit modifier when the first word is an adverb modifying the\nsecond word.\n\n    unusually well preserved specimens\n   very well defined usage\n    exceptions:\n    very-high-frequency broadcast\n   very-low-frequency transmission\n\nHowever, if the first word of a three-word modifying phrase modifies the other two words as a unit,\nuse a hyphen between those two parts of the unit.\n\n   a nearly right-angle comer\n   a formerly well-known person\n\nForeign Phrases\nDo not use a hyphen in a unit modifier consisting of a phrase of foreign origin.\n   bona fide transaction                      ex officio member\n    carte blanche policy                        per capita tax\n    ad hoc tasking\n\n\n\n\n\n                                         155                              UNC ASSIFI'  J",
+  "tesseract_ocr": "Note that lower is the comparative of low, with lowest the corresponding superlative. However, lower also\nis the opposite of upper, which is not a comparative and has no superlative (uppest?). In its sense opposing\nupper, lower is joined (solid) or linked (with a hyphen) to the other words in a modifier.\n\nuppercase letters lowercase letters\nupper-class neighborhood lower-class neighborhood\nupper-middle-class housing lower-middle-class housing\nHyphens also are retained in many three-word modifiers that include a comparative or superiative.\nhigher-than-market price most-favored-nation clause\nless-than-perfect solution Most-sought-after assignment\n\nlighter-than-air craft\n\nAdverbs Ending in 4y\nDo not use a hyphen in a two-word unit modifier when the first word is an adverb ending in +y.\n(Do not confuse adjectives ending in ty with adverbs.)\n\neagerly awaited moment but —only-child complex\nrecently designed building lonely-hearts club\nwholly owned subsidiary\n\nSometimes a comparative or superlative needs to be combined with the word it precedes to ensure\nclarity. If we write “older technology mines,” the phrase can be misunderstood as indicating “tech-\nnology mines” that are “older.” Adding a hyphen to connect oder and technology—“older-technology\nmines\"—makes clear that we mean mines employing older technology.\n\nThree-Word Modifiers\nDo not use hyphens in a three-word unit modifier when the first word is an adverb modifying the\nsecond word.\n\nunusually well preserved specimens\nvery well defined usage\n\nexceptions:\nvery-high-frequency broadcast\nvery-low-frequency transmission\n\nHowever, if the first word of a three-word modifying phrase modifies the other two words as a unit,\nuse a hyphen between those two parts of the unit.\n\na nearly right-angle corner\n\na formerly well-known person\n\nForeign Phrases\nDo not use a hyphen in a unit modifier consisting of a phrase of foreign origin.\n\nbona fide transaction ex officio member\ncarte blanche policy per capita tax\nad hoc tasking\n\n155\n\nUNC ASSIFIE >\n\nUNC ASSIFIE >\n\noO\nfe)\n2\n3\nfe)\n&\n=\na\nSi\nga\n\npue 3uijads",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1752,
+    "total_tokens": 5079,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 276.7320251464844
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 17.44,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    166,
+    167,
+    168
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

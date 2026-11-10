@@ -1,0 +1,59 @@
+{
+  "pdf_page": 132,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column word-substitution table (For / Try) with a vertical sidebar tab on the right; header and footer markings.",
+  "text": "UNCLASSIFIED\n\nFor\tTry\nnecessitate\tforce, cause\nnotwithstanding\talthough, despite\nobfuscate\thide, mask\nobjective\tgoal, aim\nopine\tthink, believe\noptimum\tbest\noutput\tproduct, yield\nper\ta, each\nperceive\tbelieve, see\npopulace\tpeople\nprerogative\tprivilege\nprioritize\trank\nprocure\tget, buy\nproliferate\tspread\nrail infrastructure\trailroads\nregarding\tabout, on\nrequest appropriations for\task for money for, ask for funds for\nreside\tlive\nrotary-wing asset\thelicopter\nspaceborne platform\tsatellite\nstated\tsaid\nstockpile\tstock\nsubsequently\tlater\nsufficient consideration\tenough thought\nterminate\tend, finish\ntransmit\tsend\ntranspire\ttake place\nultimate\tfinal\nupon\ton\nutilize\tuse\nvice\tinstead of, rather than\nvirtually\talmost\nweaponry\tweapons\nwhenever\twhen\n\nCurrent Usage\n\n119\nUNCLASSIFIED",
+  "word_count": 105,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 103,
+      "token_recall": 0.9805825242718447,
+      "token_precision": 0.9619047619047619,
+      "missing_tokens": {
+        "i": 1,
+        "ji": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 105,
+      "token_recall": 0.9428571428571428,
+      "token_precision": 0.9428571428571428,
+      "missing_tokens": {
+        "trv": 1,
+        "19": 1,
+        "n": 1,
+        "ne": 1,
+        "ass": 1,
+        "sifie": 1
+      }
+    }
+  },
+  "embedded_ocr": "I. ~)(   ~<;<;JI'    )\n\n\n\nfor                                 Try\nnecessitate                                     force. cause\nnotwithstanding                              although, despite\nobfuscate                                       hide. mask\nobjective                                        goal, aim\nopine                                            think, believe\noptimum                                    best\noutput                                      product, yield\nper                                                   a. each\nperceive                                         believe, see\npopulace                                  people\nprerogative                                       privilege\nprioritize                                   rank\nprocure                                           get, buy\nproliferate                                 spread\nrail infrastructure                                railroads\nregarding                                   about, on\nrequest appropriations for                    ask for money for. ask for funds for\nreside                                                   live\nrotary-wing asset                              helicopter\nspaceborne platform                               satellite\nstated                                            said\nstockpile                                    stock\nsubsequently                                     later\nsufficient consideration                    enough thought\nterminate                                  end. finish\ntransmit                                   send\ntranspire                                      take place\nultimate                                                 final\nupon                                  on\nutilize                                      use\nvice                                            instead of, rather than\nvirtually                                   almost\nweaponry                             weapons\nwhenever                           when\n\n\n\n\n\n                                      119",
+  "tesseract_ocr": "For\n\nnecessitate\nnotwithstanding\nobfuscate\nobjective\n\nopine\n\noptimum\n\noutput\n\nper\n\nperceive\npopulace\nprerogative\nprioritize\nprocure\nproliferate\n\nrail infrastructure\nregarding\nrequest appropriations for\nreside\nrotary-wing asset\nspaceborne platform\nstated\n\nstockpile\nsubsequently\nsufficient consideration\nterminate\ntransmit\ntranspire\nultimate\n\nupon\n\nutilize\n\nvice\n\nvirtually\nweaponry\nwhenever\n\nTrv\n\nforce, cause\nalthough, despite\nhide, mask\ngoal, aim\nthink, believe\nbest\n\nproduct, yield\na, each\nbelieve, see\npeople\nprivilege\n\nrank\n\nget, buy\nspread\nrailroads\nabout, on\n\nask for money for, ask for funds for\n\nlive\n\nhelicopter\nsatellite\n\nsaid\n\nstock\n\nlater\n\nenough thought\nend, finish\n\nsend\n\ntake place\n\nfinal\n\non\n\nuse\n\ninstead of, rather than\nalmost\nweapons\n\nwhen\n\n19\n\nN¢\n\nNe\n\nASS\n\nSIFIE",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 987,
+    "total_tokens": 4314,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 193.27745056152344
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 19.05,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    130,
+    131,
+    132
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

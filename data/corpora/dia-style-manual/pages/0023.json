@@ -1,0 +1,60 @@
+{
+  "pdf_page": 23,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "1. Top-left header fragment (partially visible)\n2. Central body paragraph (single block)\n3. Attribution line, right-aligned below the paragraph\n4. Bottom-left footer fragment (partially visible)",
+  "text": "[ILLEGIBLE]\n\nDo not use initials for the names of organizations or\nmovements unless you are certain the initials will be\nreadily understood. Write things out. Not everyone\nknows that MADD means Mothers Against Drunk\nDriving, and even if everyone did, there are babies being\nborn every minute who will someday encounter the\nname for the first time. They deserve to see the words,\nnot simply the initials. A good rule is to start your article\nby writing out names in full, and then, later, when your\nreaders have got their bearings, to shorten them.\n\n—Strunk and White, The Elements of Style\n\n[ILLEGIBLE]",
+  "word_count": 102,
+  "review_required": true,
+  "review_flags": [
+    "illegible_text"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 106,
+      "token_recall": 0.9433962264150944,
+      "token_precision": 0.9803921568627451,
+      "missing_tokens": {
+        "i": 2,
+        "l": 1,
+        "o": 1,
+        "s": 1,
+        "111": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 101,
+      "token_recall": 0.9900990099009901,
+      "token_precision": 0.9803921568627451,
+      "missing_tokens": {
+        "si": 1
+      }
+    }
+  },
+  "embedded_ocr": "Do not use initials for the names of organizations or\n            movements unless you are certain the initials will be\n               readily understood. Write things out. Not everyone\n            knows that MADD means Mothers Against Drunk\n              Driving, and even if everyone did, there are babies being\n             born every minute who will someday encounter the\n           name for the first time. They deserve to see the words,\n              not simply the initials. A good rule is to start your article\n              by writing out names in full, and then, later, when your\n               readers have got their bearings, to shorten them.\n\n                                        -Strunk and White, The Elements of Style\n\n\n\n\n\nI  I .l   /-<O.S 111   )",
+  "tesseract_ocr": "-\n\nSi\n\nDo not use initials for the names of organizations or\nmovements unless you are certain the initials will be\nreadily understood. Write things out. Not everyone\nknows that MADD means Mothers Against Drunk\nDriving, and even if everyone did, there are babies being\nborn every minute who will someday encounter the\nname for the first time. They deserve to see the words,\nnot simply the initials. A good rule is to start your article\nby writing out names in full, and then, later, when your\nreaders have got their bearings, to shorten them.\n\n—Strunk and White, The Elements of Style",
+  "layout_usage": {
+    "prompt_tokens": 1103,
+    "completion_tokens": 44,
+    "total_tokens": 1147,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "neurons": 34.88182067871094
+  },
+  "transcription_usage": {
+    "prompt_tokens": 1290,
+    "completion_tokens": 142,
+    "total_tokens": 1432,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 45.54109191894531
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 12.13,
+  "ocr_consensus_missing_tokens": {}
+}

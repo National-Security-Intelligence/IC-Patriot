@@ -1,0 +1,114 @@
+{
+  "pdf_page": 187,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list under a chapter heading; header at top left, footer with page number at bottom center.",
+  "text": "UNCI ASSIFI D\n\nCHAPTER 7\n\ndimout (adj, n)\ndingbat\ndining room\ndinitro (cf)\n  dinitro spray\n  rest one word\ndipstick\ndirect-connected (um)\ndirected-energy (adj)\ndirect-indirect\ndirection-finding (um)\ndirt-cheap (um)\ndirt-encrusted (um)\ndirty work\ndis (pref)\n  all one word\ndisaster relief\ndiscreet (prudent)\n  discrete (distinct)\ndishcloth\ndisheveled, -ing\ndishwasher\ndisk\ndiskjockey\ndisk-shaped (um)\ndispatch\ndispel, -led, -ing\ndistill, -ed, -ing, -ment\ndistributor\ndistrictwide\nditchdigger\ndive-bomb (v)\ndiverter\ndivision-level (um)\ndo-all (adj, n)\ndock hand\ndockside\ndockworker\ndoctorate\ndoctor's degree\ndog-bitten (um)\ndogcatcher\ndog-ear (v)\ndog-eared (adj)\ndogfight\ndogfood\ndogleg\ndogma, dogmas\ndo-gooder\ndogsled\ndog tag\n\ndog-tired (um)\ndo-little (adj, n)\ndomestically produced\ndo-nothing (adj, n)\ndoomsday\ndoorbell\ndoorframe\ndoorjamb\ndoorknob\ndoormat\ndoorstop\nDoppler effect\ndorsi (cf)\n  all one word\ndorso (cf)\n  dorso-occipital\n  rest one word\ndot-com (adj, n)\ndouble-agent (adj)\ndouble-barreled (um)\ndouble-breasted (um)\ndouble-charge (v)\ndoublecheck (n, v)\ndoublechecked (adj)\ndouble-click\ndouble-count (v)\ndoublecross (nonliteral)\ndoubledeal, -ing (v)\ndouble-decker\ndouble-duty (adj)\ndouble-edged (um)\ndouble-entendre\ndoubleheader\ndouble-jointed\ndouble play\ndouble-quick (um)\ndouble space\ndoubletalk\ndouble time\ndouble-track (adj, v)\ndoubletree\ndouble-up (um, v)\ndoweled, -ing\ndownbeat\ndowncast\ndown-covered (um)\ndown cut\ndowndraft\ndown-echelon (adj)\ndownfall\ndownfield\n\ndownflow\ndowngrade\ndowngradient\ndowngrowth\ndownhill\ndown-link\ndownload\ndownlock (n)\ndown look\ndownpayment\ndownplay\ndownpour\ndownrange\ndownright\ndownriver\ndown rush\ndownside\ndownsize\ndownslope\ndownspout\ndownstairs\ndownstream\ndownstroke\ndownswing\ndowntime\ndown-to-earth\ndowntown\ndowntrend\ndowntrodden\ndownturn\ndownward\ndownwind\ndraft age\ndraftage (allowance)\ndraft-exempt (um)\ndragnet\ndrainpipe\ndrawback\ndrawbridge\ndrawdown (adj, n)\ndraw down (v)\ndrawgear\ndrawing board\ndrawing room\ndrawn-out (um)\ndrawoff (adj, n)\ndrawout (adj, n)\ndrawspan\ndrawstring\ndreamed\ndressing room\n\nUNCI ASSIFI D\n174",
+  "word_count": 298,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 299,
+      "token_recall": 0.9665551839464883,
+      "token_precision": 0.9697986577181208,
+      "missing_tokens": {
+        "a": 2,
+        "lone": 2,
+        "uncl": 1,
+        "assi": 1,
+        "if": 1,
+        "down": 1,
+        "flow": 1,
+        "assiflf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 294,
+      "token_recall": 0.9693877551020408,
+      "token_precision": 0.9563758389261745,
+      "missing_tokens": {
+        "uncl": 1,
+        "ass": 1,
+        "if": 1,
+        "assifif": 1,
+        "id": 1,
+        "dockhand": 1,
+        "downcut": 1,
+        "downlook": 1,
+        "downrush": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSI  If  )\n\n      CHAPTER 7\n\n\n               dimout (adj. n)                    dog-tired (um)               down flow\n                 dingbat                                do-little (adj, n)                downgrade\n                   dining room                       domestically produced           downgradient\n                   dinitro (cf)                       do-nothing (adj, n)            downgrowth\n                      dinitro spray                doomsday                        downhill\n                        rest one word                    doorbell                        down-link\n                   dipstick                       doorframe                    download\n                 direct-connected (um)           doorjamb                     downlock (n)\n                 directed-energy (adj)           doorknob                  down look\n                   direct-indirect                 doormat                    downpayment\n                   direction-finding (um)            doorstop                     downplay\n                  dirt-cheap (um)                Doppler effect                downpour\n                  dirt-encrusted (um)                dorsi (cf)                     downrange\n                   dirty work                           a/lone word                    downright\n                    dis (pref)                      dorso (cf)                      downriver\n                     a/lone word                        dorso-occipital             down rush\n                  disaster relief                            rest one word                  downside\n                  discreet (prudent)              dot-com (adj, n)                 downsize\n                    discrete (distinct)               double-agent (adj)              downslope\n                  dishcloth                         double-barreled (um)           downspout\n                  disheveled, -ing                  double-breasted (um)            downstairs\n                dishwasher                      double-charge (v)              downstream\n                  disk                           doublecheck (n, v)              downstroke\n                  diskjockey                      doublechecked (adj)            downswing\n                 disk-shaped (um)                  double-click                  downtime\n                  dispatch                        double-count (v)                down-to-earth\n                    dispel, -led, -ing                  doublecross (nonliteral)        downtown\n                         distill, -ed, -ing, -ment             doubledeal, -ing (v)             downtrend\n                  distributor                      double-decker                downtrodden\n                  districtwide                     double-duty (adj)               downturn\n                  ditchdigger                     double-edged (um)            downward\n               dive-bomb (v)                   double-entendre              downwind\n                  diverter                        doubleheader                      draft age\n                    division-level (um)                 double-jointed                    draftage (allowance)\n                   do-all (adj, n)                    double play                     draft-exempt (um)\n               dock hand                        double-quick (um)                dragnet\n                dockside                       double space                     drainpipe\n               dockworker                      doubletalk                    drawback\n                doctorate                      double time                    drawbridge\n                  doctor's degree                  double-track (adj, v)           drawdown (adj, n)\n                 dog-bitten (um)                  doubletree                   draw down (v)\n                dogcatcher                     double-up (um, v)               drawgear\n                dog-ear (v)                      doweled. -ing                   drawing board\n                dog-eared (adj)                downbeat                      drawing room\n                  dogfight                       downcast                     drawn-out (um)\n               dogfood                      down-covered (um)              drawoff (adj, n)\n                 dogleg                     down cut                     drawout (adj, n)\n               dogma, dogmas                 downdraft                    drawspan\n               do-gooder                     down-echelon (adj)               drawstring\n                 dogsled                          downfall                     dreamed\n              dog tag                          downfield                         dressing room\n\n\n\n\nUNCI ASSIFlf D                                         174",
+  "tesseract_ocr": "UNCL ASS! IF >\n\nCHAPTER 7\n\nUNCI ASSIFIF ID\n\ndimout (adj, n)\ndingbat\ndining room\ndinitro (cf)\n\ndinitro spray\n\nrest one word\ndipstick\ndirect-connected (um)\ndirected-energy (adj)\ndirect-indirect\ndirection-finding (um)\ndirt-cheap (um)\ndirt-encrusted (um)\ndirty work\ndis (pref)\n\nall one word\ndisaster relief\ndiscreet (prudent)\n\ndiscrete (distinct)\ndishcloth\ndisheveled, -ing\ndishwasher\ndisk\ndiskjockey\ndisk-shaped (um)\ndispatch\ndispel, -led, -ing\ndistill, -ed, -ing, -ment\ndistributor\ndistrictwide\nditchdigger\ndive-bomb (v)\ndiverter\ndivision-level (um)\ndo-all (adj, n)\ndockhand\ndockside\ndockworker\ndoctorate\ndoctor's degree\ndog-bitten (um)\ndogcatcher\ndog-ear (v)\ndog-eared (adj)\ndogfight\ndogfood\ndogleg\ndogma, dogmas\ndo-gooder\ndogsled\ndog tag\n\ndog-tired (um)\ndo-little (adj, n)\ndomestically produced\ndo-nothing (adj, n)\ndoomsday\ndoorbell\ndoorframe\ndoorjamb\ndoorknob\ndoormat\ndoorstop\nDoppler effect\n\ndorsi (cf)\nall one word\n\ndorso (cf)\ndorso-occipital\nrest one word\ndot-com (adj, n)\ndouble-agent (adj)\ndouble-barreled (um)\ndouble-breasted (um)\ndouble-charge (v)\ndoublecheck (n, v)\ndoublechecked (adj)\ndouble-click\ndouble-count (v)\ndoublecross (nonliteral)\ndoubledeal, -ing (v)\ndouble-decker\ndouble-duty (adj)\ndouble-edged (um)\ndouble-entendre\ndoubleheader\ndouble-jointed\ndouble play\ndouble-quick (um)\ndouble space\ndoubletalk\ndouble time\ndouble-track (adj, v)\ndoubletree\ndouble-up (um, v)\ndoweled, -ing\ndownbeat\ndowncast\ndown-covered (um)\ndowncut\ndowndraft\ndown-echelon (adj)\ndownfall\ndownfield\n\n174\n\ndownflow\ndowngrade\ndowngradient\ndowngrowth\ndownhill\ndown-link\ndownload\ndownlock (n)\ndownlook\ndownpayment\ndownplay\ndownpour\ndownrange\ndownright\ndownriver\ndownrush\ndownside\ndownsize\ndownslope\ndownspout\ndownstairs\ndownstream\ndownstroke\ndownswing\ndowntime\ndown-to-earth\ndowntown\ndowntrend\ndowntrodden\ndownturn\ndownward\ndownwind\ndraft age\ndraftage (allowance)\ndraft-exempt (um)\ndragnet\ndrainpipe\ndrawback\ndrawbridge\ndrawdown (adj, n)\ndraw down (v)\ndrawgear\ndrawing board\ndrawing room\ndrawn-out (um)\ndrawoff (adj, n)\ndrawout (adj, n)\ndrawspan\ndrawstring\ndreamed\ndressing room",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2583,
+    "total_tokens": 5910,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 365.676025390625
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 25.79,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    187,
+    188,
+    189
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNCI ASSIFI D\n\nCHAPTER 7\n\ndimout (adj, n)\ndingbat\ndining room\ndintro (cf)\n  dintro spray\n  rest one word\ndipstick\ndirect-connected (um)\ndirected-energy (adj)\ndirect-indirect\ndirection-finding (um)\ndirt-cheap (um)\ndirt-encrusted (um)\ndirty work\ndis (pref)\n  all one word\ndisaster relief\ndiscreet (prudent)\n  discrete (distinct)\ndishcloth\ndisheveled, -ing\ndishwasher\ndisk\ndiskjockey\ndisk-shaped (um)\ndispatch\ndispel, -led, -ing\ndistill, -ed, -ing, -ment\ndistributor\ndistrictwide\nditchdigger\ndive-bomb (v)\ndiverter\ndivision-level (um)\ndo-all (adj, n)\ndockhand\ndockside\ndockworker\ndoctorate\ndoctor's degree\ndog-bitten (um)\ndogcatcher\ndog-ear (v)\ndog-eared (adj)\ndogfight\ndogfood\ndogleg\ndogma, dogmas\ndo-gooder\ndogsled\ndog tag\n\ndog-tired (um)\ndo-little (adj, n)\ndomestically produced\ndo-nothing (adj, n)\ndoomsday\ndoorbell\ndoorframe\ndoorjamb\ndoorknob\ndoormat\ndoorstop\nDoppler effect\ndorsi (cf)\n  all one word\ndorso (cf)\n  dorso-occipital\n  rest one word\ndot-com (adj, n)\ndouble-agent (adj)\ndouble-barreled (um)\ndouble-breasted (um)\ndouble-charge (v)\ndoublecheck (n, v)\ndoublechecked (adj)\ndouble-click\ndouble-count (v)\ndoublecross (nonliteral)\ndoubledeal, -ing (v)\ndouble-decker\ndouble-duty (adj)\ndouble-edged (um)\ndouble-entendre\ndoubleheader\ndouble-jointed\ndouble play\ndouble-quick (um)\ndouble space\ndoubletalk\ndouble time\ndouble-track (adj, v)\ndoubletree\ndouble-up (um, v)\ndoweled, -ing\ndownbeat\ndowncast\ndown-covered (um)\ndowncut\ndowndraft\ndown-echelon (adj)\ndownfall\ndownfield\n\ndownflow\ndowngrade\ndowngradient\ndowngrowth\ndownhill\ndown-link\ndownload\ndownlock (n)\ndownlook\ndownpayment\ndownplay\ndownpour\ndownrange\ndownright\ndownriver\ndownrush\ndownside\ndownsize\ndownslope\ndownspout\ndownstairs\ndownstream\ndownstroke\ndownswing\ndowntime\ndown-to-earth\ndowntown\ndowntrend\ndowntrodden\ndownturn\ndownward\ndownwind\ndraft age\ndraftage (allowance)\ndraft-exempt (um)\ndragnet\ndrainpipe\ndrawback\ndrawbridge\ndrawdown (adj, n)\ndraw down (v)\ndrawgear\ndrawing board\ndrawing room\ndrawn-out (um)\ndrawoff (adj, n)\ndrawout (adj, n)\ndrawspan\ndrawstring\ndreamed\ndressing room\n\nUNCI ASSIFI D\n174",
+  "before_proofread_text": "UNCI ASSIFI D\n\nCHAPTER 7\n\ndimout (adj, n)\ndingbat\ndining room\ndintro (cf)\n  dintro spray\n  rest one word\ndipstick\ndirect-connected (um)\ndirected-energy (adj)\ndirect-indirect\ndirection-finding (um)\ndirt-cheap (um)\ndirt-encrusted (um)\ndirty work\ndis (pref)\n  all one word\ndisaster relief\ndiscreet (prudent)\n  discrete (distinct)\ndishcloth\ndisheveled, -ing\ndishwasher\ndisk\ndiskjockey\ndisk-shaped (um)\ndispatch\ndispel, -led, -ing\ndistill, -ed, -ing, -ment\ndistributor\ndistrictwide\nditchdigger\ndive-bomb (v)\ndiverter\ndivision-level (um)\ndo-all (adj, n)\ndockhand\ndockside\ndockworker\ndoctorate\ndoctor's degree\ndog-bitten (um)\ndogcatcher\ndog-ear (v)\ndog-eared (adj)\ndogfight\ndogfood\ndogleg\ndogma, dogmas\ndo-gooder\ndogsled\ndog tag\n\ndog-tired (um)\ndo-little (adj, n)\ndomestically produced\ndo-nothing (adj, n)\ndoomsday\ndoorbell\ndoorframe\ndoorjamb\ndoorknob\ndoormat\ndoorstop\nDoppler effect\ndorsi (cf)\n  all one word\ndorso (cf)\n  dorso-occipital\n  rest one word\ndot-com (adj, n)\ndouble-agent (adj)\ndouble-barreled (um)\ndouble-breasted (um)\ndouble-charge (v)\ndoublecheck (n, v)\ndoublechecked (adj)\ndouble-click\ndouble-count (v)\ndoublecross (nonliteral)\ndoubledeal, -ing (v)\ndouble-decker\ndouble-duty (adj)\ndouble-edged (um)\ndouble-entendre\ndoubleheader\ndouble-jointed\ndouble play\ndouble-quick (um)\ndouble space\ndoubletalk\ndouble time\ndouble-track (adj, v)\ndoubletree\ndouble-up (um, v)\ndoweled, -ing\ndownbeat\ndowncast\ndown-covered (um)\ndowncut\ndowndraft\ndown-echelon (adj)\ndownfall\ndownfield\n\ndownflow\ndowngrade\ndowngradient\ndowngrowth\ndownhill\ndown-link\ndownload\ndownlock (n)\ndownlook\ndownpayment\ndownplay\ndownpour\ndownrange\ndownright\ndownriver\ndownrush\ndownside\ndownsize\ndownslope\ndownspout\ndownstairs\ndownstream\ndownstroke\ndownswing\ndowntime\ndown-to-earth\ndowntown\ndowntrend\ndowntrodden\ndownturn\ndownward\ndownwind\ndraft age\ndraftage (allowance)\ndraft-exempt (um)\ndragnet\ndrainpipe\ndrawback\ndrawbridge\ndrawdown (adj, n)\ndraw down (v)\ndrawgear\ndrawing board\ndrawing room\ndrawn-out (um)\ndrawoff (adj, n)\ndrawout (adj, n)\ndrawspan\ndrawstring\ndreamed\ndressing room\n\nUNCI ASSIFI D\n174",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "dintro (cf)\n  dintro spray",
+        "new": "dinitro (cf)\n  dinitro spray",
+        "reason": "The image shows 'dinitro', not 'dintro'."
+      },
+      {
+        "old": "dockhand",
+        "new": "dock hand",
+        "reason": "The image shows a space between 'dock' and 'hand'."
+      },
+      {
+        "old": "downcut",
+        "new": "down cut",
+        "reason": "The image shows a space between 'down' and 'cut'."
+      },
+      {
+        "old": "downlook",
+        "new": "down look",
+        "reason": "The image shows a space between 'down' and 'look'."
+      },
+      {
+        "old": "downrush",
+        "new": "down rush",
+        "reason": "The image shows a space between 'down' and 'rush'."
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8167,
+      "completion_tokens": 452,
+      "total_tokens": 8619,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 266.9138488769531
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

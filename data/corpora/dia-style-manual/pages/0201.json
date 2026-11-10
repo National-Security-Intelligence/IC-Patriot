@@ -1,0 +1,72 @@
+{
+  "pdf_page": 201,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header and footer; left column, middle column, right column, then footer.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 7\n\nlandownership\nlandowning\nland-poor (adj)\nlandscape\nlandside\nlandslide\nland tax\nlandward\nlapbelt\nlaptop\nlarge-scale (adj)\nlash-up (adj, n)\nlasso(s)\nlast-cited (um)\nlast-ditch (adj)\nlast-minute (adj)\nlast-named (um)\nlatchbolt\nlatchkey\nlatecomer\nlate-June (etc) (um)\nlate-model (adj)\nlath (wood)\n  lathe (machine)\nlatter-day (adj)\nlattermost\nlaughingstock\nlaunch crew\nlaunching ways (singular\n  and plural)\nlaunch-on-tactical-\n  warning (adj, n)\nlaunch on tactical\n  warning (v)\nlaunch-on-warning (adj, n)\nlaunch on warning (v)\nlaunch pad\nlaunch site\nlaunch stand\nlaunch weight\nlaureled\nlaw-abiding (um)\nlaw-and-order (adj)\nlawbreaker\nlawmaking\nlawsuit\nlayaway (adj, n)\nlayback (adj, n)\nlay-by (n)\nlaydown (adj, n)\nlayman\n\nlayoff (adj, n)\nlayout (adj, n)\nlayover (adj, n)\nlayperson\nlayup (adj, n)\nlay up (v)\nlaywoman\nL-bar\nL-beam\nL-block\nleader line\nlead-filled (um)\nlead-gray (um)\nlead-in (adj, n)\nleadline\nlead line (medical, nautical only)\nleadoff (adj, n)\nleadout (adj, n)\nleadtime\nlead-up (adj, n)\nlead up (v)\nleakthrough\nlean-to (adj, n)\nleapfrog\nleap year\nleaseback (adj, n)\nleasehold\nleather-bound (um)\nleather-covered (um)\nleatherworking\nleavetaking\nlee shore\nleeward\nleft-bank (v)\nleft-click (n, v)\nleft field\nleft-hand (adj)\nleft-handed (um)\nleft-leaning (adj)\nleftmost\nleft-of-center (um)\nleft-sided (um)\nleftwing (adj)\nleft wing (n)\nleftwinger\nlend-lease\nLeninist doctrine (etc)\nlens, lenses\nlepto (cf)\n  all one word\nless developed (etc)\n\nletdown (n, um)\nletter bomb\nletterhead\nletter-perfect (um)\nletterpress\nletterwriting\nletup (n)\nlet up (v)\nleuc(o) (cf)\n  all one word\nleveled, -ing\nleveler\nlevelheaded\nlibeled, -ing\nliberal-minded (um)\nlieutenant colonel\nlieutenant governor\nlieutenant-\n  governorship\nlifebelt\nlifeblood\nlifeboat\nlife cycle\nlifeguard\nlife insurance (adj, n)\nlifejacket\nlifelike\nlifeline\nlifelong\nliferaft\nlifering\nlifesaver\nlifesaving\nlife-sized (adj)\nlifespan\nlifestyle\nlifetime\nlifevest\nliftoff (adj, n)\nlight-armed (um)\nlight-clad (um)\nlighter-than-air (um)\nlightface (printing)\nlight-footed (um)\nlight-producing (um)\nlightship\nlight water (n)\nlight-water (adj)\nlightweight (adj, n)\nlight-year\nlikable\n\nUNCLASSIFIED\n188",
+  "word_count": 338,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 345,
+      "token_recall": 0.9507246376811594,
+      "token_precision": 0.9704142011834319,
+      "missing_tokens": {
+        "d": 2,
+        "a": 2,
+        "lone": 2,
+        "uncl": 1,
+        "ass": 1,
+        "ii": 1,
+        "line": 1,
+        "lead": 1,
+        "govemorship": 1,
+        "life": 1,
+        "ring": 1,
+        "dad": 1,
+        "unci": 1,
+        "assiflf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 340,
+      "token_recall": 0.9794117647058823,
+      "token_precision": 0.985207100591716,
+      "missing_tokens": {
+        "unclass": 1,
+        "tfid": 1,
+        "unc": 1,
+        "assifif": 1,
+        "jaywoman": 1,
+        "fine": 1,
+        "featherworking": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCL ASS!   II D\n\n      CHAPTER 7\n\n\n                landownership                       layoff (adj, n)                   letdown (n, um)\n                landowning                        layout (adj, n)                        letter bomb\n                 land-poor (adj)                    layover (adj, n)                    letterhead\n                 landscape                        layperson                          letter-perfect (um)\n                  landside                          layup (adj, n)                       letterpress\n                   landslide                              lay up (v)                           letterwriting\n                  land tax                      laywoman                         letup (n)\n                landward                         L-bar                                    let up (v)\n                   lapbelt                       L-beam                             leuc(o) (cf)\n                  laptop                            L-block                              a/lone word\n                   large-scale (adj)                   leader line                          leveled, -ing\n                  lash-up (adj, n)                        lead-filled (um)                     leveler\n                     lasso(s)                            lead-gray (um)                    levelheaded\n                     last-cited (um)                      lead-in (adj, n)                        libeled, -ing\n                     last-ditch (adj)                     lead line                           liberal-minded (um)\n                  last-minute (adj)                   lead line (medical, nautical only)     lieutenant colonel\n                 last-named (um)                    leadoff (adj, n)                     lieutenant governor\n                   latchbolt                         leadout (adj, n)                     lieutenant-\n                  latchkey                          leadtime                       govemorship\n                latecomer                        lead-up (adj, n)                        lifebelt\n                   late-June (etc) (um)                lead up (v)                          lifeblood\n                 late-model (adj)                    leakthrough                         lifeboat\n                     lath (wood)                        lean-to (adj, n)                              life cycle\n                     lathe (machine)                  leapfrog                             lifeguard\n                   latter-day (adj)                    leap year                                     life insurance (adj, n)\n                 lattermost                        leaseback (adj, n)                     lifejacket\n                  laughingstock                     leasehold                                 lifelike\n                  launch crew                      leather-bound (um)                    lifeline\n                  launching ways (singular           leather-covered (um)                lifelong\n                 and plural)                     leatherworking                         liferaft\n                   launch-on-tactical-                 leavetaking                                   life ring\n                  warning (adj, n)                   lee shore                             lifesaver\n                 launch on tactical                leeward                               lifesaving\n                  warning (v)                       left-bank (v)                           life-sized (adj)\n                 launch-on-warning (adj, n)           left-click (n, v)                       lifespan\n                  launch on warning (v)                 left field                                 lifestyle\n                  launch pad                         left-hand (adj)                       lifetime\n                 launch site                        left-handed (um)                      lifevest\n                  launch stand                          left-leaning (adj)                         liftoff (adj, n)\n                  launch weight                     leftmost                          light-armed (um)\n                   laureled                             left-of-center (um)                 light-dad (um)\n                  law-abiding (um)                     left-sided (um)                      lighter-than-air (um)\n                 law-and-order (adj)                leftwing (adj)                         lightface {printing)\n                lawbreaker                              left wing (n)                         light-footed (um)\n                lawmaking                         leftwinger                         light-producing (um)\n                   lawsuit                             lend-lease                            lightship\n                 layaway (adj, n)                     Leninist doctrine (etc)                light water (n)\n                  layback (adj, n)                        lens, lenses                         light-water (adj)\n                   lay-by (n)                          lepto (cf)                           lightweight (adj, n)\n                laydown (adj, n)                      a/lone word                         light-year\n                layman                                less developed (etc)                 likable\n\n\n\n\n\nUNCI ASSIFlf D                                         188",
+  "tesseract_ocr": "UNCLASS? tFID\n\nCHAPTER 7\n\nUNC ASSIFIF {>\n\nlandownership\nlandowning\nland-poor (adj)\nlandscape\nlandside\nlandslide\nland tax\nlandward\nlapbelt\nlaptop\nlarge-scale (adj)\nlash-up (adj, n)\nlasso(s)\nlast-cited (um)\nlast-ditch (adj)\nlast-minute (adj)\nlast-named (um)\nlatchbolt\nlatchkey\nlatecomer\nlate-June (etc) (um)\nlate-model (adj)\nlath (wood)\nlathe (machine)\nlatter-day (adj)\nlattermost\nlaughingstock\nlaunch crew\nlaunching ways (singular\nand plural)\nlaunch-on-tactical-\nwarning (adj, n)\nlaunch on tactical\nwarning (v)\nlaunch-on-warning (adj. n)\nlaunch on warning (v)\nlaunch pad\nlaunch site\nlaunch stand\nlaunch weight\nlaureled\nlaw-abiding (um)\nlaw-and-order (adj)\nlawbreaker\nlawmaking\nlawsuit\nlayaway (adj, n)\nlayback (adj, n)\nlay-by (n)\nlaydown (adj, n)\nlayman\n\nlayoff (adj, n)\nlayout (adj, n)\nlayover (adj, n)\nlayperson\nlayup (adj, n)\nlay up (v)\nJaywoman\nL-bar\nL-beam\nL-block\nleader fine\nlead-filled (um)\nlead-gray (um)\nlead-in (adj, n)\nleadline\nlead line (medical, nautical only)\nleadoff (adj, n)\nleadout (adj, n)\nleadtime\nlead-up (adj, n)\nlead up (v)\nleakthrough\nlean-to (adj, n)\nleapfrog\nleap year\nleaseback (adj, n)\nleasehold\nleather-bound (um)\nleather-covered (um)\nfeatherworking\nleavetaking\nlee shore\nleeward\nleft-bank (v)\nleft-click (n, v)\nleft field\nleft-hand (adj)\nleft-handed (um)\nleft-leaning (adj)\nleftmost\nleft-of-center (um)\nleft-sided (um)\nleftwing (adj)\nleft wing (n)\nleftwinger\nlend-lease\nLeninist doctrine (etc)\nlens, lenses\nlepto (cf)\n\nall one word\nless developed (etc)\n\nletdown (n, um)\nletter bomb\nletterhead\nletter-perfect (um)\nletterpress\nletterwriting\nletup (n)\nlet up (v)\nleuc(o) (cf)\n\nall one word\nleveled, -ing\nleveler\nlevelheaded\nlibeled, -ing\nliberal-minded (um)\nlieutenant colonel\nlieutenant governor\nlieutenant-\n\ngovernorship\nlifebelt\nlifeblood\nlifeboat\nlife cycle\nlifeguard\nlife insurance (adj, n)\nlifejacket\nlifelike\nlifeline\nlifelong\nliferaft\nlifering\nlifesaver\nlifesaving\nlife-sized (adj)\nlifespan\nlifestyle\nlifetime\nlifevest\nliftoff (adj, n)\nlight-armed (um)\nlight-clad (um)\nlighter-than-air (um)\nlightface (printing)\nlight-footed (um)\nlight-producing (um)\nlightship\nlight water (n)\nlight-water (adj)\nlightweight (adj, n)\nlight-year\nlikable\n\n188",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2454,
+    "total_tokens": 5781,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 353.3138427734375
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.47,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    199,
+    200,
+    201
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

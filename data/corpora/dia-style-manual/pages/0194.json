@@ -1,0 +1,110 @@
+{
+  "pdf_page": 194,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header, footer, and a vertical sidebar at the right edge.",
+  "text": "UNCLASSIFIED\n\nglacio (cf)\n  all one word\nglamorous\nglamour\nglassblower\nglasscutter\nglassmaking\nglassworks\nglauco (cf)\n  all one word\nglidepath\nglideslope\nglobetrotting\nglosso (cf)\n  all one word\nglove box\ngluc(o) (cf)\n  all one word\nglycero (cf)\n  all one word\nglyco (cf)\n  all one word\ngo-ahead (adj, n)\ngoalpost\ngo-around (adj, n)\ngoathered\ngo-back (adj, n)\ngo-between (n)\ngocart\ngodchild\ngoddaughter\ngodfather\ngodless\ngodmother\ngodparent\ngodsend\ngodson\ngo-fast (adj)\ngo-getter\ngo-getting (adj, n)\ngoings-on\ngold-filled (um)\ngold-inlaid (um)\ngoldleaf\ngold mine\ngoldplate\ngold-plated (um)\ngoldsmithing\ngoodbye\ngood-faith (adj)\ngood-for-nothing (n, um)\n\ngood-natured (um)\ngood offices\ngood-quality (adj)\ngoodwill\ngo-off (adj, n)\ngooseflesh\ngooseneck\ngoosepimples\ngossipmonger\ngothic type\ngovernment-in-exile\ngovernment-owned (um)\ngovernmentwide\ngrab-all (adj, n)\ngrab bag\ngrabhook\ngrainfield\ngram-molecular\ngram-negative (um)\ngram-positive (um)\ngrandchild\ngrandfathered\ngrandstand\ngrandstanding\ngrant aid\ngrant-in-aid\ngrapeseed\ngrapevine\ngrapho (cf)\n  all one word\ngrass-covered (um)\ngrassroots (nonliteral)\ngravedigger\ngraveled, -ing\ngraveside\ngray\ngray arms\ngray-haired (um)\ngray-market (um, v)\ngrayout (adj, n)\ngreat-aunt\ngreatcoat\nGreater London (etc)\ngreat-grandchild (etc)\ngreat-power (adj)\ngreat-uncle\ngreenback (adj, n)\ngreenbelt (community)\ngreenhorn\ngreensand (geology)\ngreenwood (forest)\n\ngreen wood (literal)\ngreyhound\ngridiron\nground-attack (um)\nground-based (um)\ngroundbreaking\ngroundburst\nground-controlled\n  intercept\nground crew\nground-effect machine\nground force(s) (adj, n)\ngroundmass\nground-mobile (um)\nground rules\nground shock\ngroundspeed\nground station\nground support\ngroundswell\nground test (adj, n)\nground-test, -ing (v)\nground war\ngroundwave\ngroundwater\ngroundwork\ngroup-connect (v)\ngroupthink\ngroveled, -ing\ngrownup (n, um)\ngruesome\nguarantee (n, v)\n  guaranty (n) (law)\nguarantor\nguardhouse\nguard post\nguardrail\nguerrilla (warfare)\nguesswork\nguesthouse\nguest worker\nguided-missile (adj)\nguideline\nguidepost\nguide rail\ngun-barrel (adj)\ngunblast\nguncotton\nguncrew\ngundeck\ngunfight\n\nSpelling and\nCompounding\n\n181\n\nUNCLASSIFIED",
+  "word_count": 307,
+  "review_required": true,
+  "review_flags": [
+    "unapplied_proofread_suggestions",
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 308,
+      "token_recall": 0.9188311688311688,
+      "token_precision": 0.9218241042345277,
+      "missing_tokens": {
+        "a": 5,
+        "lone": 5,
+        "unc": 2,
+        "assifi": 1,
+        "goose": 1,
+        "neck": 1,
+        "grounds": 1,
+        "peed": 1,
+        "oil": 1,
+        "al": 1,
+        "grantaid": 1,
+        "goatherd": 1,
+        "grape": 1,
+        "seed": 1,
+        "unde": 1,
+        "assifie": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 306,
+      "token_recall": 0.9771241830065359,
+      "token_precision": 0.9739413680781759,
+      "missing_tokens": {
+        "unc": 2,
+        "goatherd": 1,
+        "unde": 1,
+        "18": 1,
+        "assifi": 1,
+        "assifie": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFI   )\n\n\n\nglacio (cf)                       good-natured (um)              green wood (literal)\n  a/lone word                 good offices                   greyhound\nglamorous                        good-quality (adj)                  gridiron\nglamour                         goodwill                        ground-attack (um)\nglassblower                      go-off (adj, n)                   ground-based (um)\nglasscutter                       gooseflesh                      groundbreaking\nglassmaking                    goose neck                     groundburst\nglassworks                      goosepimples                    ground-controlled\nglauco (cf)                     gossipmonger                       intercept\n  a/lone word                      gothic type                    ground crew\nglidepath                         government-in-exile              ground-effect machine\nglideslope                    government-owned (um)         ground force(s) (adj. n)\nglobetrotting                  governmentwide               groundmass\nglosso (cf)                           grab-all (adj, n)                  ground-mobile (um)\n  a/lone word                    grab bag                      ground rules\nglove box                     grabhook                     ground shock\ngluc(o) (cf)                           grainfield                      grounds peed\n   oil one word                    gram-molecular                ground station\nglycero (cf)                      gram-negative (um)             ground support\n  al/one word                     gram-positive (um)               groundswell\nglyco (cf)                          grandchild                     ground test (adj, n)\n  a/lone word                     grandfathered                    ground-test, -ing (v)\ngo-ahead (adj, n)                 grandstand                    ground war\ngoalpost                         grandstanding                 groundwave\ngo-around (adj, n)                grantaid                      groundwater\ngoatherd                            grant-in-aid                   groundwork\ngo-back (adj, n)                  grape seed                      group-connect (v)\ngo-between (n)                   grapevine                       groupthink\ngocart                        grapho (cf)                        groveled, -Ing\ngodchild                             a/lone word                 grownup (n. um)\ngoddaughter                     grass-covered (um)             gruesome\ngodfather                        grassroots (nonliteral)            guarantee (n, v)\ngodless                           gravedigger                       guaranty (n) (law)\ngodmother                        graveled, -ing                    guarantor\ngodparent                        graveside                      guardhouse\ngodsend                         gray                           guard post\ngodson                          gray arms                          guardrail\ngo-fast (adj)                       gray-haired (um)                    guerrilla (warfare)\ngo-getter                       gray-market (um, v)             guesswork\ngo-getting (adj, n)                grayout (adj, n)                  guesthouse\ngoings-on                         great-aunt                       guest worker\ngold-filled (um)                   greatcoat                          guided-missile (adj)\ngold-inlaid (um)                 Greater London (etc)              guideline\ngoldleaf                           great-grandchild (etc)             guidepost\ngold mine                       great-power (adj)                 guide rail\ngoldplate                        great-unde                       gun-barrel (adj)\ngold-plated (um)                greenback (adj, n)                 gunblast\ngoldsmithing                     greenbelt (community)           guncotton\ngoodbye                       greenhorn                    guncrew\ngood-faith (adj)                  greensand (geology)            gundeck\ngood-for-nothing (n, um)        greenwood (forest)                gunfight\n\n\n\n\n                                             181                              UNC ASSIFIE  )",
+  "tesseract_ocr": "glacio (cf)\n\nall one word\nglamorous\nglamour\nglassblower\nglasscutter\nglassmaking\nglassworks\nglauco (cf)\n\nall one word\nglidepath\nglideslope\nglobetrotting\nglosso (cf)\n\nall one word\nglove box\ngluc(o) (cf)\n\nall one word\nglycero (cf)\n\nall one word\nglyco (cf)\n\nall one word\ngo-ahead (adj, n)\ngoalpost\ngo-around (adj, n)\ngoatherd\ngo-back (adj, n)\ngo-between (n)\ngocart\ngodchild\ngoddaughter\ngodfather\ngodless\ngodmother\ngodparent\ngodsend\ngodson\ngo-fast (adj)\ngo-getter\ngo-getting (adj, n)\ngoings-on\ngold-filled (um)\ngold-inlaid (um)\ngoldleaf\ngold mine\ngoldplate\ngold-plated (um)\ngoldsmithing\ngoodbye\ngood-faith (adj)\ngood-for-nothing (n, um)\n\ngood-natured (um)\ngood offices\ngood-quality (adj)\ngoodwill\ngo-off (adj, n)\ngooseflesh\ngooseneck\ngoosepimples\ngossipmonger\ngothic type\ngovernment-in-exile\ngovernment-owned (um)\ngovernmentwide\ngrab-all (adj, n)\ngrab bag\ngrabhook\ngrainfield\ngram-molecular\ngram-negative (um)\ngram-positive (um)\ngrandchild\ngrandfathered\ngrandstand\ngrandstanding\ngrant aid\ngrant-in-aid\ngrapeseed\ngrapevine\ngrapho (cf)\n\nall one word\ngrass-covered (um)\ngrassroots (nonliteral)\ngravedigger\ngraveled, -ing\ngraveside\ngray\ngray arms\ngray-haired (um)\ngray-market (um, v)\ngrayout (adj, n)\ngreat-aunt\ngreatcoat\nGreater London (etc)\ngreat-grandchild (etc)\ngreat-power (adj)\ngreat-unde\ngreenback (adj, n)\ngreenbelt (community)\ngreenhorn\ngreensand (geology)\ngreenwood (forest)\n\n18]\n\ngreen wood (literal)\ngreyhound\ngridiron\nground-attack (um)\nground-based (um)\ngroundbreaking\ngroundburst\nground-controlled\nintercept\nground crew\nground-effect machine\nground force(s) (adj, n)\ngroundmass\nground-mobile (um)\nground rules\nground shock\ngroundspeed\nground station\nground support\ngroundswell\nground test (adj, n)\nground-test, -ing (v)\nground war\ngroundwave\ngroundwater\ngroundwork\ngroup-connect (v)\ngroupthink\ngroveled, -ing\ngrownup (n, um)\ngruesome\nguarantee (n, v)\nguaranty (n) (law)\nguarantor\nguardhouse\nguard post\nguardrail\nguerrilla (warfare)\nguesswork\nguesthouse\nguest worker\nguided-missile (adj)\nguideline\nguidepost\nguide rail\ngun-barrel (adj)\ngunblast\nguncotton\nguncrew\ngundeck\ngunfight\n\nUNC ASSIFi >\n\nUNC. ASSIFIE >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2502,
+    "total_tokens": 5829,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 356.83966064453125
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.36,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    193,
+    194,
+    195
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "goatherd": 1
+  },
+  "original_vision_text": "UNCLASSIFIED\n\nglacio (cf)\n  all one word\nglamorous\nglamour\nglassblower\nglasscutter\nglassmaking\nglassworks\nglauco (cf)\n  all one word\nglidepath\nglideslope\nglobetrotting\nglosso (cf)\n  all one word\nglove box\ngluc(o) (cf)\n  all one word\nglycero (cf)\n  all one word\nglyco (cf)\n  all one word\ngo-ahead (adj, n)\ngoalpost\ngo-around (adj, n)\ngoathered\ngo-back (adj, n)\ngo-between (n)\ngocart\ngodchild\ngoddaughter\ngodfather\ngodless\ngodmother\ngodparent\ngodsend\ngodson\ngo-fast (adj)\ngo-getter\ngo-getting (adj, n)\ngoings-on\ngold-filled (um)\ngold-inlaid (um)\ngoldleaf\ngold mine\ngoldplate\ngold-plated (um)\ngoldsmithing\ngoodbye\ngood-faith (adj)\ngood-for-nothing (n, um)\n\ngood-natured (um)\ngood offices\ngood-quality (adj)\ngoodwill\ngo-off (adj, n)\ngooseflesh\ngooseneck\ngoosebumps\ngossipmonger\ngothic type\ngovernment-in-exile\ngovernment-owned (um)\ngovernmentwide\ngrab-all (adj, n)\ngrab bag\ngrabhook\ngrainfield\ngram-molecular\ngram-negative (um)\ngram-positive (um)\ngrandchild\ngrandfathered\ngrandstand\ngrandstanding\ngrant aid\ngrant-in-aid\ngrapeseed\ngrapevine\ngrapho (cf)\n  all one word\ngrass-covered (um)\ngrassroots (nonliteral)\ngravedigger\ngraveled, -ing\ngraveside\ngray\ngray arms\ngray-haired (um)\ngray-market (um, v)\ngrayout (adj, n)\ngreat-aunt\ngreatcoat\nGreater London (etc)\ngreat-grandchild (etc)\ngreat-power (adj)\ngreat-uncle\ngreenback (adj, n)\ngreenbelt (community)\ngreenhorn\ngreensand (geology)\ngreenwood (forest)\n\ngreen wood (literal)\ngreyhound\ngridiron\nground-attack (um)\nground-based (um)\ngroundbreaking\ngroundburst\nground-controlled\n  intercept\nground crew\nground-effect machine\nground force(s) (adj, n)\ngroundmass\nground-mobile (um)\nground rules\nground shock\ngroundspeed\nground station\nground support\ngroundswell\nground test (adj, n)\nground-test, -ing (v)\nground war\ngroundwave\ngroundwater\ngroundwork\ngroup-connect (v)\ngroupthink\ngroveled, -ing\ngrownup (n, um)\ngruesome\nguarantee (n, v)\n  guaranty (n) (law)\nguarantor\nguardhouse\nguard post\nguardrail\nguerrilla (warfare)\nguesswork\nguesthouse\nguest worker\nguided-missile (adj)\nguideline\nguidepost\nguide rail\ngun-barrel (adj)\ngunblast\nguncotton\nguncrew\ngundeck\ngunfight\n\nSpelling and\nCompounding\n\n181\n\nUNCLASSIFIED",
+  "before_proofread_text": "UNCLASSIFIED\n\nglacio (cf)\n  all one word\nglamorous\nglamour\nglassblower\nglasscutter\nglassmaking\nglassworks\nglauco (cf)\n  all one word\nglidepath\nglideslope\nglobetrotting\nglosso (cf)\n  all one word\nglove box\ngluc(o) (cf)\n  all one word\nglycero (cf)\n  all one word\nglyco (cf)\n  all one word\ngo-ahead (adj, n)\ngoalpost\ngo-around (adj, n)\ngoathered\ngo-back (adj, n)\ngo-between (n)\ngocart\ngodchild\ngoddaughter\ngodfather\ngodless\ngodmother\ngodparent\ngodsend\ngodson\ngo-fast (adj)\ngo-getter\ngo-getting (adj, n)\ngoings-on\ngold-filled (um)\ngold-inlaid (um)\ngoldleaf\ngold mine\ngoldplate\ngold-plated (um)\ngoldsmithing\ngoodbye\ngood-faith (adj)\ngood-for-nothing (n, um)\n\ngood-natured (um)\ngood offices\ngood-quality (adj)\ngoodwill\ngo-off (adj, n)\ngooseflesh\ngooseneck\ngoosebumps\ngossipmonger\ngothic type\ngovernment-in-exile\ngovernment-owned (um)\ngovernmentwide\ngrab-all (adj, n)\ngrab bag\ngrabhook\ngrainfield\ngram-molecular\ngram-negative (um)\ngram-positive (um)\ngrandchild\ngrandfathered\ngrandstand\ngrandstanding\ngrant aid\ngrant-in-aid\ngrapeseed\ngrapevine\ngrapho (cf)\n  all one word\ngrass-covered (um)\ngrassroots (nonliteral)\ngravedigger\ngraveled, -ing\ngraveside\ngray\ngray arms\ngray-haired (um)\ngray-market (um, v)\ngrayout (adj, n)\ngreat-aunt\ngreatcoat\nGreater London (etc)\ngreat-grandchild (etc)\ngreat-power (adj)\ngreat-uncle\ngreenback (adj, n)\ngreenbelt (community)\ngreenhorn\ngreensand (geology)\ngreenwood (forest)\n\ngreen wood (literal)\ngreyhound\ngridiron\nground-attack (um)\nground-based (um)\ngroundbreaking\ngroundburst\nground-controlled\n  intercept\nground crew\nground-effect machine\nground force(s) (adj, n)\ngroundmass\nground-mobile (um)\nground rules\nground shock\ngroundspeed\nground station\nground support\ngroundswell\nground test (adj, n)\nground-test, -ing (v)\nground war\ngroundwave\ngroundwater\ngroundwork\ngroup-connect (v)\ngroupthink\ngroveled, -ing\ngrownup (n, um)\ngruesome\nguarantee (n, v)\n  guaranty (n) (law)\nguarantor\nguardhouse\nguard post\nguardrail\nguerrilla (warfare)\nguesswork\nguesthouse\nguest worker\nguided-missile (adj)\nguideline\nguidepost\nguide rail\ngun-barrel (adj)\ngunblast\nguncotton\nguncrew\ngundeck\ngunfight\n\nSpelling and\nCompounding\n\n181\n\nUNCLASSIFIED",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "goosebumps",
+        "new": "goosepimples",
+        "reason": "Image shows 'goosepimples'."
+      }
+    ],
+    "rejected": [
+      {
+        "old": "goat hered",
+        "new": "goatherd",
+        "reason": "Image shows 'goatherd'."
+      }
+    ],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8033,
+      "completion_tokens": 582,
+      "total_tokens": 8615,
+      "prompt_tokens_details": {
+        "cached_tokens": 7936
+      },
+      "neurons": 70.46505737304688
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

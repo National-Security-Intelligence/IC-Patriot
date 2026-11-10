@@ -1,0 +1,101 @@
+{
+  "pdf_page": 137,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with header, body text, indented example lists, a shaded box, and footer.",
+  "text": "UNCLASSIF D\n\nCHAPTER 6\n\nand titles of publications. Of note, most place names today—but not all—do not include apostrophes, and some that did at one time (such as Harper's Ferry in the beginning) no longer have the apostrophe.\n\nHarpers Ferry\tMartha's Vineyard\nLloyds Bank; follow Lloyds's lead\tLloyd's insurance; follow Lloyd's lead\nJohns Hopkins University\tReader's Digest\n\nWhat we call the possessive case often is used when ownership is not involved. Do not be concerned with the argument that inanimate nouns cannot possess things. The form being used is the genitive case—which came to be called the possessive case in the 18th century—and does not involve possession. These forms are perfectly acceptable.\n\n2 hours' pay\ta dollar's worth\nthe room's furnishings\tthe airplane's speed\nfor pity's sake\tfor old times' sake\n\nDo not use an apostrophe with the possessive form of personal pronouns. Be particularly careful not to confuse the possessive its with the contraction it's (for \"it is\" or \"it has\"). Generally avoid contractions in intelligence writing.\n\nhis\tours\nhers\tyours\nits\ttheirs\n\nApostrophes and Descriptives\nDo not use an apostrophe after the name of a state, country, or most other bodies ending in s, or after words more descriptive than possessive, except when the plural does not end in s.\nMassachusetts laws\tbut children's hospital\nBureau of Ships report\tCommission on the Status of\nwriters guide\tWomen's headquarters\nofficers club\tCongress's priorities\ncommanders conference\ndockworkers strike\n\nFor a date, be careful to distinguish between the plural (formed with a lowercase s, as in 1970s) and the possessive (formed with an apostrophe and a lowercase s for a singular date, as in 1970's, or with just an apostrophe for the plural possessive, as in 1970s'). The plural 1970s refers to the years in that decade (1970 through 1979), whereas the possessive 1970's refers to something belonging to that year and the plural possessive 1970s' to something belonging to that decade.\n\nFor Some Plurals\nExcept as noted in the exceptions below, use an apostrophe and a lowercase s to form the plural of an abbreviation that ends in a lowercase letter or to form the plural of a single letter or digit.\n\ncy's\t7's and 8's\ndotting i's and crossing t's\n\n• Do not use an apostrophe for the plural for an abbreviation that is treated as a word:\n\nemails\tlasers\nmedevacs\tradars\nscubas\tsonars\n\nUNCLASSIF D\n124",
+  "word_count": 422,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 424,
+      "token_recall": 0.9622641509433962,
+      "token_precision": 0.966824644549763,
+      "missing_tokens": {
+        "lowercases": 2,
+        "uncl": 1,
+        "assi": 1,
+        "if": 1,
+        "uoyds": 1,
+        "con": 1,
+        "cerned": 1,
+        "cenwry": 1,
+        "contrac": 1,
+        "tions": 1,
+        "dub": 1,
+        "970": 1,
+        "pturafs": 1,
+        "unci": 1,
+        "assiflf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 425,
+      "token_recall": 0.9623529411764706,
+      "token_precision": 0.9691943127962085,
+      "missing_tokens": {
+        "970s": 3,
+        "970": 2,
+        "unclass": 1,
+        "if": 1,
+        "unci": 1,
+        "assifif": 1,
+        "f": 1,
+        "uoyds": 1,
+        "con": 1,
+        "cerned": 1,
+        "contrac": 1,
+        "tions": 1,
+        "seme": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSI  If  )\n\n      CHAPTER 6\n\n\n                and titles of publications. Of note, most place names today-but not all-do not include apostrophes, and\n             some that did at one time (such as Harper's Ferry in the beginning) no longer have the apostrophe.\n                    Harpers Ferry                               Martha's Vineyard\n                      Lloyds Bank: follow Uoyds's lead               Lloyd's insurance; follow Lloyd's lead\n                    johns Hopkins University                      Reader's Digest\n            What we call the possessive case often Is used when ownership is not involved. Do not be con-\n                cerned with the argument that inanimate nouns cannot possess things. The form being used is the\n                   genitive case-which came to be called the possessive case In the 18th cenwry-and does not\n                  involve possession. These forms are perfectly acceptable.\n                   2 hours' pay                                 a dollar's worth\n                     the room's furnishings                       the airplane's speed\n                       for pity's sake                                for old times' sake\n\n           Do not use an apostrophe with the possessive form of personal pronouns. Be particularly careful not\n                to confuse the possessive its with the contraction it's (for \"it Is\" or \"it has\"). Generally avoid contrac-\n                   tions in intelligence writing.\n                          his                                       ours\n                     hers                                       yours\n                                its                                                 theirs\n\n\n                  Apostrophes and Descriptives\n              Do not use an apostrophe after the name of a state. country, or most other bodies ending In s. or after\n                  words more descriptive than possessive, except when the plural does not end in s.\n                         Massachusetts laws                             but    children's hospital\n                       Bureau of Ships report                          Commission on the Status of\n                           writers guide                                 Women's headquarters\n                              officers dub                                        Congress's priorities\n                     commanders conference\n                       dockworkers strike\n\n\n               For a date, be careful to distinguish between the plural (formed with a lowercases, as in 1970s) and\n                 the possessive (formed with an apostrophe and a lowercases for a singular date, as In 1970's, or with\n                    just an apostrophe for the plural possessive, as in 1970s'). The plural 1970s refers to the years in that\n               decade ( 1970 through 1979), whereas the possessive  / 970's refers to something belonging to that\n                year and the plural possessive 1970s' to something belonging to that decade.\n               For Some Pturafs\n                 Except as noted In the exceptions below, use an apostrophe and a lowercase s to form the plural of\n                an abbreviation that ends in a lowercase letter or to form the plural of a single letter or digit.\n                        cy's                                                  7's and S's\n                      dotting i's and crossing t's\n                       • Do not use an apostrophe for the plural for an abbreviation that is treated as a word:\n                      emails                                           lasers\n                  medevacs                                   radars\n                     scubas                                     sonars\n\n\n\nUNCI ASSIFlf D                                         124",
+  "tesseract_ocr": "UNCLASS! if >\n\nCHAPTER 6\n\nUNCI ASSIFIF f>\n\nand titles of publications. Of note, most place names today—but not all—do not include apostrophes, and\nsome that did at one time (such as Harper's Ferry in the beginning) no longer have the apostrophe.\n\nHarpers Ferry Martha's Vineyard\nUoyds Bank; follow Lloyds’s lead Lloyd's insurance; follow Lloyd's lead\nJohns Hopkins University Reader's Digest\n\nWhat we call the possessive case often is used when ownership is not involved. Do not be con-\ncerned with the argument that inanimate nouns cannot possess things. The form being used is the\ngenitive case—which came to be called the possessive case in the 18th century—and does not\ninvolve possession. These forms are perfectly acceptable.\n\n2 hours’ pay a dollar’s worth\nthe room's furnishings the airplane's speed\nfor pity's sake for old times’ sake\n\nDo not use an apostrophe with the possessive form of personal pronouns. Be particularly careful not\nto confuse the possessive its with the contraction it’s (for “it is” or “it has”). Generally avoid contrac-\ntions in intelligence writing.\n\nhis ours\n\nhers yours\n\nits theirs\nApostrophes and Descriptives\n\nDo not use an apostrophe after the name of a state. country, or most other bodies ending in s, or after\nwords more descriptive than possessive, except when the plural does not end in s.\n\nMassachusetts laws but — children’s hospital\n\nBureau of Ships report Commission on the Status of\nwriters guide Women's headquarters\nofficers club Congress's priorities\ncommanders conference\n\ndockworkers strike\n\nFor a date, be careful to distinguish between the plural (formed with a lowercase s, as in 1970s) and\nthe possessive (formed with an apostrophe and a lowercase s for a singular date, as in |970's, or with\njust an apostrophe for the plural possessive, as in 970s’). The plural /970s refers to the years in that\ndecade (1970 through 1979), whereas the possessive !970's refers to something belonging to that\nyear and the plural possessive |970s’ to something belonging to that decade.\n\nFor Seme Plurals\n\nExcept as noted in the exceptions below, use an apostrophe and a lowercase s to form the plural of\nan abbreviation that ends in a lowercase letter or to form the plural of a single letter or digit.\n\ncy’s 7's and 8's\ndotting i’s and crossing t's\n\n* Do not use an apostrophe for the plural for an abbreviation that is treated as a word:\n\nemails lasers\n\nmedevacs radars\n\nscubas sonars\n124",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2035,
+    "total_tokens": 5362,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 305.8941955566406
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 17.93,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    136,
+    137,
+    138
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "uoyds": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 6693,
+      "completion_tokens": 197,
+      "total_tokens": 6890,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 198.89564514160156
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

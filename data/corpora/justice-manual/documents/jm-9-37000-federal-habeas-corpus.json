@@ -1,0 +1,31 @@
+{
+  "id": "jm-9-37000-federal-habeas-corpus",
+  "title": "9-37.000 - Federal Habeas Corpus",
+  "source_url": "https://www.justice.gov/jm/jm-9-37000-federal-habeas-corpus",
+  "retrieved_at_utc": "2026-11-10T00:54:29.642495+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "1bfb78fe271e54d2d4240871e0ebe84c2b4e7aad5b68edf80cfce5d9c549a4b3",
+  "raw_file": "raw/jm-9-37000-federal-habeas-corpus.html",
+  "http_last_modified": "Mon, 09 Nov 2026 01:52:04 GMT",
+  "sections": [
+    {
+      "heading": "9-37.000 - Federal Habeas Corpus",
+      "section_id": "9-37.000",
+      "source_url": "https://www.justice.gov/jm/jm-9-37000-federal-habeas-corpus",
+      "blocks": [
+        "Federal prisoners may file two different kinds of motions for post-conviction relief: \"Section 2255 motions\" and \"Section 2241 habeas corpus petitions.\"",
+        "Prisoners may file motions under 28 U.S.C. § 2255 challenging their convictions and sentences. A Section 2255 motion must be filed in the district where the prisoner was convicted and sentenced. The motion usually seeks to have the sentence or conviction vacated and may also request resentencing. As a general matter, Section 2255 is the proper vehicle for almost all federal prisoner collateral attacks.",
+        "Prisoners may file post-conviction habeas corpus petitions under 28 U.S.C. §  2241 in two circumstances: 1) where the prisoner does not challenge the validity of his conviction and sentence, but rather its execution (for example, claims that the BOP miscalculated a sentence or failed to properly award good time credits, or complaints about conditions of confinement are properly raised in habeas corpus petitions), and 2) in exceptional cases where the prisoner can show that his remedy under Section 2255 is \"inadequate or ineffective\" under 28 U.S.C. § 2255 ¶ 5. Section 2241 habeas corpus petitions must be filed in the district where the prisoner is confined, and are litigated by the U.S. Attorneys' Offices in the districts where the petitions are filed.",
+        "AUSAs who have questions about handling a Section 2255 motion or Section 2241 habeas corpus petition should consult their office liaison in the Criminal Appellate Section.",
+        "[updated January 2020]"
+      ],
+      "parent_section_heading": "9-37.000 - Federal Habeas Corpus",
+      "source_update_notes": [
+        "[updated January 2020]"
+      ]
+    }
+  ],
+  "outgoing_references": [],
+  "text": "9-37.000 - Federal Habeas Corpus\n\nFederal prisoners may file two different kinds of motions for post-conviction relief: \"Section 2255 motions\" and \"Section 2241 habeas corpus petitions.\"\n\nPrisoners may file motions under 28 U.S.C. § 2255 challenging their convictions and sentences. A Section 2255 motion must be filed in the district where the prisoner was convicted and sentenced. The motion usually seeks to have the sentence or conviction vacated and may also request resentencing. As a general matter, Section 2255 is the proper vehicle for almost all federal prisoner collateral attacks.\n\nPrisoners may file post-conviction habeas corpus petitions under 28 U.S.C. §  2241 in two circumstances: 1) where the prisoner does not challenge the validity of his conviction and sentence, but rather its execution (for example, claims that the BOP miscalculated a sentence or failed to properly award good time credits, or complaints about conditions of confinement are properly raised in habeas corpus petitions), and 2) in exceptional cases where the prisoner can show that his remedy under Section 2255 is \"inadequate or ineffective\" under 28 U.S.C. § 2255 ¶ 5. Section 2241 habeas corpus petitions must be filed in the district where the prisoner is confined, and are litigated by the U.S. Attorneys' Offices in the districts where the petitions are filed.\n\nAUSAs who have questions about handling a Section 2255 motion or Section 2241 habeas corpus petition should consult their office liaison in the Criminal Appellate Section.\n\n[updated January 2020]"
+}

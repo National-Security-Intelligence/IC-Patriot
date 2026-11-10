@@ -1,0 +1,124 @@
+{
+  "pdf_page": 189,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list under a chapter heading; header at top left, footer with page number at bottom center.",
+  "text": "UNCI ASSIFI D\n\nCHAPTER 7\n\némigré\nemir\nemptyhanded\nenameled, -ing\nencase\nencephalo (cf)\n  all one word\nenclose\nenclosure\nencumber\nencumbrance\nend-all (adj, n)\nendgame\nend-item (um)\nendmost\nendnote\nendo (cf)\n  all one word\nendorse, -ment\nendpoint\nend-stage (um)\nend-state (um)\nend-strength (um)\nend-use (um)\nend user\nendwise\nenergy-sector (um)\nenforce, -ment\nengine-driven (um)\nengine driver\nenginehouse\nengineroom\nengine shop\nengine yard\nEnglish-language (etc) (um)\nennui\nen rapport\nenroll, -ed, -ing, -ment\nen route\nensnare\nentero (cf)\n  all one word\nentree\nentrench\nentreprôt\nentrust\nenvelop, -ed, -ing\nenvelope (n)\nepi (pref)\n  epilogue\n  rest one word\n\nequaled, -ing\nequal rights (adj, n)\nequi (cf)\n  equi-gram-molar\n  rest one word\nequilibrium, equilibriums\nequip, -ped, -ping\nerratum, errata\nerythro (cf)\n  all one word\nescapable\nesprit de corps\nesthetic\nethno (cf)\n  all one word\nethnic Uzbek (etc) (adj, n)\nEuro (cf)\n  Euroatlantic\n  Eurocommunism\n  Euro loan\n  Eurozone\n  but euro (currency)\n  all one word\nevacuee\nevenhanded\neven-numbered (um)\neven-tempered (adj)\neventide\never-changing (um)\never-constant (um)\never-growing (um)\neverglade\nevergreen\neverlasting\nevermore\never-present (um)\never-ready (um)\nevery day (each day)\n  everyday (ordinary)\neveryone (all)\n  every one (distributive)\neverytime\nevildoer\nex cathedra\nexcel, -led, -ling\nexcommunicate\nexemplar\nexhibitor\nex libris (singular and plural)\nex officio\nexoatmosphere\n\nexoatmospheric\nex parte\nexpel, -led, -ling\nexposé\nex post facto\nex-FARC (etc)\nex-president (etc)\nex-servicemember (etc)\nextol, -ed, -ing\nextra\n  extra-American\n  extra-condensed (um)\n  extraconstitutional\n  extracurricular\n  extra-fine (um)\n  extrahazardous\n  extrajudicial\n  extra-large (um)\n  extralegal\n  extra-long (um)\n  extramural\n  extraordinary\n  extra-strong (um)\n  extraterritorial\n  extravascular\n  for extra (outside),\n  generally do not hyphenate;\n  for extra (more), use hyphen\neyeball\neyebank\neyebolt\neyebrow\neye-catching (um)\neyeglasses\neyehole\neyelash\neyelid\neye opener\neye-opening (um)\neyeshade\neyesight\neyesore\neyestrain\neyetooth\neyewash\neyewitness\neying\n\nUNCI ASSIFI D\n176",
+  "word_count": 303,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 305,
+      "token_recall": 0.9180327868852459,
+      "token_precision": 0.9240924092409241,
+      "missing_tokens": {
+        "a": 4,
+        "uncl": 2,
+        "lone": 2,
+        "al": 2,
+        "lane": 2,
+        "eye": 2,
+        "assll": 1,
+        "ie": 1,
+        "emigre": 1,
+        "expose": 1,
+        "da": 1,
+        "far": 1,
+        "mare": 1,
+        "bank": 1,
+        "shade": 1,
+        "entrepot": 1,
+        "asslflf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 302,
+      "token_recall": 0.9635761589403974,
+      "token_precision": 0.9603960396039604,
+      "missing_tokens": {
+        "uncl": 2,
+        "assifie": 1,
+        "assifif": 1,
+        "end": 1,
+        "game": 1,
+        "entrepét": 1,
+        "euroloan": 1,
+        "every": 1,
+        "time": 1,
+        "extoll": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSll IE  )\n\n      CHAPTER 7\n\n\n                emigre                           equaled, ·ing                   exoatmospheric\n               emir                             equal rights (adj, n)             ex parte\n               emptyhanded                     equi (cf)                           expel, -led, -ling\n                enameled. -ing                    equi-gram-molar              expose\n                encase                                    rest one word                  ex post facto\n                encephalo (cf)                     equilibrium, equilibriums        ex-FARC (etc)\n                     a/lone word                       equip, -ped, -ping                 ex-president (etc)\n                 enclose                          erratum, errata                 ex-servicemember (etc)\n                 enclosure                       erythro (cf)                           extol!, -ed, -ing\n              encumber                           al/one word                     extra\n               encumbrance                    escapable                        extra-American\n                   end-all (adj. n)                      esprit de corps                    extra-condensed (um)\n             endgame                          esthetic                             extraconstitutional\n                end-item (um)                  ethno (cf)                           extracurricular\n              endmost                             a/lane word                         extra-fine (um)\n               endnote                           ethnic Uzbek (etc) (adj, n)          extrahazardous\n              endo (cf)                      Euro (cf)                              extrajudicial\n                     al/one word                         Euroatlantic                       extra-large (um)\n                 endorse, -ment                 Eurocommunism                   extralegal\n                endpoint                        Euro loan                         extra-long (um)\n                 end-stage (um)                   Eurozone                       extramural\n                 end-state (um)                      but euro (currency)               extraordinary\n                 end-strength (um)                   a/lane word                       extra-strong (um)\n                end-use (um)                   evacuee                               extraterritorial\n              end user                      evenhanded                        extravascular\n                endwise                       even-numbered (um)                   for extra (outside),\n                 energy-sector (um)              even-tempered (adj)                   generally da not hyphenate;\n                  enforce, -ment                   eventide                                      far extra (mare), use hyphen\n                 engine-driven (um)                ever-changing (um)                 eyeball\n                 engine driver                     ever-constant (um)              eye bank\n                enginehouse                     ever-growing (um)                eyebolt\n               engineroom                      everglade                    eyebrow\n                 engine shop                     evergreen                        eye-catching (um)\n                 engine yard                         everlasting                        eyeglasses\n                  English-language (etc) (um)       evermore                       eyehole\n                 ennui                            ever-present (um)                 eyelash\n               en rapport                       ever-ready (um)                    eyelid\n                    enroll. -ed, -Ing, -ment            every day (each day)             eye opener\n               en route                          everyday (ordinary)            eye-opening (um)\n                ensnare                       everyone (all)                   eye shade\n                entero (cf)                        every one (distributive)          eyesight\n                     a/lone word                   everytime                      eyesore\n                 entree                            evildoer                           eyestrain\n                 entrench                      ex cathedra                     eyetooth\n                 entrepot                            excel, -led, -ling                eyewash\n                  entrust                       excommunicate                  eyewitness\n                  envelop, -ed, -Ing               exemplar                         eying\n                envelope (n)                       exhibitor\n                   epi (pref)                      ex libris (singular and plural)\n                   epilogue                     ex officio\n                        rest one word                  exoatmosphere\n\n\n\n\nUNCl ASSlflf D                                          176",
+  "tesseract_ocr": "UNCL ASSIFIE!>\n\nCHAPTER 7\n\nUNCL ASSIFIf\n\némigré\nemir\nemptyhanded\nenameled, -ing\nencase\nencephalo (cf)\n\nall one word\nenclose\nenclosure\nencumber\nencumbrance\nend-all (adj, n)\nend game\nend-item (um)\nendmost\nendnote\nendo (cf)\n\nall one word\nendorse, -ment\nendpoint\nend-stage (um)\nend-state (um)\nend-strength (um)\nend-use (um)\nend user\nendwise\nenergy-sector (um)\nenforce, -ment\nengine-driven (um)\nengine driver\nenginehouse\nengineroom\nengine shop\nengine yard\nEnglish-language (etc) (um)\nennui\nen rapport\nenroll, -ed, -ing, -ment\nen route\nensnare\nentero (cf)\n\nall one word\nentree\nentrench\nentrepét\nentrust\nenvelop, -ed, -ing\nenvelope (n)\nepi (pref)\n\nepilogue\n\nrest one word\n\nequaled, -ing\nequal rights (adj, n)\nequi (cf)\nequi-gram-molar\nrest one word\nequilibrium, equilibriums\nequip, -ped, -ping\nerratum, errata\nerythro (cf)\nall one word\nescapable\nesprit de corps\nesthetic\nethno (cf)\nall one word\nethnic Uzbek (etc) (adj, n)\nEuro (cf)\nEuroatlantic\nEurocommunism\nEuroloan\nEurozone\nbut euro (currency)\nall one word\nevacuee\nevenhanded\neven-numbered (um)\neven-tempered (adj)\neventide\never-changing (um)\never-constant (um)\never-growing (um)\neverglade\nevergreen\neverlasting\nevermore\never-present (um)\never-ready (um)\nevery day (each day)\n\neveryday (ordinary)\neveryone (all)\n\nevery one (distributive)\nevery time\nevildoer\nex cathedra\nexcel, -led, -ling\nexcommunicate\nexemplar\nexhibitor\nex libris (singular and plural)\nex officio\nexoatmosphere\n\n176\n\nexoatmospheric\n\nex parte\n\nexpel, -led, -ling\n\nexposé\n\nex post facto\n\nex-FARC (etc)\n\nex-president (etc)\n\nex-servicemember (etc)\n\nextoll, -ed, -ing\n\nextra\nextra-American\nextra-condensed (um)\nextraconstitutional\nextracurricular\nextra-fine (um)\nextrahazardous\nextrajudicial\nextra-large (um)\nextralegal\nextra-long (um)\nextramural\nextraordinary\nextra-strong (um)\nextraterritorial\nextravascular\nfor extra (outside),\ngenerally do not hyphenate;\nfor extra (more), use hyphen\n\neyeball\n\neyebank\n\neyebolt\n\neyebrow\n\neye-catching (um)\n\neyeglasses\n\neyehole\n\neyelash\n\neyelid\n\neye opener\n\neye-opening (um)\n\neyeshade\n\neyesight\n\neyesore\n\neyestrain\n\neyetooth\n\neyewash\n\neyewitness\n\neying",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2583,
+    "total_tokens": 5910,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 365.676025390625
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 25.79,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    187,
+    188,
+    189
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNCI ASSIFI D\n\nCHAPTER 7\n\némigré\nemir\nemptyhanded\nenameled, -ing\nencase\nencephalo (cf)\n  all one word\nenclose\nenclosure\nencumber\nencumbrance\nend-all (adj, n)\nend game\nend-item (um)\nendmost\nendnote\nendo (cf)\n  all one word\nendorse, -ment\nendpoint\nend-stage (um)\nend-state (um)\nend-strength (um)\nend-use (um)\nend user\nendwise\nenergy-sector (um)\nenforce, -ment\nengine-driven (um)\nengine driver\nenginehouse\nengineroom\nengine shop\nengine yard\nEnglish-language (etc) (um)\nennui\nen rapport\nenroll, -ed, -ing, -ment\nen route\nensnare\nentero (cf)\n  all one word\nentree\nentrench\nentreprôt\nentrust\nenvelop, -ed, -ing\nenvelope (n)\nepi (pref)\n  epilogue\n  rest one word\n\nequaled, -ing\nequal rights (adj, n)\nequi (cf)\n  equi-gram-molar\n  rest one word\nequilibrium, equilibriums\nequip, -ped, -ping\nerratum, errata\nerythro (cf)\n  all one word\nescapable\nesprit de corps\nesthetic\nethno (cf)\n  all one word\nethnic Uzbek (etc) (adj, n)\nEuro (cf)\n  Euroatlantic\n  Eurocommunism\n  Euroloan\n  Eurozone\n  but euro (currency)\n  all one word\nevacuee\nevenhanded\neven-numbered (um)\neven-tempered (adj)\neventide\never-changing (um)\never-constant (um)\never-growing (um)\neverglade\nevergreen\neverlasting\nevermore\never-present (um)\never-ready (um)\nevery day (each day)\n  everyday (ordinary)\neveryone (all)\n  every one (distributive)\nevery time\nevil-doer\nex cathedra\nexcel, -led, -ling\nexcommunicate\nexemplar\nexhibitor\nex libris (singular and plural)\nex officio\nexoatmosphere\n\nexoatmospheric\nex parte\nexpel, -led, -ling\nexposé\nex post facto\nex-FARC (etc)\nex-president (etc)\nex-servicemember (etc)\nextoll, -ed, -ing\nextra\n  extra-American\n  extra-condensed (um)\n  extraconstitutional\n  extracurricular\n  extra-fine (um)\n  extrahazardous\n  extrajudicial\n  extra-large (um)\n  extralegal\n  extra-long (um)\n  extramural\n  extraordinary\n  extra-strong (um)\n  extraterritorial\n  extravascular\n  for extra (outside),\n  generally do not hyphenate;\n  for extra (more), use hyphen\neyeball\neyebank\neyebolt\neyebrow\neye-catching (um)\neyeglasses\neyehole\neyelash\neyelid\neye opener\neye-opening (um)\neyeshade\neyesight\neyesore\neyestrain\neyetooth\neyewash\neyewitness\neying\n\nUNCI ASSIFI D\n176",
+  "before_proofread_text": "UNCI ASSIFI D\n\nCHAPTER 7\n\némigré\nemir\nemptyhanded\nenameled, -ing\nencase\nencephalo (cf)\n  all one word\nenclose\nenclosure\nencumber\nencumbrance\nend-all (adj, n)\nend game\nend-item (um)\nendmost\nendnote\nendo (cf)\n  all one word\nendorse, -ment\nendpoint\nend-stage (um)\nend-state (um)\nend-strength (um)\nend-use (um)\nend user\nendwise\nenergy-sector (um)\nenforce, -ment\nengine-driven (um)\nengine driver\nenginehouse\nengineroom\nengine shop\nengine yard\nEnglish-language (etc) (um)\nennui\nen rapport\nenroll, -ed, -ing, -ment\nen route\nensnare\nentero (cf)\n  all one word\nentree\nentrench\nentreprôt\nentrust\nenvelop, -ed, -ing\nenvelope (n)\nepi (pref)\n  epilogue\n  rest one word\n\nequaled, -ing\nequal rights (adj, n)\nequi (cf)\n  equi-gram-molar\n  rest one word\nequilibrium, equilibriums\nequip, -ped, -ping\nerratum, errata\nerythro (cf)\n  all one word\nescapable\nesprit de corps\nesthetic\nethno (cf)\n  all one word\nethnic Uzbek (etc) (adj, n)\nEuro (cf)\n  Euroatlantic\n  Eurocommunism\n  Euroloan\n  Eurozone\n  but euro (currency)\n  all one word\nevacuee\nevenhanded\neven-numbered (um)\neven-tempered (adj)\neventide\never-changing (um)\never-constant (um)\never-growing (um)\neverglade\nevergreen\neverlasting\nevermore\never-present (um)\never-ready (um)\nevery day (each day)\n  everyday (ordinary)\neveryone (all)\n  every one (distributive)\nevery time\nevil-doer\nex cathedra\nexcel, -led, -ling\nexcommunicate\nexemplar\nexhibitor\nex libris (singular and plural)\nex officio\nexoatmosphere\n\nexoatmospheric\nex parte\nexpel, -led, -ling\nexposé\nex post facto\nex-FARC (etc)\nex-president (etc)\nex-servicemember (etc)\nextoll, -ed, -ing\nextra\n  extra-American\n  extra-condensed (um)\n  extraconstitutional\n  extracurricular\n  extra-fine (um)\n  extrahazardous\n  extrajudicial\n  extra-large (um)\n  extralegal\n  extra-long (um)\n  extramural\n  extraordinary\n  extra-strong (um)\n  extraterritorial\n  extravascular\n  for extra (outside),\n  generally do not hyphenate;\n  for extra (more), use hyphen\neyeball\neyebank\neyebolt\neyebrow\neye-catching (um)\neyeglasses\neyehole\neyelash\neyelid\neye opener\neye-opening (um)\neyeshade\neyesight\neyesore\neyestrain\neyetooth\neyewash\neyewitness\neying\n\nUNCI ASSIFI D\n176",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "end game",
+        "new": "endgame",
+        "reason": "The image shows 'endgame' as one word."
+      },
+      {
+        "old": "Euroloan",
+        "new": "Euro loan",
+        "reason": "The image shows a space between 'Euro' and 'loan'."
+      },
+      {
+        "old": "every time",
+        "new": "everytime",
+        "reason": "The image shows 'everytime' as one word."
+      },
+      {
+        "old": "evil-doer",
+        "new": "evildoer",
+        "reason": "The image shows 'evildoer' as one word."
+      },
+      {
+        "old": "extoll, -ed, -ing",
+        "new": "extol, -ed, -ing",
+        "reason": "The image shows 'extol' with one 'l'."
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8167,
+      "completion_tokens": 452,
+      "total_tokens": 8619,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 266.9138488769531
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

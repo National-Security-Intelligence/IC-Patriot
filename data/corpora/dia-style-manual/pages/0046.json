@@ -1,0 +1,82 @@
+{
+  "pdf_page": 46,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation-definition list with a vertical sidebar tab on the right edge; header at top right, footer with page number at bottom center and header text at bottom right.",
+  "text": "UNC ASSIFI ( )\n\nFGI\tforeign government information\nFH\tfrequency-hopping\nFIE\tforeign intelligence entity\nFIR\tfar infrared\nFIS\tforeign instrumentation signal; foreign intelligence service\nFISA\tForeign Intelligence Surveillance Act\nFISINT\tforeign instrumentation signals intelligence\nFISS\tforeign intelligence and security service\nFLIR\tforward-looking infrared\nFLO/FLO\tfloat-on/float-off\nFLOT\tforward line of own troops\nft\tfleet; flight\nFLTSATCOM\tFleet Satellite Communication System\nFM*\tfrequency modulation\nFME\tforeign materiel exploitation\nFMF\tForeign Military Financing\nFMLN\tFarabundo Martí National Liberation Front\nFMP\tfuel manufacturing plant\nFMS\tForeign Military Sales\nFNU*\tfirst name unknown\nFOB\tforward operating base\nFOBS\tfractional orbital bombardment system\nFOC\tfull operational capability\nFOD\tforeign object damage\nFOFA\tfollow-on forces attack\nFOIA\tFreedom of Information Act\nFOT&E\tfollow-on test and evaluation\n14FYC\t14 February Youth Coalition\nFOV\tfield of view\nFPDD\tfocused police district development\n\nfreq\tfrequency\nFROG*\tfree rocket over ground\nFSB\tFederal Security Service [Russia]\nFSLN\tSandinista National Liberation Front\nFSS\tforward storage site\nFSTEK\tFederal Service for Technical and Export Control [Russia]\nFSU\tformer Soviet Union\nFSV\tfire-support vehicle\nft*\tfoot; feet\nft2*\tsquare foot; square feet\nft3*\tcubic foot; cubic feet\nFTE\tfull-time equivalent; full-time employee\nFTI\tfixed-target indicator\nft/min\tfoot (feet) per minute\nFTO\tforeign terrorist organization\nFTP\tfile transfer protocol\nftr\tfighter\nft/s\tfoot (feet) per second\nFTX\tfield training exercise\nFVEY\tFive Eyes (United States, Australia, Canada, New Zealand, United Kingdom) [tetragraph for portion markings; in text, spell out, as in “Five Eyes community”]\nFY*\tfiscal year\nFYDP\tFuture Years Defense Program\nFYI*\tfor your information\n\nAbbreviations\n\n33\nUNC ASSIFI ( )",
+  "word_count": 268,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 267,
+      "token_recall": 0.9363295880149812,
+      "token_precision": 0.9328358208955224,
+      "missing_tokens": {
+        "1": 2,
+        "assll": 1,
+        "frontfis": 1,
+        "h": 1,
+        "fur": 1,
+        "flt": 1,
+        "marti": 1,
+        "eyesfob": 1,
+        "f": 1,
+        "yearsfoc": 1,
+        "foo": 1,
+        "4fyc": 1,
+        "i": 1,
+        "4": 1,
+        "fpod": 1,
+        "assih": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 269,
+      "token_recall": 0.9442379182156134,
+      "token_precision": 0.9477611940298507,
+      "missing_tokens": {
+        "fur": 1,
+        "fit": 1,
+        "marti": 1,
+        "fr": 1,
+        "f2": 1,
+        "frit": 1,
+        "vetragraph": 1,
+        "assif": 1,
+        "x": 1,
+        "g": 1,
+        "r": 1,
+        "pas": 1,
+        "re": 1,
+        "3": 1,
+        "a": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSll  1.  )\n\n\n\n\nFGI               foreign government                 freq             frequency\n                  information                                      FROG•           free rocket over ground\nFH              frequency-hopping                                             FSB              Federal Security\nFIE                foreign intelligence entity                              Service [Russia]\nFIR                 far infrared                   FSLN             Sandinista National\n                                                                         liberation FrontFIS                foreign instrumentation signal:\n                    foreign intelligence service          FSS             forward storage site\nFISA             Foreign Intelligence              FSTEK            Federal Service for Technical\n                   Surveillance Act                                and Export Control [Russia]\nFISINT            foreign instrumentation          FSU            former Soviet Union\n                     signals intelligence                                            FSV              fire-support vehicle\nFISS              foreign intelligence and           h*                 foot; feet\n                    security service\n                                                             ft2•             square foot; square feet\nFUR             forward-looking infrared\n                                                              ft)•              cubic foot; cubic feet\nFLO/FLO         float-on/float-off\n                                           FTE                full-time equivalent; full-time\nFLOT           forward line of own troops                       employee\nflt                    fleet: flight                        FTI                fixed-target indicator\nFLTSATCOM     Fleet Satellite                      ft/min           foot (feet) per minute\n               Communication System\n                                    FTO              foreign terrorist organization\nFM•             frequency modulation\n                                          FTP                   file transfer protocol\nFME              foreign materiel exploitation\n                                                                    ftr                 fighter\nFMF              Foreign Military Financing\n                                                                ft/s              foot (feet) per second\nFMLN          Farabundo Marti National                                      FTX                 field training exercise                   liberation Front\n                                        FVEY             Five Eyes (United States,\nFMP                fuel manufacturing plant\n                                                                                Australia, Canada, New\nFMS              Foreign Military Sales                                Zealand, United Kingdom)\nFNU•                first name unknown                                                            [ tetragraph for portion markings:\n                                                                                              in text. spell out. as in \"Five EyesFOB            forward operating base\n                                                                               community'\")\nFOBS              fractional orbital\n                                F~                   fiscal year               bombardment system\n                                      FYDP            Future YearsFOC                   full operational capability\n                                                               Defense Program\nFOO              foreign object damage\n                                                    FYI*              for your information\nFOFA            follow-on forces attack\nFOIA          Freedom of Information Act\nFOT&E          follow-on test and evaluation\n 1'4FYC                    I '4 February Youth Coalition\nFOV                 field of view\nFPOD           focused police\n                      district development\n\n\n\n\n                                         33                              UNC ASSIH    )",
+  "tesseract_ocr": "FGI\n\nFH\nFIE\nFIR\nFIs\n\nFISA\n\nFISINT\n\nFISS\n\nFUR\nFLO/FLO\nFLOT\n\nfit\nFLTSATCOM\n\nFM\nFME\nFMF\nFMLN\n\nFMP\nFMS\nFNU*\nFOB\nFOBS\n\nFOC\nFOD\nFOFA\nFOIA\nFOT&E\n14FYC\nFOV\n\nFPDD\n\nforeign government\ninformation\n\nfrequency-hopping\nforeign intelligence entity\n\nfar infrared\n\nforeign instrumentation signal;\nforeign intelligence service\n\nForeign Intelligence\nSurveillance Act\n\nforeign instrumentation\nsignals intelligence\n\nforeign intelligence and\nsecurity service\n\nforward-looking infrared\nfloat-on/float-off\n\nforward line of own troops\nfleet; flight\n\nFleet Satellite\nCommunication System\n\nfrequency modulation\nforeign materiel exploitation\nForeign Military Financing\n\nFarabundo Marti National\nLiberation Front\n\nfuel manufacturing plant\nForeign Military Sales\nfirst name unknown\nforward operating base\n\nfractional orbital\nbombardment system\n\nfull operational capability\nforeign object damage\nfollow-on forces attack\n\nFreedom of Information Act\n\nfollow-on test and evaluation\n\n14 February Youth Coalition\nfield of view\n\nfocused police\ndistrict development\n\nFROG*\nFSB\n\nFSLN\n\nFSS\nFSTEK\n\nFsu\nFSV\nfr*\n\nf2™\nft3*\n\nFT!\nft/min\nFTO\n\nftr\n\nFTX\nFVEY\n\nFY\nFYDP\n\nFrit\n\n33\n\nfrequency\nfree rocket over ground\n\nFederal Security\nService [Russia]\n\nSandinista National\nLiberation Front\n\nforward storage site\n\nFederal Service for Technical\nand Export Control [Russia]\n\nformer Soviet Union\nfire-support vehicle\nfoot; feet\n\nsquare foot; square feet\ncubic foot; cubic feet\n\nfull-time equivalent; full-time\nemployee\n\nfixed-target indicator\n\nfoot (feet) per minute\nforeign terrorist organization\nfile transfer protocol\n\nfighter\n\nfoot (feet) per second\n\nfield training exercise\n\nFive Eyes (United States,\nAustralia, Canada, New\nZealand, United Kingdom)\n[vetragraph for portion markings;\nin text, spell out, as in “Five Eyes\ncommunity”)\n\nfiscal year\n\nFuture Years\nDefense Program\n\nfor your information\n\nUNC ASSIFI,\n\nUNC ASSIF\n\n?\n\n>\nx\ng\nr\n=\n»\npas\nre)\n3\na",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1788,
+    "total_tokens": 5115,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 280.6593017578125
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.06,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    46,
+    47,
+    48
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

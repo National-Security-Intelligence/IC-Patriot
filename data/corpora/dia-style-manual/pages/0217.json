@@ -1,0 +1,97 @@
+{
+  "pdf_page": 217,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header and footer.",
+  "text": "UNCL ASSIFI D\n\nCHAPTER 7\n\nshore leave\tsidearms\tsilver-tongued (um)\nshoreline\tsideband\tsilverware\nshoreside\tsideburns\tsimple-minded (um)\nshortchange (v)\tsidecar\tsimulcast\nshort circuit (n)\tside-cut (um)\tsine qua non(s)\nshort-circuit (v)\tside effect\tsingle-breasted (um)\nshort-circuited (adj)\tsidehill\tsingle-decker\nshortcoming\tsidekick\tsingle-edged (um)\nshortcut\tsidelap\tsinglehanded\nshortfall\tside light (literal)\tsingle-loader\nshorthand (writing)\tsidelight (nonliteral)\tsingle-minded (um)\nshort-handed (adj)\tside line (literal)\tsingle-mindedly (adv)\nshort-lived (um)\tsideline (nonliteral)\tsingle-mindedness (n)\nshort-range (adj)\tside note\tsingle-phase (um)\nshortrun (adj)\tsideplate\tsingle-seater\nshort run (n)\tside road\tsingle-track (adj)\nshortsighted\tsidesaddle\tsingle-use (um)\nshortstop\tsideshow\tsingsong\nshort-term (adj)\tsideslip\tsinkhole\nshort-to-long (adj)\tsidesplitting\tSino-Japanese (etc)\nshort ton\tsidestep\tsiphon\nshortwave (radio)\tsideswipe\tsirocco(s)\nshotgun\tsidetrack\tS-iron\nshotput\tsidetrip\tsister-in-law\nshoulder-high (um)\tsidewalk\tsitdown (adj, n)\nshoveled, -ing\tsideward\tsite map\nshowboat\tsideways\tsit-in (adj, n)\nshowboating\tsidewinder\tsitup (adj, n)\nshowcase\tsightread\tsix-cylinder (um)\nshowdown\tsightreading\tsixfold\nshowman\tsightseeing\tsix-ply (um)\nshowoff (adj, n)\tsignaled, -ing\tsix-shooter\nshowpiece\tsignalman\tsix-wheeler\nshowplace\tsignal-processing (um)\tsizable\nshowstopper\tsignal tower\tsizeup (adj, n)\nshowthrough (printing) (adj, n)\tsign-in (adj, n)\tskeptic\nshowup (adj, n)\tsign in (v)\tski, skis\nshredout (n, um)\tsignoff (adj, n)\tskillful\nshriveled, -ing\tsign-on (adj, n)\tskill set\nshura\tsign-out (adj, n)\tskindeep\nshutaway (n, um)\tsign out (v)\tskinflint\nshutdown (n, um)\tsignpost\tskipjack\nshuteye (adj, n)\tsignup (adj, n)\tskullcap\nshut-in (n, um)\tsign up (v)\tsky-blue (um)\nshutoff (n, um)\tsilk screen\tsky-high (um)\nshutout (n, um)\tsilkworm\tskyjack\nshuttlecock\tsilo-based (um)\tskyjacker\nsic\tsilver-backed (um)\tsky light\nsickbay\tsilver-haired (um)\tskyline\nsickbed\tsliverplate\tskyrocket\nsick leave\tsilver-plated (um)\tskyscape\nsicklist\tsilverpoint (drawing)\tskyscraper\n\nUNCL ASSIFI D\t204",
+  "word_count": 316,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 314,
+      "token_recall": 0.9872611464968153,
+      "token_precision": 0.9810126582278481,
+      "missing_tokens": {
+        "assiflt": 1,
+        "silkscreen": 1,
+        "skylight": 1,
+        "assiflf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 313,
+      "token_recall": 0.9776357827476039,
+      "token_precision": 0.9683544303797469,
+      "missing_tokens": {
+        "unclassifie": 1,
+        "9": 1,
+        "assifie": 1,
+        "id": 1,
+        "noniiteral": 1,
+        "sidenote": 1,
+        "skylight": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCL ASSIFlt D\n\n      CHAPTER 7\n\n\n                shore leave                      sidearms                          silver-tongued (um)\n                  shoreline                        sideband                         silverware\n                 shoreside                        sideburns                       simple-minded (um)\n                shortchange (v)                   sidecar                           simulcast\n                short circuit (n)                    side-cut (um)                      sine qua non(s)\n                   short-circuit (v)                    side effect                         single-breasted (um)\n                   short-circuited (adj)                   sidehill                            single-decker\n                shortcoming                       sidekick                          single-edged (um)\n                 shortcut                            sidelap                          singlehanded\n                    shortfall                           side light (literal)                   single-loader\n                shorthand (writing)                  sidelight (nonliteral)               single-minded (um)\n                short-handed (adj)                 side line (literal)                   single-mindedly (adv)\n                  short-lived (um)                     sideline (nonliteral)               single-mindedness (n)\n                 short-range (adj)                   side note                          single-phase (um)\n                shortrun (adj)                      sideplate                           single-seater\n                short run (n)                       side road                           single·track (adj)\n                 shortsighted                      sidesaddle                         single-use (um)\n                 shortstop                      sideshow                        singsong\n                short·term (adj)                     sideslip                           sinkhole\n                  short-to-long (adj)                   sidesplitting                      Sino-Japanese (etc)\n                 short ton                         sidestep                        siphon\n               shortwave (radio)                sideswipe                           sirocco(s)\n                shotgun                           sidetrack                          S-iron\n                shotput                             sidetrip                             sister-in-law\n                 shoulder-high (um)                sidewalk                        sitdown (adj, n)\n                 shoveled, -ing                   sideward                              site map\n               showboat                       sideways                                 sit·in (adj, n)\n                showboating                     sidewinder                         situp (adj, n)\n               showcase                          sightread                           six-cylinder (um)\n             showdown                         sightreading                         sixfold\n             showman                          sightseeing                           six-ply (um)\n                showoff (adj, n)                     signaled, -ing                     six-shooter\n               showpiece                       signalman                        six-wheeler\n               showplace                         signal-processing (um)              sizable\n               showstopper                         signal tower                       sizeup (adj, n)\n               showthrough (printing) (adj, n)     sign-in (adj, n)                      skeptic\n              showup (adj, n)                      sign in (v)                                ski, skis\n                shredout (n, um)                   signoff (adj, n)                            skillful\n                   shriveled, -ing                     sign-on (adj, n)                            skill set\n                shura                             sign-out (adj, n)                  skindeep\n                shutaway (n, um)                    sign out (v)                            skinflint\n               shutdown (n, um)                  signpost                           skipjack\n                 shuteye (adj, n)                   signup (adj, n)                      skullcap\n                   shut-in (n, um)                       sign up (v)                        sky-blue (um)\n                  shutoff (n, um)                    silkscreen                        sky-high (um)\n                shutout (n, um)                  silkworm                         skyjack\n                 shuttlecock                        silo-based (um)                   skyjacker\n                     sic                                 silver-backed (um)                  skylight\n                  sickbay                              silver-haired (um)                  skyline\n                 sickbed                               sliverplate                       skyrocket\n                   sick leave                            silver-plated (um)                skyscape\n                      sicklist                              silverpoint (drawing)              skyscraper\n\n\n\nUNCl ASSIFlf D                                       204",
+  "tesseract_ocr": "UNCLASSIFIE (9\n\nCHAPTER 7\n\nUNCL ASSIFIE ID\n\nshore leave\nshoreline\nshoreside\nshortchange (v)\nshort circuit (n)\nshort-circuit (v)\nshort-circuited (adj)\nshortcoming\nshortcut\n\nshortfall\nshorthand (writing)\nshort-handed (adj)\nshort-lived (um)\nshort-range (adj)\nshortrun (adj)\nshort run (n)\nshortsighted\nshortstop\nshort-term (adj)\nshort-to-long (adj)\nshort ton\nshortwave (radio)\nshotgun\n\nshotput\nshoulder-high (um)\nshoveled, -ing\nshowboat\nshowboating\nshowcase\nshowdown\nshowman\nshowoff (adj, n)\nshowpiece\nshowplace\nshowstopper\nshowthrough (printing) (adj, n)\nshowup (adj, n)\nshredout (n, um)\nshriveled, -ing\nshura\n\nshutaway (n, um)\nshutdown (n, um)\nshuteye (adj, n)\nshut-in (n, um)\nshutoff (n, um)\nshutout (n, um)\nshuttlecock\n\nsic\n\nsickbay\n\nsickbed\n\nsick leave\n\nsicklist\n\nsidearms\nsideband\nsideburns\n\nsidecar\n\nside-cut (um)\n\nside effect\n\nsidehill\n\nsidekick\n\nsidelap\n\nside light (literal)\nsidelight (nonliteral)\nside line (literal)\nsideline (noniiteral)\nsidenote\nsideplate\n\nside road\nsidesaddle\nsideshow\n\nsideslip\nsidesplitting\nsidestep\nsideswipe\nsidetrack\n\nsidetrip\n\nsidewalk\nsideward\nsideways\nsidewinder\nsightread\nsightreading\nsightseeing\nsignaled, -ing\nsignalman\nsignal-processing (um)\nsignal tower\nsign-in (adj, n)\nsign in (v)\n\nsignoff (adj, n)\nsign-on (adj, n)\nsign-out (adj, n)\nsign out (v)\nsignpost\n\nsignup (adj, n)\nsign up (v)\n\nsilk screen\nsilkworm\nsilo-based (um)\nsilver-backed (um)\nsilver-haired (um)\nsliverplate\nsilver-plated (um)\nsilverpoint (drawing)\n\nsilver-tongued (um)\nsilverware\nsimple-minded (um)\nsimulcast\n\nsine qua non(s)\nsingle-breasted (um)\nsingle-decker\nsingle-edged (um)\nsinglehanded\nsingle-loader\nsingle-minded (um)\nsingle-mindedly (adv)\nsingle-mindedness (n)\nsingle-phase (um)\nsingle-seater\nsingle-track (adj)\nsingle-use (um)\nsingsong\n\nsinkhole\nSino-Japanese (etc)\nsiphon\n\nsirocco(s)\n\nS-iron\nsister-in-law\nsitdown (adj, n)\nsite map\n\nsit-in (adj, n)\n\nsitup (adj, n)\nsix-cylinder (um)\nsixfold\n\nsix-ply (um)\nsix-shooter\nsix-wheeler\nsizable\n\nsizeup (adj, n)\nskeptic\n\nski, skis\n\nskillful\n\nskill set\n\nskindeep\n\nskinflint\n\nskipjack\n\nskullcap\n\nsky-blue (um)\nsky-high (um)\nskyjack\n\nskyjacker\n\nskylight\n\nskyline\n\nskyrocket\nskyscape\nskyscraper\n\n204",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2556,
+    "total_tokens": 5883,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 364.44110107421875
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 44.61,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    217,
+    218,
+    219
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "skylight": 1
+  },
+  "original_vision_text": "UNCL ASSIFI D\n\nCHAPTER 7\n\nshore leave\tsidearms\tsilver-tongued (um)\nshoreline\tsideband\tsilverware\nshoreside\tsideburns\tsimple-minded (um)\nshortchange (v)\tsidecar\tsimulcast\nshort circuit (n)\tside-cut (um)\tsine qua non(s)\nshort-circuit (v)\tside effect\tsingle-breasted (um)\nshort-circuited (adj)\tsidehill\tsingle-decker\nshortcoming\tsidekick\tsingle-edged (um)\nshortcut\tsidelap\tsinglehanded\nshortfall\tside light (literal)\tsingle-loader\nshorthand (writing)\tsidelight (nonliteral)\tsingle-minded (um)\nshort-handed (adj)\tside line (literal)\tsingle-mindedly (adv)\nshort-lived (um)\tsideline (nonliteral)\tsingle-mindedness (n)\nshort-range (adj)\tsidenote\tsingle-phase (um)\nshortrun (adj)\tsideplate\tsingle-seater\nshort run (n)\tside road\tsingle-track (adj)\nshortsighted\tsidesaddle\tsingle-use (um)\nshortstop\tsideshow\tsingsong\nshort-term (adj)\tsideslip\tsinkhole\nshort-to-long (adj)\tsidesplitting\tSino-Japanese (etc)\nshort ton\tsidestep\tsiphon\nshortwave (radio)\tsideswipe\tsirocco(s)\nshotgun\tsidetrack\tS-iron\nshotput\tsidetrip\tsister-in-law\nshoulder-high (um)\tsidewalk\tsitdown (adj, n)\nshoveled, -ing\tsideward\tsite map\nshowboat\tsideways\tsit-in (adj, n)\nshowboating\tsidewinder\tsitup (adj, n)\nshowcase\tsightread\tsix-cylinder (um)\nshowdown\tsightreading\tsixfold\nshowman\tsightseeing\tsix-ply (um)\nshowoff (adj, n)\tsignaled, -ing\tsix-shooter\nshowpiece\tsignalman\tsix-wheeler\nshowplace\tsignal-processing (um)\tsizable\nshowstopper\tsignal tower\tsizeup (adj, n)\nshowthrough (printing) (adj, n)\tsign-in (adj, n)\tskeptic\nshowup (adj, n)\tsign in (v)\tski, skis\nshredout (n, um)\tsignoff (adj, n)\tskillful\nshriveled, -ing\tsign-on (adj, n)\tskill set\nshura\tsign-out (adj, n)\tskindeep\nshutaway (n, um)\tsign out (v)\tskinflint\nshutdown (n, um)\tsignpost\tskipjack\nshuteye (adj, n)\tsignup (adj, n)\tskullcap\nshut-in (n, um)\tsign up (v)\tsky-blue (um)\nshutoff (n, um)\tsilk screen\tsky-high (um)\nshutout (n, um)\tsilkworm\tskyjack\nshuttlecock\tsilo-based (um)\tskyjacker\nsic\tsilver-backed (um)\tsky light\nsickbay\tsilver-haired (um)\tskyline\nsickbed\tsilverplate\tskyrocket\nsick leave\tsilver-plated (um)\tskyscape\nsicklist\tsilverpoint (drawing)\tskyscraper\n\nUNCL ASSIFI D\t204",
+  "before_proofread_text": "UNCL ASSIFI D\n\nCHAPTER 7\n\nshore leave\tsidearms\tsilver-tongued (um)\nshoreline\tsideband\tsilverware\nshoreside\tsideburns\tsimple-minded (um)\nshortchange (v)\tsidecar\tsimulcast\nshort circuit (n)\tside-cut (um)\tsine qua non(s)\nshort-circuit (v)\tside effect\tsingle-breasted (um)\nshort-circuited (adj)\tsidehill\tsingle-decker\nshortcoming\tsidekick\tsingle-edged (um)\nshortcut\tsidelap\tsinglehanded\nshortfall\tside light (literal)\tsingle-loader\nshorthand (writing)\tsidelight (nonliteral)\tsingle-minded (um)\nshort-handed (adj)\tside line (literal)\tsingle-mindedly (adv)\nshort-lived (um)\tsideline (nonliteral)\tsingle-mindedness (n)\nshort-range (adj)\tsidenote\tsingle-phase (um)\nshortrun (adj)\tsideplate\tsingle-seater\nshort run (n)\tside road\tsingle-track (adj)\nshortsighted\tsidesaddle\tsingle-use (um)\nshortstop\tsideshow\tsingsong\nshort-term (adj)\tsideslip\tsinkhole\nshort-to-long (adj)\tsidesplitting\tSino-Japanese (etc)\nshort ton\tsidestep\tsiphon\nshortwave (radio)\tsideswipe\tsirocco(s)\nshotgun\tsidetrack\tS-iron\nshotput\tsidetrip\tsister-in-law\nshoulder-high (um)\tsidewalk\tsitdown (adj, n)\nshoveled, -ing\tsideward\tsite map\nshowboat\tsideways\tsit-in (adj, n)\nshowboating\tsidewinder\tsitup (adj, n)\nshowcase\tsightread\tsix-cylinder (um)\nshowdown\tsightreading\tsixfold\nshowman\tsightseeing\tsix-ply (um)\nshowoff (adj, n)\tsignaled, -ing\tsix-shooter\nshowpiece\tsignalman\tsix-wheeler\nshowplace\tsignal-processing (um)\tsizable\nshowstopper\tsignal tower\tsizeup (adj, n)\nshowthrough (printing) (adj, n)\tsign-in (adj, n)\tskeptic\nshowup (adj, n)\tsign in (v)\tski, skis\nshredout (n, um)\tsignoff (adj, n)\tskillful\nshriveled, -ing\tsign-on (adj, n)\tskill set\nshura\tsign-out (adj, n)\tskindeep\nshutaway (n, um)\tsign out (v)\tskinflint\nshutdown (n, um)\tsignpost\tskipjack\nshuteye (adj, n)\tsignup (adj, n)\tskullcap\nshut-in (n, um)\tsign up (v)\tsky-blue (um)\nshutoff (n, um)\tsilk screen\tsky-high (um)\nshutout (n, um)\tsilkworm\tskyjack\nshuttlecock\tsilo-based (um)\tskyjacker\nsic\tsilver-backed (um)\tsky light\nsickbay\tsilver-haired (um)\tskyline\nsickbed\tsilverplate\tskyrocket\nsick leave\tsilver-plated (um)\tskyscape\nsicklist\tsilverpoint (drawing)\tskyscraper\n\nUNCL ASSIFI D\t204",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "sidenote",
+        "new": "side note",
+        "reason": "Image shows 'side note' as two words."
+      },
+      {
+        "old": "silverplate",
+        "new": "sliverplate",
+        "reason": "Image shows 'sliverplate'."
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8227,
+      "completion_tokens": 215,
+      "total_tokens": 8442,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "neurons": 240.985107421875
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

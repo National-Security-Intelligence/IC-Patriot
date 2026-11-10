@@ -1,0 +1,62 @@
+{
+  "pdf_page": 235,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with header, three conversion tables (Mass, Volume, Temperature), and footer.",
+  "text": "UNCLASSIFIED\n\nAPPENDIX\n\nMass\nTo Convert\tMultiply by\tTo Obtain\nkilograms\t2.205\tpounds (avoirdupois)\nmetric tons\t1.102\tshort tons\nmetric tons\t0.9842\tlong tons\npounds (avoirdupois)\t0.45359237\tkilograms\nshort tons\t0.9072\tmetric tons\nlong tons\t1.016\tmetric tons\n\nVolume\nTo Convert\tMultiply by\tTo Obtain\nliters\t0.2642\tgallons\nliters\t0.008386\tbarrels (U.S. liquid)\nliters\t0.006290\tbarrels (POL)\nliters\t0.001\tcubic meters\ncubic meters\t1000\tliters\ncubic meters\t264.2\tgallons\ncubic meters\t35.31\tcubic feet\ncubic meters\t8.386\tbarrels (U.S. liquid)\ncubic meters\t6.290\tbarrels (POL)\ncubic meters\t1.308\tcubic yards\ngallons\t3.785\tliters\ngallons\t0.1337\tcubic feet\ngallons\t0.03175\tbarrels (U.S. liquid)\ngallons\t0.02381\tbarrels (POL)\ngallons\t0.003785\tcubic meters\ncubic feet\t7.481\tgallons\ncubic feet\t0.2375\tbarrels (U.S. liquid)\ncubic feet\t0.1781\tbarrels (POL)\ncubic feet\t0.02832\tcubic meters\ncubic yards\t0.7646\tcubic meters\nbarrels (U.S. liquid)\t119.2\tliters\nbarrels (U.S. liquid)\t31.5\tgallons\nbarrels (U.S. liquid)\t4.211\tcubic feet\nbarrels (U.S. liquid)\t0.1192\tcubic meters\nbarrels (POL)\t159.0\tliters\nbarrels (POL)\t42\tgallons\nbarrels (POL)\t5.615\tcubic feet\nbarrels (POL)\t0.1590\tcubic meters\n\nTemperature\n°C = (°F − 32) ÷ 1.8\n°F = (°C × 1.8) + 32\n\nUNCLASSIFIED\n222",
+  "word_count": 227,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 234,
+      "token_recall": 0.9444444444444444,
+      "token_precision": 0.973568281938326,
+      "missing_tokens": {
+        "uncl": 2,
+        "assifif": 2,
+        "1": 2,
+        "98": 1,
+        "42": 1,
+        "45359217": 1,
+        "l": 1,
+        "21": 1,
+        "oc": 1,
+        "x": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 228,
+      "token_recall": 0.9912280701754386,
+      "token_precision": 0.9955947136563876,
+      "missing_tokens": {
+        "unclassifif": 1,
+        "x": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCL ASSIFIF )\n\n      APPENDIX\n\n            Mass\n                           To Convert                    Multiply by                       To Obtain\n                               kilograms                       2.205                     pounds (avoirdupois)\n                               metric tons                        1.102                            short tons\n                              metric tons                         0.98'42                             long tons\n                       pounds (avoirdupois)             0.45359217                          kilograms\n                              short tons                      0.9072                           metric tons\n                                long tons                         1.016                            metric tons\n\n            Volume\n                           To Convert                    Multiply by                       To Obtain\n                                             liters                        0.2642                                 gallons\n                                             liters                       0.008386                         barrels (U.S. liquid)\n                                             liters                       0.006290                           barrels (POL)\n                                             liters                         0.001                            cubic meters\n                              cubic meters                   1000                                         liters\n                              cubic meters                      264.2                                 gallons\n                              cubic meters                        35.31                              cubic feet\n                              cubic meters                      8.386                           barrels (U.S. liquid)\n                              cubic meters                      6.290                              barrels (POL)\n                               cubic meters                       1.308                             cubic yards\n                                    gallons                         3.785                                          liters\n                                    gallons                       0.1337                             cubic feet\n                                    gallons                       0.03175                          barrels (U.S. liquid)\n                                    gallons                        0.02381                            barrels (POL)\n                                    gallons                      0.003785                          cubic meters\n                                cubic feet                        7.481                                  gallons\n                                cubic feet                      0.2375                          barrels (U.S. liquid)\n                                 cubic feet                       0.1781                             barrels (POL)\n                                 cubic feet                      0.02832                           cubic meters\n                                cubic yards                     0.7646                            cubic meters\n                              barrels (U.S. liquid)                    119.2                                           liters\n                              barrels (U.S. liquid)                              l 1.5                                  gallons\n                             barrels (U.S. liquid)                     4.21 1                             cubic feet\n                              barrels (U.S. liquid)                  0.1192                            cubic meters\n                                barrels (POL)                       159.0                                          liters\n                                 barrels (POL)                   42                                   gallons\n                                 barrels (POL)                     5.615                              cubic feet\n                                 barrels (POL)                    0.1590                           cubic meters\n             Temperature\n               oc : (°F - 32) .;. 1.8\n                   °F =c·c x  1.8) + 32\n\n\n UNCl ASSIFIF [)                                       222",
+  "tesseract_ocr": "UNCLASSIFIF >\n\nAPPENDIX\nMass\nTo Convert Multiply by To Obtain\nkilograms 2.205 pounds (avoirdupois)\nmetric tons 1.102 short tons\nmetric tons 0.9842 long tons\npounds (avoirdupois) 0.45359237 kilograms\nshort tons 0.9072 metric tons\nlong tons 1.016 metric tons\nVolume\nTo Convert Multiply by To Obtain\nliters 0.2642 gallons\nliters 0.008386 barrels (U.S. liquid)\nliters 0.006290 barrels (POL)\nliters 0.001 cubic meters\ncubic meters 1000 liters\ncubic meters 264.2 gallons\ncubic meters 35.31 cubic feet\ncubic meters 8.386 barrels (U.S. liquid)\ncubic meters 6.290 barrels (POL)\ncubic meters 1.308 cubic yards\ngallons 3.785 liters\ngallons 0.1337 cubic feet\ngallons 0.03175 barrels (U.S. liquid)\ngallons 0.02381 barrels (POL)\ngallons 0.003785 cubic meters\ncubic feet 7.481 gallons\ncubic feet 0.2375 barrels (U.S. liquid)\ncubic feet 0.1781 barrels (POL)\ncubic feet 0.02832 cubic meters\ncubic yards 0.7646 cubic meters\nbarrels (U.S. liquid) 119.2 liters\nbarrels (U.S. liquid) 31.5 gallons\nbarrels (U.S. liquid) 4.211 cubic feet\nbarrels (U.S. liquid) 0.1192 cubic meters\nbarrels (POL) 159.0 liters\nbarrels (POL) 42 gallons\nbarrels (POL) 5.615 cubic feet\nbarrels (POL) 0.1590 cubic meters\nTemperature\n\n°C = (°F —32) + 1.8\n°F = (°C x 1.8) + 32\n\nUNCLASSIFIED 222",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 2336,
+    "completion_tokens": 590,
+    "total_tokens": 2926,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 122.94110107421875
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 76.84,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    235,
+    236
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

@@ -1,0 +1,81 @@
+{
+  "pdf_page": 32,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with a two-column abbreviation list; sidebar tab on right; header and footer.",
+  "text": "UNCLASSIFIED\n\nU.S. Marine Corps Enlisted Personnel\nsergeant major of the Marine Corps (E-9)\tSgtMajMC\nsergeant major (E-9)\tSgtMaj\nmaster gunnery sergeant (E-9)\tMGySgt\nfirst sergeant (E-8)\t1stSgt\nmaster sergeant (E-8)\tMSgt\ngunnery sergeant (E-7)\tGySgt\nstaff sergeant (E-6)\tSSgt\nsergeant (E-5)\tSgt\ncorporal (E-4)\tCpl\nlance corporal (E-3)\tLCpl\nprivate first class (E-2)\tPFC\nprivate (E-1)\tPvt\n\nForeign Military Officers\nFor foreign military officers, regardless of branch of service, use the following abbreviations for ranks:\n\nadmiral\tAdm\nadmiral (first grade)\tAdm (1st Grade)\nadmiral of the fleet\tAdm Flt\nadmiral (second grade)\tAdm (2nd Grade)\nair chief marshal\tAir CMar\nair commander\tAir Cdr\nair commodore\tAir Como\nair marshal\tAir Mar\nair vice marshal\tAir VMar\narmy general\tArmy Gen\nbrigadier\tBrig\nbrigadier general\tBrig Gen\ncaptain\tCapt\ncaptain first rank\tCapt 1st Rank\ncaptain second rank\tCapt 2nd Rank\nchief warrant officer\tCWO\ncolonel\tCol\ncolonel general\tCol Gen\ncolonel major\tCol Maj\ncommander\tCdr\ncommodore\tComo\ncorps general\tCorps Gen\ndirector general\tDir Gen\ndivision general\tDiv Gen\nensign\tEns\nfield marshal\tFld Mar\nfirst lieutenant\t1st Lt\nfleet admiral\tFlt Adm\nflight lieutenant\tFlt Lt\nflying officer\tFO\ngeneral\tGen\ngeneral-colonel\tGen-Col\ngeneral (first grade)\tGen (1st Grade)\n\nAbbreviations\n\n19\tUNCLASSIFIED",
+  "word_count": 220,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 227,
+      "token_recall": 0.8898678414096917,
+      "token_precision": 0.9181818181818182,
+      "missing_tokens": {
+        "i": 5,
+        "st": 3,
+        "l": 1,
+        "jc": 1,
+        "assll": 1,
+        "morine": 1,
+        "stsgt": 1,
+        "lc": 1,
+        "pl": 1,
+        "1": 1,
+        "at": 1,
+        "aircmar": 1,
+        "aircdr": 1,
+        "airvmar": 1,
+        "ono": 1,
+        "ft": 1,
+        "lnc": 1,
+        "as": 1,
+        "lf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 211,
+      "token_recall": 0.933649289099526,
+      "token_precision": 0.8954545454545455,
+      "missing_tokens": {
+        "fit": 2,
+        "ist": 2,
+        "unc": 2,
+        "2": 1,
+        "marsha": 1,
+        "fid": 1,
+        "le": 1,
+        "fe": 1,
+        "let": 1,
+        "ass": 1,
+        "assifi": 1
+      }
+    }
+  },
+  "embedded_ocr": "L '-.JC  .ASSll   I       )\n\n\n\nU.S. Morine Corps Enlisted Personnel\n               sergeant major of the Marine Corps (E-9)           SgtMajMC\n               sergeant major (E-9)                                SgtMaJ\n              master gunnery sergeant (E-9)                   MGySgt\n                    first sergeant (E-8)                                                     I stSgt\n              master sergeant (E-8)                           MSgt\n              gunnery sergeant (E-7)                            GySgt\n                  staff sergeant (E-6)                                  SSgt\n               sergeant (E-5)                                       Sgt\n               corporal (E-4)                                  Cpl\n                lance corporal (E-3)                         LC pl\n                private first class (E-2)                        PFC\n                 private (E-1)                                        Pvt\nForeign Military Officers\nFor foreign military officers, regardless of branch of service, use the following abbreviations for ranks:\n               admiral                             Adm\n               admiral (first grade)                      Adm (I st Grade)\n               admiral of the fleet                       Adm At\n               admiral (second grade)                    Adm (2nd Grade)\n                   air chief marshal                             AirCMar\n                  air commander                               AirCdr\n                   air commodore                                    Air Como\n                  air marshal                                          Air Mar\n                  air vice marshal                              AirVMar\n             army general                              Army Gen\n                brigadier                                                Brig\n                brigadier general                                        Brig Gen\n                captain                                      Capt\n                captain first rank                              Capt I st Rank\n                captain second rank                            Capt 2nd Rank\n                chief warrant officer                ONO\n                colonel                                     Col\n                colonel general                                 Col Gen\n                colonel major                                  Col Maj\n            commander                                Cdr\n            commodore                           Como\n               corps general                                 Corps Gen\n                director general                                   Dir Gen\n                 division general                                  Div Gen\n                ensign                                             Ens\n                    field marshal                                            Fld Mar\n                     first lieutenant                                           1st Lt\n                  fleet admiral                                                    Flt Adm\n                    flight lieutenant                                        Ft Lt\n                   flying officer                           FO\n                general                                  Gen\n                general-colonel                                Gen-Col\n                general (first grade)                         Gen (I st Grade)\n\n\n\n\n                                            19                              LNC  AS'.,lf-1    )",
+  "tesseract_ocr": "U.S. Marine Corps Enlisted Personnel\nsergeant major of the Marine Corps (E-9)\nsergeant major (E-9)\nmaster gunnery sergeant (E-9)\nfirst sergeant (E-8)\nmaster sergeant (E-8)\ngunnery sergeant (E-7)\nstaff sergeant (E-6)\nsergeant (E-5)\ncorporal (E-4)\nlance corporal (E-3)\nprivate first class (E-2)\n\nprivate (E-1)\nForeign Military Officers\n\nFor foreign military officers, regardless of branch of service, use the following abbreviations for ranks:\n\nadmiral\n\nadmiral (first grade)\nadmiral of the fleet\nadmiral (second grade)\nair chief marshal\n\nair commander\n\nair commodore\n\nair marshal\n\nair vice marsha!\narmy general\nbrigadier\n\nbrigadier general\ncaptain\n\ncaptain first rank\ncaptain second rank\nchief warrant officer\ncolonel\n\ncolonel general\ncolonel major\ncommander\ncommodore\n\ncorps general\ndirector general\ndivision general\nensign\n\nfield marshal\n\nfirst lieutenant\nfleet admiral\n\nflight lieutenant\nflying officer\ngeneral\ngeneral-colonel\ngeneral (first grade)\n\n19\n\nSgtMajMc\n\nAdm\n\nAdm (1st Grade)\nAdm Fit\n\nAdm (2nd Grade)\nAir CMar\n\nAir Cdr\n\nAir Como\n\nAir Mar\n\nAir VMar\nArmy Gen\n\nBrig\n\nBrig Gen\n\nCapt\n\nCapt Ist Rank\nCapt 2nd Rank\ncwo\n\nCol\n\nCol Gen\n\nCol Maj\n\nCdr\n\nComo\n\nCorps Gen\nDir Gen\n\nDiv Gen\n\nEns\n\nFid Mar\n\nIst Le\n\nFit Adm\n\nFe Let\n\nFO\n\nGen\n\nGen-Col\n\nGen (1st Grade)\n\nUNC ASS! >\n\nUNC ASSIFI 2",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1739,
+    "total_tokens": 5066,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 275.3138427734375
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 27.34,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    31,
+    32,
+    33
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

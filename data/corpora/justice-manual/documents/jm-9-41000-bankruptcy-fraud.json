@@ -1,0 +1,36 @@
+{
+  "id": "jm-9-41000-bankruptcy-fraud",
+  "title": "9-41.000 - Bankruptcy Fraud",
+  "source_url": "https://www.justice.gov/jm/jm-9-41000-bankruptcy-fraud",
+  "retrieved_at_utc": "2026-11-10T00:54:29.950657+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "ccc71f91a2190041e33236a749164879612d057884f202716c386d405fe0756c",
+  "raw_file": "raw/jm-9-41000-bankruptcy-fraud.html",
+  "http_last_modified": "Mon, 09 Nov 2026 01:52:12 GMT",
+  "sections": [
+    {
+      "heading": "9-41.010 - Report of Violations of Bankruptcy Fraud",
+      "section_id": "9-41.010",
+      "source_url": "https://www.justice.gov/jm/jm-9-41000-bankruptcy-fraud",
+      "blocks": [
+        "Section 3057(a) of Title 18, United States Code, requires a judge, receiver or trustee having reasonable grounds for believing that any violation of laws of the United States relating to insolvent debtors, receiverships or reorganization plans has been committed, to report all the facts and circumstances to the appropriate United States Attorney (USA). Upon receipt of this report, the USA determines whether an investigation should be commenced; and upon completion of this investigation, the USA decides whether criminal action is warranted. A report by a judge, receiver or trustee of possible violations is not a condition precedent to the initiation of an investigation.",
+        "When a matter referred to the USA pursuant to 18 U.S.C. § 3057(a) by a judge, receiver or trustee is declined, 18 U.S.C. § 3057(b) requires that the USA \"report the facts of the case to the Attorney General for his direction.\" This statutory directive is satisfied by providing the Department's United States Trustee Program a concise summary of the facts of the case and the reasons for declining it.",
+        "The personal opinion of the judge or trustee as to whether a criminal offense has occurred or as to whether criminal proceedings should or should not be commenced is in no way binding on the USA or determinative of the issues involved. Similarly, the decision of an officer of the Bankruptcy Court not to refer a matter to the USA should not be determinative in any prosecutive analysis.",
+        "[cited in JM 9-2.111 ]",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "9-41.010 - Report of Violations of Bankruptcy Fraud",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    }
+  ],
+  "outgoing_references": [
+    {
+      "text": "JM 9-2.111",
+      "url": "https://www.justice.gov/jm/jm-9-2000-authority-us-attorney-criminal-division-mattersprior-approvals#9-2.111#9-2.111"
+    }
+  ],
+  "text": "9-41.000 - Bankruptcy Fraud\n\n9-41.010 - Report of Violations of Bankruptcy Fraud\n\nSection 3057(a) of Title 18, United States Code, requires a judge, receiver or trustee having reasonable grounds for believing that any violation of laws of the United States relating to insolvent debtors, receiverships or reorganization plans has been committed, to report all the facts and circumstances to the appropriate United States Attorney (USA). Upon receipt of this report, the USA determines whether an investigation should be commenced; and upon completion of this investigation, the USA decides whether criminal action is warranted. A report by a judge, receiver or trustee of possible violations is not a condition precedent to the initiation of an investigation.\n\nWhen a matter referred to the USA pursuant to 18 U.S.C. § 3057(a) by a judge, receiver or trustee is declined, 18 U.S.C. § 3057(b) requires that the USA \"report the facts of the case to the Attorney General for his direction.\" This statutory directive is satisfied by providing the Department's United States Trustee Program a concise summary of the facts of the case and the reasons for declining it.\n\nThe personal opinion of the judge or trustee as to whether a criminal offense has occurred or as to whether criminal proceedings should or should not be commenced is in no way binding on the USA or determinative of the issues involved. Similarly, the decision of an officer of the Bankruptcy Court not to refer a matter to the USA should not be determinative in any prosecutive analysis.\n\n[cited in JM 9-2.111 ]\n\n[updated April 2018]"
+}

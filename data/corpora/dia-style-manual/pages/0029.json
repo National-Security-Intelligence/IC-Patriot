@@ -1,0 +1,81 @@
+{
+  "pdf_page": 29,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "1. Top-left header: \"UNCLASSIFIED\" (partially visible)\n2. Top-left chapter label: \"CHAPTER 2\"\n3. Main left column, first section heading: \"Avoiding Redundancy\"\n4. Main left column, paragraph under \"Avoiding Redundancy\"\n5. Main left column, indented example list under \"Avoiding Redundancy\"\n6. Right sidebar, boxed text: \"Nix GOx Abbreviations\" and its paragraph\n7. Main left column, second section heading: \"Country Names\"\n8. Main left column, first paragraph under \"Country Names\"\n9. Main left column, second paragraph under \"Country Names\"\n10. Main left column, indented example list under \"Country Names\"\n11. Main left column, third section heading: \"Military Rank/Rate\"\n12. Main left column, paragraph under \"Military Rank/Rate\"\n13. Main left column, subsection heading: \"U.S. Army Officers/Warrant Officers\"\n14. Main left column, two-column rank/abbreviation list under \"U.S. Army Officers/Warrant Officers\"\n15. Bottom-left footer: \"UNCLASSIFIED\" (partially visible)\n16. Bottom-center page number: \"16\"",
+  "text": "UNCLASSIFIED\nCHAPTER 2\n\nAvoiding Redundancy\nYou have to consider the expansion of an\nabbreviation when deciding what words can\nfollow it. Be careful to avoid redundancy\nwhen you use abbreviations.\nAC current = alternating current current\nSTART treaty = Strategic Arms Reduction\nTreaty treaty\nLOC lines = lines of communication lines\nAWACS system = airborne warning and\ncontrol system system\nCAC card = common access card card\n\nNix GOx Abbreviations\nAvoid using abbreviations like GOP for\n\"government of Pakistan [or Panama, Peru,\nParaguay, etc.]\" in a finished intelligence product.\nAbbreviations such as this are useful in message\ntraffic and similar reporting, but they are out of\nplace in finished intelligence products, especially\nthose for senior-level customers.\n\nCountry Names\nUse what The World Factbook calls the conventional short form for a country name (rather than the\nconventional long form): \"China\" rather than \"People's Republic of China,\" \"North Korea\" rather than\n\"Democratic People's Republic of Korea,\" \"South Korea\" rather than \"Republic of Korea,\" etc. Congo is a\nbit more complicated because of the need to distinguish between the two countries. For the Democratic\nRepublic of the Congo, establish the abbreviation \"DRC,\" which The World Factbook lists as the conven-\ntional short form for the country's name; \"Congo (Kinshasa)\" also is acceptable. For the Republic of the\nCongo, The World Factbook provides \"Congo (Brazzaville)\" as the conventional short form.\nSpell out most country names, whether you use them as nouns or adjectives—except the United States,\nthe United Kingdom, and the United Arab Emirates. Spell out United States and United Kingdom (and United\nNations) when you use them as nouns, but use the abbreviations for the adjective forms. If you need multi-\nple references to the United Arab Emirates, establish UAE early in a paper.\nThe United States sold. . . .\nU.S. arms sales. . . .\n. . . contracts involving the United Kingdom.\n. . . UK contracts.\n\nMilitary Rank/Rate\nFor members of the U.S. military, use rank/rate abbreviations as the individual Military Services use\nthem. For all militaries, use the abbreviation in front of a name, but spell out the rank in lowercase\nelsewhere: \"Maj Gen Gonzales of the Mexican Air Force plans to visit shortly after his promotion to\nlieutenant general.\" Also spell out the rank in plural form: \"Captains Arroyo and Valdez.\"\n\nU.S. Army Officers/Warrant Officers\ngeneral of the Army (special)\tGA\ngeneral (O-10)\tGEN\nlieutenant general (O-9)\tLTG\nmajor general (O-8)\tMG\nbrigadier general (O-7)\tBG\ncolonel (O-6)\tCOL\nlieutenant colonel (O-5)\tLTC\nmajor (O-4)\tMAJ\ncaptain (O-3)\tCPT\nfirst lieutenant (O-2)\t1LT\nsecond lieutenant (O-1)\t2LT\n\nUNCLASSIFIED\n16",
+  "word_count": 436,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 444,
+      "token_recall": 0.9436936936936937,
+      "token_precision": 0.9610091743119266,
+      "missing_tokens": {
+        "0": 10,
+        "ii": 2,
+        "l": 2,
+        "df": 1,
+        "cl": 1,
+        "ass": 1,
+        "ru": 1,
+        "r": 1,
+        "as": 1,
+        "adjective": 1,
+        "cept": 1,
+        "ilt": 1,
+        "llt": 1,
+        "nci": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 436,
+      "token_recall": 0.9610091743119266,
+      "token_precision": 0.9610091743119266,
+      "missing_tokens": {
+        "at": 2,
+        "0": 2,
+        "jrciass": 1,
+        "hh": 1,
+        "abbreviaiion": 1,
+        "wcll": 1,
+        "ing": 1,
+        "ei": 1,
+        "omnes": 1,
+        "lea": 1,
+        "ete": 1,
+        "unciass": 1,
+        "fif": 1,
+        "us": 1,
+        "ie": 1
+      }
+    }
+  },
+  "embedded_ocr": "df' Cl ASS    II    l\n\n      CHAPTER 2\n\n\n                Avoiding Redundancy\n              You have to consider the expansion of an\n                 abbreviation when deciding what words can\n                                                           Nix GOx Abbreviations\n                 follow it. Be careful to avoid redundancy\n                                                                 Avoid using abbreviations like GOP for             when you use abbreviations.\n                                                                \"government of Pakistan [or Panama, ~ru.\n              AC current = alternating current current          Paraguay, etc.r in a finished intelligence product.\n                START treaty= Strategic Arms Reduction        Abbreviations such as this are useful in message\n                        Treaty treaty                                          traffic and similar reporting, but they are out of\n                                                                        place in finished intelligence products. especially              LOC lines =lines of communication lines                                                                    those for senior-level customers.\n             AWACS system= airborne warning and\n                          control system system\n             CAC card = common access card card\n\n              Country Names\n              Use what The World Factbook calls the conventional short form for a country name (rather than the\n                  conventional long form): \"China\" rather than \"People's Republic of China,\" \"North Korea\" rather than\n                \"Democratic People's Republic of Korea,\" \"South Korea\" rather than \"Republic of Korea.\" etc. Congo is a\n                     bit more complicated because of the need to distinguish between the two countries. For the Democratic\n                  Republic of the Congo. establish the abbreviation \"DRC,\" which The World Factbook lists as the conven-\n                     tional short form for the country's name; \"Congo (Kinshasa)\" also is acceptable. For the Republic of the\n                Congo, The World Factbook provides \"Congo (Brazzaville)\" as the conventional short form.\n                    Spell out most country names, whether you use them as nouns or adjective~cept the United States.\n                 the United Kingdom, and the United Arab Emirates. Spell out United States and United Kingdom (and United\n                   Nations) when you use them as nouns, but use the abbreviations for the adjective forms. If you need multi-\n                   ple references to the United Arab Emirates, establish UAE early in a paper.\n\n                 The United States sold .. ..\n                      U.S. arms sales ....\n                                     . . . contracts involving the United Kingdom .\n                                     . . . UK contracts.\n\n                 Military Rank/Rate\n               For members of the U.S. military, use rank/rate abbreviations as the individual Military Services use\n                them. For all militaries, use the abbreviation in front of a name. but spell out the rank in lowercase\n                 elsewhere: \"Maj Gen Gonzales of the Mexican Air Force plans to visit shortly after his promotion to\n                  lieutenant general.\" Also spell out the rank in plural form: \"Captains Arroyo and Valdez.\"\n                 U.S. Army Officers/Warrant Officers\n                                general of the Army (special)               GA\n                                general (0-10)                         GEN\n                                   lieutenant general (0-9)                       LTG\n                             major general (0-8)                   MG\n                                  brigadier general (0-7)                    BG\n                                 colonel (0-6)                         COL\n                                   lieutenant colonel (0-5)                       LTC\n                             major (0-4)                               MAJ\n                                  captain (0-3)                            CPT\n                                          first lieutenant (0-2)                               ILT\n                             second lieutenant (0-1)                          lLT\n\n\n\n\n l NCI AS~ ~ II  )                                             16",
+  "tesseract_ocr": "JRCIASS Hh >\n\nCHAPTER 2\n\nAvoiding Redundancy\n\nYou have to consider the expansion of an\n\nabbreviaiion when wcll ing what words can Nix GOx Abbreviations\n\nfollow it, Be careful to avoid redundancy .\n\nwhen you use abbreviations. ei omnes at lea\n\n“government of Pakistan [or Panama, Peru,\nAC current = alternating current current Paraguay, ete.}” in a finished intelligence product.\nSTART treaty = Strategic Arms Reduction Abbreviations such as this are useful in message\nTreaty treaty traffic and similar reporting, but they are out of\n\nUNCIASS FIF >\n\nplace in finished intelligence products, especially\n\nLOC lines = lines of communication lines\nthose for senior-level customers.\n\nAWACS system = airborne warning and\ncontrol system system\nCAC card = common access card card\n\nCountry Names\n\nUse what The World Factbook calls the conventional short form for a country name (rather than the\nconventional long form): “China” rather than “People’s Republic of China,” “North Korea” rather than\n“Democratic People’s Republic of Korea,” “South Korea” rather than “Republic of Korea,” etc. Congo is a\nbit more complicated because of the need to distinguish between the two countries. For the Democratic\nRepublic of the Congo, establish the abbreviation “DRC,” which The World Factbook lists as the conven-\ntional short form for the country’s name; “Congo (Kinshasa)\" also is acceptable. For the Republic of the\nCongo, The World Factbook provides “Congo (Brazzaville) as the conventional short form.\n\nSpell out most country names, whether you use them as nouns or adjectives—except the United States,\nthe United Kingdom, and the United Arab Emirates. Spell out United States and United Kingdom (and United\nNations) when you use them as nouns, but use the abbreviations for the adjective forms. If you need multi-\nple references to the United Arab Emirates, establish UAE early in a paper.\n\nThe United States sold....\n\nUS. arms sales....\n\n... contracts involving the United Kingdom.\n.-» UK contracts.\n\nMilitary Rank/Rate\n\nFor members of the U.S. military, use rank/rate abbreviations as the individual Military Services use\nthem. For all militaries, use the abbreviation in front of a name, but spell out the rank in lowercase\nelsewhere: “Maj Gen Gonzales of the Mexican Air Force plans to visit shortly after his promotion to\nlieutenant general.” Also spell out the rank in plural form: “Captains Arroyo and Valdez.”\n\nU.S. Army Officers/Warrant Officers\n\ngeneral of the Army (special) GA\ngeneral (O-!0) GEN\nlieutenant general (O-9) LTG\nmajor general (O-8) MG\nbrigadier general (O-7) BG\ncolonel (O-6) COL\nlieutenant colonel (O-5) ie\nmajor (0-4) MAj\ncaptain (O-3) CPT\nfirst lieutenant (O-2) 1LT\nsecond lieutenant (O-1) aT\n16",
+  "layout_usage": {
+    "prompt_tokens": 1103,
+    "completion_tokens": 257,
+    "total_tokens": 1360,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "neurons": 58.11818313598633
+  },
+  "transcription_usage": {
+    "prompt_tokens": 1503,
+    "completion_tokens": 670,
+    "total_tokens": 2173,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 107.23963928222656
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 14.99,
+  "ocr_consensus_missing_tokens": {}
+}

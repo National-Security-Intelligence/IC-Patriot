@@ -1,0 +1,118 @@
+{
+  "pdf_page": 115,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single-column reference page with a header, a main body of alphabetically ordered usage entries, a shaded sidebar box on the right, and a footer.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 5\n\nhelicopter, rotary-wing aircraft. Avoid the wordy rotary-wing aircraft when you mean helicopter. Rotary wing is acceptable in uses such as \"rotary-wing UAV.\"\n\nhistoric, historical. Although their meanings overlap, common usage restricts historic to famous or particularly important events in history and applies historical to general events of the past and to things related to history or its study. \"Gettysburg, Pennsylvania, was the site of a historic battle.\" \"The president hoped emblems in his office would suggest comparison of him with historical leaders from the nation's past.\" \"She is doing historical research in open sources.\"\n\nif, whether. In informal usage, either if or whether can introduce a clause that expresses uncertainty, but for general usage, whether is preferable for introducing such a clause. \"We cannot confirm if a suitable candidate has been selected\" should be written instead as \"We cannot confirm whether a suitable candidate has been selected.\"\n\nimmigrate. See emigrate, immigrate.\n\nimminent. See eminent, imminent.\n\nimpact. Impact is usually a noun: \"The impact of these changes will be clearer in time.\" As a verb, it means to strike forcefully: \"The missile impacted downrange.\" Avoid using impact as a verb to mean \"affect\": \"These changes will impact [affect] all employees.\"\n\nimpending. See pending, impending.\n\nimplication. See consequence, effect, implication.\n\nimplicit. See explicit, implicit.\n\nimply, infer. To imply is to state something indirectly. To infer is to draw a conclusion or deduce something.\n\nimportant, importantly. To introduce a second, more worthy consideration, use more important rather than more importantly. \"Hording has decreased; more important, shops now have items that have been unavailable for months.\"\n\nin addition to. See along with.\n\nin back of. See back of, in back of, behind.\n\nincident. Reserve incident for minor occurrences of momentary importance. \"An incident took place last month when traffickers fired on a police outpost.\" Incident is not suitable for a major conflict or catastrophe.\n\nincidental. See accidental, fortuitous, contingent, incidental, opportune.\n\ninclude. See compose, comprise, constitute, include.\n\nindigenous. See endemic, indigenous, native.\n\ninitiate. See begin, commence, start, initiate.\n\nin order to. This phrase can often be whittled down to just to, especially at the beginning of a sentence. However, in order to can be helpful when the sentence contains another infinitive nearby: \"The speaker plans to delay in order to reach a wider audience after the holiday.\"\n\ninside of. See outside of, inside of.\n\nInstead of, Rather Than, Vice, Versus\nInstead of and rather than are synonyms, and either is preferable to vice or versus as a preposition—\"The insurgent fired a rocket-propelled grenade rather than an antitank guided missile at the tank\" instead of \"The insurgent fired a rocket-propelled grenade vice an antitank guided missile at the tank.\"\n\nUNCLASSIFIED\n\n102",
+  "word_count": 456,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 465,
+      "token_recall": 0.9311827956989247,
+      "token_precision": 0.9495614035087719,
+      "missing_tokens": {
+        "uncl": 1,
+        "assi": 1,
+        "ii": 1,
+        "chapters": 1,
+        "aircroft": 1,
+        "helicoprer": 1,
+        "confll": 1,
+        "iti": 1,
+        "emigrote": 1,
+        "immigrote": 1,
+        "irrminent": 1,
+        "importontjy": 1,
+        "hoarding": 1,
+        "bock": 1,
+        "bade": 1,
+        "occur": 1,
+        "rences": 1,
+        "inci": 1,
+        "ofand": 1,
+        "l": 1,
+        "el": 1,
+        "sijs": 1,
+        "prepo": 1,
+        "dent": 1,
+        "sition": 1,
+        "accicknto": 1,
+        "ortuit": 1,
+        "ous": 1,
+        "sen": 1,
+        "tence": 1,
+        "uno": 1,
+        "assified": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 461,
+      "token_recall": 0.9718004338394793,
+      "token_precision": 0.9824561403508771,
+      "missing_tokens": {
+        "unclass": 1,
+        "f": 1,
+        "condusion": 1,
+        "hoarding": 1,
+        "occur": 1,
+        "rences": 1,
+        "inci": 1,
+        "dent": 1,
+        "prepo": 1,
+        "sition": 1,
+        "acadental": 1,
+        "sen": 1,
+        "tence": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSI  II  )\n\n     CHAPTERS\n\n                 helicopter, rotary-wing aircraft. Avoid the wordy rotary-wing aircroft when you mean helicoprer.\n                   Rotary wing is acceptable In uses such as \"rotary-wing UAV.\"\n                  historic, historical. Although their meanings overlap. common usage restricts historic to famous\n               or particularly important events in history and applies historical to general events of the past and to\n                   things related to history or its study. \"Gettysburg, Pennsylvania, was the site of a historic battle.\"\n               \"The president hoped emblems in his office would suggest comparison of him with historical leaders\n               from the nation's past.\" \"She is doing historical research in open sources.\"\n                            If, whether. In informal usage, either if or whether can introduce a clause that expresses uncertainty.\n                but for general usage, whether is preferable for introducing such a clause. \"We cannot confll\"ITI if a\n                   suitable candidate has been selected\" should be written instead as \"We cannot confirm whether a\n                   suitable candidate has been selected.·\n              immigrate. See emigrote, immigrote.\n              imminent. See eminent irrminent\n               impact. Impact is usually a noun: \"The impact of these changes will be clearer in time.\" As a verb, it\n               means to strike forcefully: \"The missile impacted downrange.\" Avoid using impact as a verb to mean\n                    \"affect\": \"These changes will impact [affect] all employees.\"\n              impending. See pending. impending.\n                Implication. See consequence, effect, implication.\n                  implicit. See explicit. implicit\n                imply, infer. To imply is to state something indirectly. To infer is to draw a conclusion or deduce something.\n               important, importantly. To introduce a second, more worthy consideration, use more important\n                  rather than more importontJy. \"Hoarding has decreased: more important, shops now have items that\n                have been unavailable for months.\"\n                  in addition to. See along with.\n                  In back of. See bock of. in bade. of. behind.\n                Incident. Reserve incident for minor occur-        Instead of, Rather Than, Vice. Versus\n                 rences of momentary importance. \"An inci-         Instead ofand rather than are synonyms. and\n                                                                                                                                                                                l'el'SIJS as a prepo-                dent took place last month when traffickers           either' is preferable to vice or\n                                                                  sition-\"The insurgent fired a rocket-propelled                    fired on a police outpost.\" Incident is not\n                                                                  grenade rather than an antitank guided missile                   suitable for a major conflict or catastrophe.\n                                                                            at the tank\" instead of \"The insurgent fired a\n                 Incidental. See accicknto/, (ortuit.ous. contingent,       rocket-propelled grenade vice an antitank guided\n                       incidental, opportune.                                        missile at the tank.\"\n                 include. See compose, comprise, constitute,\n                      include.\n                Indigenous. See endemic. indigenous. native.\n                   Initiate. See begin. commence, start initiate.\n                  In order to. This phrase can often be whittled down to just to, especially at the beginning of a sen-\n                  tence. However, .in order to can be helpful when the sentence contains another infinitive nearby: \"The\n                 speaker plans to delay in order to reach a wider audience after the holiday.\"\n                 Inside of. See outside of. inside of.\n\n\n\n\n\nUNO ASSIFIED                                         102",
+  "tesseract_ocr": "UNCLASS! IF >\n\nCHAPTER 5\n\nUNCLASSIFIED\n\nhelicopter, rotary-wing aircraft. Avoid the wordy rotary-wing aircraft when you mean helicopter.\nRotary wing is acceptable in uses such as “rotary-wing UAV.”\n\nhistoric, historical. Although their meanings overlap, common usage restricts historic to famous\n\nor particularly important events in history and applies historical to general events of the past and to\nthings related to history or its study. “Gettysburg, Pennsylvania, was the site of a historic battle.”\n“The president hoped emblems in his office would suggest comparison of him with historical leaders\nfrom the nation’s past.” “She is doing historical research in open sources.”\n\nif, whether. In informal usage, either #f or whether can introduce a clause that expresses uncertainty,\nbut for general usage, whether is preferable for introducing such a clause. “We cannot confirm if a\nsuitable candidate has been selected” should be written instead as “We cannot confirm whether a\nsuitable candidate has been selected.”\n\nimmigrate. See emigrate, immigrate.\n\nimminent. See eminent, imminent.\n\nimpact. impact is usually a noun: “The impact of these changes will be clearer in time.” As a verb, it\nmeans to strike forcefully: “The missile impacted downrange.” Avoid using impact as a verb to mean\n“affect”: “These changes will impact [affect] all employees.”\n\nimpending. See pending, impending.\n\nimplication. See consequence, effect, implication.\n\nimplicit. See explicit, implicit.\n\nimply, infer. To imply is to state something indirectly. To infer is to draw a condusion or deduce something.\n\nimportant, importantly. To introduce a second, more worthy consideration, use more important\nrather than more importantly. “Hoarding has decreased; more important, shops now have items that\nhave been unavailable for months.”\n\nin addition to. See along with.\n\nin back of. See back of, in back of, behind.\n\nincident. Reserve incident for minor occur- Instead of, Rather Than, Vice, Versus\nrences of momentary importance. “An inci- Instead of and rather than are synonyms, and\ndent took place last month when traffickers either Is preferable to vice or versus as a prepo-\nfired on a police outpost.” Incident is not sition—“The insurgent fired a rocket-propelled\n\ngrenade rather than an antitank guided missile\nat the tank” instead of “The insurgent fired a\nincidental. See acadental, fortuitous, contingent, rocket-propelled grenade vice an antitank guided\nincidental, opportune. missile at the tank.”\n\ninclude. See compose, comprise, constitute,\ninclude.\n\nindigenous. See endemic, indigenous, native,\ninitiate. See begin, commence, start, initiate.\n\nsuitable for a major conflict or catastrophe.\n\nin order to. This phrase can often be whittled down to just to, especially at the beginning of a sen-\ntence. However, in order to can be helpful when the sentence contains another infinitive nearby: “The\nspeaker plans to delay in order to reach a wider audience after the holiday.”\n\ninside of. See outside of, inside of.\n\n102",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2558,
+    "total_tokens": 5885,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 362.94873046875
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 27.0,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    115,
+    116,
+    117
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "hoarding": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8122,
+      "completion_tokens": 157,
+      "total_tokens": 8279,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 233.50473022460938
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

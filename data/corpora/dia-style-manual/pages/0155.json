@@ -1,0 +1,119 @@
+{
+  "pdf_page": 155,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column body text with a boxed sidebar in the upper right; header and footer present.",
+  "text": "UNCLASSIFIED\nCHAPTER 6\n\nIn a speech outside the parliament building on 27 March 2010, the prime minister said that his administration was\n\nnot responsible for the tragic events of 25 March. Irresponsible individuals rioted, destroyed public property, and endangered all our citizens. The government had no choice except to stop these illegal activities.\n\nU.S. Versus British Use of Quotation Marks\nConventions for using double and single quotation marks differ between U.S. and British publishing. The most striking differences are these:\n• British use of double and single quotation marks generally is the reverse of U.S. use.\n• The rules for how other punctuation marks appear relative to quotation marks also differ somewhat.\n\nEpigraphs. An epigraph is a quotation related to body text—usually to suggest a theme—but not a part of it; although epigraphs can appear at the beginning of a chapter or section, they are more common at the start of a document. Epigraphs occasionally occur in intelligence products, including in briefings, though by no means are epigraphs usual elements of our products. Wherever it appears in a document, an epigraph is a special type of block quotation. An epigraph generally leaves out some elements of other direct quotations: because epigraphs often quote a well-known source, they usually attribute the quotation to only the person's name or to the person's name and the work in which the original passage occurred, and other documentation is eliminated. Presenting an epigraph in a classified product presents a special formatting problem because putting \"(U)\" at the start of a quotation from, say, Sun Tzu looks a bit silly. Follow these formatting rules for presenting an epigraph:\n\n– Present the quotation without quotation marks (unless quotation marks are needed within the epigraph).\n– Double-space after the quotation to find the line for naming the author, right-justify the author's name or the author's name and the work in which the quotation appears, and precede the author's name with an em-dash.\n– To avoid having to show a portion classification marking on the quotation in the epigraph, put the epigraph in a tone box and mark the quotation outside the box in the upper left corner. Generally you will not show a title for the tone box (though one could be used if needed).\n\nUNCLASSIFIED\n\nNative agents are those of the enemy's country people whom we employ.\n—Sun Tzu\n\nUNCLASSIFIED\n\nNative agents are those of the enemy's country people whom we employ.\n—Sun Tzu, The Art of War\n\n• To enclose the titles of works that are published as parts of longer works—poems, short stories, songs, articles, notes, essays, headlines, chapter titles, and other parts of a book or periodical. Online works follow this rule as well.\n\n\"Russia: Outlook for Key Military Reforms\" was an article in a recent issue of the Defense Intelligence Digest.\n\nNote: For source reference citations, to simplify the source endnotes, DIA eliminated both italics for titles of works published separately and quotation marks for titles of things published as a part of longer works. Therefore, the guidance above for using quotation marks with article titles, etc., does not apply to source reference citations.\n\nUNCLASSIFIED\n142",
+  "word_count": 534,
+  "review_required": true,
+  "review_flags": [
+    "unapplied_proofread_suggestions",
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 543,
+      "token_recall": 0.9429097605893186,
+      "token_precision": 0.9588014981273408,
+      "missing_tokens": {
+        "s": 3,
+        "uncl": 2,
+        "mari": 2,
+        "marb": 2,
+        "ass": 1,
+        "if": 1,
+        "20": 1,
+        "i0": 1,
+        "quoution": 1,
+        "puncujation": 1,
+        "relat": 1,
+        "w": 1,
+        "mar1c": 1,
+        "dift": 1,
+        "er": 1,
+        "theme4ut": 1,
+        "quo": 1,
+        "tations": 1,
+        "cur": 1,
+        "comer": 1,
+        "sunlzu": 1,
+        "multary": 1,
+        "nore": 1,
+        "tides": 1,
+        "assif": 1,
+        "f": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 536,
+      "token_recall": 0.9757462686567164,
+      "token_precision": 0.9794007490636704,
+      "missing_tokens": {
+        "unclass": 1,
+        "if": 1,
+        "uss": 1,
+        "us": 1,
+        "quo": 1,
+        "tations": 1,
+        "tide": 1,
+        "oudook": 1,
+        "artide": 1,
+        "tides": 1,
+        "uncl": 1,
+        "assifif": 1,
+        "3": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASS!  If  )\n\n      CHAPTER 6\n\n\n                        In a speech outside the parliament building\n                 on 27 March 20 I0, the prime minister said                                                                          U.S. Versus British Use of Quoution Marks\n                       that his administration was                                                                  Conventions for using double and single quotation\n                        not responsible for the tragic events       marks differ between U.S. and British publishing.\n                         of 25 March. Irresponsible individuals     The most striking differences are these:\n                              rioted, destroyed public property,            • British use of double and single quotation mari<s\n                       and endangered all our citizens. The           generally is the reverse of U.S. use.\n                      government had no choice except to         • The rules for how other puncUJation mari<s appear\n                         stop these illegal activities.                        relat!W! to quotation mar1c.s also dift'er somewhat.\n                 Epigraphs. An epigraph is a quotation\n                     related to body text-usually to suggest a theme4ut not a part of it; although epigraphs can\n                  appear at the beginning of a chapter or section, they are more common at the start of a document.\n                   Epigraphs occasionally occur In intelligence products, including in briefings. though by no means are\n                   epigraphs usual elements of our products. Wherever it appears in a document, an epigraph is a\n                     special type of block quotation. An epigraph generally leaves out some elements of other direct quo·\n                      tations: because epigraphs often quote a well-known source, they usually attribute the quotation to\n                   only the person's name or to the person's name and the work in which the original passage occurred,\n                 and other documentation is eliminated. Presenting an epigraph in a classified product presents a\n                      special formatting problem because putting ·cur at the start of a quotation from, say, Sun Tzu looks\n                 a bit silly. Follow these formatting rules for presenting an epigraph:\n                      -  Present the quotation without quotation marb (unless quotation marb are needed within the epigraph).\n                            -  Double-space after the quotation to find the line for naming the author, right-justify the author's\n                 name or the author's name and the work in which the quotation appears, and precede the author's\n                name with an em-dash.\n                            -  To avoid having to show a portion classification marking on the quotation in the epigraph, put the\n                     epigraph in a tone box and mark the quotation outside the box in the upper left comer. Generally\n                   you will not show a title for the tone box (though one could be used if needed).\n\n                  UNCLASSIFIED\n\n                   Native agents are those of the enemy's country people whom we employ.\n                                                                                                                                                       - Sunlzu\n\n\n                  UNCLASSIFIED\n\n                   Native agents are those of the enemy's country people whom we employ.\n                                                           -Sun Tzu, The Art of War\n\n\n                         • To enclose the titles of works that are published as parts of longer works-poems. short stories,\n                     songs. articles. notes, essays, headlines. chapter titles, and other parts of a book or periodical. Online\n                 works follow this rule as well.\n                         \"Russia: Outlook for Key MUltary Reforms\" was an article in a recent issue of the Defense Intelligence Digest\n                     Nore: For source reference citations. to simplify the source endnotes, DIA eliminated both italics for\n                          titles of works published separately and quotation marks for tides of things published as a part of\n                   longer works. Therefore, the guidance above for using quotation marks with article titles. etc .• does\n                  not apply to source reference citations.\n\n\n\n\n\nUNCl ASSIF!f  )                                          142",
+  "tesseract_ocr": "UNCLASS! IF >\n\nCHAPTER 6\n\nIn a speech outside the parliament building\non 27 March 2010, the prime minister said USS. Versus British Use of Quotation Marks\n\nthat his administration was Conventions for using double and single quotation\nnot responsible for the tragic events marks differ between U.S. and British publishing.\nof 25 March. Irresponsible individuals The most striking differences are these:\nrioted, destroyed public property, * British use of double and single quotation marks\nand endangered all our citizens. The generally is the reverse of US. use.\ngovernment had no choice except to * The rules for how other punctuation marks appear\nstop these illegal activities. relative to quotation marks also differ somewhat.\n\nEpigraphs. An epigraph is a quotation\n\nrelated to body text-—usually to suggest a theme—but not a part of it; although epigraphs can\nappear at the beginning of a chapter or section, they are more common at the start of a document.\nEpigraphs occasionally occur in intelligence products, including in briefings, though by no means are\nepigraphs usual elements of our products. Wherever it appears in a document, an epigraph is a\nspecial type of block quotation. An epigraph generally leaves out some elements of other direct quo-\ntations: because epigraphs often quote a well-known source, they usually attribute the quotation to\nonly the person's name or to the person's name and the work in which the original passage occurred,\nand other documentation is eliminated. Presenting an epigraph in a classified product presents a\nspecial formatting problem because putting “(U)” at the start of a quotation from, say, Sun Tzu looks\na bit silly. Follow these formatting rules for presenting an epigraph:\n\n— Present the quotation without quotation marks (unless quotation marks are needed within the epigraph).\n\n— Double-space after the quotation to find the line for naming the author, right-justify the author's\nname or the author's name and the work in which the quotation appears, and precede the author's\nname with an em-dash.\n\n— To avoid having to show a portion classification marking on the quotation in the epigraph, put the\nepigraph in a tone box and mark the quotation outside the box in the upper left corner. Generally\nyou will not show a tide for the tone box (though one could be used if needed).\n\nUNCLASSIFIED\n\nNative agents are those of the enemy's country people whom we employ.\n—Sun Tzu\n\nUNCLASSIFIED\n\nNative agents are those of the enemy's country people whom we employ.\n—Sun Tzu, The Art of War\n\n* To enclose the titles of works that are published as parts of longer works—poems, short stories,\nsongs, articles, notes, essays, headlines, chapter titles, and other parts of a book or periodical. Online\n\nworks follow this rule as well.\n“Russia: Oudook for Key Military Reforms” was an artide in a recent issue of the Defense intelligence Digest.\n\nNote: For source reference citations, to simplify the source endnotes, DIA eliminated both italics for\ntitles of works published separately and quotation marks for tides of things published as a part of\nlonger works. Therefore, the guidance above for using quotation marks with article titles, etc., does\nnot apply to source reference citations.\n\nUNCL ASSIFIF 3 142",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2181,
+    "total_tokens": 5508,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 323.5320129394531
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 25.16,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    154,
+    155,
+    156
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "tides": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [
+      {
+        "old": "quotation marks for tides of things published as a part of",
+        "new": "quotation marks for titles of things published as a part of",
+        "reason": "The image shows 'titles', not 'tides'."
+      }
+    ],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 7873,
+      "completion_tokens": 192,
+      "total_tokens": 8065,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 230.53199768066406
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

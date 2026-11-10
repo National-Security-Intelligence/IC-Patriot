@@ -1,0 +1,93 @@
+{
+  "pdf_page": 60,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation list with a right-side vertical tab labeled 'Abbreviations'. Header and footer text present.",
+  "text": "UNC ASSIFI D\n\nAbbreviations\n\nPM\triver monitor [naval craft]; perception management\nPMO\tproject management office; program management office\nPOC*\tpoint of contact\nPOE\tport of entry\nPOL*\tpetroleum, oils, and lubricants\nPolisario†\tPopular Front for the Liberation of Saguia el-Hamra and Rio de Oro\nPOMCUS\tpre-positioning of materiel configured to unit sets\nPOTUS*\tPresident of the United States\nPOW*\tprisoner of war\nPPRC\tPalestinian Popular Resistance Committees\nPR\tproduction requirement\nPRA\tPerformance Review Authority [DCIPS]\nPRF\tpulse repetition frequency\nPRI\tpulse repetition interval\nPRT\tprovincial reconstruction team\nPS\tlarge patrol ship\nPSG\tguided-missile patrol ship\npsi*\tpound(s) per square inch\nPSI\tProliferation Security Initiative\nPSP\tpierced-steel planking\nPST\ttraining patrol ship\nPSTN\tpublic switched telephone network\nPSYOP\tpsychological operations\npt*\tpint(s)\nPT\ttorpedo boat\nPTD\tdrone torpedo boat\nPTF\tfast patrol craft\nPTG\tmissile attack boat\n\nPTGA\tair-cushion missile attack boat\nPTGH\thydrofoil missile attack boat\nPTH\thydrofoil torpedo boat\nPTT\tpush to talk\nPUG\tpartially underground\nPUK\tPatriotic Union of Kurdistan [Iraq]\nPV\tphysical vulnerability\nPWHQ\tprimary war headquarters\n\nQ\nQ&A*\tquestion(s) and answer(s)\nQC\tquality control\nQDR\tQuadrennial Defense Review\nqt*\tquart(s)\n\nR\nRAD\tradiation absorbed dose\nradar†\tradio detection and ranging\nRADCOM\tradio communications\nRADINT\tradar intelligence\nRADREL\tradio-relay\nRAM\tradar-absorbing material; random access memory\nRC\tregional command\nRCA\triot-control agent\nRC Capital\tRegional Command Capital [Afghanistan]\nRC East\tRegional Command East [Afghanistan]\nRCIED\tradio-controlled improvised explosive device\nRCLR\trecoilless rifle\nRC North\tRegional Command North [Afghanistan]\nRCS\tradar cross section\n\n47\nUNC ASSIFI D",
+  "word_count": 263,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 261,
+      "token_recall": 0.9425287356321839,
+      "token_precision": 0.935361216730038,
+      "missing_tokens": {
+        "assll": 1,
+        "i": 1,
+        "aaft": 1,
+        "pqc": 1,
+        "polisartot": 1,
+        "pwho": 1,
+        "qi": 1,
+        "radart": 1,
+        "pst": 1,
+        "rcc": 1,
+        "piul": 1,
+        "eut": 1,
+        "pto": 1,
+        "un": 1,
+        "assih": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 240,
+      "token_recall": 0.9791666666666666,
+      "token_precision": 0.8935361216730038,
+      "missing_tokens": {
+        "polisariot": 1,
+        "2": 1,
+        "3": 1,
+        "rat": 1,
+        "radart": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSll I   )\n\n\n\nPM                river monitor [naval aaft]:        PTGA             air-cushion missile attack boat\n                 perception management                                   PTGH            hydrofoil missile attack boat\nPMO             project management office;                                    PTH              hydrofoil torpedo boat\n               program management office\n                                     PTT            push to talk\nPQC•            point of contact\n                                  PUG                partially underground\nPOE            port of entry\n                                    PUK               Patriotic Union of\nPOL..            petroleum, oils, and                                                                        Kurdistan (Iraq]\n                    lubricants\n                                        PV                physical vulnerability\nPolisartot        Popular Front for the\n                   Liberation of Saguia         PWHO         primary war headquarters\n                el-Hamra and Rio de Oro\nPOMCUS        pre-positioning of materiel   Q                  configured to unit sets\nPOTUS•         President of the             Q&A•            question(s) and answer(s)\n                United States            QC               quality control\nPOW•           prisoner of war           QDR            Quadrennial Defense\nPPRC              Palestinian Popular                              Review\n                  Resistance Committees             qi-                quart(s)\nPR              production requirement\nPRA            Performance Review\n                 Authority (DCIPS]       R\nPRF              pulse repetition frequency      RAD              radiation absorbed dose\nPRI               pulse repetition interval             radart            radio detection and ranging\nPRT               provincial reconstruction       RADCOM        radio communications\n               team                     RADINT         radar intelligence\nPS                 large patrol ship              RADREL         radio-relay\nPSG              guided-missile patrol ship       RAM             radar-absorbing material;\npst•             pound(s) per square Inch                        random access memory\nPSI                 Proliferation Security Initiative     RC                regional command\nPSP               pierced-steel planking          RCA              riot-control agent\nPST                training patrol ship               RCC..piul       Regional Command\n                                                                           Capital (Afghanistan]PSTN             public switched\n                 telephone network           RC Eut          Regional Command\n                                                                          East [Afghanistan]\nPSYOP           psychological operations\n                                        RCIED            radio-controlled improvised\npt*                 pint(s)\n                                                                       explosive device\nPT             torpedo boat\n                                     RCLR              recoilless rifle\nPTO           drone torpedo boat\n                                   RC North        Regional Command\nPTF                fast patrol craft                                North [Afghanistan]\nPTG               missile attack boat             RCS             radar cross section\n\n\n\n\n                                     47                               UN( ASSIH  ')",
+  "tesseract_ocr": "PMO\n\nPOE\nPOL’\n\nPolisariot\n\nPOMCUS\n\nPOTUS*\n\nPPRC\n\n2 3\n\nPRI\nPRT\n\npsi*\nPSI\n\nPSTN\n\nPSYOP\n\nPTG\n\nriver monitor [naval craft];\nperception management\n\nproject management office;\nprogram management office\n\npoint of contact\n\nport of entry\n\npetroleum, oils, and\nlubricants\n\nPopular Front for the\nLiberation of Saguia\nel-Hamra and Rio de Oro\n\npre-positioning of materiel\nconfigured to unit sets\n\nPresident of the\nUnited States\n\nprisoner of war\n\nPalestinian Popular\nResistance Committees\n\nproduction requirement\n\nPerformance Review\n\nAuthority [DCIPS]\npulse repetition frequency\npulse repetition interval\n\nprovincial reconstruction\nteam\n\nlarge patrol ship\nguided-missile patrol ship\npound(s) per square inch\nProliferation Security Initiative\npierced-steel planking\ntraining patrol ship\n\npublic switched\ntelephone network\n\npsychological operations\npint(s)\n\ntorpedo boat\n\ndrone torpedo boat\n\nfast patrol craft\n\nmissile attack boat\n\n47\n\nPTGH\n\nQ&RAt\nQDR\n\nqt*\n\nR\n\nRAD\nradart\nRADCOM\nRADINT\nRADREL\nRAM\n\nRC\nRCA\nRC Capital\n\nRC East\nRCIED\n\nRCLR\nRC North\n\nRCS\n\nair-cushion missile attack boat\nhydrofoil missile attack boat\nhydrofoil torpedo boat\n\npush to talk\n\npartially underground\nPatriotic Union of\n\nKurdistan (Iraq)\n\nphysical vulnerability\n\nprimary war headquarters\n\nquestion(s) and answer(s)\nquality control\nQuadrennial Defense\nReview\n\nquart(s)\n\nradiation absorbed dose\nradio detection and ranging\nradio communications\nradar intelligence\nradio-relay\n\nradar-absorbing material;\nrandom access memory\n\nregional command\nriot-control agent\n\nRegional Command\n\nCapital [Afghanistan]\nRegional Command\n\nEast [Afghanistan]\nradio-controlled improvised\nexplosive device\n\nrecoilless rifle\n\nRegional Command\n\nNorth [Afghanistan]\n\nradar cross section\n\nUNC ASSIFI >\n\nUNC ASSIFI 'D",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 3761,
+    "total_tokens": 7088,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 495.8956604003906
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 28.72,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    58,
+    59,
+    60
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "radart": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 6710,
+      "completion_tokens": 57,
+      "total_tokens": 6767,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 184.0865478515625
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

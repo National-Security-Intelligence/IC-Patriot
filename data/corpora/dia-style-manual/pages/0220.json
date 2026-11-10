@@ -1,0 +1,62 @@
+{
+  "pdf_page": 220,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list; header top right; footer page number bottom center; vertical sidebar label on right edge.",
+  "text": "UNC ASSIFI D\n\nstanch (v) (stop)\nstaunch (adj) (steadfast)\nstandalone (adj, n)\nstandard bearer\nstandard gauge (adj, n)\nstandard operating procedure\nstandard time\nstandby (adj, n)\nstand by (v)\nstanddown (adj, n)\nstand down (v)\nstandfast (adj, n)\nstand fast (v)\nstand-in (adj, n)\nstand in (v)\nstandoff (adj, n)\nstand off (v)\nstandoffish\nstandout (adj, n)\nstand out (v)\nstandpat (adj, n)\nstand pat (v)\nstandpipe\nstandpoint\nstandstill (adj, n)\nstand still (v)\nstandup (adj, n)\nstand up (v)\nstarboard\nstar-spangled (um)\nstartup (adj, n)\nstart up (v)\nstate-aided\nstatehood\nstate of the art (n)\nstate-of-the-art (um)\nstate of the union\nstate of war (n)\nstate-of-war (adj)\nstate-owned\nstateroom\nstate's evidence\nstateside\nstatesman\nstatesmanlike\nstateswoman\nstatewide\nstationary (fixed)\n  stationery (paper)\nstation house\nstationmaster\n\nstation wagon\nstato (cf)\n  all one word\nstatue (sculpture)\nstature (height)\n  statute (law)\nstatus quo\nstatute book\nstatute mile\nstay-at-home (adj, n)\nstaysail\nsteamboat\nsteam-driven (um)\nsteam engine\nsteamer-borne (um)\nsteamer line\nsteamfitter\nsteamfitting\nsteam heat\nsteamline\nsteampipe\nsteamplant\nsteampower (n)\nsteam powerplant\nsteam-propelled (um)\nsteamroll (v)\nsteamroller (adj, n)\nsteamship\nsteam table\nsteel-cased (um)\nsteelclad\nsteel-framed (um)\nsteel-hard (um)\nsteelhead\nsteelmaking\nsteel mill\nsteelplate\nsteel-producing (um)\nsteel wool\nsteelworker\nsteelworks\nsteep-rising (um)\nsteep-walled (um)\nstempost\nstenciled, -ing\nstenciler\nsteno (cf)\n  all one word\nstepchild (etc)\nstepdown (adj, n)\nstep-in (adj, n)\n\nstepladder\nstepoff (adj, n)\nstep-on (adj, n)\nstepped-up (um)\nsteppingstone\nstep-up (adj, n)\nstep up (v)\nstereo (cf)\n  all one word\nsterncastle\nstern-faced (um)\nstern-looking (um)\nsternmost\nsternpost\nstern wheel\nstern-wheeler\nstick-in-the-mud (nonliteral)\nstickout (adj, n)\nstickpin\nstick-to-it-iveness\nstickup (adj, n)\nstiff-backed (um)\nstiff-necked (um)\nstillborn\nstill life\nstill-lingering (um) (etc)\nstill-to-be- (um)\nstimulus, stimuli\nstir-up (adj, n)\nstockholder\nstockholding\nstock-in-trade\nstockpile\nstockpot\nstock-still (um)\nstocktaking\nstockyard\nstokehold\nstone-cold (um)\nstonecutter\nstonecutting\nstone-dead (um)\nstone-deaf (um)\nstonehand (printing)\nstonemason\nstone proof (printing)\nstone wall (n)\nstonewall (nonliteral) (v)\nstopclock\nstopcock\nstopgap\n\nSpelling and\nCompounding\n\n207\nUNC ASSIFI D",
+  "word_count": 360,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 359,
+      "token_recall": 0.958217270194986,
+      "token_precision": 0.9555555555555556,
+      "missing_tokens": {
+        "a": 3,
+        "lone": 3,
+        "stem": 2,
+        "post": 2,
+        "stemcastle": 1,
+        "stemmost": 1,
+        "steel": 1,
+        "head": 1,
+        "add": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 356,
+      "token_recall": 0.9943820224719101,
+      "token_precision": 0.9833333333333333,
+      "missing_tokens": {
+        "assif": 1,
+        "o": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFI D\n\n\n\n\nstanch (v) (stop)                    station wagon                    stepladder\n  staunch (adj) (steadfast)          stato (cf)                         stepoff (adj, n)\nstandalone (adj, n)                   a/lone word                    step-on (adj, n)\nstandard bearer                   statue (sculpture)                stepped-up (um)\nstandard gauge (adj, n)              stature (height}                 steppingstone\nstandard operating procedure       statute (law)                   step-up (adj, n)\nstandard time                      status quo                       step up (v)\nstandby (adj, n)                     statute book                     stereo (cf)\nstand by (v)                         statute mile                          a/lone word\nstanddown (adj, n)                stay-at-home (adj, n)             stemcastle\nstand down (v)                       staysail                            stern-faced (um)\nstandfast (adj, n)                steamboat                      stem-looking (um)\nstand fast (v)                     steam-driven (um)             stemmost\nstand-in (adj, n)                 steam engine                      stern post\nstand in (v)                     steamer-borne (um)               stern wheel\nstandoff (adj, n)                 steamer line                     stern-wheeler\nstand off (v)                       steamfitter                       stick-in-the-mud (nonliteral)\nstandoffish                         steamfitting                       stickout (adj, n)\nstandout (adj, n)                steam heat                          stickpin\nstand out (v)                      steamline                            stick-to-it-iveness\nstandpat (adj, n)                 steampipe                         stickup (adj, n)\nstand pat (v)                     steamplant                         stiff-backed (um)\nstandpipe                    steampower (n)                    stiff-necked (um)\nstandpoint                    steam powerplant                   stillborn\nstandstill (adj, n)                  steam-propelled (um)                     still life\nstand still (v)                      steamroll (v)                           still-lingering (um) (etc}\nstandup (adj, n)                   steamroller (adj, n)                   still-to-be- (um)\nstand up (v)                      steamship                          stimulus, stimuli\nstarboard                     steam table                         stir-up (adj, n)\nstar-spangled (um)                 steel-cased (um)                 stockholder\nstartup (adj, n)                      steelclad                         stockholding\nstart up (v)                        steel-framed (um)                 stock-in-trade\nstate-aided                        steel-hard (um)                    stockpile\nstatehood                           steel head                       stockpot\nstate of the art (n)                steelmaking                           stock-still (um)\nstate-of-the-art (um)               steel mill                         stocktaking\nstate of the union                  steelplate                       stockyard\nstate of war (n}                    steel-producing (um)             stokehold\nstate-of-war (adD                   steel wool                       stone-cold (um)\nstate-owned                     steelworker                     stonecutter\nstateroom                       steelworks                       stonecutting\nstate's evidence                    steep-rising (um)                stone-dead (um)\nstateside                         steep-walled (um)                stone-deaf (um)\nstatesman                     stem post                      stonehand (printing)\nstatesmanlike                       stenciled, -ing                  stonemason\nstateswoman                       stenciler                        stone proof (printing)\nstatewide                       steno (cf)                       stone wall (n)\nstationary (fixed)                    a/lone word                     stonewall (nonliteral) (v)\n  stationery (paper)               stepchild (etc)                    stopclock\nstation house                  stepdown (adj, n)                stopcock\nstationmaster                      step-in (adj. n)                   stopgap\n\n\n\n\n                                     207                             UNC ASSIFI   )",
+  "tesseract_ocr": "stanch (v) (stop)\nstaunch (adj) (steadfast)\nstandalone (adj, n)\nstandard bearer\nstandard gauge (adj, n)\nstandard operating procedure\nstandard time\nstandby (adj, n)\nstand by (v)\nstanddown (adj, n)\nstand down (v)\nstandfast (adj, n)\nstand fast (v)\nstand-in (adj, n)\nstand in (v)\nstandoff (adj, n)\nstand off (v)\nstandoffish\nstandout (adj, n)\nstand out (v)\nstandpat (adj, n)\nstand pat (v)\nstandpipe\nstandpoint\nstandstill (adj, n)\nstand still (v)\nstandup (adj, n)\nstand up (v)\nstarboard\nstar-spangled (um)\nstartup (adj, n)\nstart up (v)\nstate-aided\nstatehood\nstate of the art (n)\nstate-of-the-art (um)\nstate of the union\nstate of war (n)\nstate-of-war (adj)\nstate-owned\nstateroom\nstate's evidence\nstateside\nstatesman\nstatesmanlike\nstateswoman\nstatewide\nstationary (fixed)\nstationery (paper)\nstation house\nstationmaster\n\nstation wagon\nstato (cf)\n\nall one word\nstatue (sculpture)\n\nstature (height)\n\nstatute (law)\nstatus quo\nstatute book\nstatute mile\nstay-at-home (adj, n)\nstaysail\nsteamboat\nsteam-driven (um)\nsteam engine\nsteamer-borne (um)\nsteamer line\nsteamfitter\nsteamfitting\nsteam heat\nsteamline\nsteampipe\nsteamplant\nsteampower (n)\nsteam powerplant\nsteam-propelled (um)\nsteamroll (v)\nsteamroller (adj, n)\nsteamship\nsteam table\nsteel-cased (um)\nsteelclad\nsteel-framed (um)\nsteel-hard (um)\nsteelhead\nsteelmaking\nsteel mill\nsteelplate\nsteel-producing (um)\nsteel wool\nsteelworker\nsteelworks\nsteep-rising (um)\nsteep-walled (um)\nstempost\nstenciled, -ing\nstenciler\nsteno (cf)\n\nall one word\nstepchild (etc)\nstepdown (adj, n)\nstep-in (adj, n)\n\nstepladder\nstepoff (adj, n)\nstep-on (adj, n)\nstepped-up (um)\nsteppingstone\nstep-up (adj, n)\nstep up (v)\nstereo (cf)\n\nall one word\nsterncastle\nstern-faced (um)\nstern-looking (um)\nsternmost\nsternpost\nstern wheel\nstern-wheeler\nstick-in-the-mud (nonliteral)\nstickout (adj, n)\nstickpin\nstick-to-it-iveness\nstickup (adj, n)\nstiff-backed (um)\nstiff-necked (um)\nstillborn\nstill life\nstill-lingering (um) (etc)\nstill-to-be- (um)\nstimulus, stimuli\nstir-up (adj, n)\nstockholder\nstockholding\nstock-in-trade\nstockpile\nstockpot\nstock-still (um)\nstocktaking\nstockyard\nstokehold\nstone-cold (um)\nstonecutter\nstonecutting\nstone-dead (um)\nstone-deaf (um)\nstonehand (printing)\nstonemason\nstone proof (printing)\nstone wall (n)\nstonewall (nonliteral) (v)\nstopclock\nstopcock\n\nstopgap\n\n207\n\nUNC ASSIF! O\n\nUNC ASSIFi! >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2665,
+    "total_tokens": 5992,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 376.3320007324219
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 48.84,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    220,
+    221,
+    222
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

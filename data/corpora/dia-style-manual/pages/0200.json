@@ -1,0 +1,127 @@
+{
+  "pdf_page": 200,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header, footer, and a vertical sidebar on the right; left column, middle column, right column, then sidebar.",
+  "text": "UNC ASSIFIED\n\njet aircraft\njet airliner\njet bomber\njetliner\njetport\njet-powered (um)\njetprop\njet-propelled (um)\njet propulsion\njet set\njetstream\njetwash\njeweled, -ing, -er\njewel-studded (um)\njigsaw\njihad\njobholder\njobseeker\njoint-force (um)\njoint-service (um)\njoint-use (um)\njoint-venture (um)\njoule\njoulemeter\njourneyman\njoyride\njoystick\njudgment\njudgeship\njujitsu\njump off (v)\njumpoff (adj, n)\njump-start\njungle-clad (um)\njungle-covered (um)\nJuniormost\njunk mail\njunkpile\njury box\njury-fixing (um)\njury-rigged (um)\njust-completed (um) (etc)\njuxta (cf)\n  juxta-articular\n  rest one word\n\nK\nkeelblock\nkeelhaul\nkeel-laying (um)\nkeel line\nkeepsake\nkerato (cf)\n  all one word\nkerosene\nkettledrum\nkey-activated (adj)\nkeyhole\nkeylock\nkeynote\nkeypunch\nkeyring\nkeyword\nkickback (adj, n)\nkick-in (adj, n)\nkickoff (adj, n)\nkickout (adj, n)\nkick-start\nkidnap-for-ransom (um)\nkidnapped, -ping\nkidnapper\nkilo (pref)\n  kilobyte\n  kilogram-meter\n  kilohertz\n  kilovoltampere\n  kilowatt-hour\n  rest one word\nkindhearted\nkingbolt\nkingmaker\nkingpin\nkiss-off (adj, n)\nknapsack\nknee-deep (um)\nknee-high (um)\nknee-jerk (adj)\nkneepad\nknifepoint\nknockabout (adj, n)\nknockdown (adj, n)\nknock-kneed (um)\nknockoff (adj, n)\nknock-on (adj, n)\nknockout (adj, n)\nknothole\nknow-all (adj, n)\n\nknow-how (adj, n)\nknow-it-all (adj, n)\nknowledgeable\nknow-little (adj, n)\nknow-nothing (adj, n)\nknucklebone\nkolkhoz(es)\nkopek\nkosher\nK-ration\nK-term\n\nL\nlabeled, -ing\nlabor-intensive (um)\nlaborsaving\nlabor union\nlackluster\nlaid-off (um)\nlaid-up (um)\nlaissez faire\nlakebed\nlakefront\nlakeshore\nlakeside\nlameduck (nonliteral)\nlampblack\nlamppost\nlampshade\nlampstand\nland-attack (adj)\nland base\nland-based (um)\nlandborne\nlandbound\nlandfall\nlandfast\nlandfill\nlandform\nlandgrab\nlandgrabber\nland-grant (um)\nlandholding\nlandline\nlandlocked\nlandlord\nlandmark\nlandmass\nlandmine\nland-mobile (um)\nlandowner\n\nSpelling and\nCompounding\n\n187\nUNC ASSIFIED",
+  "word_count": 284,
+  "review_required": true,
+  "review_flags": [
+    "embedded_disagreement"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 254,
+      "token_recall": 0.8385826771653543,
+      "token_precision": 0.75,
+      "missing_tokens": {
+        "assifl": 1,
+        "j": 1,
+        "kjet": 1,
+        "keelblockjet": 1,
+        "keelhauljetliner": 1,
+        "linejet": 1,
+        "knuckle": 1,
+        "bone": 1,
+        "keepsakejetprop": 1,
+        "a": 1,
+        "wordjet": 1,
+        "kerosenejet": 1,
+        "kettledrumjeutream": 1,
+        "keyholejeweled": 1,
+        "keylockjewel": 1,
+        "keynotejigsaw": 1,
+        "keypunchjihad": 1,
+        "keyringjobholder": 1,
+        "keywordjobseeker": 1,
+        "fairejoint": 1,
+        "startjoule": 1,
+        "lakefrontjoulemeter": 1,
+        "pingjourneyman": 1,
+        "kidnapperjoyride": 1,
+        "lampblackjudgment": 1,
+        "meterjudgeship": 1,
+        "lampshadejujiuu": 1,
+        "lampstandjump": 1,
+        "land": 1,
+        "basejump": 1,
+        "king": 1,
+        "bolt": 1,
+        "bornejungle": 1,
+        "landboundjuniormost": 1,
+        "landfalljunk": 1,
+        "landfilljury": 1,
+        "landformjury": 1,
+        "landgrabjury": 1,
+        "landgrabberjust": 1,
+        "knlfepolnt": 1,
+        "assifi": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 281,
+      "token_recall": 0.9928825622775801,
+      "token_precision": 0.9823943661971831,
+      "missing_tokens": {
+        "assifie": 1,
+        "assifit": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSifl! J\n\n\n\n\njet                                                     know-how                                                                                                     (adj,                                                                                              n)    aircraft         Kjet    airliner                                                                         know-it-all                                                                                                     (adj,                                                                                             n)                                  keelblockjet bomber                                                   knowledgeable                                   keelhauljetliner                                                                 know-little (adj, n)\n                                      keel-laying (um)jetport                                                      know-nothing (adj, n)\n                                    keel linejet-powered (um)                                                 knuckle bone\n                               keepsakejetprop                                                              kolkhoz(es)\n                                 kerato (cf)jet-propelled (um)                                          kopek                                  a« one wordjet propulsion                                                  kosher\n                               kerosenejet set                                                                K-ration\n                                kettledrumjeutream                                                    K-term\n                                   key-activated (adj)jetwash\n                                keyholejeweled, ·Ing, -er\n                                 keylockjewel-studded (um)                     L\n                               keynotejigsaw                                                                   labeled, -ing\n                              keypunchjihad                                                                   labor-intensive (um)\n                                   keyringjobholder                                                           laborsaving\n                             keywordjobseeker                                                         labor union\n                                 kickback (adj, n)joint-force (um)                                                         lackluster\n                                      kick-in (adj, n)joint-service (um)                                                           laid-off (um)\n                                     kickoff (adj, n)joint-use (um)                                                          laid-up (um)\n                                  kickout (adj, n)                       laissez fairejoint-venture (um)\n                                      kick-startjoule                                                            lakebed\n                                kidnap-for-ransom (um)           lakefrontjoulemeter\n                                 kidnapped, -pingjourneyman                                                       lakeshore\n                                kidnapperjoyride                                                                lakeside\n                                       kilo (pref)                     lameduck (nonliteral)joystick\n                                     kilobyte                       lampblackjudgment\n                                 kilogram-meterjudgeship                                                     lamppost\n                                     kilohertz                     lampshadejujiuu\n                                   kilovoltampere                lampstandjump off(v)\n                                   kilowatt-hour                   land-attack (adj)jumpoff (adj, n)\n                                           rest one word                    land basejump-start\n                                 kindhearted                     land-based (um)jungle-clad (um)\n                                    king bolt                           land bornejungle-covered (um)\n                               kingmaker                     landboundjuniormost\n                                   kingpin                                 landfalljunk mail\n                                      kiss-off (adj. n)junkpile                                                                 landfast\n                               knapsack                                landfilljury box\n                              knee-deep (um)                 landformjury-fixing (um)\n                                 knee-high (um)                    landgrabjury-rigged (um)\n                                 knee-jerk (adj)                   landgrabberjust-completed (um) (etc)\n                             kneepad                          land-grant (um)juxta (cf)\n                                   knlfepolnt                        landholding  juxta-articular\n                              knockabout (adj, n)                 landline  rest one word\n                            knockdown (adj, n)               landlocked\n                               knock-kneed (um)                 landlord\n                                knockoff (adj, n)                 landmark\n                               knock-on (adj, n)                landmass\n                              knockout (adj, n)                landmine\n                                knothole                        land-mobile (um)\n                                  know-all (adj, n)                landowner\n\n\n\n\n                                       187                             UNC ASSIFI   )",
+  "tesseract_ocr": "jet aircraft\n\njet airliner\n\njet bomber\n\njetliner\n\njetport\n\njet-powered (um)\n\njetprop\n\njet-propelled (um)\n\njet propulsion\n\njet set\n\njetstream\n\njetwash\n\njeweled, -ing, -er\n\njewel-studded (um)\n\njigsaw\n\njihad\n\nJobholder\n\njobseeker\n\njoint-force (um)\n\njoint-service (um)\n\njoint-use (um)\n\njoint-venture (um)\n\nJoule\n\njoulemeter\n\njourneyman\n\njoyride\n\njoystick\n\njudgment\n\njudgeship\n\njujitsu\n\njump off (v)\n\njumpoff (adj, n)\n\njump-start\n\njungle-clad (um)\n\njungle-covered (um)\n\njuniormost\n\njunk mail\n\njunkpile\n\njury box\n\njury-fixing (um)\n\njury-rigged (um)\n\njust-completed (um) (etc)\n\njuxta (cf)\njuxta-articular\nrest one word\n\nK\n\nkeelblock\nkeelhaul\nkeel-laying (um)\nkeel line\nkeepsake\nkerato (cf)\nall one word\nkerosene\nkettledrum\nkey-activated (adj)\nkeyhole\nkeylock\nkeynote\nkeypunch\nkeyring\nkeyword\nkickback (adj, n)\nkick-in (adj, n)\nkickoff (adj, n)\nkickout (adj, n)\nkick-start\nkidnap-for-ransom (um)\nkidnapped, -ping\nkidnapper\nkilo (pref)\nkilobyte\nkilogram-meter\nkilohertz\nkilovoltampere\nkilowatt-hour\nrest one word\nkindhearted\nkingbolt\nkingmaker\nkingpin\nkiss-off (adj, n)\nknapsack\nknee-deep (um)\nknee-high (um)\nknee-jerk (adj)\nkneepad\nknifepoint\nknockabout (adj, n)\nknockdown (adj, n)\nknock-kneed (um)\nknockoff (adj, n)\nknock-on (adj, n)\nknockout (adj, n)\nknothole\nknow-all (adj, n)\n\n187\n\nknow-how (adj, n)\nknow-it-all (adj, n)\nknowledgeable\nknow-little (adj, n)\nknow-nothing (adj, n)\nknucklebone\nkolkhoz(es)\nkopek\n\nkosher\n\nK-ration\n\nK-term\n\nL\n\nlabeled, -ing\nlabor-intensive (um)\nlaborsaving\nlabor union\nlackluster\nlaid-off (um)\nlaid-up (um)\nlaissez faire\nlakebed\nlakefront\nlakeshore\nlakeside\nlameduck (nonliteral)\nlampblack\nlamppost\nlampshade\nlampstand\nland-attack (adj)\nland base\nland-based (um)\nlandborne\nlandbound\nlandfall\n\nlandfast\n\nlandfill\nlandform\nlandgrab\nlandgrabber\nland-grant (um)\nlandholding\nlandline\nlandlocked\nlandlord\nlandmark\nlandmass\nlandmine\nland-mobile (um)\nlandowner\n\nUNC ASSIFIE\n\nUNC ASSIFIT >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2454,
+    "total_tokens": 5781,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 353.3138427734375
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.47,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    199,
+    200,
+    201
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNC ASSIFIED\n\njet aircraft\njet airliner\njet bomber\njetliner\njetport\njet-powered (um)\njetprop\njet-propelled (um)\njet propulsion\njet set\njetstream\njetwash\njeweled, -ing, -er\njewel-studded (um)\njigsaw\njihad\njobholder\njobseeker\njoint-force (um)\njoint-service (um)\njoint-use (um)\njoint-venture (um)\njoule\njoulemeter\njourneyman\njoyride\njoystick\njudgment\njudgeship\njujitsu\njump off (v)\njumpoff (adj, n)\njump-start\njungle-clad (um)\njungle-covered (um)\nJuniormost\njunk mail\njunkpile\njury box\njury-fixing (um)\njury-rigged (um)\njust-completed (um) (etc)\njuxta (cf)\n  juxta-articular\n  rest one word\n\nK\nkeelblock\nkeelhaul\nkeel-laying (um)\nkeel line\nkeepsake\nkerato (cf)\n  all one word\nkerosene\nkettledrum\nkey-activated (adj)\nkeyhole\nkeylock\nkeynote\nkeypunch\nkeyring\nkeyword\nkickback (adj, n)\nkick-in (adj, n)\nkickoff (adj, n)\nkickout (adj, n)\nkick-start\nkidnap-for-ransom (um)\nkidnapped, -ping\nkidnapper\nkilo (pref)\n  kilobyte\n  kilogram-meter\n  kilohertz\n  kilovoltampere\n  kilowatt-hour\n  rest one word\nkindhearted\nkingbolt\nkingmaker\nkingpin\nkiss-off (adj, n)\nknapsack\nknee-deep (um)\nknee-high (um)\nknee-jerk (adj)\nkneepad\nknifepoint\nknockabout (adj, n)\nknockdown (adj, n)\nknock-kneed (um)\nknockoff (adj, n)\nknock-on (adj, n)\nknockout (adj, n)\nknothole\nknow-all (adj, n)\n\nknow-how (adj, n)\nknow-it-all (adj, n)\nknowledgeable\nknow-little (adj, n)\nknow-nothing (adj, n)\nknucklebone\nkolkhoz(es)\nkopek\nkosher\nK-ration\nK-term\n\nL\nlabeled, -ing\nlabor-intensive (um)\nlabor saving\nlabor union\nlackluster\nlaid-off (um)\nlaid-up (um)\nlaissez faire\nlakebed\nlakefront\nlakeshore\nlakeside\nlame duck (nonliteral)\nlampblack\nlamppost\nlampshade\nlampstand\nland-attack (adj)\nland base\nland-based (um)\nlandborne\nlandbound\nlandfall\nlandfast\nlandfill\nlandform\nlandgrab\nlandgrabber\nland-grant (um)\nlandholding\nlandline\nlandlocked\nlandlord\nlandmark\nlandmass\nlandmine\nland-mobile (um)\nlandowner\n\nSpelling and\nCompounding\n\n187\nUNC ASSIFIED",
+  "before_proofread_text": "UNC ASSIFIED\n\njet aircraft\njet airliner\njet bomber\njetliner\njetport\njet-powered (um)\njetprop\njet-propelled (um)\njet propulsion\njet set\njetstream\njetwash\njeweled, -ing, -er\njewel-studded (um)\njigsaw\njihad\njobholder\njobseeker\njoint-force (um)\njoint-service (um)\njoint-use (um)\njoint-venture (um)\njoule\njoulemeter\njourneyman\njoyride\njoystick\njudgment\njudgeship\njujitsu\njump off (v)\njumpoff (adj, n)\njump-start\njungle-clad (um)\njungle-covered (um)\nJuniormost\njunk mail\njunkpile\njury box\njury-fixing (um)\njury-rigged (um)\njust-completed (um) (etc)\njuxta (cf)\n  juxta-articular\n  rest one word\n\nK\nkeelblock\nkeelhaul\nkeel-laying (um)\nkeel line\nkeepsake\nkerato (cf)\n  all one word\nkerosene\nkettledrum\nkey-activated (adj)\nkeyhole\nkeylock\nkeynote\nkeypunch\nkeyring\nkeyword\nkickback (adj, n)\nkick-in (adj, n)\nkickoff (adj, n)\nkickout (adj, n)\nkick-start\nkidnap-for-ransom (um)\nkidnapped, -ping\nkidnapper\nkilo (pref)\n  kilobyte\n  kilogram-meter\n  kilohertz\n  kilovoltampere\n  kilowatt-hour\n  rest one word\nkindhearted\nkingbolt\nkingmaker\nkingpin\nkiss-off (adj, n)\nknapsack\nknee-deep (um)\nknee-high (um)\nknee-jerk (adj)\nkneepad\nknifepoint\nknockabout (adj, n)\nknockdown (adj, n)\nknock-kneed (um)\nknockoff (adj, n)\nknock-on (adj, n)\nknockout (adj, n)\nknothole\nknow-all (adj, n)\n\nknow-how (adj, n)\nknow-it-all (adj, n)\nknowledgeable\nknow-little (adj, n)\nknow-nothing (adj, n)\nknucklebone\nkolkhoz(es)\nkopek\nkosher\nK-ration\nK-term\n\nL\nlabeled, -ing\nlabor-intensive (um)\nlabor saving\nlabor union\nlackluster\nlaid-off (um)\nlaid-up (um)\nlaissez faire\nlakebed\nlakefront\nlakeshore\nlakeside\nlame duck (nonliteral)\nlampblack\nlamppost\nlampshade\nlampstand\nland-attack (adj)\nland base\nland-based (um)\nlandborne\nlandbound\nlandfall\nlandfast\nlandfill\nlandform\nlandgrab\nlandgrabber\nland-grant (um)\nlandholding\nlandline\nlandlocked\nlandlord\nlandmark\nlandmass\nlandmine\nland-mobile (um)\nlandowner\n\nSpelling and\nCompounding\n\n187\nUNC ASSIFIED",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "labor saving",
+        "new": "laborsaving",
+        "reason": "Image shows 'laborsaving' as one word."
+      },
+      {
+        "old": "lame duck (nonliteral)",
+        "new": "lameduck (nonliteral)",
+        "reason": "Image shows 'lameduck' as one word."
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8009,
+      "completion_tokens": 291,
+      "total_tokens": 8300,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 245.0410919189453
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

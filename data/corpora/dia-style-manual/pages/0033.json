@@ -1,0 +1,84 @@
+{
+  "pdf_page": 33,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with a two-column abbreviation list followed by prose; header and footer.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 2\n\ngeneral-lieutenant\tGen Lt\ngeneral-lieutenant colonel\tGen-Lt Col\ngeneral-major\tGen Maj\ngeneral of the air force\tGen AF\ngeneral of the army\tGen Army\ngeneral (second grade)\tGen (2nd Grade)\ngroup captain\tGrp Capt\nlieutenant\tLt\nlieutenant colonel\tLt Col\nlieutenant colonel general\tLt Col Gen\nlieutenant commander\tLCdr\nlieutenant general\tLt Gen\nlieutenant junior grade\tLtjg\nmajor\tMaj\nmajor general\tMaj Gen\nmarshal\tMar\nmarshal of aviation\tMar Avn\nmarshal of the Royal Air Force\tMar RAF\nmarshal of the Soviet Union\tMSU\npilot officer\tPO\nrear admiral\tRAdm\nsecond lieutenant\t2nd Lt\nsenior colonel\tSr Col\nsenior lieutenant colonel\tSr Lt Col\nsquadron leader\tSq Ldr\nsquadron vice admiral\tSq VAdm\nstaff air marshal\tStaff Air Mar\nstaff air vice marshal\tStaff Air VMar\nstaff brigadier general\tStaff Brig Gen\nstaff general\tStaff Gen\nstaff lieutenant general\tStaff Lt Gen\nstaff major general\tStaff Maj Gen\nstaff rear admiral\tStaff RAdm\nvice admiral\tVAdm\nvice marshal\tVMar\nwarrant officer\tWO\nwing commander\tWg Cdr\n\nUnits of Measure\nDo not abbreviate a unit of measure used in a general or approximate (dataless) sense.\n\nRanges are in kilometers.\nThe opening was several meters wide.\n\nAs a general rule, write out the units of measure in text when presenting nouns, but abbreviate the units of measure in the adjective form. In tables, abbreviations are appropriate for all units of measure because of space limitations. Abbreviations for units of measure do not have periods and are not changed to plural form. Unit modifiers involving units of measure require hyphens. (For a full explanation of unit modifiers, see Chapter 7; for complete coverage of number usage, see Chapter 4.)\n\nUNCLASSIFIED\t20",
+  "word_count": 284,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 290,
+      "token_recall": 0.9586206896551724,
+      "token_precision": 0.9788732394366197,
+      "missing_tokens": {
+        "i": 2,
+        "d": 1,
+        "cl": 1,
+        "ass": 1,
+        "ii": 1,
+        "sqvadm": 1,
+        "wgcdr": 1,
+        "as": 1,
+        "nc": 1,
+        "f": 1,
+        "11": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 275,
+      "token_recall": 0.9527272727272728,
+      "token_precision": 0.9225352112676056,
+      "missing_tokens": {
+        "urciass": 1,
+        "ho": 1,
+        "generai": 1,
+        "lr": 1,
+        "te": 1,
+        "cot": 1,
+        "cdr": 1,
+        "ut": 1,
+        "ltig": 1,
+        "le": 1,
+        "we": 1,
+        "nciass": 1,
+        "fil": 1
+      }
+    }
+  },
+  "embedded_ocr": "d~ Cl ASS    II  )\n\n      CHAPTER 2\n\n\n                                  general-lieutenant                          Gen Lt\n                                  general-lieutenant colonel                        Gen-Lt Col\n                               general-major                             Gen Maj\n                                general of the air force                       Gen AF\n                                general of the army                          Gen Army\n                                general (second grade)                       Gen (2nd Grade)\n                            group captain                               Grp Capt\n                                  lieutenant                                              Lt\n                                  lieutenant colonel                                     Lt Col\n                                  lieutenant colonel general                              Lt Col Gen\n                                  lieutenant commander                          LCdr\n                                  lieutenant general                                     Lt Gen\n                                  lieutenant junior grade                                     Ltjg\n                             major                                          Maj\n                             major general                                   Maj Gen\n                               marshal                                   Mar\n                               marshal of aviation                            Mar Avn\n                              marshal of the Royal Air Force                   Mar RAF\n                               marshal of the Soviet Union                 MSU\n                                      pilot officer                          PO\n                                rear admiral                           RAdm\n                             second lieutenant                               2nd Lt\n                                senior colonel                                     Sr Col\n                                senior lieutenant colonel                            Sr Lt Col\n                             squadron leader                                 Sq Ldr\n                             squadron vice admiral                     SqVAdm\n                                      staff air\" marshal                                            Staff Air Mar\n                                      staff air vice marshal                                       Staff Air VMar\n                                      staff brigadier general                                     Staff Brig Gen\n                                      staff general                                               Staff Gen\n                                      staff lieutenant general                                    Staff Lt Gen\n                                      staff major general                                         Staff Maj Gen\n                                      staff rear admiral                                           Staff RAdm\n                                   vice admiral                           VAdm\n                                   vice marshal                              VMar\n                             warrant officer                  WO\n                             wing commander                       WgCdr\n\n               Units of Measure\n           Do not abbreviate a unit of measure used in a general or approximate (dataless) sense.\n                   Ranges are in kilometers.\n                 The opening was several meters wide.\n\n              As a general rule, write out the units of measure in text when presenting nouns, but abbreviate the units\n                of measure in the adjective form. In tables, abbreviations are appropriate for all units of measure because\n                of space limitations. Abbreviations for units of measure do not have periods and are not changed to plural\n                 form. Unit modifiers involving units of measure require hyphens. (For a full explanation of unit modifiers,\n                see Chapter 7: for complete coverage of number usage, see Chapter 4.)\n\n\n\n\n\n NC.I AS:i   f- 11 )                                        20",
+  "tesseract_ocr": "URCIASS HO)\n\nCHAPTER 2\n\ngenerai-lieutenant\ngeneral-lieutenant colonel\ngeneral-major\n\ngeneral of the air force\ngeneral of the army\ngeneral (second grade)\ngroup captain\n\nlieutenant\n\nlieutenant colonel\nlieutenant colonel general\nlieutenant commander\nlieutenant general\nlieutenant junior grade\nmajor\n\nmajor general\n\nmarshal\n\nmarshal of aviation\nmarshal of the Royal Air Force\nmarshal of the Soviet Union\npilot officer\n\nrear admiral\n\nsecond lieutenant\n\nsenior colonel\n\nsenior lieutenant colonel\nsquadron leader\nsquadron vice admiral\nstaff air marshal\n\nstaff air vice marshal\n\nstaff brigadier general\nstaff general\n\nstaff lieutenant general\nstaff major general\n\nstaff rear admiral\n\nvice admiral\n\nvice marshal\n\nwarrant officer\n\nwing commander\n\nUnits of Measure\nDo not abbreviate a unit of measure used in a general or approximate (dataless) sense.\n\nRanges are in kilometers.\nThe opening was several meters wide.\n\nGen Lr\n\nGen-Lt Col\n\nGen Maj\n\nGen AF\n\nGen Army\n\nGen (2nd Grade)\nGrp Capt\n\nte\n\nLt Col\n\nLt Cot Gen\nCdr\n\nUt Gen\nLtig\n\n2nd Lt\n\nSr Col\n\nSr Lt Col\n\nSq Ldr\n\nSq VAdm\nStaff Air Mar\nStaff Air VMar\nStaff Brig Gen\nStaff Gen\nStaff Le Gen\nStaff Maj Gen\nStaff RAdm\nVAdm\n\nVMar\n\nwo\n\nWe Cdr\n\nAs a general rule, write out the units of measure in text when presenting nouns, but abbreviate the units\nof measure in the adjective form. In tables, abbreviations are appropriate for all units of measure because\nof space limitations. Abbreviations for units of measure do not have periods and are not changed to plural\nform. Unit modifiers involving units of measure require hyphens. (For a full explanation of unit modifiers,\n\nsee Chapter 7; for complete coverage of number usage, see Chapter 4.)\n\nNCIASS Fil >\n\n20",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1739,
+    "total_tokens": 5066,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 275.3138427734375
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 27.34,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    31,
+    32,
+    33
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNCLASSIFIED\n\nCHAPTER 2\n\ngeneral-lieutenant\tGen Lt\ngeneral-lieutenant colonel\tGen-Lt Col\ngeneral-major\tGen Maj\ngeneral of the air force\tGen AF\ngeneral of the army\tGen Army\ngeneral (second grade)\tGen (2nd Grade)\ngroup captain\tGrp Capt\nlieutenant\tLt\nlieutenant colonel\tLt Col\nlieutenant colonel general\tLt Col Gen\nlieutenant commander\tLCdr\nlieutenant general\tLt Gen\nlieutenant junior grade\tLtjg\nmajor\tMaj\nmajor general\tMaj Gen\nmarshal\tMar\nmarshal of aviation\tMar Avn\nmarshal of the Royal Air Force\tMar RAF\nmarshal of the Soviet Union\tMSU\npilot officer\tPO\nrear admiral\tRAdm\nsecond lieutenant\t2nd Lt\nsenior colonel\tSr Col\nsenior lieutenant colonel\tSr Lt Col\nsquadron leader\tSq Ldr\nsquadron vice admiral\tSq VAdm\nstaff air marshal\tStaff Air Mar\nstaff air vice marshal\tStaff Air VMar\nstaff brigadier general\tStaff Brig Gen\nstaff general\tStaff Gen\nstaff lieutenant general\tStaff Lt Gen\nstaff major general\tStaff Maj Gen\nstaff rear admiral\tStaff RAdm\nvice admiral\tVAdm\nvice marshal\tVMar\nwarrant officer\tWO\nwing commander\tWg Cdr\n\nUnits of Measure\nDo not abbreviate a unit of measure used in a general or approximate (dateless) sense.\n\nRanges are in kilometers.\nThe opening was several meters wide.\n\nAs a general rule, write out the units of measure in text when presenting nouns, but abbreviate the units of measure in the adjective form. In tables, abbreviations are appropriate for all units of measure because of space limitations. Abbreviations for units of measure do not have periods and are not changed to plural form. Unit modifiers involving units of measure require hyphens. (For a full explanation of unit modifiers, see Chapter 7; for complete coverage of number usage, see Chapter 4.)\n\nUNCLASSIFIED\t20",
+  "visual_corrections": [
+    {
+      "before": "(dateless)",
+      "after": "(dataless)",
+      "basis": "Direct inspection of PDF page 33 at 129.6 DPI"
+    }
+  ],
+  "spot_checked": true
+}

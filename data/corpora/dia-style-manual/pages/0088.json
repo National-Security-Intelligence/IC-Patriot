@@ -1,0 +1,65 @@
+{
+  "pdf_page": 88,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with a right-side vertical sidebar tab labeled 'Numbers'. Header at top right, footer at bottom with page number 75 and header text. Main content flows top to bottom with headings, paragraphs, bulleted list, numbered list, and examples.",
+  "text": "UNC ASSIFI\n\nCHAPTER 4: Numbers\nNumbers can appear in writing as numerals (numeric symbols, like 1, 2, 3 or I, II, III) or as words or groups of words. Most rules for presenting numbers have to do with determining which form—numerals or words—is more appropriate for a particular situation. This chapter provides a set of basic rules that cover most circumstances and other rules for special situations or factors related to using and presenting numbers.\n\nWriters sometimes try to reduce guidance for using numbers to only two rules: spell out numbers below x, but use numerals for numbers x and above. As appealing as that logic is in its simplicity, it just does not account for the variety of situations in which writers use numbers in their text and tables. As cumbersome as the rules in this chapter may appear at first, they provide a logical and consistent appearance for numbers in publications.\n\nAs The Chicago Manual of Style points out, several factors affect whether numbers should appear as numerals or words:\n\n• The size of a number (our most basic rule has to do with whether a number is less than 10 or equal to or greater than 10).\n• The kind of entity a number represents (another basic rule deals with units of measure, time, or money).\n• Whether a number is exact or indefinite (we treat numbers differently if they are nonliteral or indefinite).\n• The context in which a number appears (for example, a number that starts a sentence receives special treatment, and we vary treatment of numbers somewhat when they appear in tables rather than text).\n\nThe basic rules and all of the variations of the basic rules are related to these factors.\n\nBasic Rules\n1. Except at the beginning of a sentence, show numbers 10 or greater as numerals. If a number is the first word of a sentence, however, spell it out.\nThe job took 12 workers 30 days.\nForty-three workers built the bridge.\n• We make an exception for a number that is the first “word” of a sentence or sentence fragment in a comments or remarks field in a table. Such a number can appear as a numeral rather than a word. See “Numbers in Tables” below for an illustration of this exception.\n2. Except for units of measurement, time, and money, spell out numbers less than 10.\nThe shipment consisted of three tanks and two armored personnel carriers.\n3. For specific units of measurement, time, and money, use numerals, regardless of whether a number is less than, equal to, or greater than 10. (Rules related to those types of numbers will be treated in greater detail following these basic rules.)\nIn the past 11 years, no new incidents have occurred.\nIn the past 3 years, no new incidents have occurred.\n4. When numbers 10 or greater are mixed with numbers less than 10, follow either rule 4a or 4b below for numbers within a sentence. The rule that applies depends on whether any of the numbers are for measurements, time, or money.\na. When a sentence contains both numbers less than 10 and numbers equal to or greater than 10, use numerals for all the numbers. The following examples have both numbers less than 10 and numbers equal to or greater than 10, but none of the numbers are for measurements, time, or money.\nThe attack involved 60 soldiers, 5 tanks, and 2 helicopters.\nThe attack involved five tanks and two helicopters.\n\n75\nUNC, ASSIFI\n\nNumbers",
+  "word_count": 584,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 589,
+      "token_recall": 0.9609507640067911,
+      "token_precision": 0.9691780821917808,
+      "missing_tokens": {
+        "i": 8,
+        "0": 4,
+        "i0": 3,
+        "jc": 2,
+        "ljnc": 1,
+        "assi": 1,
+        "ill": 1,
+        "a": 1,
+        "differendy": 1,
+        "islf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 580,
+      "token_recall": 0.9896551724137931,
+      "token_precision": 0.9828767123287672,
+      "missing_tokens": {
+        "assif": 2,
+        "0": 2,
+        "ul": 1,
+        "ill": 1
+      }
+    }
+  },
+  "embedded_ocr": "lJNC ASSI~    )\n\n\nCHAPTER.4: Numbers\nNumbers can appear in writing as numerals (numeric symbols, like  I, 2, 3 or I, II, Ill) or as words\nor groups of words. Most rules for presenting numbers have to do with determining which form--\nnumerals or words--is more appropriate for a particular situation. This chapter provides a set of\nbasic rules that cover most circumstances and other rules for special situations or factors related to\nusing and presenting numbers.\nWriters sometimes try to reduce guidance for using numbers to only two rules: spell out numbers\nbelow JC, but use numerals for numbers JC and above. As appealing as that logic is in its simplicity, it\njust does not account for the variety of situations in which writers use numbers in their text and\ntables. As cumbersome as the rules in this chapter may appear at first, they provide a logical and\nconsistent appearance for numbers in publications.\nAs The Chicago Manual of Style points out, several factors affect whether numbers should appear as\nnumerals or words:\n• The size of a number (our most basic rule has to do with whether a number is less than I0 or equal to\n  or greater than I 0).\n• The kind of entity a number represents (another basic rule deals with units of measure, time, or money).\n• Whether a number is exact or indefinite (we treat numbers differendy if they are nonliteral or indefinite).\n• The context in which a number appears (for example, a number that starts a sentence receives special\n  treatment, and we vary treatment of numbers somewhat when they appear in tables rather than text).\nThe basic rules and all of the variations of the basic rules are related to these factors.\n\nBasic Rules\n I. Except at the beginning of a sentence, show numbers I 0 or greater as numerals.\n     If a number is the first word of a sentence, however, spell it out.\n   The job took 12 workers 30 days.\n    Forty-three workers built the bridge.\n• We make an exception for a number that is the first \"word• of a sentence or sentence fragment in a\n  comments or remarks field in a table. Such a number can appear as a numeral rather than a word.\n  See \"Numbers in Tables\" below for an illustration of this exception.\n2. Except for units of measurement, time, and money, spell out numbers less than 10.\n   The shipment consisted of three tanks and two armored personnel carriers.\n3. For specific units of measurement, time, and money, use numerals, regardless of\n  whether a number is less than, equal to, or greater than 10. (Rules related to those types\n   of numbers will be treated in greater detail following these basic rules.)\n    In the past I I years, no new incidents have occurred.\n    In the past 3 years, no new incidents have occurred.\n4. When numbers 10 or greater are mixed with numbers less than 10, follow either rule\n  4a or 4b below for numbers within a sentence. The rule that applies depends on whether\n   any of the numbers are for measurements, time, or money.\n  a. When a sentence contains both numbers less than I0 and numbers equal to or greater than I 0, use\n    numerals for all the numbers. The following examples have both numbers less than I0 and numbers\n    equal to or greater than I 0, but none of the numbers are for measurements, time, or money.\n       The attack involved 60 soldiers, 5 tanks, and 2 helicopters.\n       The attack involved five tanks and two helicopters.\n\n\n\n                                         75                                    UNC. A'.iSlf   ;)",
+  "tesseract_ocr": "UNC ASSIF\n\nCHAPTER 4: Numbers\n\nNumbers can appear in writing as numerals (numeric symbols, like |, 2, 3 or |, Ul, Ill) or as words\nor groups of words. Most rules for presenting numbers have to do with determining which form—\nnumerals or words—is more appropriate for a particular situation. This chapter provides a set of\n\nbasic rules that cover most circumstances and other rules for special situations or factors related to\nusing and presenting numbers.\n\nWriters sometimes try to reduce guidance for using numbers to only two rules: spell out numbers\nbelow x, but use numerals for numbers x and above. As appealing as that logic is in its simplicity, it\njust does not account for the variety of situations in which writers use numbers in their text and\ntables. As cumbersome as the rules in this chapter may appear at first, they provide a logical and\nconsistent appearance for numbers in publications.\n\nAs The Chicago Manual of Style points out, several factors affect whether numbers should appear as\nnumerals or words:\n\n* The size of a number (our most basic rule has to do with whether a number is less than 10 or equal to\nor greater than |0).\n\n* The kind of entity a number represents (another basic rule deals with units of measure, time, or money).\n* Whether a number is exact or indefinite (we treat numbers differently if they are nonliteral or indefinite).\n* The context in which a number appears (for example, a number that starts a sentence receives special\n\ntreatment, and we vary treatment of numbers somewhat when they appear in tables rather than text).\n\nThe basic rules and all of the variations of the basic rules are related to these factors.\n\nBasic Rules\n\n|. Except at the beginning of a sentence, show numbers 10 or greater as numerals.\nif a number is the first word of a sentence, however, spell it out.\n\nThe job took 12 workers 30 days.\nForty-three workers built the bridge.\n\n* We make an exception for a number that is the first “word” of a sentence or sentence fragment in a\ncomments or remarks field in a table. Such a number can appear as a numeral rather than a word.\nSee “Numbers in Tables” below for an illustration of this exception.\n\n2. Except for units of measurement, time, and money, spell out numbers less than 10.\nThe shipment consisted of three tanks and two armored personnel carriers.\n\n3. For specific units of measurement, time, and money, use numerals, regardless of\nwhether a number Is less than, equal to, or greater than 10. (Rules related to those types\nof numbers will be treated in greater detail following these basic rules.)\n\nIn the past II years, no new incidents have occurred.\nIn the past 3 years, no new incidents have occurred.\n4. When numbers 10 or greater are mixed with numbers less than 10, follow either rule\n\n4a or 4b below for numbers within a sentence. The rule that applies depends on whether\nany of the numbers are for measurements, time, or money.\n\na. When a sentence contains both numbers less than 10 and numbers equal to or greater than 10, use\nnumerals for all the numbers. The following examples have both numbers less than 10 and numbers\nequal to or greater than |0, but none of the numbers are for measurements, time, or money.\n\nThe attack involved 60 soldiers, 5 tanks, and 2 helicopters.\nThe attack involved five tanks and two helicopters.\n\n75 UNC, ASSIF",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2467,
+    "total_tokens": 5794,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 354.73199462890625
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 26.8,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    88,
+    89,
+    90
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

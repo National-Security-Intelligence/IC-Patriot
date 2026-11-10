@@ -1,0 +1,75 @@
+{
+  "id": "jm-9-43000-mail-fraud-and-wire-fraud",
+  "title": "9-43.000 - Mail Fraud And Wire Fraud",
+  "source_url": "https://www.justice.gov/jm/jm-9-43000-mail-fraud-and-wire-fraud",
+  "retrieved_at_utc": "2026-11-10T00:54:30.700593+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "2408b2144f42d7e42487c1c8339c0d0ae55d9f55ff9e472e40a9db895cca0728",
+  "raw_file": "raw/jm-9-43000-mail-fraud-and-wire-fraud.html",
+  "http_last_modified": "Mon, 09 Nov 2026 01:52:15 GMT",
+  "sections": [
+    {
+      "heading": "9-43.000 - Mail Fraud And Wire Fraud",
+      "section_id": "9-43.000",
+      "source_url": "https://www.justice.gov/jm/jm-9-43000-mail-fraud-and-wire-fraud",
+      "blocks": [
+        "9-43.100\tProsecution Policy Relating to Mail Fraud and Wire Fraud\n9-43.300\tStatement of Policy concerning Venue in Mail Fraud Prosecutions"
+      ],
+      "parent_section_heading": "9-43.000 - Mail Fraud And Wire Fraud",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-43.100 - Prosecution Policy Relating to Mail Fraud and Wire Fraud.",
+      "section_id": "9-43.100",
+      "source_url": "https://www.justice.gov/jm/jm-9-43000-mail-fraud-and-wire-fraud",
+      "blocks": [
+        "Prosecutions of fraud ordinarily should not be undertaken if the scheme employed consists of some isolated transactions between individuals, involving minor loss to the victims, in which case the parties should be left to settle their differences by civil or criminal litigation in the state courts. Serious consideration, however, should be given to the prosecution of any scheme which in its nature is directed to defrauding a class of persons, or the general public, with a substantial pattern of conduct.",
+        "See also JM 9-85.210 (requires prior consultation with the Public Integrity Section to use the mail or wire fraud statutes in the prosecution of election fraud cases).",
+        "[cited in JM 6-4.210 ]",
+        "[updated January 2020]"
+      ],
+      "parent_section_heading": "9-43.100 - Prosecution Policy Relating to Mail Fraud and Wire Fraud.",
+      "source_update_notes": [
+        "[updated January 2020]"
+      ]
+    },
+    {
+      "heading": "9-43.300 - Statement of Policy concerning Venue in Mail Fraud Prosecutions",
+      "section_id": "9-43.300",
+      "source_url": "https://www.justice.gov/jm/jm-9-43000-mail-fraud-and-wire-fraud",
+      "blocks": [
+        "Department of Justice policy opposes mail fraud venue based solely on the mail matter passing through a jurisdiction.",
+        "[cited in JM 9-61.210 ]",
+        "[updated January 2020]"
+      ],
+      "parent_section_heading": "9-43.300 - Statement of Policy concerning Venue in Mail Fraud Prosecutions",
+      "source_update_notes": [
+        "[updated January 2020]"
+      ]
+    }
+  ],
+  "outgoing_references": [
+    {
+      "text": "9-43.100",
+      "url": "https://www.justice.gov/jm/jm-9-43000-mail-fraud-and-wire-fraud#9-43.100"
+    },
+    {
+      "text": "9-43.300",
+      "url": "https://www.justice.gov/jm/jm-9-43000-mail-fraud-and-wire-fraud#9-43.300"
+    },
+    {
+      "text": "JM 9-85.210",
+      "url": "https://www.justice.gov/jm/jm-9-85000-protection-government-integrity#9-85.210#9-85.210"
+    },
+    {
+      "text": "JM 6-4.210",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.210#6-4.210"
+    },
+    {
+      "text": "JM 9-61.210",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.210#9-61.210"
+    }
+  ],
+  "text": "9-43.000 - Mail Fraud And Wire Fraud\n\n9-43.100\tProsecution Policy Relating to Mail Fraud and Wire Fraud\n9-43.300\tStatement of Policy concerning Venue in Mail Fraud Prosecutions\n\n9-43.100 - Prosecution Policy Relating to Mail Fraud and Wire Fraud.\n\nProsecutions of fraud ordinarily should not be undertaken if the scheme employed consists of some isolated transactions between individuals, involving minor loss to the victims, in which case the parties should be left to settle their differences by civil or criminal litigation in the state courts. Serious consideration, however, should be given to the prosecution of any scheme which in its nature is directed to defrauding a class of persons, or the general public, with a substantial pattern of conduct.\n\nSee also JM 9-85.210 (requires prior consultation with the Public Integrity Section to use the mail or wire fraud statutes in the prosecution of election fraud cases).\n\n[cited in JM 6-4.210 ]\n\n[updated January 2020]\n\n9-43.300 - Statement of Policy concerning Venue in Mail Fraud Prosecutions\n\nDepartment of Justice policy opposes mail fraud venue based solely on the mail matter passing through a jurisdiction.\n\n[cited in JM 9-61.210 ]\n\n[updated January 2020]"
+}

@@ -1,0 +1,1082 @@
+[
+  {
+    "pdf_page": 7,
+    "flags": [
+      "tesseract_disagreement"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 8,
+    "flags": [
+      "tesseract_disagreement"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 9,
+    "flags": [
+      "tesseract_disagreement"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 10,
+    "flags": [
+      "tesseract_disagreement"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 11,
+    "flags": [
+      "embedded_disagreement",
+      "tesseract_disagreement"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 12,
+    "flags": [
+      "tesseract_disagreement"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 13,
+    "flags": [
+      "illegible_text"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 2,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 15,
+    "flags": [
+      "illegible_text"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 2,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 16,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "senfewer": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 21,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "dear": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 23,
+    "flags": [
+      "illegible_text"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 2,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 26,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "writof": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 30,
+    "flags": [
+      "embedded_disagreement",
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "faom": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 37,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "zealandunited": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 39,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "c41sr": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 40,
+    "flags": [
+      "illegible_text"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 2,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 41,
+    "flags": [
+      "illegible_text"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 2,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 42,
+    "flags": [
+      "illegible_text"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 2,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 45,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "groundcontrolled": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 48,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "lslami": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 51,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "emohammad": 1,
+      "jsof": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 54,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "medevact": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 56,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "adantic": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 58,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "n204": 1,
+      "petroleumexporting": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 60,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "radart": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 61,
+    "flags": [
+      "illegible_text",
+      "proofread_uncertainty",
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "adantic": 1
+    },
+    "illegible_spans": 2,
+    "proofread_uncertainties": [
+      "Header/footer classification markings are illegible; left as [ILLEGIBLE]"
+    ],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 62,
+    "flags": [
+      "illegible_text",
+      "proofread_uncertainty",
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "sealt": 1
+    },
+    "illegible_spans": 2,
+    "proofread_uncertainties": [
+      "Header/footer classification markings are illegible; left as [ILLEGIBLE]"
+    ],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 63,
+    "flags": [
+      "illegible_text",
+      "proofread_uncertainty",
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "sonart": 1
+    },
+    "illegible_spans": 2,
+    "proofread_uncertainties": [
+      "Header/footer classification markings are illegible; left as [ILLEGIBLE]"
+    ],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 64,
+    "flags": [
+      "illegible_text",
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "forwardlooking": 1
+    },
+    "illegible_spans": 2,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 65,
+    "flags": [
+      "illegible_text"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 2,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 66,
+    "flags": [
+      "illegible_text"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 2,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 69,
+    "flags": [
+      "illegible_text"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 2,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 71,
+    "flags": [
+      "illegible_text"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 2,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 75,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "khaimeh": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 76,
+    "flags": [
+      "illegible_text",
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "initial": 1
+    },
+    "illegible_spans": 2,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 77,
+    "flags": [
+      "illegible_text"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 2,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 78,
+    "flags": [
+      "illegible_text"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 2,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 84,
+    "flags": [
+      "proofread_uncertainty",
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "uppercase": 1,
+      "covernames": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [
+      "Header/footer 'UNC ASSIFI' fragments are partially illegible; left as-is."
+    ],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 85,
+    "flags": [
+      "illegible_text",
+      "proofread_uncertainty"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 2,
+    "proofread_uncertainties": [
+      "Header and footer fragments are illegible; left as [ILLEGIBLE]."
+    ],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 86,
+    "flags": [
+      "illegible_text"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 2,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 87,
+    "flags": [
+      "illegible_text"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 2,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 90,
+    "flags": [
+      "proofread_uncertainty"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 0,
+    "proofread_uncertainties": [
+      "Footnote superscript markers and exact spacing in table cells are uncertain."
+    ],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 92,
+    "flags": [
+      "proofread_uncertainty",
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "monthyear": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [
+      "Header/footer classification marking is partially illegible; not reconstructed."
+    ],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 94,
+    "flags": [
+      "proofread_uncertainty",
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "assifif": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [
+      "Header/footer classification marking is partially illegible; not reconstructed."
+    ],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 96,
+    "flags": [
+      "proofread_uncertainty",
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "assifif": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [
+      "Header/footer classification marking is partially illegible; not reconstructed."
+    ],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 97,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "numbers": 1,
+      "designators": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 98,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "prevents": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 102,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "inappropriate": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 104,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "assifie": 1,
+      "afterword": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 105,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "entitles": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 106,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "dause": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 114,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "jess": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 115,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "hoarding": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 120,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "espeover": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 122,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "dause": 3,
+      "derics": 1,
+      "mustim": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 124,
+    "flags": [
+      "unapplied_proofread_suggestions",
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "dause": 1,
+      "dauses": 1,
+      "assifie": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 126,
+    "flags": [
+      "unapplied_proofread_suggestions",
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "assifif": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 129,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "assifif": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 133,
+    "flags": [
+      "illegible_text"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 2,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 135,
+    "flags": [
+      "illegible_text"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 1,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 137,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "uoyds": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 138,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "assifie": 1,
+      "qlat": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 139,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "assifif": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 141,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "tolast": 1,
+      "assififd": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 142,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "dause": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 148,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "dearly": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 149,
+    "flags": [
+      "unapplied_proofread_suggestions",
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "bazaari": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 155,
+    "flags": [
+      "unapplied_proofread_suggestions",
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "tides": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 157,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "assifif": 1,
+      "brunssum": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 159,
+    "flags": [
+      "illegible_text"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 2,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 160,
+    "flags": [
+      "illegible_text"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 1,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 172,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "multiple": 1,
+      "specific": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 176,
+    "flags": [
+      "embedded_disagreement"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 186,
+    "flags": [
+      "unapplied_proofread_suggestions",
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "deaddrop": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 190,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "falts": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 194,
+    "flags": [
+      "unapplied_proofread_suggestions",
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "goatherd": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 199,
+    "flags": [
+      "unapplied_proofread_suggestions"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 200,
+    "flags": [
+      "embedded_disagreement"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 203,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "messhall": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 217,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "skylight": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 218,
+    "flags": [
+      "proofread_uncertainty"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 0,
+    "proofread_uncertainties": [
+      "Header text 'UNC ASSIFI D' is partially faded; not altered"
+    ],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 219,
+    "flags": [
+      "proofread_uncertainty",
+      "unapplied_proofread_suggestions",
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "assifif": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [
+      "Header text 'UNCL ASSIFI D' is partially faded; not altered"
+    ],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 221,
+    "flags": [
+      "proofread_uncertainty",
+      "unapplied_proofread_suggestions",
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "fortifiction": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [
+      "Header text 'UNCI ASSIFI D' is partially faded; not altered"
+    ],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 224,
+    "flags": [
+      "unapplied_proofread_suggestions",
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "toothsome": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 225,
+    "flags": [
+      "unapplied_proofread_suggestions",
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "tranquillity": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 229,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "assifif": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 230,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "wingless": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 231,
+    "flags": [
+      "ocr_consensus_difference"
+    ],
+    "ocr_consensus_missing_tokens": {
+      "assifie": 1
+    },
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 233,
+    "flags": [
+      "illegible_text"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 1,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  },
+  {
+    "pdf_page": 236,
+    "flags": [
+      "blank_page"
+    ],
+    "ocr_consensus_missing_tokens": {},
+    "illegible_spans": 0,
+    "proofread_uncertainties": [],
+    "note": "OCR disagreements can be errors in either OCR or vision; inspect the PDF."
+  }
+]

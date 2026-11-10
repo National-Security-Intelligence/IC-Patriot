@@ -1,0 +1,92 @@
+{
+  "pdf_page": 65,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation list; chapter heading at top left, header and footer text.",
+  "text": "UNC ASSI [ILLEGIBLE]\n\nCHAPTER 2\n\nTHAAD\tterminal high-altitude air defense\nTIC\ttoxic industrial chemical\nTIDE\tTerrorist Identities Datamart Environment\ntk\ttank\nTLAM\tTomahawk land-attack missile\nTLAM/C\tTomahawk land-attack missile/conventional\nTLAM/N\tTomahawk land-attack missile/nuclear\nTLAR\ttransporter-launcher and radar\nTLE\ttreaty-limited equipment\nTMD\ttheater missile defense\nTNF\ttheater nuclear force\nTOA\ttime of arrival\nTO&E\ttable of organization and equipment\nTOR\tterm of reference\nTOT\ttime on target\nTOW†\ttube-launched, optically tracked, wire-guided [antitank missile]\ntpd\tmetric ton(s) per day\nTPP\tthermal powerplant\nTR\ttank regiment\nTRA\ttemporary restricted area\nTRADOC\tTraining and Doctrine Command [U.S. Army]\nTRB\ttechnical reconnaissance bureau\nTSA\tTransportation Security Administration\nTSMO\tThreat System Management Office\nTT\ttechnology transfer [see also T2]\nTTBT\tThreshold Test Ban Treaty\nTTP\ttactics, techniques, and procedures; Tehrik-e Taliban Pakistan\n\nTV*\ttelevision\nTVD\ttheater of military operations\nTWIJWA\tal-Tawhid wal-Jihad in West Africa [also known as Movement for Unity and Jihad in West Africa (MUJWA)]\n\nU\nUAE\tUnited Arab Emirates\nUAV*\tunmanned aerial vehicle\nUC\tunder construction\nUCAV\tunmanned combat aerial vehicle\nUCF\turanium conversion facility\nUCP\tUnified Command Plan\nUDMH\tunsymmetrical dimethyl hydrazine\nUDT\tunderwater demolition team\nUEF\turanium enrichment facility\nUF4\turanium tetrafluoride\nUF6\turanium hexafluoride\nUFAC\tUnderground Facility Analysis Center\nUG\tunderground\nUGF\tunderground facility\nUGV\tunmanned ground vehicle\nUHF*\tultrahigh frequency\nUI*\tunidentified\nUK*\tUnited Kingdom\nULCC\tultralarge crude carrier\nULF*\tultralow frequency\nULV\tunmanned launch vehicle\nUMOPAR\tRural Mobile Patrol Unit [Bolivia]\nUN*\tUnited Nations\nUNAMA\tUnited Nations Assistance Mission in Afghanistan\nUNAMI\tUnited Nations Assistance Mission for Iraq\n\nUNC ASSIFI [ILLEGIBLE]\n52",
+  "word_count": 273,
+  "review_required": true,
+  "review_flags": [
+    "illegible_text"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 281,
+      "token_recall": 0.9039145907473309,
+      "token_precision": 0.9304029304029304,
+      "missing_tokens": {
+        "a": 3,
+        "unci": 2,
+        "nam": 2,
+        "ass": 1,
+        "ii": 1,
+        "th": 1,
+        "ad": 1,
+        "tyo": 1,
+        "twfv": 1,
+        "o": 1,
+        "lall": 1,
+        "lcher": 1,
+        "ne": 1,
+        "uf": 1,
+        "towt": 1,
+        "tr": 1,
+        "doc": 1,
+        "u1": 1,
+        "t": 1,
+        "ransportion": 1,
+        "tl": 1,
+        "assihf": 1,
+        "i": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 265,
+      "token_recall": 0.9320754716981132,
+      "token_precision": 0.9047619047619048,
+      "missing_tokens": {
+        "unci": 2,
+        "uf": 2,
+        "ass": 1,
+        "it": 1,
+        "td": 1,
+        "tore": 1,
+        "assifif": 1,
+        "id": 1,
+        "us": 1,
+        "transportion": 1,
+        "tyv": 1,
+        "twiwa": 1,
+        "ucpp": 1,
+        "ugy": 1,
+        "ulr": 1,
+        "dimethy": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCI ASS    II  )\n\n      CHAPTER 2\n\n           TH A AD          terminal high-altitude            TV•               television\n                                         air defense\n                                             TYO             theater of military operations\n              TIC               toxic industrial chemical                                                                  TWfV'o/A         al-Tawhid wal-Jihad in West\n              TIDE             Terrorist Identities Datamart                           Africa [also known as Movement\n                                Environment                                                 for Unity and Jihad in West Africa\n                   tk               tank                                           (MUJWA)]\n            TLAM         Tomahawk land-attack missile\n          nAM/C       Tomahawk land-attack                      u                                      missile/ conventional\n                                                UAE            United Arab Emirates          nAM/N      Tomahawk land-attack\n                                      missile/ nuclear               UAV*          unmanned aerial vehicle\n            TLAR              transporter-lall'lCher and radar     UC            under construction\n         nE               treaty-limited equipment       UCAV         unmanned combat\n                                                                                                         aerial vehicle          TMD             theater missile defense\n                                               UCF            uranium conversion facility            TNF             theater nuclear force\n                                            UCP             Unified Command Plan           TOA            time of arrival\n                                        UDMH          unsymmetrical dimethyl            TO&E            table of organization\n                                                                                       hydrazine\n                               and equipment\n                                           UDT           underwater demolition team           TOR           term of reference\n                                                    UEF            uranium enrichment facility\n           TOT            time on target\n                                                     UF\"            uranium tetrafluoride          TOwt           tube-launched, optically\n                                    tracked. wire-guided           UF6            uranium hexafluoride\n                                          [antitank missile]              UFAC          Underground Facility\n                tpd              metric ton(s) per day                                  Analysis Center\n             TPP             thermal powerplant          UG             underground\n            TR              tank regiment              UGF            underground facility\n           TRA            temporary restricted area       UGV          unmanned ground vehicle\n            TR A DOC        Training and Doctrine             UHF'\"             ultrahigh frequency\n                         Command (U.S. Army]              u1·               unidentified\n             TRB               technical reconnaissance          UK•             United Kingdom\n                                 bureau                                              ULCC             ultralarge crude carrier\n            TSA           T ransportion Security                                                          ULF\"             ultralow frequency\n                                   Administration\n                                                  ULV           unmanned launch vehicle\n           TSMO          Threat System\n                                            UMOPAR        Rural Mobile Patrol                             Management Office\n                                                                                     Unit [Bolivia]\n            TT              technology transfer\n                                         [see also Tl]                UN*            United Nations\n                                        UNAMA        United Nations Assistance            TTBT           Threshold Test Ban Treaty\n                                                                                      Mission in Afghanistan\n            TTP                 tactics, techniques,\n                                             UNAMI         United Nations Assistance                                and procedures; Tehrik-e\n                                     Taliban Pakistan                                     Mission for Iraq\n\n\n\nuNCI ASSIHf I)                                        52",
+  "tesseract_ocr": "UNCI ASS It >\n\nCHAPTER 2\n\nTHAAD\n\nTIC\nTIDE\n\ntk\nTLAM\nTLAM/C\n\nTLAM/N\n\nTLAR\n\nTLE\nTD\n\nTOA\nTORE\n\nTOR\nTOT\n\nTPP\n\nTRA\nTRADOC\n\nTRB\n\nTSA\n\nTSMO\n\nTT\n\nTTBT\n\nUNCI ASSIFIF ID\n\nterminal high-altitude\nair defense\n\ntoxic industrial chemical\n\nTerrorist Identities Datamart\nEnvironment\n\ntank\nTomahawk land-attack missile\n\nTomahawk land-attack\nmissile/conventional\n\nTomahawk land-attack\nmissile/nuclear\n\ntransporter-launcher and radar\ntreaty-limited equipment\ntheater missile defense\ntheater nuclear force\n\ntime of arrival\n\ntable of organization\nand equipment\n\nterm of reference\n\ntime on target\ntube-launched, optically\n\ntracked, wire-guided\n[antitank missile]\n\nmetric ton(s) per day\nthermal powerplant\n\ntank regiment\n\ntemporary restricted area\n\nTraining and Doctrine\nCommand [US. Army}\ntechnical reconnaissance\nbureau\n\nTransportion Security\nAdministration\n\nThreat System\nManagement Office\n\ntechnology transfer\n[see also T2]\n\nThreshold Test Ban Treaty\n\ntactics, techniques,\nand procedures; Tehrik-e\nTaliban Pakistan\n\n52\n\nTyv*\nTVD\nTWIWA\n\nUAE\nUAV*\nuc\nUCAV\n\nUCF\nucPp\nUDMH\n\nUDT\nUEF\nUF,\nUF,\nUFAC\n\nUG\n\nUGF\nUGY\nUHF\n\nulr\n\nUK*\nULCC\nULF®\n\nULV\nUMOPAR\n\nUN*\nUNAMA\n\nUNAMI\n\ntelevision\ntheater of military operations\n\nal-Tawhid wal-Jihad in West\nAfrica [also known as Movement\nfor Unity and Jihad in West Africa\n(MUJWA)]\n\nUnited Arab Emirates\nunmanned aerial vehicle\nunder construction\n\nunmanned combat\naerial vehicle\n\nuranium conversion facility\nUnified Command Plan\n\nunsymmetrical dimethy/\nhydrazine\n\nunderwater demolition team\nuranium enrichment facility\nuranium tetrafluoride\nuranium hexafluoride\n\nUnderground Facility\nAnalysis Center\n\nunderground\nunderground facility\nunmanned ground vehicle\nultrahigh frequency\nunidentified\n\nUnited Kingdom\nultralarge crude carrier\nultralow frequency\nunmanned launch vehicle\nRural Mobile Patrol\n\nUnit [Bolivia]\n\nUnited Nations\n\nUnited Nations Assistance\nMission in Afghanistan\n\nUnited Nations Assistance\nMission for Iraq",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1658,
+    "total_tokens": 4985,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 264.7669372558594
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 20.45,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    64,
+    65,
+    66
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

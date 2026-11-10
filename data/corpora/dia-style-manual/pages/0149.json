@@ -1,0 +1,102 @@
+{
+  "pdf_page": 149,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column body text with a two-column term list; header and footer marks.",
+  "text": "UNCLASSIFIED\nCHAPTER 6\n\nItalics\nUse italic type for the following:\n•   To emphasize a word or words in a passage.\n    Do not use a colon between a verb and its objects or between a preposition and its objects, unless the colon sets off an indented list.\n•   For titles of works published separately, including online—titles of books or pamphlets, periodicals (magazines, journals, and newspapers), or works of art (plays, films, radio and television programs, paintings, and sculptures).\n    an article in the Defense Intelligence Digest\n    an issue of the Washington Post\n    a news story on Today\n    an opinion piece in Slate\nNote: For source reference citations, to simplify the source endnotes, DIA eliminated both italics for titles of works published separately and quotation marks for titles of things published as a part of longer works. Therefore, the guidance above for using italics with document titles, etc., does not apply to source reference citations.\n•   For foreign words.\n    The adhan (Islamic call to prayers) issued from the mosque five times a day.\nForeign terms whose meanings have become commonly understood can be used without translation. However, for a non-English term that may not be understood, show the term in italics and follow it with a translation or explanation in parentheses, as above.\nDo not use italic type or diacritical marks for the following terms, which were “foreign” but which have been brought into English:\n\nad hoc\tcabana(s)\naide-de-camp, aides-de-camp\tcafe(s)\naide-memoire [singular and plural]\tcafeteria(s)\na la carte\tcaique(s)\nalter ego(s)\tcaliph(s)\namir(s)\tcaliphate(s)\nangstrom(s)\tcanape(s)\naperitif(s)\t carte blanche, cartes blanches\napplique(s)\tcaudillo(s)\na priori\tcause celebre, causes celebres\napropos\tchateau(s)\navant-garde\tcirca\nbazaar(s)\tcliche(s)\nbazaar(s)\tcommunique(s)\nBedouin [singular and plural]\tconfrere(s)\nblase\tconsomme(s)\nblitzkrieg(s)\tcortege(s)\nbona fide [adjective]\tcoulee(s)\nbona fides [noun, singular and plural]\tcoup de grace, coups de grace\n\nUNCLASSIFIED\n136",
+  "word_count": 330,
+  "review_required": true,
+  "review_flags": [
+    "unapplied_proofread_suggestions",
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 337,
+      "token_recall": 0.9406528189910979,
+      "token_precision": 0.9606060606060606,
+      "missing_tokens": {
+        "s": 4,
+        "worl": 3,
+        "uncl": 1,
+        "assif": 1,
+        "lf": 1,
+        "itolic": 1,
+        "i": 1,
+        "lst": 1,
+        "tides": 1,
+        "odhon": 1,
+        "marl": 1,
+        "mforeign": 1,
+        "bazaari": 1,
+        "unci": 1,
+        "assiflf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 332,
+      "token_recall": 0.9789156626506024,
+      "token_precision": 0.9848484848484849,
+      "missing_tokens": {
+        "unc": 1,
+        "assifie": 1,
+        "tites": 1,
+        "intefligence": 1,
+        "unci": 1,
+        "assifif": 1,
+        "bazaari": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSIF lf  )\n\n      CHAPTER 6\n\n               Italics\n              Use itolic type for the following:\n                       • To emphasize a word or words in a passage.\n              Do not use a colon between a verb and Its objects or between a preposition and its objectS. unless\n                     the colon sets off an indented list.\n                       • For titles of worl<s published separately, including online-titles of books or pamphlets, periodicals\n                    (magazines, journals, and newspapers), or worl<s of art (plays, films, radio and television programs,\n                       paintings, and sculptures).\n                   an article In the Defense Intelligence Digest\n                   an issue of the Washington i:\\lst\n                     a news story on Today\n                   an opinion piece in Slate\n    ~ For source reference citations, to simplify the source endnotes, DIA eliminated both italics for\n                          titles of worl<s published separately and quotation marks for tides of things published as a part of\n                    longer works. Therefore, the guidance above for using italics with document titles, etc., does not\n                   apply to source reference citations.\n                      • For foreign words.\n                 The odhon (Islamic call to prayers) issued from the mosque five times a day.\n                    Foreign terms whose meanings have become commonly understood can be used without translation.\n                 However, for a non-English term that may not be understood, show the term in italics and follow it\n                   with a translation or explanation in parentheses, as above.\n             Do not use Italic type or diacritical marl<s for the following terms, which were Mforeign\" but which\n                  have been brought into English:\n                       ad hoc                                             cabana(s)\n                         aide-de-camp, aides-de-camp                          cafe(s)\n                       aide-memoire [singular and plural]                        cafeteria(s)\n                          a la carte                                             caique(s)\n                             alter ego(s)                                              caliph(s)\n                           amir(s)                                                 caliphate(s)\n                         angstrom(s)                                       canape(s)\n                               aperitif(s)                                           carte blanche, cartes blanches\n                           applique(s)                                              caudillo(s)\n                      a priori                                          cause celebre, causes celebres\n                       apropos                                            chateau(s)\n                          avant-garde                                             circa\n                           bazaar(s)                                                 cliche(s)\n                             bazaari(s)                                   communique(s)\n                       Bedouin [singular and plural]                           confrere( s)\n                           blase                                       consomme(s)\n                               blitzkrieg(s)                                         cortege(s)\n                      bona fide [adjective]                                  coulee(s)\n                      bona fides [noun, singular and plural]                coup de grace, coups de grace\n\n\n\n\n\n UNCI ASSIFlf  )                                          136",
+  "tesseract_ocr": "UNC ASSIFIE |\n\nCHAPTER 6\n\nItalics\nUse italic type for the following:\n\n* To emphasize a word or words in a passage.\n\nDo not use a colon between a verb and its objects or between a preposition and its objects, unless\nthe colon sets off an indented list.\n\n* For titles of works published separately, including online—tites of books or pamphlets, periodicals\n(magazines, journals, and newspapers), or works of art (plays, films, radio and television programs,\npaintings, and sculptures).\n\nan article in the Defense Intefligence Digest\nan issue of the Washington Post\na news story on Today\n\nan opinion piece in Slate\n\nNote: For source reference citations, to simplify the source endnotes, DIA eliminated both italics for\ntitles of works published separately and quotation marks for titles of things published as a part of\nlonger works. Therefore, the guidance above for using italics with document titles, etc., does not\napply to source reference citations.\n\n* For foreign words.\nThe adhan (Islamic call to prayers) issued from the mosque five times a day.\n\nForeign terms whose meanings have become commonly understood can be used without translation.\nHowever, for a non-English term that may not be understood, show the term in italics and follow it\n\nwith a translation or explanation in parentheses, as above.\n\nDo not use italic type or diacritical marks for the following terms, which were “foreign” but which\nhave been brought into English:\n\nUNCI ASSIFIF >\n\nad hoc\n\naide-de-camp, aides-de-camp\naide-memoire [singular and plural]\na la carte\n\nalter ego(s)\n\namir(s)\n\nangstrom(s)\n\naperitif(s)\n\napplique(s)\n\na priori\n\napropos\n\navant-garde\n\nbazaar(s)\n\nbazaari(s)\n\nBedouin [singular and plural]\n\nblase\n\nblitzkrieg(s)\n\nbona fide [adjective]\n\nbona fides [noun, singular and plural]\n\n136\n\ncabana(s)\n\ncafe(s)\n\ncafeteria(s)\n\ncaique(s)\n\ncaliph(s)\n\ncaliphate(s)\n\ncanape(s)\n\ncarte blanche, cartes blanches\ncaudillo(s)\n\ncause celebre, causes celebres\nchateau(s)\n\ncirca\n\ncliche(s)\n\ncommunique(s)\n\nconfrere(s)\n\nconsomme(s)\n\ncortege(s)\n\ncoulee(s)\n\ncoup de grace, coups de grace",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1807,
+    "total_tokens": 5134,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 282.7320251464844
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 17.81,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    148,
+    149,
+    150
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "bazaari": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [
+      {
+        "old": "bazaar(s)\tcommunique(s)\nbazaar(s)",
+        "new": "bazaar(s)\tcommunique(s)\nbazaari(s)",
+        "reason": "Image shows 'bazaari(s)' as the second entry, not a repeated 'bazaar(s)'"
+      }
+    ],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 6859,
+      "completion_tokens": 191,
+      "total_tokens": 7050,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "neurons": 201.05783081054688
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

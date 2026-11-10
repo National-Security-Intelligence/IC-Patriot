@@ -1,0 +1,71 @@
+{
+  "pdf_page": 55,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation-definition list with header and footer.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 2\n\nMiG*\tMikoyan aircraft\n\t[formerly Mikoyan-i-Gurevich\n\tDesign Bureau]\nmi/h*\tmile(s) per hour\n\t[see also mph]\nMIJI\tmeaconing, intrusion, jam-\n\tming, or interference\nMILF\tMoro Islamic\n\tLiberation Front\nMILSATCOM\tmilitary satellite\n\tcommunications\nMILSTAR\tMilitary Strategic and\n\tTactical Relay [System]\nmin*\tminute(s); minimum\nMINURCAT\tUnited Nations Mission in\n\tthe Central African Republic\n\tand Chad\nMINURSO\tUnited Nations Mission for\n\tthe Referendum in\n\tWestern Sahara\nMINUSTAH\tUnited Nations Stabilization\n\tMission in Haiti\nMIP\tMilitary Intelligence Program\nMIRV*\tmultiple independently\n\ttargetable reentry vehicle\nMK V SOC\tMk V special operations craft\nmL\tmilliliter(s)\nMLLW\tmean lower low water\nMLRS\tMultiple Launch Rocket\n\tSystem\nMLWN\tmean low water neaps\nMLWS\tmean low water springs\nmm*\tmillimeter(s)\nMM\tminelayer\nmm2*\tsquare millimeter(s)\nmm3*\tcubic millimeter(s)\nM-MRCA\tmedium-range multirole\n\tcombat aircraft\nMMW\tmillimeter wave\nMNF\tmultinational force\n\nMNF-I\tMultinational Force–Iraq\n\t[became USF-I on 1 January 2010]\nMNLF\tMoro National\n\tLiberation Front\nMNU*\tmiddle name unknown\nMOA\tmemorandum of agreement\nMOB\tmain operating base; missile\n\torder of battle; mobilization\nMOD\tMinistry of Defense\n\t[preferred: Defense Ministry]\nMod\tmodification [used in\n\tmissile designators, such as\n\t“CSS-5 Mod 4”]\nMODAFL\tMinistry of Defense and\n\tArmed Forces Logistics [Iran]\nMOGAS\tmotor gasoline\nMOIS\tMinistry of Intelligence and\n\tSecurity [Iran]\nMON\tmonitor [riverine warfare craft]\nMONUC\tUnited Nations Organization\n\tMission in the Democratic\n\tRepublic of the Congo\nmort\tmortar\nMOU\tmemorandum of\n\tunderstanding\nMOUT\tmilitary operations in\n\turban terrain\nMOX\tmixed oxide\nMP\tmilitary police;\n\tmaritime patrol\nMPa\tmegaPascal(s)\nMPA\tmaritime patrol aircraft\nMPFA\tmaritime pre-positioning\n\tship, aviation\nMPFC\tmaritime pre-positioning\n\tship, cargo\nMPFD\tmaritime pre-positioning\n\tship, dock\nmph\tmiles per hour [see also mi/h]\nMPLA\tPopular Movement for the\n\tLiberation of Angola\n\nUNCLASSIFIED\t42",
+  "word_count": 295,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 300,
+      "token_recall": 0.9333333333333333,
+      "token_precision": 0.9491525423728814,
+      "missing_tokens": {
+        "unci": 2,
+        "ran": 2,
+        "ass": 1,
+        "ii": 1,
+        "1": 1,
+        "s": 1,
+        "designate": 1,
+        "min": 1,
+        "urso": 1,
+        "riyeline": 1,
+        "independendy": 1,
+        "mkvsoc": 1,
+        "ml": 1,
+        "rs": 1,
+        "mm": 1,
+        "assif": 1,
+        "lf": 1,
+        "f": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 292,
+      "token_recall": 0.9931506849315068,
+      "token_precision": 0.9830508474576272,
+      "missing_tokens": {
+        "unclass": 1,
+        "if": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCI ASS   II  )\n\n      CHAPTER 2\n\n\n              MiG•           Mikoyan aircraft               MNF-1            Multinational Force-Iraq\n                                         (formerly Mikoyan-i-Gurevich                            [became USF-1 on I January 2010]\n                                      Design Bureau]                                               MNLF         Moro National\n                mi/h•             mile(s) per hour                                       Liberation Front\n                                         [see also mph]                                            MNU•           middle name unknown\n                   MIJI             meaconing, intrusion, jam-      MOA         memorandum of agreement\n                                   ming, or interference\n                                         MOB           main operating base; missile\n               MILF          Moro Islamic                                                                                order of battle; mobilization\n                                     Liberation Front\n                                     MOD             Ministry of Defense\n            MILSATCOM     military satellite                                                                                                           [preferred: Defense Ministry]\n                                communications\n                                                 Mod             modification [used in\n              MILSTAR          Military Strategic and                                                                                                               missile designate~. such as\n                                        Tactical Relay [System]                                ·css-s Mod 4\")\n               min•              minute(s); minimum                                             MODAFL         Ministry of Defense and\n            MINURCAT     United Nations Mission in                     Armed Forces Logistics ~ran]\n                                  the Central African Republic                                          MOGAS       motor gasoline\n                                and Chad\n                                                   MOIS             Ministry of Intelligence and\n             MIN URSO       United Nations Mission for                                                                                             Security ~ran]\n                                  the Referendum in\n                                      MON           monitor [ riYeline warfare craft]                             Western Sahara\n                                       MONUC        United Nations Organization            MINUSTAH     United Nations Stabilization\n                                                                                        Mission in the Democratic                                   Mission in Haiti\n                                                                                       Republic of the Congo\n              MIP               Military Intelligence Program\n                                                         mort           mortar\n               MIRV•            multiple independendy\n                                       MOU         memorandum of                                     targetable reentry vehicle\n                                                                                           understanding\n          MKVSOC     Mk V special operations craft\n                                        MOUT            military operations in\n           ml                   milliliter(s)                                       urban terrain\n           MLLW         mean lower low water        MOX           mixed oxide\n           Ml RS             Multiple launch Rocket                                            MP                military police:\n                                System                                            maritime patrol\n          MlWN        mean low water neaps                                             MPa             megaPascal(s)\n           MLWS         mean low water springs        MPA            maritime patrol aircraft\n            mm•              millimeter(s)                MPFA           maritime pre-positioning\n          MM              minelayer                                                    ship, aviation\n                mm2\"'           square millimeter(s)           MPFC           maritime pre-positioning\n                                                                                                            ship, cargo             mm)•            cubic millimeter(s)\n                                               MPfD           maritime pre-positioning           M -MRCA       medium-range multirole\n                                                                                                           ship, dock                              combat aircraft\n                                                 mph               miles per hour [see also mi/h]         MMW            millimeter wave\n                                              MPlA           Popular Movement for the           MNF             multinational force\n                                                                                             Liberation of Angola\n\n\n\n\n UNCI ASSIF lf f)                                       42",
+  "tesseract_ocr": "UNCLASS' IF >\n\nCHAPTER 2\n\nUNCLASSIFIED\n\nMiG*\n\nmi/h*\n\nMiji\n\nMILF\n\nMILSATCOM\n\nMILSTAR\n\nmin*®\nMINURCAT\n\nMINURSO\n\nMINUSTAH\n\nMIP\nMiRV*\n\nMK ¥ SOC\n\nmL\nMLLW\n\nMLRS\n\nMLWN\nMLWS\nmm*\nMM\nmm2*\n\nmm3*\nM-MRCA\n\nMMW\nMNF\n\nMikoyan aircraft\n\n[formerly Mikoyan-i-Gurevich\nDesign Bureau]\n\nmile(s) per hour\n[see also mph]\n\nmeaconing, intrusion, jam-\nming, or interference\n\nMoro Islamic\nLiberation Front\n\nmilitary satellite\ncommunications\n\nMilitary Strategic and\nTactical Relay [System]\n\nminute(s); minimum\n\nUnited Nations Mission in\nthe Central African Republic\nand Chad\n\nUnited Nations Mission for\nthe Referendum in\nWestern Sahara\n\nUnited Nations Stabilization\nMission in Haiti\n\nMilitary Intelligence Program\n\nmultiple independently\ntargetable reentry vehicle\n\nMk V special operations craft\nmilliliter(s)\nmean lower low water\n\nMultiple Launch Rocket\nSystem\n\nmean low water neaps\nmean low water springs\nmillimeter(s)\n\nminelayer\n\nsquare millimeter(s)\ncubic millimeter(s)\n\nmedium-range multirole\ncombat aircraft\n\nmillimeter wave\n\nmultinational force\n\n42\n\nMNF-{\n\nMNLF\n\nMNU*\nMOA\nMOB\n\nMOD\n\nMod\n\nMODAFL\n\nMOGAS\nMOIS\n\nMON\n\nMONUC\n\nmort\n\nMOU\n\nMOUT\n\nMOX\nMP\n\nMPa\nMPA\nMPFA\n\nMPFC\n\nMPFD\n\nMPLA\n\nMultinational Force—Iraq\n[became USF-I on | January 2010)\n\nMoro National\nLiberation Front\n\nmiddle name unknown\nmemorandum of agreement\n\nmain operating base; missile\norder of battle; mobilization\n\nMinistry of Defense\n[preferred: Defense Ministry]\n\nmodification [used in\nmissile designators, such as\n“CSS-5 Mod 4\")\n\nMinistry of Defense and\nArmed Forces Logistics [Iran]\n\nmotor gasoline\n\nMinistry of Intelligence and\nSecurity [Iran]\n\nmonitor [riverine warfare craft]\n\nUnited Nations Organization\nMission in the Democratic\nRepublic of the Congo\n\nmortar\n\nmemorandum of\nunderstanding\n\nmilitary operations in\nurban terrain\n\nmixed oxide\n\nmilitary police;\n\nmaritime patrol\nmegaPascal(s)\n\nmaritime patrol aircraft\nmaritime pre-positioning\nship, aviation\n\nmaritime pre-positioning\nship, cargo\n\nmaritime pre-positioning\nship, dock\n\nmiles per hour [see also mi/h]\n\nPopular Movement for the\nLiberation of Angola",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1948,
+    "total_tokens": 5275,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 298.11383056640625
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 21.33,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    55,
+    56,
+    57
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

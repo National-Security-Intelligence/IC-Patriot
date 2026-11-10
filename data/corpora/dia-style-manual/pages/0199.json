@@ -1,0 +1,119 @@
+{
+  "pdf_page": 199,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header and footer; left column, middle column, right column, then footer.",
+  "text": "UNCL ASSIFIED\n\nCHAPTER 7\n\nideo (cf)\n  ideounit\n  rest one word\nI-iron\nill-advised (adj)\nill-advisedly\nill-defined (adj)\nill-fated (adj)\nill health\nill-prepared (adj)\nill-timed (adj)\nill-treat (v)\nill-use (v)\nill will\nimam\nimpaneled, -ing\nimpel, -led, -ling\nimperiled, -ing\nimport-export\nimpostor\nin (pref/cf)\n  inactive (um)\n  in-and-out (um)\n  inasmuch\n  in-being (um)\n  incountry (um)\n  indepth (um)\n  infighting\n  inflight (um)\n  in-house\n  in-law (n)\n  inmigration (um)\n  inport (um)\n  inservice (um)\n  inshore\n  insofar\n  intheater (um)\n  rest one word\nin absentia\ninbox\ninch-deep (um)\ninch-long (um)\ninch-pound\nincur, -red, -ring\nindex, indexes\nindia ink\nindigo(s)\nIndo-European (etc)\nindustrywide\nin extenso\nin extremis\n\ninfantryman\ninfer, -red, -ring\ninferable\ninference\ninformation gathering\ninformation sharing\ninfra (pref)\n  infrared\n  infra-axillary\n  infrastructure\n  rest one word\ningenious (skillful)\n  ingenuous (simple)\nink-black (um)\ninkjet\ninkpot\ninkspot\ninkstain\ninkstand\ninkwell\nin loco parentis\ninner circle\ninner-city (adj)\nino (cf)\n  all one word\ninput, -ting\ninsect-borne (um)\ninsignia\nin situ\ninstall, -ed, -ing, -ment\ninstallation\ninstant-message (adj, v)\ninstant message (n)\ninstill, -ed, -ing\nintelligence collection\nintelligence gathering\nintelligence sharing\ninter (pref)\n  inter-American (etc)\n  interchange\n  intersperse\n  rest one word\ninter alia\ninter alios\ninterceptor\ninterment (burial)\n  internment (jail)\nintern\nInternet\nintervener\nintifada\n\nin toto\nintra (pref)\n  intra-atomic (etc)\n  intracoastal\n  intranet\n  rest one word\nintransigent (adj, n)\nintro (pref)\n  all one word\nin vitro\nin vivo\nipso facto\nipso jure\nI-rail\nironclad\nironfisted\niron-free (um)\nironhanded\niron-lined (um)\niron lung\nironmaking\niron-red (um)\nironside\nironworking\nironworks\nIslamization\nisland-born (um)\niso (cf)\n  isooctane\n  iso-osmosis\n  rest one word\n\nJ\njackhammer\njack-in-the-box\njackknife\njack-of-all-trades\njackpot\njackrabbit\njackscrew\njackstay\njailbreak\njampacked\njawbone\njawbreaker\njaywalk\nJ-bolt\njeep (vehicle type,\n  not trade name)\njellybean\njellyroll\n\nUNCL ASSIFIED\n186",
+  "word_count": 306,
+  "review_required": true,
+  "review_flags": [
+    "unapplied_proofread_suggestions"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 310,
+      "token_recall": 0.932258064516129,
+      "token_precision": 0.9444444444444444,
+      "missing_tokens": {
+        "d": 2,
+        "a": 2,
+        "lone": 2,
+        "assll": 1,
+        "tr": 1,
+        "in": 1,
+        "i": 1,
+        "inks": 1,
+        "pot": 1,
+        "lslamization": 1,
+        "box": 1,
+        "interalia": 1,
+        "interalios": 1,
+        "jam": 1,
+        "packed": 1,
+        "lndo": 1,
+        "unci": 1,
+        "assiflf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 308,
+      "token_recall": 0.9805194805194806,
+      "token_precision": 0.9869281045751634,
+      "missing_tokens": {
+        "assihe": 1,
+        "o": 1,
+        "unci": 1,
+        "assifif": 1,
+        "d": 1,
+        "l": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCL ASSll tr D\n\n      CHAPTER 7\n\n\n                 ideo (cf)                         infantryman                           in toto\n                    ideounit                               infer, -red, -ring                     intra (pref)\n                        rest one word                      inferable                            intra-atomic (etc)\n                    I-iron                             inference                             intracoastal\n                     ill-advised (adj)                    information gathering                intranet\n                     ill-advisedly                       information sharing                    rest one word\n                    ill-defined (adj)                       infra (pref)                         intransigent (adj, n)\n                      ill-fated (adj)                         infrared                          intro (pref)\n                                    ill health                                 infra-axillary                       a/lone word\n                   ill-prepared (adj)                     infrastructure                       in vitro\n                    ill-timed (adj)                            rest one word                         in vivo\n                      ill-treat (v)                        ingenious (skillful)                 ipso facto\n                      ill-use (v)                         ingenuous (simple)               ipso jure\n                                     ill will                              ink-black (um)                            I-rail\n             imam                                inkjet                              ironclad\n                 impaneled, -ing                  inkpot                              ironfisted\n                  impel, -led, -ling                    inks pot                            iron-free (um)\n                  imperiled, -ing                      inkstain                        ironhanded\n                import-export                    inkstand                            iron-lined (um)\n                impostor                          inkwell                            iron lung\n                     in (pref/cf)                            in loco parentis                  ironmaking\n                      inactive (um)                    inner circle                       iron-red (um)\n                   in-and-out (um)                   inner-city (adj)                    ironside\n                  inasmuch                       ino (cf)                         ironworking\n                    in-being (um)                       a/lone word                    ironworks\n                   incountry (um)                    input, -ting                         lslamization\n                   indepth (um)                    insect-borne (um)                 island-born (um)\n                       infighting                            insignia                              iso (cf)\n                        inflight (um)                        in situ                             isooctane\n                   in-house                                install, -ed. -ing, -ment              iso-osmosis\n                    in-law (n)                           installation                               rest one word\n                    inmigration (um)                instant-message (adj, v)\n                   inport (um)                       instant message (n)\n                     inservice (um)                           instill, -ed, -ing              I\n                   inshore                            intelligence collection           jackhammer\n                     insofar                             intelligence gathering              jack-in-the-box\n                    intheater (um)                     intelligence sharing                 jackknife\n                        rest one word                      inter (pref)                          jack-of-all-trades\n                     in absentia                         inter-American (etc)            jackpot\n                     in box                              interchange                      jackrabbit\n                 inch-deep (um)                      intersperse                    jackscrew\n                  inch-long (um)                          rest one word                     jackstay\n                inch-pound                          interalia                            jailbreak\n                     incur, -red, -ring                    interalios                     jam packed\n                  index, indexes                    interceptor                   jawbone\n                    india ink                         interment (burial)               jawbreaker\n                    indigo(s)                          internment (jail)                jaywalk\n                lndo-European (etc)               intern                              J-bolt\n                 industrywide                      Internet                         jeep (vehicle type,\n                     in extenso                        intervener                       not trade name)\n                    in extremis                          intifada                            jellybean\n                                                                                                              jellyroll\n\n\n\n\n UNCI ASSIFlf D                                          186",
+  "tesseract_ocr": "UNCL ASSIHE O\n\nCHAPTER 7\n\nUNCI ASSIFIF D\n\nideo (cf)\nideounit\nrest one word\n\nl-iron\n\nill-advised (adj)\n\nill-advisedly\n\nill-defined (adj)\n\nill-fated (adj)\n\nill health\n\nill-prepared (adj)\n\nill-timed (adj)\n\nill-treat (v)\n\nill-use (v)\n\nill will\n\nimam\n\nimpaneled, -ing\n\nimpel, -led, -ling\n\nimperiled, -ing\n\nimport-export\n\nimpostor\n\nin (pref/cf)\ninactive (um)\nin-and-out (um)\ninasmuch\nin-being (um)\nincountry (um)\nindepth (um)\ninfighting\ninflight (um)\nin-house\nin-law (n)\ninmigration (um)\ninport (um)\ninservice (um)\ninshore\ninsofar\nintheater (um)\nrest one word\n\nin absentia\n\ninbox\n\ninch-deep (um)\n\ninch-long (um)\n\ninch-pound\n\nincur, -red, -ring\n\nindex, indexes\n\nindia ink\n\nindigo(s)\n\nIndo-European (etc)\n\nindustrywide\n\nin extenso\n\nin extremis\n\ninfantryman\ninfer, -red, -ring\ninferable\ninference\ninformation gathering\ninformation sharing\ninfra (pref)\ninfrared\ninfra-axillary\ninfrastructure\nrest one word\ningenious (skillful)\ningenuous (simple)\nink-black (um)\ninkjet\ninkpot\ninkspot\ninkstain\ninkstand\ninkwell\nin loco parentis\ninner circle\ninner-city (adj)\nino (cf)\nall one word\ninput, -ting\ninsect-borne (um)\ninsignia\nIn situ\ninstall, -ed, -ing, -ment\ninstallation\ninstant-message (adj, v)\ninstant message (n)\ninstill, -ed, -ing\nintelligence collection\nintelligence gathering\nintelligence sharing\ninter (pref)\ninter-American (etc)\ninterchange\nintersperse\nrest one word\ninter alia\ninter alios\ninterceptor\ninterment (burial)\ninternment (jail)\nintern\ninternet\nintervener\nintifada\n\n186\n\nin toto\nintra (pref)\nintra-atomic (etc)\nintracoastal\nintranet\nrest one word\nintransigent (adj, n)\nintro (pref)\nall one word\nin vitro\nin vivo\nipso facto\nipso jure\nI-rail\nironclad\nironfisted\niron-free (um)\nironhanded\niron-lined (um)\niron lung\nironmaking\niron-red (um)\nironside\nironworking\nironworks\nIslamization\nisland-born (um)\niso (cf)\nisooctane\niso-osmosis\nrest one word\n\nJ\n\njackhammer\n\njack-in-the-box\n\njackknife\n\njack-of-all-trades\n\njackpot\n\njackrabbit\n\njackscrew\n\njackstay\n\njailbreak\n\njampacked\n\njawbone\n\njawbreaker\n\njaywalk\n\nJ-bolt\n\njeep (vehicle type,\nnot trade name)\n\njellybean\n\njellyroll",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2454,
+    "total_tokens": 5781,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 353.3138427734375
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.46,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    199,
+    200,
+    201
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNCL ASSIFIED\n\nCHAPTER 7\n\nideo (cf)\n  ideounit\n  rest one word\nI-iron\nill-advised (adj)\nill-advisedly\nill-defined (adj)\nill-fated (adj)\nill health\nill-prepared (adj)\nill-timed (adj)\nill-treat (v)\nill-use (v)\nill will\nimam\nimpaneled, -ing\nimpel, -led, -ling\nimperiled, -ing\nimport-export\nimpostor\nin (pref/cf)\n  inactive (um)\n  in-and-out (um)\n  inasmuch\n  in-being (um)\n  incountry (um)\n  indepth (um)\n  infighting\n  inflight (um)\n  in-house\n  in-law (n)\n  immigration (um)\n  import (um)\n  inservice (um)\n  inshore\n  insof ar\n  intheater (um)\n  rest one word\nin absentia\ninbox\ninch-deep (um)\ninch-long (um)\ninch-pound\nincur, -red, -ring\nindex, indexes\nindia ink\nindigo(s)\nIndo-European (etc)\nindustrywide\nin extenso\nin extremis\n\ninfantryman\ninfer, -red, -ring\ninferable\ninference\ninformation gathering\ninformation sharing\ninfra (pref)\n  infrared\n  infra-axillary\n  infrastructure\n  rest one word\ningenious (skillful)\n  ingenuous (simple)\nink-black (um)\ninkjet\ninkpot\ninkspot\ninkstain\ninkstand\ninkwell\nin loco parentis\ninner circle\ninner-city (adj)\nino (cf)\n  all one word\ninput, -ting\ninsect-borne (um)\ninsignia\nin situ\ninstall, -ed, -ing, -ment\ninstallation\ninstant-message (adj, v)\ninstant message (n)\ninstill, -ed, -ing\nintelligence collection\nintelligence gathering\nintelligence sharing\ninter (pref)\n  inter-American (etc)\n  interchange\n  intersperse\n  rest one word\ninter alia\ninter alios\ninterceptor\ninterment (burial)\n  internment (jail)\nintern\nInternet\nintervener\nintifada\n\nin toto\nintra (pref)\n  intra-atomic (etc)\n  intracoastal\n  intranet\n  rest one word\nintransigent (adj, n)\nintro (pref)\n  all one word\nin vitro\nin vivo\nipso facto\nipso jure\nI-rail\nironclad\nironfisted\niron-free (um)\nironhanded\niron-lined (um)\niron lung\nironmaking\niron-red (um)\nironside\nironworking\nironworks\nIslamization\nisland-born (um)\niso (cf)\n  isooctane\n  iso-osmosis\n  rest one word\n\nJ\njackhammer\njack-in-the-box\njackknife\njack-of-all-trades\njackpot\njackrabbit\njackscrew\njackstay\njailbreak\njampacked\njawbone\njawbreaker\njaywalk\nJ-bolt\njeep (vehicle type,\n  not trade name)\njellybean\njellyroll\n\nUNCL ASSIFIED\n186",
+  "before_proofread_text": "UNCL ASSIFIED\n\nCHAPTER 7\n\nideo (cf)\n  ideounit\n  rest one word\nI-iron\nill-advised (adj)\nill-advisedly\nill-defined (adj)\nill-fated (adj)\nill health\nill-prepared (adj)\nill-timed (adj)\nill-treat (v)\nill-use (v)\nill will\nimam\nimpaneled, -ing\nimpel, -led, -ling\nimperiled, -ing\nimport-export\nimpostor\nin (pref/cf)\n  inactive (um)\n  in-and-out (um)\n  inasmuch\n  in-being (um)\n  incountry (um)\n  indepth (um)\n  infighting\n  inflight (um)\n  in-house\n  in-law (n)\n  immigration (um)\n  import (um)\n  inservice (um)\n  inshore\n  insof ar\n  intheater (um)\n  rest one word\nin absentia\ninbox\ninch-deep (um)\ninch-long (um)\ninch-pound\nincur, -red, -ring\nindex, indexes\nindia ink\nindigo(s)\nIndo-European (etc)\nindustrywide\nin extenso\nin extremis\n\ninfantryman\ninfer, -red, -ring\ninferable\ninference\ninformation gathering\ninformation sharing\ninfra (pref)\n  infrared\n  infra-axillary\n  infrastructure\n  rest one word\ningenious (skillful)\n  ingenuous (simple)\nink-black (um)\ninkjet\ninkpot\ninkspot\ninkstain\ninkstand\ninkwell\nin loco parentis\ninner circle\ninner-city (adj)\nino (cf)\n  all one word\ninput, -ting\ninsect-borne (um)\ninsignia\nin situ\ninstall, -ed, -ing, -ment\ninstallation\ninstant-message (adj, v)\ninstant message (n)\ninstill, -ed, -ing\nintelligence collection\nintelligence gathering\nintelligence sharing\ninter (pref)\n  inter-American (etc)\n  interchange\n  intersperse\n  rest one word\ninter alia\ninter alios\ninterceptor\ninterment (burial)\n  internment (jail)\nintern\nInternet\nintervener\nintifada\n\nin toto\nintra (pref)\n  intra-atomic (etc)\n  intracoastal\n  intranet\n  rest one word\nintransigent (adj, n)\nintro (pref)\n  all one word\nin vitro\nin vivo\nipso facto\nipso jure\nI-rail\nironclad\nironfisted\niron-free (um)\nironhanded\niron-lined (um)\niron lung\nironmaking\niron-red (um)\nironside\nironworking\nironworks\nIslamization\nisland-born (um)\niso (cf)\n  isooctane\n  iso-osmosis\n  rest one word\n\nJ\njackhammer\njack-in-the-box\njackknife\njack-of-all-trades\njackpot\njackrabbit\njackscrew\njackstay\njailbreak\njampacked\njawbone\njawbreaker\njaywalk\nJ-bolt\njeep (vehicle type,\n  not trade name)\njellybean\njellyroll\n\nUNCL ASSIFIED\n186",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "  immigration (um)\n  import (um)",
+        "new": "  inmigration (um)\n  inport (um)",
+        "reason": "Image shows 'inmigration (um)' and 'inport (um)'."
+      },
+      {
+        "old": "  insof ar",
+        "new": "  insofar",
+        "reason": "Image shows 'insofar' as one word."
+      }
+    ],
+    "rejected": [
+      {
+        "old": "homefront",
+        "new": "home front",
+        "reason": "Image shows 'home front' as two words."
+      },
+      {
+        "old": "homelife",
+        "new": "home life",
+        "reason": "Image shows 'home life' as two words."
+      }
+    ],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8009,
+      "completion_tokens": 291,
+      "total_tokens": 8300,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 245.0410919189453
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

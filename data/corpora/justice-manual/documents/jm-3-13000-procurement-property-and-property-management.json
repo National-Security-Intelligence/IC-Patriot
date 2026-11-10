@@ -1,0 +1,127 @@
+{
+  "id": "jm-3-13000-procurement-property-and-property-management",
+  "title": "3-13.000 - Procurement, and Property Management",
+  "source_url": "https://www.justice.gov/jm/jm-3-13000-procurement-property-and-property-management",
+  "retrieved_at_utc": "2026-11-10T00:54:06.787689+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "cc31e788102de749c4321b8af243df74c09e7fd1856494e2fbe9372404affef3",
+  "raw_file": "raw/jm-3-13000-procurement-property-and-property-management.html",
+  "http_last_modified": "Sun, 08 Nov 2026 04:46:06 GMT",
+  "sections": [
+    {
+      "heading": "3-13.000 - Procurement, and Property Management",
+      "section_id": "3-13.000",
+      "source_url": "https://www.justice.gov/jm/jm-3-13000-procurement-property-and-property-management",
+      "blocks": [
+        "3-13.100\tDelegation of Procurement Authority (DPA)\n3-13.200\tProperty Management\n3-13.232\tUse by United States Attorney Offices of Forfeited Vehicles and Other Property\n3-13.240\tSeized Property\n3-13.300\tOffice Files\n"
+      ],
+      "parent_section_heading": "3-13.000 - Procurement, and Property Management",
+      "source_update_notes": []
+    },
+    {
+      "heading": "3-13.100 - Delegation of Procurement Authority (DPA)",
+      "section_id": "3-13.100",
+      "source_url": "https://www.justice.gov/jm/jm-3-13000-procurement-property-and-property-management",
+      "blocks": [
+        "United States Attorneys are delegated procurement authority for certain types of litigation expenses by the Assistant Director for Acquisitions, EOUSA in accordance with Federal Acquisition Regulations (FAR), Title 48 of the Code of Federal Regulations, and the Justice Acquisition Regulations (JAR).  This delegation of procurement authority is commonly referred to as Certified Invoice (CI) authority and is currently limited to acquisitions not exceeding $3,500.  United States Attorneys may redelegate CI authority to other individuals provided the redelegation states that the authority may not be further redelegated.",
+        "The Director, Procurement Services Staff (PSS), Justice Management Division (JMD) offers other types of DPAs to the United States Attorneys’ Offices.  DPAs available include Contracting Officer warrants and Government issued Purchase Cards, both of which require a significant amount of formal education and continuous training.  Contracting Officers enter into, administer, and/or terminate contracts and make related determinations and findings for a wide variety of supplies and services.  Purchase Card holders usually acquire lower dollar supply items using a purchase card.  Neither Contracting Officers nor Purchase Card holders may redelegate their purchasing authority to others.  To obtain a Contracting Officers warrant or Purchase Card, United States Attorneys’ Offices submit requests containing requisite training documentation to the EOUSA Acquisitions Staff.",
+        "[updated February 2018]"
+      ],
+      "parent_section_heading": "3-13.100 - Delegation of Procurement Authority (DPA)",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    },
+    {
+      "heading": "3-13.200 - Property Management",
+      "section_id": "3-13.200",
+      "source_url": "https://www.justice.gov/jm/jm-3-13000-procurement-property-and-property-management",
+      "blocks": [
+        "The Federal Property Management Regulations (FPMRs) CFR, Title 41, Chapter 101, and the Justice Property Regulations (JPMRs) Chapter 128-1 govern and guide Federal agencies in the acquisition, utilization management, and disposal of real and personal property. Property management includes inventory; accountability of property; excess property; loss or stolen property; and disposal of damaged property.",
+        "[updated March 2022]"
+      ],
+      "parent_section_heading": "3-13.200 - Property Management",
+      "source_update_notes": [
+        "[updated March 2022]"
+      ]
+    },
+    {
+      "heading": "3-13.232 - Use by United States Attorney Offices of Forfeited Vehicles and Other Property",
+      "section_id": "3-13.232",
+      "source_url": "https://www.justice.gov/jm/jm-3-13000-procurement-property-and-property-management",
+      "blocks": [
+        "Title 40 U.S.C. Section 304(h) authorizes a federal agency to retain forfeited property for official use. Title 28 U.S.C. Sec. 881(e)(1) also allows the Attorney General to retain forfeited property for official use. Title 40 U.S.C. Section 304(i) allows the government to apply to the court to order delivery of forfeited property “to any other agency which requests and in his judgment should be given such property,” and, if the government prevails in the forfeiture action, the court “should . . . order delivery accordingly.”",
+        "All requests for official use by any United States Attorney’s Office of any type of forfeited property shall be submitted to the Assistant Director, Facilities Management and Support Services, EOUSA for prior approval. This includes any vehicle or other property which may presently be utilized without prior approval.",
+        "[cited in JM 3-1.200 ]",
+        "[updated March 2022]"
+      ],
+      "parent_section_heading": "3-13.232 - Use by United States Attorney Offices of Forfeited Vehicles and Other Property",
+      "source_update_notes": [
+        "[updated March 2022]"
+      ]
+    },
+    {
+      "heading": "3-13.240 - Seized Property",
+      "section_id": "3-13.240",
+      "source_url": "https://www.justice.gov/jm/jm-3-13000-procurement-property-and-property-management",
+      "blocks": [
+        "All seized property is the responsibility of the U.S. Marshal’s Service and should be in its custody at all times.",
+        "The United States Attorney should, upon request, furnish the U.S. Marshal with information as to the probable disposition date of cases in which seized property is involved, and the reasons for delays in termination.",
+        "[updated February 2018]"
+      ],
+      "parent_section_heading": "3-13.240 - Seized Property",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    },
+    {
+      "heading": "3-13.300 - Office Files",
+      "section_id": "3-13.300",
+      "source_url": "https://www.justice.gov/jm/jm-3-13000-procurement-property-and-property-management",
+      "blocks": [
+        "The records and files of all United States Attorneys’ offices should be maintained in current and orderly manner, and shall be disposed of in accordance with the General Records Schedules issued by the National Archives and Records Administration (NARA), or the retention schedules approved specifically for EOUSA and USAOs by the Archivist of the United States (see NARA’s Web site at: http://www.archives.gov/records-mgmt/rcs/ for Records Group (RG) 60 and RG118). Non-record materials, e.g., extra copies of correspondence and duplicate copies of records, may be destroyed without disposition authority.",
+        "[updated March 2022]"
+      ],
+      "parent_section_heading": "3-13.300 - Office Files",
+      "source_update_notes": [
+        "[updated March 2022]"
+      ]
+    }
+  ],
+  "outgoing_references": [
+    {
+      "text": "3-13.100",
+      "url": "https://www.justice.gov/jm/jm-3-13000-procurement-property-and-property-management#3-13.100"
+    },
+    {
+      "text": "3-13.200",
+      "url": "https://www.justice.gov/jm/jm-3-13000-procurement-property-and-property-management#3-13.200"
+    },
+    {
+      "text": "3-13.232",
+      "url": "https://www.justice.gov/jm/jm-3-13000-procurement-property-and-property-management#3-13.232"
+    },
+    {
+      "text": "3-13.240",
+      "url": "https://www.justice.gov/jm/jm-3-13000-procurement-property-and-property-management#3-13.240"
+    },
+    {
+      "text": "3-13.300",
+      "url": "https://www.justice.gov/jm/jm-3-13000-procurement-property-and-property-management#3-13.300"
+    },
+    {
+      "text": "JM 3-1.200",
+      "url": "https://www.justice.gov/jm/jm-3-1000-organizationprior-approvals#3-1.200"
+    },
+    {
+      "text": "General Records Schedules",
+      "url": "http://www.archives.gov/records-mgmt/grs/"
+    },
+    {
+      "text": "http://www.archives.gov/records-mgmt/rcs/",
+      "url": "http://www.archives.gov/records-mgmt/rcs/"
+    }
+  ],
+  "text": "3-13.000 - Procurement, and Property Management\n\n3-13.100\tDelegation of Procurement Authority (DPA)\n3-13.200\tProperty Management\n3-13.232\tUse by United States Attorney Offices of Forfeited Vehicles and Other Property\n3-13.240\tSeized Property\n3-13.300\tOffice Files\n\n\n3-13.100 - Delegation of Procurement Authority (DPA)\n\nUnited States Attorneys are delegated procurement authority for certain types of litigation expenses by the Assistant Director for Acquisitions, EOUSA in accordance with Federal Acquisition Regulations (FAR), Title 48 of the Code of Federal Regulations, and the Justice Acquisition Regulations (JAR).  This delegation of procurement authority is commonly referred to as Certified Invoice (CI) authority and is currently limited to acquisitions not exceeding $3,500.  United States Attorneys may redelegate CI authority to other individuals provided the redelegation states that the authority may not be further redelegated.\n\nThe Director, Procurement Services Staff (PSS), Justice Management Division (JMD) offers other types of DPAs to the United States Attorneys’ Offices.  DPAs available include Contracting Officer warrants and Government issued Purchase Cards, both of which require a significant amount of formal education and continuous training.  Contracting Officers enter into, administer, and/or terminate contracts and make related determinations and findings for a wide variety of supplies and services.  Purchase Card holders usually acquire lower dollar supply items using a purchase card.  Neither Contracting Officers nor Purchase Card holders may redelegate their purchasing authority to others.  To obtain a Contracting Officers warrant or Purchase Card, United States Attorneys’ Offices submit requests containing requisite training documentation to the EOUSA Acquisitions Staff.\n\n[updated February 2018]\n\n3-13.200 - Property Management\n\nThe Federal Property Management Regulations (FPMRs) CFR, Title 41, Chapter 101, and the Justice Property Regulations (JPMRs) Chapter 128-1 govern and guide Federal agencies in the acquisition, utilization management, and disposal of real and personal property. Property management includes inventory; accountability of property; excess property; loss or stolen property; and disposal of damaged property.\n\n[updated March 2022]\n\n3-13.232 - Use by United States Attorney Offices of Forfeited Vehicles and Other Property\n\nTitle 40 U.S.C. Section 304(h) authorizes a federal agency to retain forfeited property for official use. Title 28 U.S.C. Sec. 881(e)(1) also allows the Attorney General to retain forfeited property for official use. Title 40 U.S.C. Section 304(i) allows the government to apply to the court to order delivery of forfeited property “to any other agency which requests and in his judgment should be given such property,” and, if the government prevails in the forfeiture action, the court “should . . . order delivery accordingly.”\n\nAll requests for official use by any United States Attorney’s Office of any type of forfeited property shall be submitted to the Assistant Director, Facilities Management and Support Services, EOUSA for prior approval. This includes any vehicle or other property which may presently be utilized without prior approval.\n\n[cited in JM 3-1.200 ]\n\n[updated March 2022]\n\n3-13.240 - Seized Property\n\nAll seized property is the responsibility of the U.S. Marshal’s Service and should be in its custody at all times.\n\nThe United States Attorney should, upon request, furnish the U.S. Marshal with information as to the probable disposition date of cases in which seized property is involved, and the reasons for delays in termination.\n\n[updated February 2018]\n\n3-13.300 - Office Files\n\nThe records and files of all United States Attorneys’ offices should be maintained in current and orderly manner, and shall be disposed of in accordance with the General Records Schedules issued by the National Archives and Records Administration (NARA), or the retention schedules approved specifically for EOUSA and USAOs by the Archivist of the United States (see NARA’s Web site at: http://www.archives.gov/records-mgmt/rcs/ for Records Group (RG) 60 and RG118). Non-record materials, e.g., extra copies of correspondence and duplicate copies of records, may be destroyed without disposition authority.\n\n[updated March 2022]"
+}

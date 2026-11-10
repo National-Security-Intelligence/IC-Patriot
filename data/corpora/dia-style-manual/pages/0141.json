@@ -1,0 +1,113 @@
+{
+  "pdf_page": 141,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with header, footer, page number, and a shaded sidebar on the right.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 6\n\nNote, however, that other punctuation marks, such as a comma or em-dash (or no punctuation at all), also may be appropriate before a direct quotation, depending on how the quoted material fits into the writer's sentence pattern. For example, the sample above could have been written like this instead:\n  In a speech outside the parliament building on 27 March 2010, the prime minister said that his administration was\n    not responsible for the tragic events of 25 March. Irresponsible individuals rioted, destroyed public property, and endangered all our citizens. The government had no choice except to stop these illegal activities.\n  (See also page 130 for use of a comma to introduce a short quotation.)\n• Between a title and a subtitle.\n  \"Russia: Outlook for Key Military Reforms\"\n  An em-dash can fulfill this same function, though a colon is more common. Moreover, if you need to join elements associated with a complex title and subtitle, use a colon for one punctuation mark and an em-dash for the other rather than using two colons or two em-dashes.\n  \"Captives: A Month With the Taliban—What They Saw and Heard\"\n• To show a ratio. If the ratio is used as an adjective, however, use hyphens and to.\n  Her chances are 15:1.\n  but  She has a 15-to-1 chance.\n\nComma\nUse a comma (,) for the following:\n• To separate two words or figures that otherwise might be misunderstood.\n  Of the total, profit from the first sale raised the most concern.\n  In 2009, 870 tractors were completed.\n  (But: In 2009 only 870 tractors were completed.)\n• After every item in a series except the last item. This rule applies whether the items in the series are single words, phrases, or clauses.\n  Exports include copper, lead, zinc, and tin.\n  Copper, lead, zinc, and tin are exported.\n  If any item within a series itself requires commas, use semicolons to separate the items of the series. However, the same rule still applies for semicolons for the major parts of the series and for commas within any of the parts.\n  Three major NATO commands are subordinate to Allied Command Operations, with headquarters in Brunssum, Netherlands; Naples, Italy; and Lisbon, Portugal.\n  Targeting requires the ability to locate targets; identify them, determine their vulnerability, and evaluate potential weapon effects against them; deliver appropriate weapons to a target; and evaluate the resulting damage.\n\nSerial Comma\nNote that DIA uses a comma after the next-to-last item in a series (serial comma). Advocates of \"open\" punctuation leave out the comma after the next-to-last item in a series of three or more things—a style some popular periodicals employ. Generally, however, this is a disservice to readers. Because items within a series may be compound, if you leave out the comma after the next-to-last item, readers cannot tell when they see and or or in a series whether that word joins parts of a compound element within the series or whether it precedes the final item of the series. Always providing the comma after the next-to-last item in the series will eliminate the need for rereading to correctly understand the series.\n\nUNCLASSIFIED\n128",
+  "word_count": 531,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 538,
+      "token_recall": 0.9572490706319703,
+      "token_precision": 0.9698681732580038,
+      "missing_tokens": {
+        "i": 3,
+        "uncl": 1,
+        "assll": 1,
+        "if": 1,
+        "other": 1,
+        "al": 1,
+        "20": 1,
+        "0": 1,
+        "govemment": 1,
+        "tide": 1,
+        "wise": 1,
+        "howewr": 1,
+        "8ecause": 1,
+        "mer": 1,
+        "pans": 1,
+        "com": 1,
+        "mas": 1,
+        "semkolons": 1,
+        "detennine": 1,
+        "unci": 1,
+        "assififd": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 536,
+      "token_recall": 0.9813432835820896,
+      "token_precision": 0.9905838041431262,
+      "missing_tokens": {
+        "uncl": 1,
+        "assifhe": 1,
+        "9": 1,
+        "unc": 1,
+        "assififd": 1,
+        "other": 1,
+        "wise": 1,
+        "com": 1,
+        "mas": 1,
+        "f": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSll If  )\n\n      CHAPTER 6\n\n\n                   Note, however, that other punctuation marks, such as a comma or em-dash {or no punctuation at al~.\n                      also may be appropriate before a direct quotation, depending on how the quoted material fits into the\n                       writer's sentence pattern. For example, the sample above could have been written like this instead:\n                         In a speech outside the parliament building on 27 March 20 I 0, the prime minister said that his\n                      administration was\n                         not responsible for the tragic events of 25 March. Irresponsible individuals rioted, destroyed\n                            public property, and endangered all our citizens. The govemment had no choice except to\n                         stop these illegal activities.\n                     (See also page 130 for use of a comma to Introduce a short quotation.)\n                     • Between a title and a subtitle.\n                       \"Russia: Outlook for Key Military Reforms\"\n              An em-dash can fulfill this same function, though a colon is more common. Moreover, if you need to\n                      join elements associated with a complex tide and subtitle, use a colon for one punctuation mark and\n                  an em-dash for the other rather than using two colons or two em-dashes.\n                      •captives: A Month With the Taliban-What They Saw and Heard\"\n                     • To show a ratio. If the ratio is used as an adjective, however, use hyphens and to.\n                 Her chances are 15: I .\n                      but  She has a 15-to-I chance.\n\n        Comma\n              Use a comma (,) for the following:\n                     • To separate two words or figures that other·        Serial Comma\n                   wise might be misunderstood.                  Note that DIA uses a comma after the next-to-\n                                                                                             last item in a series (serial comma). Advocates of                Of the total, profit from the first sale raised                                                                  \"open\" punctuation leave out the comma after                         the most concern.                                                                        the next·to·last item in a series of three or more\n                          In 2009, 870 tractors were completed.                                                                  things-a style some popular periodicals employ.\n                             (But: In 2009 only 870 tractors               Generally, howewr. this Is a disservice to readers.\n                     were completed.)                         8ecause items within a series may be compound.\n                    • Mer every item in a series except the last item.          If you leave out the comma after the next-to-last\n                                                                               item, readers cannot tell when they see and or                     This rule applies whether the items in the series\n                                                                            or In a series whether that word joins pans of a                    are single words, phrases, or clauses.\n                                                         compound element within the series or whether\n                     Exports Include copper, lead. zinc, and tin.            it precedes the final Item of the series. Always\n                    Copper, lead, zinc, and tin are exported.          providing the comma after the next-to-last item in\n                                                                          the series will eliminate the need for rereading to\n                              If any item within a·series itself requires com-                                                                             correctly understand the series.\n                   mas, use semkolons to separate the items of\n                    the series. However, the same rule still applies\n                      for semicolons for the major parts of the series and for commas within any of the parts.\n                   Three major NATO commands are subordinate to Allied Command Operations, with headquarters\n                                  in Brunssum. Netherlands; Naples, Italy: and Lisbon. Portugal.\n                      Targeting requires the ability to locate targets; identify them, detennine their vulnerability, and\n                           evaluate potential weapon effects against them; deliver appropriate weapons to a target; and\n                           evaluate the resulting damage.\n\n\n\n\n\n UNCI ASSIFIFD                                         128",
+  "tesseract_ocr": "UNCL ASSIFHE 9\n\nCHAPTER 6\n\nUNC ASSIFIFD\n\nNote, however, that other punctuation marks, such as a comma or em-dash (or no punctuation at all),\nalso may be appropriate before a direct quotation, depending on how the quoted material fits Into the\nwriter’s sentence pattern. For example, the sample above could have been written like this instead:\n\nIn a speech outside the parliament building on 27 March 2010, the prime minister said that his\n\nadministration was\n\nnot responsible for the tragic events of 25 March. Irresponsible individuals rioted, destroyed\npublic property, and endangered all our citizens. The government had no choice except to\n\nstop these illegal activities.\n\n(See also page 130 for use of a comma to introduce a short quotation.)\n\n* Between a title and a subtitle.\n“Russia: Outlook for Key Military Reforms”\n\nAn em-dash can fulfill this same function, though a colon is more common. Moreover, if you need to\njoin elements associated with a complex title and subtitle, use a colon for one punctuation mark and\nan em-dash for the other rather than using two colons or two em-dashes.\n\n“Captives: A Month With the Taliban—What They Saw and Heard”\n* To show a ratio. if the ratio is used as an adjective, however, use hyphens and to.\n\nHer chances are 15:1.\nbut She has a 15-to-1 chance.\n\nComma\nUse a comma (,) for the following:\n\n* To separate two words or figures that other-\nwise might be misunderstood.\n\nOf the total, profit from the first sale raised\nthe most concern.\n\nIn 2009, 870 tractors were completed.\n(But: In 2009 only 870 tractors\nwere completed.)\n\n« After every item in a series except the last item,\nThis rule applies whether the items in the series\nare single words, phrases, or clauses.\n\nExports include copper, lead, zinc, and tin.\nCopper, lead, zinc, and tin are exported.\nif any item within a series itself requires com-\nmas, use semicolons to separate the items of\nthe series. However, the same rule still applies\n\nSerial Comma\n\nNote that DIA uses a comma after the next-to-\nlast item in a series (serial comma). Advocates of\n“open” punctuation leave out the comma after\nthe next-to-last item in a series of three or more\nthings—a style some popular periodicals employ.\nGenerally, however, this is a disservice to readers.\nBecause items within a series may be compound,\n#f you leave out the comma after the next-to-last\nitem, readers cannot tell when they see and or\nor in a series whether that word joins parts of a\ncompound element within the series or whether\nit precedes the final item of the series. Always\nproviding the comma after the next-to-last item in\nthe series will eliminate the need for rereading to\ncorrectly understand the series.\n\nfor semicolons for the major parts of the series and for commas within any of the parts.\n\nThree major NATO commands are subordinate to Allied Command Operations, with headquarters\nin Brunssum, Netherlands; Naples, Italy; and Lisbon, Portugal.\n\nTargeting requires the ability to locate targets; identify them, determine their vulnerability, and\nevaluate potential weapon effects against them; deliver appropriate weapons to a target; and\n\nevaluate the resulting damage.\n\n128",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2200,
+    "total_tokens": 5527,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 325.604736328125
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 31.73,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    139,
+    140,
+    141
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "tolast": 1,
+    "assififd": 1
+  },
+  "original_vision_text": "UNCLASSIFIED\n\nCHAPTER 6\n\nNote, however, that other punctuation marks, such as a comma or em-dash (or no punctuation at all), also may be appropriate before a direct quotation, depending on how the quoted material fits into the writer's sentence pattern. For example, the sample above could have been written like this instead:\n  In a speech outside the parliament building on 27 March 2010, the prime minister said that his administration was\n    not responsible for the tragic events of 25 March. Irresponsible individuals rioted, destroyed public property, and endangered all our citizens. The government had no choice except to stop these illegal activities.\n  (See also page 130 for use of a comma to introduce a short quotation.)\n• Between a title and a subtitle.\n  \"Russia: Outlook for Key Military Reforms\"\n  An em-dash can fulfill this same function, though a colon is more common. Moreover, if you need to join elements associated with a complex title and subtitle, use a colon for one punctuation mark and an em-dash for the other rather than using two colons or two em-dashes.\n  \"Captives: A Month With the Taliban—What They Saw and Heard\"\n• To show a ratio. If the ratio is used as an adjective, however, use hyphens and to.\n  Her chances are 15:1.\n  but  She has a 15-to-1 chance.\n\nComma\nUse a comma (,) for the following:\n• To separate two words or figures that otherwise might be misunderstood.\n  Of the total, profit from the first sale raised the most concern.\n  In 2009, 870 tractors were completed.\n  (But: In 2009 only 870 tractors were completed.)\n• After every item in a series except the last item. This rule applies whether the items in the series are single words, phrases, or clauses.\n  Exports include copper, lead, zinc, and tin.\n  Copper, lead, zinc, and tin are exported.\n  If any item within a series itself requires commas, use semicolons to separate the items of the series. However, the same rule still applies for semicolons for the major parts of the series and for commas within any of the parts.\n  Three major NATO commands are subordinate to Allied Command Operations, with headquarters in Bruns sum, Netherlands; Naples, Italy; and Lisbon, Portugal.\n  Targeting requires the ability to locate targets; identify them, determine their vulnerability, and evaluate potential weapon effects against them; deliver appropriate weapons to a target; and evaluate the resulting damage.\n\nSerial Comma\nNote that DIA uses a comma after the next-to-last item in a series (serial comma). Advocates of \"open\" punctuation leave out the comma after the next-to-last item in a series of three or more things—a style some popular periodicals employ. Generally, however, this is a disservice to readers. Because items within a series may be compound, if you leave out the comma after the next-to-last item, readers cannot tell when they see and or or in a series whether that word joins parts of a compound element within the series or whether it precedes the final item of the series. Always providing the comma after the next-to-last item in the series will eliminate the need for rereading to correctly understand the series.\n\nUNCLASSIFIED\n128",
+  "before_proofread_text": "UNCLASSIFIED\n\nCHAPTER 6\n\nNote, however, that other punctuation marks, such as a comma or em-dash (or no punctuation at all), also may be appropriate before a direct quotation, depending on how the quoted material fits into the writer's sentence pattern. For example, the sample above could have been written like this instead:\n  In a speech outside the parliament building on 27 March 2010, the prime minister said that his administration was\n    not responsible for the tragic events of 25 March. Irresponsible individuals rioted, destroyed public property, and endangered all our citizens. The government had no choice except to stop these illegal activities.\n  (See also page 130 for use of a comma to introduce a short quotation.)\n• Between a title and a subtitle.\n  \"Russia: Outlook for Key Military Reforms\"\n  An em-dash can fulfill this same function, though a colon is more common. Moreover, if you need to join elements associated with a complex title and subtitle, use a colon for one punctuation mark and an em-dash for the other rather than using two colons or two em-dashes.\n  \"Captives: A Month With the Taliban—What They Saw and Heard\"\n• To show a ratio. If the ratio is used as an adjective, however, use hyphens and to.\n  Her chances are 15:1.\n  but  She has a 15-to-1 chance.\n\nComma\nUse a comma (,) for the following:\n• To separate two words or figures that otherwise might be misunderstood.\n  Of the total, profit from the first sale raised the most concern.\n  In 2009, 870 tractors were completed.\n  (But: In 2009 only 870 tractors were completed.)\n• After every item in a series except the last item. This rule applies whether the items in the series are single words, phrases, or clauses.\n  Exports include copper, lead, zinc, and tin.\n  Copper, lead, zinc, and tin are exported.\n  If any item within a series itself requires commas, use semicolons to separate the items of the series. However, the same rule still applies for semicolons for the major parts of the series and for commas within any of the parts.\n  Three major NATO commands are subordinate to Allied Command Operations, with headquarters in Bruns sum, Netherlands; Naples, Italy; and Lisbon, Portugal.\n  Targeting requires the ability to locate targets; identify them, determine their vulnerability, and evaluate potential weapon effects against them; deliver appropriate weapons to a target; and evaluate the resulting damage.\n\nSerial Comma\nNote that DIA uses a comma after the next-to-last item in a series (serial comma). Advocates of \"open\" punctuation leave out the comma after the next-to-last item in a series of three or more things—a style some popular periodicals employ. Generally, however, this is a disservice to readers. Because items within a series may be compound, if you leave out the comma after the next-to-last item, readers cannot tell when they see and or or in a series whether that word joins parts of a compound element within the series or whether it precedes the final item of the series. Always providing the comma after the next-to-last item in the series will eliminate the need for rereading to correctly understand the series.\n\nUNCLASSIFIED\n128",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "Bruns sum, Netherlands",
+        "new": "Brunssum, Netherlands",
+        "reason": "Image shows Brunssum as one word"
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 7871,
+      "completion_tokens": 149,
+      "total_tokens": 8020,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 225.78656005859375
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

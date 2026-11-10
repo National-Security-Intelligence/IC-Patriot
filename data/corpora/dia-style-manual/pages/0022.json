@@ -1,0 +1,50 @@
+{
+  "pdf_page": 22,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single centered heading in the middle-right area of an otherwise blank page.",
+  "text": "CHAPTER 2: Abbreviations",
+  "word_count": 3,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 4,
+      "token_recall": 0.75,
+      "token_precision": 1.0,
+      "missing_tokens": {
+        "9": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 3,
+      "token_recall": 1.0,
+      "token_precision": 1.0,
+      "missing_tokens": {}
+    }
+  },
+  "embedded_ocr": "CHAPTER 2: Abbreviations\n\n\n\n\n\n9",
+  "tesseract_ocr": "CHAPTER 2: Abbreviations",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 2336,
+    "completion_tokens": 743,
+    "total_tokens": 3079,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 139.6320037841797
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 14.62,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    22,
+    24
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

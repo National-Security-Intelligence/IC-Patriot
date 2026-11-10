@@ -1,0 +1,75 @@
+{
+  "pdf_page": 110,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single main text column with a vertical sidebar tab on the right edge; header at top, footer at bottom.",
+  "text": "UNCLASSIFIED\n\ncomplex, complicated. Both refer to things with many interrelated parts that are hard to understand or operate. Complex emphasizes the number of varying parts, whereas complicated emphasizes the elaborate relationship of parts rather than their number.\n\ncompose, comprise, constitute, include. [See tone box.]\n\nconceivably. See qualifiers.\n\nconcept, conception. A concept is a general idea or understanding, whereas a conception is a particular mental picture or understanding of a concept.\n\nconcrete. See cement, concrete.\n\ncondition. Authors frequently use condition in connection with another descriptive term when the other term, or a form of it, can stand by itself. For example, use \"The building was damaged\" rather than \"The building was in a damaged condition\" and \"He was weak\" rather than \"He was in a weakened condition.\"\n\nconduct. Writers overuse conduct by combining it with a noun to describe an action when the verb equivalent of the noun will work on its own. For example, change \"officials conducted an inspection of the facility\" to \"officials inspected the facility.\"\n\nconsensus. This is opinion held collectively or generally, not simply by a majority. In consensus of opinion, delete of opinion.\n\nconsequence, effect, implication. A consequence is the result of an event that has occurred, but the term implies only a weak causal relationship. An effect results from a causative act or agent. An implication is a possible future effect or result and is preferable to \"potential consequence.\"\n\nconstitute. See compose, comprise, constitute, include.\n\ncontact. Use of contact as a noun equating to \"source\" is acceptable in intelligence writing (for example, \"His contact was a member of the resistance group\").\n\ncontiguous. See adjacent, contiguous, colocated.\n\ncontingent. See accidental, fortuitous, contingent, incidental, opportune.\n\ncontinual, continuous, continued, ongoing. Continual refers to something that occurs intermittently or repeats at intervals: \"Arguments over procedures were continual.\" Continuous refers to something that occurs without interruption in space or time: \"Rainfall during the day was continuous.\" Something continued has remained in the same state (persisted), has existed for a long time (lasted), or has begun again after an interruption (resumed). Something ongoing is occurring at the moment—in progress or evolving.\n\ncontinues, remains. Writers overuse these two terms. A sentence such as \"Drug trafficking continues to provide most funds for the insurgents\" can be stated more directly with \"Drug trafficking provides most funds for the insurgents\" because the present tense verb (provides) establishes that the activity is continuing. Similarly, a sentence such as \"The insurgency remains concentrated in the south\" can be stated simply as \"The insurgency is concentrated in the south.\"\n\ncontrast. See compare, contrast.\n\nconvince, persuade. Though related, these words differ in application: we convince someone of the truth of a statement but persuade the person to act in a particular way.\n\ncould, may, might. These are low-confidence assessment terms and should be used with care in intelligence writing. Limit could to discussions of capability: \"The missile could be targeted against the city\" (the city is within the missile's range). Use may or might for judgments or predictions: \"The missile may be targeted against the city\" (possibly the enemy intends to employ the missile for that purpose). Might traditionally expresses a stronger sense of doubt than may or a contrary-to-fact hypothetical: \"The city might\n\nCurrent Usage\n\n97\n\nUNCLASSIFIED",
+  "word_count": 544,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 547,
+      "token_recall": 0.9707495429616088,
+      "token_precision": 0.9761029411764706,
+      "missing_tokens": {
+        "unc": 2,
+        "assff": 1,
+        "j": 1,
+        "concelvably": 1,
+        "mhe": 1,
+        "o": 1,
+        "cdntingent": 1,
+        "condnual": 1,
+        "con": 1,
+        "tinues": 1,
+        "direcdy": 1,
+        "controst": 1,
+        "tradi": 1,
+        "tionally": 1,
+        "assifi": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 546,
+      "token_recall": 0.9816849816849816,
+      "token_precision": 0.9852941176470589,
+      "missing_tokens": {
+        "unc": 2,
+        "indude": 1,
+        "con": 1,
+        "tinues": 1,
+        "tradi": 1,
+        "tionally": 1,
+        "o7": 1,
+        "assif": 1,
+        "assifif": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSff   J\n\n\n\ncomplex, complicated. Both refer to things with many interrelated parts that are hard to understand or\noperate. Complex emphasizes the number of varying parts, whereas complicated emphasizes the elaborate\nrelationship of parts rather than their number.\ncompose, comprise, constitute, Include. (See tone box.)\nconcelvably. See qualifiers.\nconcept, conception. A concept is a general idea or understanding, whereas a conception is a\nparticular mental picture or understanding of a concept.\nconcrete. See cement. concrete.\ncondition. Authors frequently use condition in connection with another descriptive term when the other\nterm, or a form of it. can stand by itself. For example, use \"The building was damaged\" rather than \"The\nbuilding was In a damaged condition\" and MHe was weak\" rather than \"He was in a weakened condition.\"\nconduct. Writers overuse conduct by combining it with a noun to describe an action when the verb\nequivalent of the noun will work on its own. For example, change \"officials conducted an inspection\nof the facility\" to \"officials inspected the facility.\"\nconsensus. This is opinion held collectively or generally, not simply by a majority. In consensus of\nopinion, delete o( opinion.\nconsequence, effect, implication. A consequence is the result of an event that has occurred, but\nthe term implies only a weak causal relationship. An effect results from a causative act or agent. An\nimplication is a possible future effect or result and is preferable to \"potential consequence.\"\nconstitute. See compose, comprise, constitute, include.\ncontact. Use of contact as a noun equating to \"source\" is acceptable in intelligence writing (for\nexample. \"His contact was a member of the resistance group\").\ncontiguous. See adjacent. contiguous. colocated.\ncontingent. See accidental, fortuitous, CDntingent, incidental, opportune.\ncondnual, continuous, continued, ongoing. Continual refers to something that occurs Intermittently\nor repeats at intervals: \"Arguments over procedures were continual.\" Continuous refers to something that\noccurs without interruption in space or time: \"Rainfall during the day was continuous.\" Something continued\nhas remained in the same state (persisted), has existed for a long time (lasted), or has begun again after an\ninterruption (resumed). Something ongoing is occurring at the moment-in progress or evolving.\ncontinues, remains. Writers overuse these two terms. A sentence such as \"Drug trafficking con-\ntinues to provide most funds for the insurgents\" can be stated more direcdy with \"Drug trafficking\nprovides most funds for the insurgents\" because the present tense verb (provides) establishes that\nthe activity is continuing. Similarly, a sentence such as \"The insurgency remains concentrated in the\nsouth\" can be stated simply as \"The insurgency is concentrated in the south.\"\ncontrast. See compare, controst\nconvince, persuade. Though related, these words differ in application: we convince someone of the\ntruth of a statement but persuade the person to act in a particular way.\ncould, may, might. These are low-confidence assessment terms and should be used with care in\nintelligence writing. Limit could to discussions of capability: \"The missile could be targeted against the city\"\n(the city is within the missile's range). Use may or might for judgments or predictions: \"The missile may be\ntargeted against the city\" (possibly the enemy intends to employ the missile for that purpose). Might tradi-\ntionally expresses a stronger sense of doubt than may or a contrary-to-fact hypothetical: \"The city might\n\n\n\n\n                                       97                               UNC ASSIFI   )",
+  "tesseract_ocr": "complex, complicated. Both refer to things with many interrelated parts that are hard to understand or\noperate. Complex emphasizes the number of varying parts, whereas complicated emphasizes the elaborate\nrelationship of parts rather than their number.\n\ncompose, comprise, constitute, include. [See tone box.)\nconceivably. See qualifiers.\n\nconcept, conception. A concept is a general idea or understanding, whereas a conception is a\nparticular mental picture or understanding of a concept.\n\nconcrete. See cement, concrete.\n\ncondition. Authors frequently use condition in connection with another descriptive term when the other\nterm, or a form of it, can stand by itself. For example, use “The building was damaged” rather than “The\nbuilding was in a damaged condition” and “He was weak” rather than “He was in a weakened condition.”\n\nconduct. Writers overuse conduct by combining it with a noun to describe an action when the verb\nequivalent of the noun will work on its own. For example, change “officials conducted an inspection\nof the facility” to “officials inspected the facility.”\n\nconsensus. This is opinion held collectively or generally, not simply by a majority. In consensus of\nopinion, delete of opinion.\n\nconsequence, effect, implication. A consequence is the result of an event that has occurred, but\nthe term implies only a weak causal relationship. An effect results from a causative act or agent. An\nimplication is a possible future effect or result and is preferable to “potential consequence.”\n\nconstitute. See compose, comprise, constitute, indude.\n\ncontact. Use of contact as a noun equating to “source” is acceptable in intelligence writing (for\nexample, “His contact was a member of the resistance group”).\n\ncontiguous, See adjacent, contiguous, colocated.\ncontingent. See accidental, fortuitous, contingent, incidental, opportune.\n\ncontinual, continuous, continued, ongoing. Continual refers to something that occurs intermittently\nor repeats at intervals: “Arguments over procedures were continual.” Continuous refers to something that\noccurs without interruption in space or time: “Rainfall during the day was continuous.” Something continued\nhas remained in the same state (persisted), has existed for a long time (lasted), or has begun again after an\ninterruption (resumed). Something ongoing is occurring at the moment—in progress or evolving.\n\ncontinues, remains. Writers overuse these two terms. A sentence such as “Drug trafficking con-\ntinues to provide most funds for the insurgents” can be stated more directly with “Drug trafficking\nprovides most funds for the insurgents” because the present tense verb (provides) establishes that\nthe activity is continuing. Similarly, a sentence such as “The insurgency remains concentrated in the\nsouth” can be stated simply as “The insurgency is concentrated in the south.”\n\ncontrast. See compare, contrast.\n\nconvince, persuade. Though related, these words differ in application: we convince someone of the\ntruth of a statement but persuade the person to act in a particular way.\n\ncould, may, might. These are low-confidence assessment terms and should be used with care in\nintelligence writing. Limit could to discussions of capability: “The missile could be targeted against the city”\n(the city is within the missile’s range). Use may or might for judgments or predictions: “The missile may be\ntargeted against the city” (possibly the enemy intends to employ the missile for that purpose). Might tradi-\ntionally expresses a stronger sense of doubt than may or a contrary-to-fact hypothetical: “The city might\n\no7\n\nUNC ASSIF)| >\n\nUNC ASSIFIF >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2466,
+    "total_tokens": 5793,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 352.9123840332031
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 26.23,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    109,
+    110,
+    111
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

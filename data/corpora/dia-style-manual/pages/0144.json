@@ -1,0 +1,86 @@
+{
+  "pdf_page": 144,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "single column with right sidebar tab; header and footer",
+  "text": "UNC ASSIFI D\n\nWhat if more than one supervisor had been fired—one in 1972 and one in 1978? Then who was dismissed in 1972 would be necessary for the definition of supervisor and the sentence would have no commas:\nThe supervisor who was dismissed in 1972 was rehired the next year.\n• To set off a nonrestrictive word, phrase, or clause used in apposition to a noun. An appositive (the material in apposition to the noun) is a special type of interrupter that provides an explanatory equivalent for the noun it follows. Like other interrupters, it can be either restrictive or nonrestrictive, depending on whether the appositive is necessary for understanding the noun it accompanies. Nonrestrictive appositives are set off from the noun for which they are equivalents—usually with a set of commas (though parentheses or em-dashes could be used instead)—whereas no punctuation should be used to set off a restrictive appositive.\nTwo of Saddam Husayn's children, Uday and Qusay, died on 22 July 2003 in a firefight with troops from the 101st Airborne in Mosul.\nThe appositive Uday and Qusay is nonrestrictive because we can understand the main point of the sentence, that two of Saddam's children were killed, without the names of which children died in the firefight.\nSaddam's children Uday and Qusay died on 22 July 2003 in a firefight with troops from the 101st Airborne in Mosul.\nHere the appositive Uday and Qusay is restrictive—and not set off with commas—because not all of Saddam's children died in the firefight.\n\nBeware of Comma Splices\nA comma splice—a misuse of the comma—occurs when a writer joins two independent clauses with only a comma.\nHe worked for the company for 20 years, he took a leave of absence from 1952 to 1954.\nFew authors in DIA would make that mistake. A more common error introduces a comma splice when a conjunctive adverb comes between the two clauses but the writer uses only a comma before the conjunctive adverb:\nHe worked for the company for 20 years, however he took a leave of absence from 1952 to 1954.\nor\nHe worked for the company for 20 years, however, he took a leave of absence from 1952 to 1954.\nA conjunctive adverb and a comma or commas cannot join two independent clauses in that fashion. Changing the first comma to a semicolon is one way to correct the error:\nHe worked for the company for 20 years; however, he took a leave of absence from 1952 to 1954.\n\n• To set off a contrasting statement in a sentence.\nStanley, not Jameson, won the trophy.\nWorkers completed construction, but neither on time nor within the budget.\n• After a conjunctive adverb unless it is the last word in the sentence. Conjunctive adverbs are words like however, moreover, nevertheless, and therefore. A conjunctive adverb in the middle of a clause needs commas on both sides; if it is the last word in a sentence, it will be preceded by a comma.\n\nPunctuation\n\n131\nUNC ASSIFI D",
+  "word_count": 512,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 519,
+      "token_recall": 0.9499036608863198,
+      "token_precision": 0.962890625,
+      "missing_tokens": {
+        "i": 2,
+        "udoy": 2,
+        "asslflf": 1,
+        "of": 1,
+        "dause": 1,
+        "appos": 1,
+        "itives": 1,
+        "whlch": 1,
+        "ley": 1,
+        "lnstead": 1,
+        "when": 1,
+        "as": 1,
+        "0": 1,
+        "st": 1,
+        "i0": 1,
+        "ist": 1,
+        "qusoy": 1,
+        "dauses": 1,
+        "wori": 1,
+        "ed": 1,
+        "195": 1,
+        "4": 1,
+        "com": 1,
+        "mas": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 513,
+      "token_recall": 0.9785575048732943,
+      "token_precision": 0.98046875,
+      "missing_tokens": {
+        "appos": 1,
+        "itives": 1,
+        "0ist": 1,
+        "101": 1,
+        "st": 1,
+        "ts": 1,
+        "stantey": 1,
+        "com": 1,
+        "mas": 1,
+        "assifie": 1,
+        "2": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSlflf)\n\n\n\n\n What if more than one supervisor had been fired-one In 1972 and one in 1978? Then who was dismissed\n  in 1972 would be necessary for the definition of supervisor and the sentence would have no commas:\n\n   The supervisor who was dismissed in 1972 was rehired the next year.\n• To set off a nonrestrictive word, phrase, or dause used in apposition to a noun. An appositive (the\n  material in apposition to the noun) is a special type of interrupter that provides an explanatory equivalent\n  for the noun it follows. Like other interrupters, it can be either restrictive or nonrestrictive, depending on\n  whether the appositive is necessary for understanding the noun it accompanies. Nonrestrictive appos-\n  itives are set off from the noun for whlch d'ley are equivalents-usually with a set of commas (though\n  parentheses or em-dashes could be used lnstead)-when!as no punctuation should be used to set off a\n  restrictive appositive.\n  Two of Saddam Husayn's children, Uday and Qusay, died on 22 July 2003 in a firefight with troops\n   from the I 0 I st Airborne in Mosul.\n The appositive Udoy and Qusay is nonrestrictive because we can understand the main point of the sentence.\n  that twO of Saddam's children were killed, without the names of which children died in the firefight.\n   Saddam's children Uday and Qusay died on 22 July 2003 in a firefight with troops from the I0 Ist\n   Airborne in Mosul.\n Here the appositive Udoy and Qusoy is restrictive-and not set off with commas-because not all of\n  Saddam's children died In the firefight.\n\n\n  Beware of Comma Splices\n  A comma splice-a misuse of the comma-occurs when a writer joins two independent dauses with\n   only a comma.\n   He wori<ed for the company for 20 years. he took a leave of absence from 1952 to 1954.\n  Few authors in DIA would make that mistake. A more common error introduces a comma splice\n  when a conjunctive adverb comes between the two clauses but the writer uses only a comma before\n   the conjunctive adverb:\n   He worked for the company for 20 years, however he took a leave of absence from 1952 to 195'4.\n\n     Of\n   He worked for the company for 20 years. however, he took a leave of absence from 1952 to 1954.\n  A conjunctive adverb and a comma or commas cannot join two independent clauses in that fashion.\n   Changing the first comma to a semicolon Is one way to correct the error.\n   He worked for the company for 20 years; however. he took a leave of absence from 1952 to 1954.\n\n\n\n• To set off a contrasting statement in a sentence.\n\n    Stanley. not Jameson, won the trOphy.\n   Workers completed construction. but neither on time nor within the budget.\n• After a conjunctive adverb unless it is the last word in the sentence. Conjunctive adverbs are words like\n  however, moreover, nevertheless, and therefore. A conjunctive adverb in the middle of a clause needs com-\n  mas on both sides; if it is the last word in a sentence, it will be preceded by a comma.\n\n\n\n\n\n                                              131                              UNC ASSIFI   )",
+  "tesseract_ocr": "What if more than one supervisor had been fired—one In 1972 and one in 1978? Then who was dismissed\nin 1972 would be necessary for the definition of supervisor and the sentence would have no commas:\n\nThe supervisor who was dismissed in 1972 was rehired the next year.\n\n* To set off a nonrestrictive word, phrase, or clause used in apposition to a noun. An appositive (the\nmaterial in apposition to the noun) is a special type of interrupter that provides an explanatory equivalent\nfor the noun it follows. Like other interrupters, it can be either restrictive or nonrestrictive, depending on\nwhether the appositive is necessary for understanding the noun it accompanies. Nonrestrictive appos-\nitives are set off from the noun for which they are equivalents—usually with a set of commas (though\nparentheses or em-dashes could be used instead)—-whereas no punctuation should be used to set off a\nrestrictive appositive.\n\nTwo of Saddam Husayn’s children, Uday and Qusay, died on 22 July 2003 in a firefight with troops\nfrom the |0Ist Airborne in Mosul.\n\nThe appositive Uday and Qusay is nonrestrictive because we can understand the main point of the sentence,\nthat two of Saddam's children were killed, without the names of which children died in the firefight.\n\nSaddam's children Uday and Qusay died on 22 July 2003 in a firefight with troops from the 101 st\nAirborne in Mosul. :\n\nHere the appositive Uday and Qusay is restrictive—and not set off with commas—because not all of\nSaddam's children died in the firefight.\n\nBeware of Comma Splices\n\nA comma splice—a misuse of the comma—occurs when a writer joins two independent clauses with\nonly a comma.\n\nHe worked for the company for 20 years, he took a leave of absence from 1952 to 1954.\n\nFew authors in DIA would make that mistake. A more common error introduces a comma splice\nwhen a conjunctive adverb comes between the two clauses but the writer uses only a comma before\nthe conjunctive adverb:\n\nHe worked for the company for 20 years, however he took a leave of absence from 1952 to 1954.\nor\nHe worked for the company for 20 years, however, he took a leave of absence from 1952 to 1954.\n\nA conjunctive adverb and a comma or commas cannot join two independent clauses in that fashion.\nChanging the first comma to a semicolon ts one way to correct the error.\n\nHe worked for the company for 20 years; however, he took a leave of absence from 1952 to 1954.\n\n* To set off a contrasting statement in a sentence.\n\nStantey, not Jameson, won the trophy.\nWorkers completed construction, but neither on time nor within the budget.\n\n* After a conjunctive adverb unless it is the last word in the sentence. Conjunctive adverbs are words like\nhowever, moreover, nevertheless, and therefore. A conjunctive adverb in the middle of a clause needs com-\nmas on both sides; if it is the last word in a sentence, it will be preceded by a comma.\n\n131\n\nUNC ASSIFIE\n\nUNC ASSIFI 2",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2237,
+    "total_tokens": 5564,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 329.64111328125
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.72,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    142,
+    143,
+    144
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

@@ -1,0 +1,81 @@
+{
+  "pdf_page": 31,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with a two-column abbreviation list; header at top, footer at bottom.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 2\n\nchief warrant officer 3 (W-3)\tCWO3\nchief warrant officer 2 (W-2)\tCWO2\nwarrant officer 1 (W-1)\tWO\n\nU.S. Army Enlisted Personnel\nsergeant major of the Army (E-9)\tSMA\ncommand sergeant major (E-9)\tCSM\nsergeant major (E-9)\tSGM\nfirst sergeant (E-8)\t1SG\nmaster sergeant (E-8)\tMSG\nsergeant first class (E-7)\tSFC\nstaff sergeant (E-6)\tSSG\nsergeant (E-5)\tSGT\ncorporal (E-4)\tCPL\nspecialist (E-4)\tSPC\nprivate first class (E-3)\tPFC\nprivate (E-2)\tPV2\nprivate (E-1)\tPVT\n\nU.S. Navy and Coast Guard Enlisted Personnel\nU.S. Navy and Coast Guard enlisted personnel are identified by paygrade (rate) and occupational specialty (rating). These specialties and their combinations with rates are too numerous to list here. For ratings, see NIPRNET <http://www.navy.mil/navydata/nav_legacy.asp?id=259>. Rates are as follows:\n\nmaster chief petty officer of the Navy (E-9)\tMCPON\nmaster chief petty officer of the Coast Guard (E-9)\tMCPOCG\nfleet/force/command master chief petty officer (E-9)\tFLTCM/FORCM/CMDCM\nmaster chief petty officer (E-9)\tMCPO\nsenior chief petty officer (E-8)\tSCPO\nchief petty officer (E-7)\tCPO\npetty officer first class (E-6)\tPO1\npetty officer second class (E-5)\tPO2\npetty officer third class (E-4)\tPO3\nseaman (E-3)\tSN\nseaman apprentice (E-2)\tSA\nseaman recruit (E-1)\tSR\n\nU.S. Air Force Enlisted Personnel\nchief master sergeant of the Air Force (E-9)\tCMSAF\ncommand chief master sergeant (E-9)\tCCM\nfirst sergeant (E-9)\tCMSgt\nchief master sergeant (E-9)\tCMSgt\nfirst sergeant (E-8)\tSMSgt\nsenior master sergeant (E-8)\tSMSgt\nfirst sergeant (E-7)\tMSgt\nmaster sergeant (E-7)\tMSgt\ntechnical sergeant (E-6)\tTSgt\nstaff sergeant (E-5)\tSSgt\nsenior airman (E-4)\tSrA\nairman first class (E-3)\tA1C\nairman (E-2)\tAmn\nbasic airman (E-1)\tAB\n\nUNCLASSIFIED\t18",
+  "word_count": 324,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 334,
+      "token_recall": 0.9311377245508982,
+      "token_precision": 0.9598765432098766,
+      "missing_tokens": {
+        "i": 3,
+        "ass": 2,
+        "sgt": 2,
+        "n": 1,
+        "cl": 1,
+        "ii": 1,
+        "cw03": 1,
+        "cw02": 1,
+        "isg": 1,
+        "forch": 1,
+        "chdcm": 1,
+        "poi": 1,
+        "p02": 1,
+        "p03": 1,
+        "cm": 1,
+        "sm": 1,
+        "aic": 1,
+        "t": 1,
+        "nc": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 325,
+      "token_recall": 0.9661538461538461,
+      "token_precision": 0.9691358024691358,
+      "missing_tokens": {
+        "jumciass": 1,
+        "fl": 1,
+        "isg": 1,
+        "pyt": 1,
+        "po": 1,
+        "i": 1,
+        "msgr": 1,
+        "tsgr": 1,
+        "aic": 1,
+        "lnciass": 1,
+        "fi": 1
+      }
+    }
+  },
+  "embedded_ocr": ",n. Cl ASS   II >\n\n      CHAPTER 2\n\n\n                                   chief warrant officer 3 (W-3)              CW03\n                                   chief warrant officer 2 (W-2)              CW02\n                              warrant officer I (W-1)              WO\n                U.S. Army Enlisted Personnel\n                                sergeant major of the Army (E-9)              SMA\n                        command sergeant major (E-9)               CSM\n                                sergeant major (E-9)                      SGM\n                                          first sergeant (E-8)                              ISG\n                             master sergeant (E-8)                     MSG\n                                sergeant first class (E-7)                       SFC\n                                       staff sergeant (E-6)                           SSG\n                                sergeant (E-5)                            SGT\n                                corporal (E-4)                            CPL\n                                       specialist (E-4)                              SPC\n                                   private first class (E-3)                        PFC\n                                  private (E-2)                                 PV2\n                                   private (E-1)                              PVT\n                U.S. Navy and Coast Guard Enlisted Personnel\n                   U.S. Navy and Coast Guard enlisted personnel are identified by paygrade (rate) and occupational\n                   specialty (rating). These specialties and their combinations with rates are too numerous to list here. For\n                     ratings, see NIPRNET <http://www.navy.mil/navydata/nav_legacy.asp!id=259>. Rates are as follows:\n                             master chief petty officer of the Navy (E-9)       MCPON\n                             master chief petty officer of the Coast Guard (E-9)  MCPOCG\n                              fleet/force/command master chief petty officer (E-9)  FLTCM/FORCH/CHDCM\n                             master chief petty officer (E-9)              MCPO\n                                senior chief petty officer (E-8)                SCPO\n                                   chief petty officer (E-7)                   CPO\n                                 petty officer first class (E-6)                    POI\n                                 petty officer second class (E-5)                P02\n                                petty officer third class (E-4)                  P03\n                           seaman (E-3)                           SN\n                           seaman apprentice (E-2)                     SA\n                           seaman recruit (E-1)                           SR\n                 U.S. Air Force Enlisted Personnel\n                                   chief master sergeant of the Air Force (E-9)        CMSAF\n                        command chief master sergeant (E-9)          CCM\n                                          first sergeant (E-9)                    CM Sgt\n                                   chief master sergeant (E-9)               CMSgt\n                                          first sergeant (E-8)                             SMSgt\n                                 senior master sergeant (E-8)                 SM Sgt\n                                          first sergeant (E-7)                        MSgt\n                             master sergeant (E-7)                            MSgt\n                                   technical sergeant (E-6)                        TSgt\n                                      staff sergeant (E-5)                                  SSgt\n                                 senior airman (E-4)                               SrA\n                              airman first class (E-3)                       AIC\n                              airman (E-2)                           Amn\n                                   basic airman (E-1)                        AB\n\n\n\n\nt,NC.1 ASS ~  I I  )                                             18",
+  "tesseract_ocr": "JUMCIASS fl >\n\nCHAPTER 2\n\nchief warrant officer 3 (W-3) Cwo3\nchief warrant officer 2 (W-2) Cwo2\nwarrant officer | (W-1) Wo\nU.S. Army Enlisted Personnel\n\nsergeant major of the Army (E-9) SMA\ncommand sergeant major (E-9) CSM\nsergeant major (E-9) SGM\nfirst sergeant (E-8) ISG\nmaster sergeant (E-8) MSG\nsergeant first class (E-7) SFC\nstaff sergeant (E-6) SSG\nsergeant (E-5) SGT\ncorporal (E-4) CPL\nspecialist (E-4) SPC\nprivate first class (E-3) PFC\nprivate (E-2) PV2\nprivate (E-1) PYT\n\nU.S. Navy and Coast Guard Enlisted Personnel\n\nU.S. Navy and Coast Guard enlisted personnel are identified by paygrade (rate) and occupational\nspecialty (rating). These specialties and their combinations with rates are too numerous to list here. For\nratings, see NIPRNET <http://www.navy.mil/navydata/nav_legacy.asp?id=259>. Rates are as follows:\n\nmaster chief petty officer of the Navy (E-9) MCPON\nmaster chief petty officer of the Coast Guard (E-9) MCPOCG\nfleet/force/command master chief petty officer (E-9) FLTCM/FORCM/CMDCM\n\nmaster chief petty officer (E-9) MCPO\nsenior chief petty officer (E-8) SCPO\nchief petty officer (E-7) CPO\npetty officer first class (E-6) PO!\npetty officer second class (E-5) PO2\npetty officer third class (E-4) PO3\nseaman (E-3) SN\nseaman apprentice (E-2) SA\nseaman recruit (E-I) SR\n\nU.S. Air Force Enlisted Personnel\n\nchief master sergeant of the Air Force (E-9) CMSAF\ncommand chief master sergeant (E-9) ccm\nfirst sergeant (E-9) CMSgt\nchief master sergeant (E-9) CMSgt\nfirst sergeant (E-8) SMSgt\nsenior master sergeant (E-8) SMSgt\nfirst sergeant (E-7) MSgr\nmaster sergeant (E-7) MSgt\ntechnical sergeant (E-6) TSgr\nstaff sergeant (E-5) SSgt\nsenior airman (E-4) SrA\nairman first class (E-3) AIC\nairman (E-2) Amn\nbasic airman (E-1) AB\n\nLNCIASS FI > 18",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1739,
+    "total_tokens": 5066,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 275.3138427734375
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 27.34,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    31,
+    32,
+    33
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

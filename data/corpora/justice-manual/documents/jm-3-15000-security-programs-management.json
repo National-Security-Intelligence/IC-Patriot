@@ -1,0 +1,233 @@
+{
+  "id": "jm-3-15000-security-programs-management",
+  "title": "3-15.000 - Security Programs and Emergency Management",
+  "source_url": "https://www.justice.gov/jm/jm-3-15000-security-programs-management",
+  "retrieved_at_utc": "2026-11-10T00:54:07.457729+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "fe8ce8cfc2812b7f22649b3d82883a549c829b5b65b40c2d266b2c5b607a4717",
+  "raw_file": "raw/jm-3-15000-security-programs-management.html",
+  "http_last_modified": "Sun, 08 Nov 2026 04:37:04 GMT",
+  "sections": [
+    {
+      "heading": "3-15.000 - Security Programs and Emergency Management",
+      "section_id": "3-15.000",
+      "source_url": "https://www.justice.gov/jm/jm-3-15000-security-programs-management",
+      "blocks": [
+        "3-15.010\tIntroduction\n3-15.110\tPersonnel Security\n3-15.120\tInformation Security\n3-15.130\tEvidence in Criminal Matters and Cases\n3-15.140\tCommunications Security\n3-15.160\tReporting Security Incidents and Emergency Security Support\n3-15.170\tDeputation (Authorization to Carry Firearms)\n3-15.180\tOccupational Safety and Health Program\n3-15.190\tEmergency Management\n3-15.200\tDistrict Security Plan\n3-15.300\tSecurity Education and Awareness"
+      ],
+      "parent_section_heading": "3-15.000 - Security Programs and Emergency Management",
+      "source_update_notes": []
+    },
+    {
+      "heading": "3-15.010 - Introduction",
+      "section_id": "3-15.010",
+      "source_url": "https://www.justice.gov/jm/jm-3-15000-security-programs-management",
+      "blocks": [
+        "Security and emergency management programs effectively protect personnel, offices, and investigative and administrative information enable the United States Attorneys’ offices (USAOs) to accomplish their mission and goals. The active participation of senior management is critical to the success of these programs. Security and emergency management within USAOs comprises three distinct components: the Executive Office for United States Attorneys (EOUSA), the District Office Security Manager (DOSM), and the Security Working Group of the Attorney General’s Advisory Committee.",
+        "1. EOUSA provides the following support for USAO security programs: Policy and procedural assistance for the implementation of all security programs in accordance with applicable statutes and Executive and Departmental Orders to ensure the unique needs of each office are met. General and specialized security training for all personnel responsible for security-related duties. Budgetary and facilities management support to facilitate the design, procurement, and installation of all security-related equipments, services, and systems. A structured methodology for analyzing the overall security and emergency management practices of each USAO and determining office-unique requirements. Oversight to identify weaknesses, provide assistance and advice, ensure compliance with all national and Departmental security policies and regulations, and formulate constructive recommendations to improve the overall quality of security programs and support.\n2. Each United States Attorney appoints a DOSM, preferably a Supervisory Assistant United States Attorney, to manage all district security programs. As the principal security official for the office, the DOSM advises the United States Attorney on all security matters, and is assisted by other assigned individuals as required.",
+        "[updated February 2018]"
+      ],
+      "parent_section_heading": "3-15.010 - Introduction",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    },
+    {
+      "heading": "3-15.110 - Personnel Security",
+      "section_id": "3-15.110",
+      "source_url": "https://www.justice.gov/jm/jm-3-15000-security-programs-management",
+      "blocks": [
+        "1. Background Investigations. The residency requirement applies to all DOJ applicants, both U.S. citizens and non-U.S. citizens, whose job location is within the U.S.  DOJ positions require pre-appointment investigations be conducted on each applicant without an adverse impact on the applicant’s availability. It is recognized, however, that in unusual or emergency circumstances it may be necessary to fill these positions prior to the completion of the prerequisite investigation, at which time a pre-employment waiver must be requested.\n2. National Security Clearances. USAOs must contact the EOUSA Personnel Security team to request National Security Clearances when employees require access to National Security Information. SEMS verifies that the employee has the appropriate and favorably adjudicated investigation for the requested clearance. SEMS submits an electronic request to the Justice Management Division (JMD) Personnel Security Group (PERSG). PERSG reviews the request, and notifies SEMS Personnel Security team, and the SEMS Regional Security Program Manager, that the clearance request has been approved or denied.\n3. Homeland Security Presidential Directive-12 (HSPD-12): All DOJ federal employees and contractor employees working in DOJ space longer than 6 months are required to obtain a HSPD-12, Personal Identity Verification (PIV) Card. A favorably adjudicated National Agency Check with Inquiries (NACI) or equivalent in accordance with revised Federal Investigative Standards is the minimum investigation required for a final credentialing determination for a PIV Card.",
+        "[updated February 2018]"
+      ],
+      "parent_section_heading": "3-15.110 - Personnel Security",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    },
+    {
+      "heading": "3-15.120 - Information Security",
+      "section_id": "3-15.120",
+      "source_url": "https://www.justice.gov/jm/jm-3-15000-security-programs-management",
+      "blocks": [
+        "Information security involves the control and safeguarding of Limited Official Use (LOU) information and National Security information (NSI). Other departments and agencies entrust LOU information and NSI to the USAOs during investigations and litigation. It is important that USAOs protect LOU information and NSI, and any materials developed using such information, in the same manner as the originators. All LOU information and NSI must be protected to prevent disclosure to individuals not authorized access to the information.",
+        "1. Limited Official Use (Sensitive) Information. Departmental policy defines LOU information, also referred to as “sensitive,” and establishes procedures for its protection. LOU information includes, but is not limited to grand jury information, informant and witness information, investigative material, Federal tax and tax return information, Privacy Act information, and information that can cause risk to individuals or could be sold for profit.\n2. Tax Returns and Return Information. Tax returns and tax return information from any source is regarded as LOU information. Tax returns and return information received from the Internal Revenue Service, however, are further subject to the confidentiality and disclosure provisions of 26 U.S.C. §§ 6103(h)(tax administration), 6103(i)(federal laws not related to tax enforcement), and 6103(p)(safeguarding); the applicable Treasury regulations; and the IRS’s requirements for safeguarding federal tax information set forth in Publication 1075, Tax Information Security Guidelines for Federal, State and Local Agencies and its updates.",
+        "Questions regarding § 6103(h) regarding disclosures for tax administration should be directed to the Tax Division’s Southern Region, [see JM 6-1.130]. Questions regarding disclosures for federal law enforcement unrelated to tax administration should be directed to Policy & Statutory Enforcement Unit, Office of Enforcement Operations, Criminal Division [see JM 9–13.900]. Finally, for questions regarding the specific safeguarding requirements for returns and return information obtained directly or indirectly from the IRS, contact the appropriate office of your component.",
+        "1. Grand Jury Information.  Access to grand jury material shall be restricted to the Assistant United States Attorneys (AUSAs) assigned to the case and those personnel deemed necessary by the AUSA to carry out the official duties related to the grand jury activities.\n2. National Security (Classified) Information. NSI, which is also referred to as “classified information,” concerns national defense and foreign relations matters. National and Departmental policies prescribe requisite procedures for marking, handling, storing, and transmitting NSI. Refer to Paragraph 3-15.100 , for guidance on requesting national security clearances.",
+        "[updated February 2018]"
+      ],
+      "parent_section_heading": "3-15.120 - Information Security",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    },
+    {
+      "heading": "3-15.130 - Evidence in Criminal Matters and Cases",
+      "section_id": "3-15.130",
+      "source_url": "https://www.justice.gov/jm/jm-3-15000-security-programs-management",
+      "blocks": [
+        "United States Attorneys’ Offices (USAOs) should not take custody of physical evidence in criminal matters and cases unless required by law or the evidence is obtained by the mutual legal assistance channel. Evidence should remain in the custody of the investigating agency. When evidence is required in court, the investigating agency handling the case should retain custody of the evidence until it is introduced in court, at which point it becomes the responsibility of the United States Marshals Service (USMS), the clerk, and the court.",
+        "USAOs should coordinate with the USMS and the investigating agency regarding the storage of all physical evidence introduced in court, pending its formal disposition by court order. If the evidence is or contains drugs or drug paraphernalia, such evidence will remain in the custody of a federal agent assigned to the case, who will ensure the evidence is secured.",
+        "Documentary Evidence",
+        "Generally, the only occasions when physical evidence might be stored in the USAO are when documentary evidence, obtained by a grand jury subpoena, is delivered into the custody of the United States Attorney or when the United States Attorney’s Office receives evidence obtained through the mutual legal assistance channel. As long as such documentary evidence is needed, it should be kept under appropriate security arrangements. As soon as there is no further need for the evidence, the evidence should be disposed of in accordance with DOJ evidence destruction and retention policies or in the case of evidence obtained through the mutual legal assistance channel, the Criminal Division’s Office of International Affairs should be consulted before the destruction of any evidence.",
+        "If additional space is needed to store such evidence, the usual procedures for procurement of space should be followed.",
+        "Physical Evidence",
+        "USAOs may be authorized to store physical evidence under exceptional circumstances and for such short periods of time as necessary to present the evidence to the court or grand jury.",
+        "USAOs seeking to store physical evidence in their office space shall follow Department policies and procedures including those that provide that when storing physical evidence, the USAO is providing secure storage for, but is not assuming custody of, the physical evidence, which remains at all times in the custody of the investigating agency (except in the case of evidence obtained through the mutual legal assistance channel that was not delivered to an investigating agency).",
+        "Physical evidence does not include copies of digital evidence where the original evidence remains in the custody of the investigating agency.  However, prosecutors seeking to store copies of digital evidence should ensure that they do so in full compliance with applicable Department policies and procedures, and with awareness of the contents of the digital evidence and their sensitivity, if any.",
+        "Sensitive High-Risk Physical Evidence",
+        "USAO storage of sensitive high-risk physical evidence, such as weapons, drugs, cash, any offline cryptocurrency key or access device (i.e., “cold wallet”) in investigations involving cryptocurrency, jewelry, watches, precious stones, precious metals, negotiable instruments (certificates of deposit (CDs), stocks, bonds, stored value cards, traveler’s checks, cashier’s checks, personal checks), or any other dangerous or valuable items, is strongly discouraged. However, under exceptional circumstances, the Director of the Executive Office for United States Attorneys may approve the storage of sensitive high-risk physical evidence in accordance with applicable Department policies and procedures.",
+        "USAOs may not store explosives, high quantities of ammunition, incendiary devices, or hazardous chemicals under any circumstances.",
+        "[updated December 2024]"
+      ],
+      "parent_section_heading": "3-15.130 - Evidence in Criminal Matters and Cases",
+      "source_update_notes": [
+        "[updated December 2024]"
+      ]
+    },
+    {
+      "heading": "3-15.140 - Communications Security",
+      "section_id": "3-15.140",
+      "source_url": "https://www.justice.gov/jm/jm-3-15000-security-programs-management",
+      "blocks": [
+        "Communications security (COMSEC) involves the protection of voice, data, and facsimile signals during transmission. Rapidly advancing technology and the ease with which communications systems can be monitored and exploited by criminal elements or hostile intelligence services presents a serious challenge to the legal and law enforcement community.",
+        "Within each USAO, the DOSM oversees communications security and determines USAO requirements for secure telephone and facsimile equipment, and promotes the use of secure communications equipment among district personnel. The COMSEC Representatives are responsible for day-to-day management of secure communications equipment, maintaining required accounting records, and conducting periodic inventories of COMSEC equipment and material.",
+        "[updated February 2018"
+      ],
+      "parent_section_heading": "3-15.140 - Communications Security",
+      "source_update_notes": []
+    },
+    {
+      "heading": "3-15.160 - Reporting Security Incidents and Emergency Security Support",
+      "section_id": "3-15.160",
+      "source_url": "https://www.justice.gov/jm/jm-3-15000-security-programs-management",
+      "blocks": [
+        "The DOSM is responsible for immediately reporting to EOUSA any situation that: (1) involves possible or actual injury to employees, (2) results in loss of, or damage to, Government assets; or (3) affects or threatens the ability of a USAO to operate. Examples of reportable incidents include: threats to a USAO or its employees, regardless of whether the threat is related to the employees’ official duties; office break-ins; theft or loss of Government property; and discovery of computer viruses.",
+        "Security Incident Reports are submitted to report all other types of security-related incidents (e.g., bomb threats which do not directly involve a USAO, thefts of personal or Government property, disclosure of sensitive or classified information to unauthorized individuals, and discovery of computer viruses).",
+        "[updated February 2018]"
+      ],
+      "parent_section_heading": "3-15.160 - Reporting Security Incidents and Emergency Security Support",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    },
+    {
+      "heading": "3-15.170 - Deputation (Authorization to Carry Firearms)",
+      "section_id": "3-15.170",
+      "source_url": "https://www.justice.gov/jm/jm-3-15000-security-programs-management",
+      "blocks": [
+        "The Attorney General and the Deputy Attorney General, as delegated by the Attorney General, may, in appropriate cases, authorize the Director of the United States Marshals Service to deputize United States Attorney personnel on an individual basis as Special Deputy United States Marshals for the limited purpose of carrying firearms for self protection. Such deputations will enable them to possess and carry firearms without violating local, state, and federal laws which may restrict the possession or carrying of firearms. Such deputations expressly exclude law enforcement powers such as the power to arrest for violations of federal law and court-related duties of United States Marshals.",
+        "[updated February 2018]"
+      ],
+      "parent_section_heading": "3-15.170 - Deputation (Authorization to Carry Firearms)",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    },
+    {
+      "heading": "3-15.180 - Occupational Safety and Health Program",
+      "section_id": "3-15.180",
+      "source_url": "https://www.justice.gov/jm/jm-3-15000-security-programs-management",
+      "blocks": [
+        "The Director, EOUSA, has overall responsibility for implementing the Occupational Safety and Health Program in accordance with the Occupational Safety and Health Act of 1970 (29 U.S.C. 651 et seq.); Executive Order 12196, “Occupational Safety and Health Programs for Federal Employees”; 29 CFR §1960, et seq., “Basic Program Elements for Federal Employee Occupational Safety and Health Programs”; and Department of Justice Order 1779.2A, “Occupational Safety and Health Program.” The Director has designated the Assistant Director of the EOUSA Security Programs Staff as the Safety and Health Manager to administer the Occupational Safety and Health Program for EOUSA and the USAOs.",
+        "Each United States Attorney shall designate an individual to serve as the district Occupational Safety and Health Coordinator. The Coordinator is responsible for: arranging and participating in annual inspections of district offices; monitoring findings and reports of inspections to confirm that appropriate corrective measures are implemented; reporting to EOUSA any unsafe or unhealthful working conditions; displaying the Occupational Safety and Health Act poster; conducting investigations and maintaining records of employee or public injuries, property damage, and motor vehicle accidents; and an annual summary of occupational injuries, illnesses, accidents, and property damage.",
+        "[updated February 2018]"
+      ],
+      "parent_section_heading": "3-15.180 - Occupational Safety and Health Program",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    },
+    {
+      "heading": "3-15.190 - Emergency Management",
+      "section_id": "3-15.190",
+      "source_url": "https://www.justice.gov/jm/jm-3-15000-security-programs-management",
+      "blocks": [
+        "Emergency management within the USAOs involves efforts to respond to, mitigate the effects of, and recover from any hazards or emergencies that affects USAOs, their personnel, and their ability to carry out essential functions in the face of such emergencies.  The Security and Emergency Management Program assists USAOs through planning, training, and other assistance to maintain their preparedness against all hazards.  It also serves as the principal planner for EOUSA to address all hazards.",
+        "[updated February 2018]"
+      ],
+      "parent_section_heading": "3-15.190 - Emergency Management",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    },
+    {
+      "heading": "3-15.200 - District Security Plan",
+      "section_id": "3-15.200",
+      "source_url": "https://www.justice.gov/jm/jm-3-15000-security-programs-management",
+      "blocks": [
+        "Each USAO is required to develop a “District Security Plan,” which should be reviewed on an annual basis, updated as necessary, and made available to all district employees.",
+        "[updated February 2018]"
+      ],
+      "parent_section_heading": "3-15.200 - District Security Plan",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    },
+    {
+      "heading": "3-15.300 - Security Education and Awareness",
+      "section_id": "3-15.300",
+      "source_url": "https://www.justice.gov/jm/jm-3-15000-security-programs-management",
+      "blocks": [
+        "Regional Security Specialists, or RSSs, are senior security specialists working from selected host district offices under the direction of the Assistant Director through the program manager.  They provide support services to multiple districts to help ensure USAOs implement policy and program goals of the other SEMS programs.",
+        "[updated February 2018]"
+      ],
+      "parent_section_heading": "3-15.300 - Security Education and Awareness",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    }
+  ],
+  "outgoing_references": [
+    {
+      "text": "3-15.010",
+      "url": "https://www.justice.gov/jm/jm-3-15000-security-programs-management#3-15.010"
+    },
+    {
+      "text": "3-15.110",
+      "url": "https://www.justice.gov/jm/jm-3-15000-security-programs-management#3-15.110"
+    },
+    {
+      "text": "3-15.120",
+      "url": "https://www.justice.gov/jm/jm-3-15000-security-programs-management#3-15.120"
+    },
+    {
+      "text": "3-15.130",
+      "url": "https://www.justice.gov/jm/jm-3-15000-security-programs-management#3-15.130"
+    },
+    {
+      "text": "3-15.140",
+      "url": "https://www.justice.gov/jm/jm-3-15000-security-programs-management#3-15.140"
+    },
+    {
+      "text": "3-15.160",
+      "url": "https://www.justice.gov/jm/jm-3-15000-security-programs-management#3-15.160"
+    },
+    {
+      "text": "3-15.170",
+      "url": "https://www.justice.gov/jm/jm-3-15000-security-programs-management#3-15.170"
+    },
+    {
+      "text": "3-15.180",
+      "url": "https://www.justice.gov/jm/jm-3-15000-security-programs-management#3-15.180"
+    },
+    {
+      "text": "3-15.190",
+      "url": "https://www.justice.gov/jm/jm-3-15000-security-programs-management#3-15.190"
+    },
+    {
+      "text": "3-15.200",
+      "url": "https://www.justice.gov/jm/jm-3-15000-security-programs-management#3-15.200"
+    },
+    {
+      "text": "3-15.300",
+      "url": "https://www.justice.gov/jm/jm-3-15000-security-programs-management#3-15.300"
+    },
+    {
+      "text": "3-15.100",
+      "url": "https://www.justice.gov/jm/jm-3-15000-security-programs-management#3-15.100"
+    }
+  ],
+  "text": "3-15.000 - Security Programs and Emergency Management\n\n3-15.010\tIntroduction\n3-15.110\tPersonnel Security\n3-15.120\tInformation Security\n3-15.130\tEvidence in Criminal Matters and Cases\n3-15.140\tCommunications Security\n3-15.160\tReporting Security Incidents and Emergency Security Support\n3-15.170\tDeputation (Authorization to Carry Firearms)\n3-15.180\tOccupational Safety and Health Program\n3-15.190\tEmergency Management\n3-15.200\tDistrict Security Plan\n3-15.300\tSecurity Education and Awareness\n\n3-15.010 - Introduction\n\nSecurity and emergency management programs effectively protect personnel, offices, and investigative and administrative information enable the United States Attorneys’ offices (USAOs) to accomplish their mission and goals. The active participation of senior management is critical to the success of these programs. Security and emergency management within USAOs comprises three distinct components: the Executive Office for United States Attorneys (EOUSA), the District Office Security Manager (DOSM), and the Security Working Group of the Attorney General’s Advisory Committee.\n\n1. EOUSA provides the following support for USAO security programs: Policy and procedural assistance for the implementation of all security programs in accordance with applicable statutes and Executive and Departmental Orders to ensure the unique needs of each office are met. General and specialized security training for all personnel responsible for security-related duties. Budgetary and facilities management support to facilitate the design, procurement, and installation of all security-related equipments, services, and systems. A structured methodology for analyzing the overall security and emergency management practices of each USAO and determining office-unique requirements. Oversight to identify weaknesses, provide assistance and advice, ensure compliance with all national and Departmental security policies and regulations, and formulate constructive recommendations to improve the overall quality of security programs and support.\n2. Each United States Attorney appoints a DOSM, preferably a Supervisory Assistant United States Attorney, to manage all district security programs. As the principal security official for the office, the DOSM advises the United States Attorney on all security matters, and is assisted by other assigned individuals as required.\n\n[updated February 2018]\n\n3-15.110 - Personnel Security\n\n1. Background Investigations. The residency requirement applies to all DOJ applicants, both U.S. citizens and non-U.S. citizens, whose job location is within the U.S.  DOJ positions require pre-appointment investigations be conducted on each applicant without an adverse impact on the applicant’s availability. It is recognized, however, that in unusual or emergency circumstances it may be necessary to fill these positions prior to the completion of the prerequisite investigation, at which time a pre-employment waiver must be requested.\n2. National Security Clearances. USAOs must contact the EOUSA Personnel Security team to request National Security Clearances when employees require access to National Security Information. SEMS verifies that the employee has the appropriate and favorably adjudicated investigation for the requested clearance. SEMS submits an electronic request to the Justice Management Division (JMD) Personnel Security Group (PERSG). PERSG reviews the request, and notifies SEMS Personnel Security team, and the SEMS Regional Security Program Manager, that the clearance request has been approved or denied.\n3. Homeland Security Presidential Directive-12 (HSPD-12): All DOJ federal employees and contractor employees working in DOJ space longer than 6 months are required to obtain a HSPD-12, Personal Identity Verification (PIV) Card. A favorably adjudicated National Agency Check with Inquiries (NACI) or equivalent in accordance with revised Federal Investigative Standards is the minimum investigation required for a final credentialing determination for a PIV Card.\n\n[updated February 2018]\n\n3-15.120 - Information Security\n\nInformation security involves the control and safeguarding of Limited Official Use (LOU) information and National Security information (NSI). Other departments and agencies entrust LOU information and NSI to the USAOs during investigations and litigation. It is important that USAOs protect LOU information and NSI, and any materials developed using such information, in the same manner as the originators. All LOU information and NSI must be protected to prevent disclosure to individuals not authorized access to the information.\n\n1. Limited Official Use (Sensitive) Information. Departmental policy defines LOU information, also referred to as “sensitive,” and establishes procedures for its protection. LOU information includes, but is not limited to grand jury information, informant and witness information, investigative material, Federal tax and tax return information, Privacy Act information, and information that can cause risk to individuals or could be sold for profit.\n2. Tax Returns and Return Information. Tax returns and tax return information from any source is regarded as LOU information. Tax returns and return information received from the Internal Revenue Service, however, are further subject to the confidentiality and disclosure provisions of 26 U.S.C. §§ 6103(h)(tax administration), 6103(i)(federal laws not related to tax enforcement), and 6103(p)(safeguarding); the applicable Treasury regulations; and the IRS’s requirements for safeguarding federal tax information set forth in Publication 1075, Tax Information Security Guidelines for Federal, State and Local Agencies and its updates.\n\nQuestions regarding § 6103(h) regarding disclosures for tax administration should be directed to the Tax Division’s Southern Region, [see JM 6-1.130]. Questions regarding disclosures for federal law enforcement unrelated to tax administration should be directed to Policy & Statutory Enforcement Unit, Office of Enforcement Operations, Criminal Division [see JM 9–13.900]. Finally, for questions regarding the specific safeguarding requirements for returns and return information obtained directly or indirectly from the IRS, contact the appropriate office of your component.\n\n1. Grand Jury Information.  Access to grand jury material shall be restricted to the Assistant United States Attorneys (AUSAs) assigned to the case and those personnel deemed necessary by the AUSA to carry out the official duties related to the grand jury activities.\n2. National Security (Classified) Information. NSI, which is also referred to as “classified information,” concerns national defense and foreign relations matters. National and Departmental policies prescribe requisite procedures for marking, handling, storing, and transmitting NSI. Refer to Paragraph 3-15.100 , for guidance on requesting national security clearances.\n\n[updated February 2018]\n\n3-15.130 - Evidence in Criminal Matters and Cases\n\nUnited States Attorneys’ Offices (USAOs) should not take custody of physical evidence in criminal matters and cases unless required by law or the evidence is obtained by the mutual legal assistance channel. Evidence should remain in the custody of the investigating agency. When evidence is required in court, the investigating agency handling the case should retain custody of the evidence until it is introduced in court, at which point it becomes the responsibility of the United States Marshals Service (USMS), the clerk, and the court.\n\nUSAOs should coordinate with the USMS and the investigating agency regarding the storage of all physical evidence introduced in court, pending its formal disposition by court order. If the evidence is or contains drugs or drug paraphernalia, such evidence will remain in the custody of a federal agent assigned to the case, who will ensure the evidence is secured.\n\nDocumentary Evidence\n\nGenerally, the only occasions when physical evidence might be stored in the USAO are when documentary evidence, obtained by a grand jury subpoena, is delivered into the custody of the United States Attorney or when the United States Attorney’s Office receives evidence obtained through the mutual legal assistance channel. As long as such documentary evidence is needed, it should be kept under appropriate security arrangements. As soon as there is no further need for the evidence, the evidence should be disposed of in accordance with DOJ evidence destruction and retention policies or in the case of evidence obtained through the mutual legal assistance channel, the Criminal Division’s Office of International Affairs should be consulted before the destruction of any evidence.\n\nIf additional space is needed to store such evidence, the usual procedures for procurement of space should be followed.\n\nPhysical Evidence\n\nUSAOs may be authorized to store physical evidence under exceptional circumstances and for such short periods of time as necessary to present the evidence to the court or grand jury.\n\nUSAOs seeking to store physical evidence in their office space shall follow Department policies and procedures including those that provide that when storing physical evidence, the USAO is providing secure storage for, but is not assuming custody of, the physical evidence, which remains at all times in the custody of the investigating agency (except in the case of evidence obtained through the mutual legal assistance channel that was not delivered to an investigating agency).\n\nPhysical evidence does not include copies of digital evidence where the original evidence remains in the custody of the investigating agency.  However, prosecutors seeking to store copies of digital evidence should ensure that they do so in full compliance with applicable Department policies and procedures, and with awareness of the contents of the digital evidence and their sensitivity, if any.\n\nSensitive High-Risk Physical Evidence\n\nUSAO storage of sensitive high-risk physical evidence, such as weapons, drugs, cash, any offline cryptocurrency key or access device (i.e., “cold wallet”) in investigations involving cryptocurrency, jewelry, watches, precious stones, precious metals, negotiable instruments (certificates of deposit (CDs), stocks, bonds, stored value cards, traveler’s checks, cashier’s checks, personal checks), or any other dangerous or valuable items, is strongly discouraged. However, under exceptional circumstances, the Director of the Executive Office for United States Attorneys may approve the storage of sensitive high-risk physical evidence in accordance with applicable Department policies and procedures.\n\nUSAOs may not store explosives, high quantities of ammunition, incendiary devices, or hazardous chemicals under any circumstances.\n\n[updated December 2024]\n\n3-15.140 - Communications Security\n\nCommunications security (COMSEC) involves the protection of voice, data, and facsimile signals during transmission. Rapidly advancing technology and the ease with which communications systems can be monitored and exploited by criminal elements or hostile intelligence services presents a serious challenge to the legal and law enforcement community.\n\nWithin each USAO, the DOSM oversees communications security and determines USAO requirements for secure telephone and facsimile equipment, and promotes the use of secure communications equipment among district personnel. The COMSEC Representatives are responsible for day-to-day management of secure communications equipment, maintaining required accounting records, and conducting periodic inventories of COMSEC equipment and material.\n\n[updated February 2018\n\n3-15.160 - Reporting Security Incidents and Emergency Security Support\n\nThe DOSM is responsible for immediately reporting to EOUSA any situation that: (1) involves possible or actual injury to employees, (2) results in loss of, or damage to, Government assets; or (3) affects or threatens the ability of a USAO to operate. Examples of reportable incidents include: threats to a USAO or its employees, regardless of whether the threat is related to the employees’ official duties; office break-ins; theft or loss of Government property; and discovery of computer viruses.\n\nSecurity Incident Reports are submitted to report all other types of security-related incidents (e.g., bomb threats which do not directly involve a USAO, thefts of personal or Government property, disclosure of sensitive or classified information to unauthorized individuals, and discovery of computer viruses).\n\n[updated February 2018]\n\n3-15.170 - Deputation (Authorization to Carry Firearms)\n\nThe Attorney General and the Deputy Attorney General, as delegated by the Attorney General, may, in appropriate cases, authorize the Director of the United States Marshals Service to deputize United States Attorney personnel on an individual basis as Special Deputy United States Marshals for the limited purpose of carrying firearms for self protection. Such deputations will enable them to possess and carry firearms without violating local, state, and federal laws which may restrict the possession or carrying of firearms. Such deputations expressly exclude law enforcement powers such as the power to arrest for violations of federal law and court-related duties of United States Marshals.\n\n[updated February 2018]\n\n3-15.180 - Occupational Safety and Health Program\n\nThe Director, EOUSA, has overall responsibility for implementing the Occupational Safety and Health Program in accordance with the Occupational Safety and Health Act of 1970 (29 U.S.C. 651 et seq.); Executive Order 12196, “Occupational Safety and Health Programs for Federal Employees”; 29 CFR §1960, et seq., “Basic Program Elements for Federal Employee Occupational Safety and Health Programs”; and Department of Justice Order 1779.2A, “Occupational Safety and Health Program.” The Director has designated the Assistant Director of the EOUSA Security Programs Staff as the Safety and Health Manager to administer the Occupational Safety and Health Program for EOUSA and the USAOs.\n\nEach United States Attorney shall designate an individual to serve as the district Occupational Safety and Health Coordinator. The Coordinator is responsible for: arranging and participating in annual inspections of district offices; monitoring findings and reports of inspections to confirm that appropriate corrective measures are implemented; reporting to EOUSA any unsafe or unhealthful working conditions; displaying the Occupational Safety and Health Act poster; conducting investigations and maintaining records of employee or public injuries, property damage, and motor vehicle accidents; and an annual summary of occupational injuries, illnesses, accidents, and property damage.\n\n[updated February 2018]\n\n3-15.190 - Emergency Management\n\nEmergency management within the USAOs involves efforts to respond to, mitigate the effects of, and recover from any hazards or emergencies that affects USAOs, their personnel, and their ability to carry out essential functions in the face of such emergencies.  The Security and Emergency Management Program assists USAOs through planning, training, and other assistance to maintain their preparedness against all hazards.  It also serves as the principal planner for EOUSA to address all hazards.\n\n[updated February 2018]\n\n3-15.200 - District Security Plan\n\nEach USAO is required to develop a “District Security Plan,” which should be reviewed on an annual basis, updated as necessary, and made available to all district employees.\n\n[updated February 2018]\n\n3-15.300 - Security Education and Awareness\n\nRegional Security Specialists, or RSSs, are senior security specialists working from selected host district offices under the direction of the Assistant Director through the program manager.  They provide support services to multiple districts to help ensure USAOs implement policy and program goals of the other SEMS programs.\n\n[updated February 2018]"
+}

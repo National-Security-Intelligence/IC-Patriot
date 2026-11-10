@@ -1,0 +1,402 @@
+{
+  "source_file": "data/sources/dia-style-manual/DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "total_pages": 237,
+  "extracted_pages": 237,
+  "missing_pages": [],
+  "words": 77966,
+  "vision_proofread_pages": [
+    11,
+    16,
+    21,
+    26,
+    30,
+    37,
+    39,
+    45,
+    48,
+    50,
+    51,
+    54,
+    56,
+    58,
+    60,
+    61,
+    62,
+    63,
+    64,
+    75,
+    76,
+    84,
+    85,
+    90,
+    92,
+    94,
+    96,
+    97,
+    98,
+    102,
+    104,
+    105,
+    106,
+    114,
+    115,
+    120,
+    122,
+    124,
+    126,
+    129,
+    137,
+    138,
+    139,
+    141,
+    142,
+    148,
+    149,
+    150,
+    152,
+    155,
+    157,
+    162,
+    172,
+    174,
+    176,
+    177,
+    178,
+    179,
+    182,
+    185,
+    186,
+    187,
+    189,
+    190,
+    194,
+    195,
+    197,
+    199,
+    200,
+    203,
+    204,
+    205,
+    206,
+    209,
+    210,
+    214,
+    216,
+    217,
+    218,
+    219,
+    221,
+    222,
+    224,
+    225,
+    226,
+    227,
+    229,
+    230,
+    231
+  ],
+  "vision_proofread_corrections": 73,
+  "direct_visual_corrections": 8,
+  "pages_with_flags": {
+    "7": [
+      "tesseract_disagreement"
+    ],
+    "8": [
+      "tesseract_disagreement"
+    ],
+    "9": [
+      "tesseract_disagreement"
+    ],
+    "10": [
+      "tesseract_disagreement"
+    ],
+    "11": [
+      "embedded_disagreement",
+      "tesseract_disagreement"
+    ],
+    "12": [
+      "tesseract_disagreement"
+    ],
+    "13": [
+      "illegible_text"
+    ],
+    "15": [
+      "illegible_text"
+    ],
+    "16": [
+      "ocr_consensus_difference"
+    ],
+    "21": [
+      "ocr_consensus_difference"
+    ],
+    "23": [
+      "illegible_text"
+    ],
+    "26": [
+      "ocr_consensus_difference"
+    ],
+    "30": [
+      "embedded_disagreement",
+      "ocr_consensus_difference"
+    ],
+    "37": [
+      "ocr_consensus_difference"
+    ],
+    "39": [
+      "ocr_consensus_difference"
+    ],
+    "40": [
+      "illegible_text"
+    ],
+    "41": [
+      "illegible_text"
+    ],
+    "42": [
+      "illegible_text"
+    ],
+    "45": [
+      "ocr_consensus_difference"
+    ],
+    "48": [
+      "ocr_consensus_difference"
+    ],
+    "51": [
+      "ocr_consensus_difference"
+    ],
+    "54": [
+      "ocr_consensus_difference"
+    ],
+    "56": [
+      "ocr_consensus_difference"
+    ],
+    "58": [
+      "ocr_consensus_difference"
+    ],
+    "60": [
+      "ocr_consensus_difference"
+    ],
+    "61": [
+      "illegible_text",
+      "proofread_uncertainty",
+      "ocr_consensus_difference"
+    ],
+    "62": [
+      "illegible_text",
+      "proofread_uncertainty",
+      "ocr_consensus_difference"
+    ],
+    "63": [
+      "illegible_text",
+      "proofread_uncertainty",
+      "ocr_consensus_difference"
+    ],
+    "64": [
+      "illegible_text",
+      "ocr_consensus_difference"
+    ],
+    "65": [
+      "illegible_text"
+    ],
+    "66": [
+      "illegible_text"
+    ],
+    "69": [
+      "illegible_text"
+    ],
+    "71": [
+      "illegible_text"
+    ],
+    "75": [
+      "ocr_consensus_difference"
+    ],
+    "76": [
+      "illegible_text",
+      "ocr_consensus_difference"
+    ],
+    "77": [
+      "illegible_text"
+    ],
+    "78": [
+      "illegible_text"
+    ],
+    "84": [
+      "proofread_uncertainty",
+      "ocr_consensus_difference"
+    ],
+    "85": [
+      "illegible_text",
+      "proofread_uncertainty"
+    ],
+    "86": [
+      "illegible_text"
+    ],
+    "87": [
+      "illegible_text"
+    ],
+    "90": [
+      "proofread_uncertainty"
+    ],
+    "92": [
+      "proofread_uncertainty",
+      "ocr_consensus_difference"
+    ],
+    "94": [
+      "proofread_uncertainty",
+      "ocr_consensus_difference"
+    ],
+    "96": [
+      "proofread_uncertainty",
+      "ocr_consensus_difference"
+    ],
+    "97": [
+      "ocr_consensus_difference"
+    ],
+    "98": [
+      "ocr_consensus_difference"
+    ],
+    "102": [
+      "ocr_consensus_difference"
+    ],
+    "104": [
+      "ocr_consensus_difference"
+    ],
+    "105": [
+      "ocr_consensus_difference"
+    ],
+    "106": [
+      "ocr_consensus_difference"
+    ],
+    "114": [
+      "ocr_consensus_difference"
+    ],
+    "115": [
+      "ocr_consensus_difference"
+    ],
+    "120": [
+      "ocr_consensus_difference"
+    ],
+    "122": [
+      "ocr_consensus_difference"
+    ],
+    "124": [
+      "unapplied_proofread_suggestions",
+      "ocr_consensus_difference"
+    ],
+    "126": [
+      "unapplied_proofread_suggestions",
+      "ocr_consensus_difference"
+    ],
+    "129": [
+      "ocr_consensus_difference"
+    ],
+    "133": [
+      "illegible_text"
+    ],
+    "135": [
+      "illegible_text"
+    ],
+    "137": [
+      "ocr_consensus_difference"
+    ],
+    "138": [
+      "ocr_consensus_difference"
+    ],
+    "139": [
+      "ocr_consensus_difference"
+    ],
+    "141": [
+      "ocr_consensus_difference"
+    ],
+    "142": [
+      "ocr_consensus_difference"
+    ],
+    "148": [
+      "ocr_consensus_difference"
+    ],
+    "149": [
+      "unapplied_proofread_suggestions",
+      "ocr_consensus_difference"
+    ],
+    "155": [
+      "unapplied_proofread_suggestions",
+      "ocr_consensus_difference"
+    ],
+    "157": [
+      "ocr_consensus_difference"
+    ],
+    "159": [
+      "illegible_text"
+    ],
+    "160": [
+      "illegible_text"
+    ],
+    "172": [
+      "ocr_consensus_difference"
+    ],
+    "176": [
+      "embedded_disagreement"
+    ],
+    "186": [
+      "unapplied_proofread_suggestions",
+      "ocr_consensus_difference"
+    ],
+    "190": [
+      "ocr_consensus_difference"
+    ],
+    "194": [
+      "unapplied_proofread_suggestions",
+      "ocr_consensus_difference"
+    ],
+    "199": [
+      "unapplied_proofread_suggestions"
+    ],
+    "200": [
+      "embedded_disagreement"
+    ],
+    "203": [
+      "ocr_consensus_difference"
+    ],
+    "217": [
+      "ocr_consensus_difference"
+    ],
+    "218": [
+      "proofread_uncertainty"
+    ],
+    "219": [
+      "proofread_uncertainty",
+      "unapplied_proofread_suggestions",
+      "ocr_consensus_difference"
+    ],
+    "221": [
+      "proofread_uncertainty",
+      "unapplied_proofread_suggestions",
+      "ocr_consensus_difference"
+    ],
+    "224": [
+      "unapplied_proofread_suggestions",
+      "ocr_consensus_difference"
+    ],
+    "225": [
+      "unapplied_proofread_suggestions",
+      "ocr_consensus_difference"
+    ],
+    "229": [
+      "ocr_consensus_difference"
+    ],
+    "230": [
+      "ocr_consensus_difference"
+    ],
+    "231": [
+      "ocr_consensus_difference"
+    ],
+    "233": [
+      "illegible_text"
+    ],
+    "236": [
+      "blank_page"
+    ]
+  },
+  "all_pages_require_review": true,
+  "note": "OCR agreement is a diagnostic, not a correctness or reading-order guarantee. manual.txt omits only the three release-document pages; covers, spelling lists, and appendix remain. Corpus rows are raw text for review, not instruction/answer examples."
+}

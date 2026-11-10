@@ -1,0 +1,58 @@
+{
+  "pdf_page": 2,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "1. Top-left circular seal: \"DEPARTMENT OF DEFENSE / UNITED STATES OF AMERICA\"\n2. Top-center header: \"DEFENSE INTELLIGENCE AGENCY\" / \"WASHINGTON, D.C. 20340-5100\"\n3. Top-right circular seal: \"DEFENSE INTELLIGENCE AGENCY / UNITED STATES OF AMERICA\"\n4. Left reference line: \"U-17-1066/FAC-2A1 (FOIA)\"\n5. Right date line: \"FEB 02 2017\"\n6. Body paragraph 1: \"This responds to your Freedom of Information Act (FOIA) request...\"\n7. Body paragraph 2: \"A search of DIA's systems of records located one document (234 pages)...\"\n8. Body paragraph 3: \"Upon review, I have determined that some portions...\"\n9. Body paragraph 4: \"If you are not satisfied with my response to your request...\"\n10. Body paragraph 5: \"Additionally, you may contact the Office of Government Information Services (OGIS)...\"\n11. Address block: \"Office of Government Information Services / National Archives and Records Administration / 8601 Adelphi Road-OGIS / College Park, MD 20740-6001\"",
+  "text": "DEPARTMENT OF DEFENSE\nUNITED STATES OF AMERICA\n\nDEFENSE INTELLIGENCE AGENCY\nWASHINGTON, D.C. 20340-5100\n\nDEFENSE INTELLIGENCE AGENCY\nUNITED STATES OF AMERICA\n\nU-17-1066/FAC-2A1 (FOIA)\n\nFEB 02 2017\n\nThis responds to your Freedom of Information Act (FOIA) request, dated June 20, 2014, that you submitted to the Defense Intelligence Agency (DIA) for information concerning a copy of the Defense Intelligence Agency Style Manual. I apologize for the delay in responding to your request. DIA continues its efforts to eliminate the large backlog of pending FOIA requests. In order to properly respond, it was necessary to consult with another office within the agency.\n\nA search of DIA's systems of records located one document (234 pages) responsive to your request.\n\nUpon review, I have determined that some portions of the one document (234 pages) must be withheld in part from disclosure pursuant to the FOIA. The withheld portions are exempt from release pursuant to Exemptions 3 of the FOIA, 5 U.S.C. § 552 (b)(3). Exemption 3 applies to information specifically exempted by a statute establishing particular criteria for withholding. The applicable statute is 10 U.S.C. § 424. Statute 10 U.S.C. § 424 protects the identity of DIA employees, the organizational structure of the agency, and any function of DIA\n\nIf you are not satisfied with my response to your request, you may contact the DIA FOIA Requester Service Center, as well as our FOIA Public Liaison at 301-394-5587.\n\nAdditionally, you may contact the Office of Government Information Services (OGIS) at the National Archives and Records Administration to inquire about the FOIA mediation services they offer. You may contact OGIS by email at ogis@nara.gov; telephone at 202-741-5770, toll free at 1-877-684-6448 or facsimile at 202-741-5769; or you may mail them at the following address:\n\nOffice of Government Information Services\nNational Archives and Records Administration\n8601 Adelphi Road-OGIS\nCollege Park, MD 20740-6001",
+  "word_count": 329,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 315,
+      "token_recall": 0.9873015873015873,
+      "token_precision": 0.9452887537993921,
+      "missing_tokens": {
+        "2al": 1,
+        "0": 1,
+        "2": 1,
+        "ofdia": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 316,
+      "token_recall": 0.9936708860759493,
+      "token_precision": 0.9544072948328267,
+      "missing_tokens": {
+        "0": 1,
+        "2": 1
+      }
+    }
+  },
+  "embedded_ocr": "DEFENSE INTELLIGENCE AGENCY\n\n                          WASHINGTON, D.C. 20340-5100\n\n\nU-17-1066/FAC-2Al (FOIA)                            FEB 0 2 2017\n\n\n\n\n\n   This responds to your Freedom of Information Act (FOIA) request, dated June 20, 2014, that\nyou submitted to the Defense Intelligence Agency (DIA) for information concerning a copy of\nthe Defense Intelligence Agency Style Manual.  I apologize for the delay in responding to your\nrequest. DIA continues its efforts to eliminate the large backlog of pending FOIA requests.  In\norder to properly respond, it was necessary to consult with another office within the agency.\n\n  A search ofDIA's systems of records located one document (234 pages) responsive to your\nrequest.\n\n   Upon review, I have determined that some portions of the one document (234 pages) must be\nwithheld in part from disclosure pursuant to the FOIA. The withheld portions are exempt from\nrelease pursuant to Exemptions 3 of the FOIA, 5 U.S.C. § 552 (b)(3). Exemption 3 applies to\ninformation specifically exempted by a statute establishing particular criteria for withholding.\nThe applicable statute is 10 U.S.C. § 424. Statute 10 U.S.C. § 424 protects the identity of DIA\nemployees, the organizational structure of the agency, and any function of DIA\n\n    If you are not satisfied with my response to your request, you may contact the DIA FOIA\nRequester Service Center, as well as our FOIA Public Liaison at 301-394-5587.\n\n    Additionally, you may contact the Office of Government Information Services (OGIS) at the\nNational Archives and Records Administration to inquire about the FOIA mediation services\nthey offer. You may contact OGIS by email at ogis@nara.gov; telephone at 202-741-5770, toll\nfree at 1-877-684-6448 or facsimile at 202-741-5769; or you may mail them at the following\naddress:\n\n       Office of Government Information Services\n       National Archives and Records Administration\n       8601 Adelphi Road-OGIS\n       College Park, MD 20740-6001",
+  "tesseract_ocr": "DEFENSE INTELLIGENCE AGENCY\n\nWASHINGTON, D.C. 20340-5100\n\nU-17-1066/FAC-2A1 (FOIA) FEB 0 2 2017\n\nThis responds to your Freedom of Information Act (FOIA) request, dated June 20, 2014, that\nyou submitted to the Defense Intelligence Agency (DIA) for information concerning a copy of\nthe Defense Intelligence Agency Style Manual. I apologize for the delay in responding to your\nrequest. DIA continues its efforts to eliminate the large backlog of pending FOIA requests. In\norder to properly respond, it was necessary to consult with another office within the agency.\n\nA search of DIA’s systems of records located one document (234 pages) responsive to your\nrequest.\n\nUpon review, I have determined that some portions of the one document (234 pages) must be\nwithheld in part from disclosure pursuant to the FOIA. The withheld portions are exempt from\nrelease pursuant to Exemptions 3 of the FOIA, 5 U.S.C. § 552 (b)(3). Exemption 3 applies to\ninformation specifically exempted by a statute establishing particular criteria for withholding.\nThe applicable statute is 10 U.S.C. § 424. Statute 10 U.S.C. § 424 protects the identity of DIA\nemployees, the organizational structure of the agency, and any function of DIA\n\nIf you are not satisfied with my response to your request, you may contact the DIA FOIA\nRequester Service Center, as well as our FOIA Public Liaison at 301-394-5587.\n\nAdditionally, you may contact the Office of Government Information Services (OGIS) at the\nNational Archives and Records Administration to inquire about the FOIA mediation services\nthey offer. You may contact OGIS by email at ogis@nara.gov; telephone at 202-741-5770, toll\nfree at 1-877-684-6448 or facsimile at 202-741-5769; or you may mail them at the following\naddress:\n\nOffice of Government Information Services\nNational Archives and Records Administration\n8601 Adelphi Road-OGIS\n\nCollege Park, MD 20740-6001",
+  "layout_usage": {
+    "prompt_tokens": 1103,
+    "completion_tokens": 264,
+    "total_tokens": 1367,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "neurons": 58.88182067871094
+  },
+  "transcription_usage": {
+    "prompt_tokens": 1510,
+    "completion_tokens": 488,
+    "total_tokens": 1998,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 89.28655242919922
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 8.67,
+  "ocr_consensus_missing_tokens": {}
+}

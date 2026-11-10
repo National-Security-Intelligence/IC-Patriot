@@ -1,0 +1,397 @@
+{
+  "id": "jm-9-61000-crimes-involving-property",
+  "title": "9-61.000 - Crimes Involving Property",
+  "source_url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property",
+  "retrieved_at_utc": "2026-11-10T00:54:33.125384+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "653f9f947d617a925a65fa4795f7c010addaaee7480ec2daba820d66159052cc",
+  "raw_file": "raw/jm-9-61000-crimes-involving-property.html",
+  "http_last_modified": "Mon, 09 Nov 2026 01:52:38 GMT",
+  "sections": [
+    {
+      "heading": "9-61.000 - Crimes Involving Property",
+      "section_id": "9-61.000",
+      "source_url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property",
+      "blocks": [
+        "9-61.010\tIntroduction\n9-61.100\tMotor Vehicle and Aircraft Theft—18 U.S.C. § § 2311-2313\n9-61.111\tMotor Vehicle and Aircraft Theft—Prosecution Policy\n9-61.112\tMotor Vehicle and Aircraft Theft—Prosecution Policy\n9-61.113\tMotor Vehicle and Aircraft Theft—Prosecution Policy\n9-61.114\tMotor Vehicle and Aircraft Theft—Notification Requirements\n9-61.200\tNational Stolen Property Act—18 U.S.C. §  2311, 2314, and 2315\n9-61.210\tNational Stolen Property Act—Prosecution Policy\n9-61.244\tNational Stolen Property Act—Securities\n9-61.300\tTheft From Interstate Shipment—18 U.S.C. §  659\n9-61.400\tFencing—Prosecution Policy\n9-61.500\tCounterfeiting and Forging of State and Corporate Securities—18 U.S.C. § 513\n9-61.510\tCounterfeiting and Forging Securities—Prosecution Policy\n9-61.600\tBank Robbery and Bank Larceny—18 U.S.C. 2113\n9-61.601\tBank Robbery—Disclosure of Information\n9-61.610\tBank Robbery—Prosecution Policy\n9-61.670\tBank Extortion—Charging Policy\n9-61.700\tMotor Vehicle Theft Prevention Statutes\n9-61.710\tMotor Vehicle Theft Prevention Offenses—Policy Considerations\n"
+      ],
+      "parent_section_heading": "9-61.000 - Crimes Involving Property",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-61.010 - Introduction",
+      "section_id": "9-61.010",
+      "source_url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property",
+      "blocks": [
+        "This chapter focuses on the law and policy relating to the investigation and prosecution of motor vehicle theft, stolen property offenses, thefts from interstate shipments, fencing, counterfeiting and forging of state and corporate securities, and bank robbery. The Violent Crime and Racketeering Section of the Criminal Division has supervisory authority over bank robbery.",
+        "[updated April 2022]"
+      ],
+      "parent_section_heading": "9-61.010 - Introduction",
+      "source_update_notes": [
+        "[updated April 2022]"
+      ]
+    },
+    {
+      "heading": "9-61.100 - Motor Vehicle and Aircraft Theft—18 U.S.C. § § 2311-2313",
+      "section_id": "9-61.100",
+      "source_url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property",
+      "blocks": [
+        "Title 18 U.S.C. § 2312 makes it an offense to transport in interstate or foreign commerce a motor vehicle or aircraft, knowing it to have been stolen. The receipt, possession, sale, or disposition of a motor vehicle or aircraft which crossed a state or United States boundary after being stolen, with knowledge of its stolen character is an offense punishable in 18 U.S.C. § 2313.",
+        "Federal criminal jurisdiction also extends to a variety of other motor vehicle theft related activities. These include altering, removing or obliterating motor vehicle identification numbers, (18 U.S.C. §  511), trafficking in motor vehicles or motor vehicle parts with altered, removed or obliterated identification numbers (18 U.S.C. §  2321); and the exportation or importation of stolen motor vehicles, off-highway equipment, vessels and aircraft (18 U.S.C. § 553). See JM 9-61.700 .",
+        "The Federal Bureau of Investigation has investigatory responsibility for auto theft and aircraft theft-related offenses, including violations of 18 U.S.C. §§ 511, 553, 2312, 2313, and 2321.",
+        "[updated January 2020]"
+      ],
+      "parent_section_heading": "9-61.100 - Motor Vehicle and Aircraft Theft—18 U.S.C. § § 2311-2313",
+      "source_update_notes": [
+        "[updated January 2020]"
+      ]
+    },
+    {
+      "heading": "9-61.111 - Motor Vehicle and Aircraft Theft—Prosecution Policy",
+      "section_id": "9-61.111",
+      "source_url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property",
+      "blocks": [
+        "Consistent with available resources, organized ring cases and multi-theft operations of motor vehicles involving an interstate or foreign aspect should be Federally investigated and prosecuted. To the extent possible, the investigation and prosecution of this type of professional criminal activity should be conducted in coordination and cooperation with State and local authorities. If the State or local authorities are unable to prosecute the jointly investigated cases, Federal prosecution should be undertaken insofar as is consistent with available resources.",
+        "[cited in JM 9-61.710 ]"
+      ],
+      "parent_section_heading": "9-61.111 - Motor Vehicle and Aircraft Theft—Prosecution Policy",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-61.112 - Motor Vehicle and Aircraft Theft—Prosecution Policy",
+      "section_id": "9-61.112",
+      "source_url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property",
+      "blocks": [
+        "Except as precluded by JM 9-61.113 , individual interstate and foreign motor vehicle theft cases involving exceptional circumstances may be considered for Federal prosecution if the local or State authorities are justifiably unable to institute a successful prosecution. Because of various other Federal prosecutive priorities, only a portion of the individual theft cases involving exceptional circumstances will qualify for Federal prosecution. In determining whether \"exceptional circumstances\" justifying Federal prosecution are present, the following examples may be considered illustrative but not exhaustive:",
+        "1. The stolen vehicle is used in the commission of a separate felony for which punishment in the local courts would be expected to be less than for the Dyer Act offense;\n2. The stolen vehicle is demolished, sold, transported or exported to a foreign country, heavily stripped or grossly misused;\n3. An individual steals more than one vehicle in such a manner as to form a pattern of conduct; and\n4. The stolen vehicle is a heavy commercial vehicle or construction or farming equipment, such as a tractor truck, a farm tractor or a bulldozer.",
+        "In addition to the above exceptional circumstances, because of an aircraft's normally large monetary value and its ability to be used to commit other serious Federal criminal offenses, such as drug smuggling, each interstate or foreign transportation of a stolen aircraft should be judged for possible Federal prosecution based on its own individual prosecutive merits.",
+        "[cited in JM 9-61.114 ]"
+      ],
+      "parent_section_heading": "9-61.112 - Motor Vehicle and Aircraft Theft—Prosecution Policy",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-61.113 - Motor Vehicle and Aircraft Theft—Prosecution Policy",
+      "section_id": "9-61.113",
+      "source_url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property",
+      "blocks": [
+        "Except in situations where 18 U.S.C. § 5001 (surrender of youthful offenders to State authorities) is to be utilized or there are indications that organized ring activity may be involved, Federal process should not be filed against an individual, regardless of local prosecutive decisions, in the following instances where a stolen motor vehicle has been transported in interstate or foreign commerce:",
+        "1. Cases involving joy-riding;\n2. Cases in which the individual to be charged is a juvenile (i.e., under 18 years of age); and\n3. Cases in which the individual to be charged is at least 18 but less than 21 years of age and cannot be defined as a recidivist. A \"recidivist\" for purposes of this policy is a person who has on at least two prior occasions been arrested for motor vehicle thefts and on one or more occasions has been convicted for motor vehicle theft or another criminal offense.",
+        "[cited in JM 9-61.112 ]"
+      ],
+      "parent_section_heading": "9-61.113 - Motor Vehicle and Aircraft Theft—Prosecution Policy",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-61.114 - Motor Vehicle and Aircraft Theft—Notification Requirements",
+      "section_id": "9-61.114",
+      "source_url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property",
+      "blocks": [
+        "When Federal prosecution is declined for an individual Dyer Act violation, the Assistant United States Attorney making such decision shall notify the investigative agency of such decision and the reasons therefor. The Assistant United States Attorney shall also advise the investigative agency if \"exceptional circumstances\" were present in the matter. See JM 9-61.112 . In addition, the Assistant United States Attorney shall remind the investigative agency of the provisions of 18 U.S.C. § 5001, if such may be applicable. The Assistant United States Attorney shall request the investigating agency to notify the appropriate local authorities, including the appropriate local prosecutive office where a prosecutable case may be present, of his or her prosecutive determination, and shall request, in those situations involving exceptional circumstances, to be notified by the investigative agency as to what prosecutive action is being undertaken by the local authorities. If the local authorities do not prosecute a matter involving exceptional circumstances, the investigative agency shall so notify the Federal prosecutor. Upon receipt of such notification the United States Attorney should review the matter in accordance with these guidelines, the present caseload of his or her office, the availability of witnesses and the sufficiency of the evidence, and the agreements and understandings reached as a result of the Law Enforcement Coordinating Committee for his or her District to determine whether Federal prosecution is warranted.",
+        "[cited in JM 9-61.710 ]"
+      ],
+      "parent_section_heading": "9-61.114 - Motor Vehicle and Aircraft Theft—Notification Requirements",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-61.200 - National Stolen Property Act—18 U.S.C. §  2311, 2314, and 2315",
+      "section_id": "9-61.200",
+      "source_url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property",
+      "blocks": [
+        "The Federal Bureau of Investigation has investigative jurisdiction for the stolen property offenses set forth in 18 U.S.C. §§  2311, 2314 and 2315.",
+        "[updated April 2022]"
+      ],
+      "parent_section_heading": "9-61.200 - National Stolen Property Act—18 U.S.C. §  2311, 2314, and 2315",
+      "source_update_notes": [
+        "[updated April 2022]"
+      ]
+    },
+    {
+      "heading": "9-61.210 - National Stolen Property Act—Prosecution Policy",
+      "section_id": "9-61.210",
+      "source_url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property",
+      "blocks": [
+        "Prosecutions under the first two paragraphs of 18 U.S.C. § 2314 and the first paragraph of 18 U.S.C. § 2315 should be governed by the same factors that determine whether other non-governmental thefts or frauds (e.g., mail frauds or wire frauds) should be prosecuted Federally. See JM 9-43.000 and 9-43.300 . The $5,000 jurisdictional threshold figure, originally adopted in 1934, was selected to limit Federal involvement to significant cases. If the $5,000 figure had been indexed for inflation the comparable value in 1996 would be approximately $60,000. These figures are cited in order to provide a historical perspective for these sections. Of course, violations involving less than $60,000 should be prosecuted Federally where the situation warrants.",
+        "The monetary figures are more important when considering prosecution under the \"falsely made, forged, altered and counterfeit\" securities provisions of 18 U.S.C. §§ 2314 and 2315 which do not require any specific monetary amount to invoke Federal jurisdiction. However, prosecutive judgments under all provisions of 18 U.S.C. §§ 2314 and 2315 should be balanced. Although the \"forgery\" provisions permit Federal jurisdiction for one forged security, prosecutive discretion should be exercised in favor of those instances where there is some compelling reason to bring the matter in Federal courts. Hence, with regard to forged, falsely made, altered, or counterfeited securities under 18 U.S.C. § 2314 or § 2315, the Department's position is that such offenses are primarily within the purview of State law and should be prosecuted by State authorities where feasible, even though the requisites of Federal jurisdiction under the Act are present. However, Federal prosecution is recommended where particularly appropriate, as where the broad scope of defendant's activities (e.g., interstate \"paper hangers\") suggests a need for Federal investigative facilities or appears to render inadequate the punishment brought in conjunction with other Federal charges, or where successful State prosecution appears unlikely or the State fails or refuses to entertain prosecution.",
+        "[cited in JM 9-61.510 ]"
+      ],
+      "parent_section_heading": "9-61.210 - National Stolen Property Act—Prosecution Policy",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-61.244 - National Stolen Property Act—Securities",
+      "section_id": "9-61.244",
+      "source_url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property",
+      "blocks": [
+        "The Department takes the position that a stolen or fraudulently obtained credit card is not a security within the meaning of 18 U.S.C. §§ 2311, 2314, or 2315.",
+        "[updated January 2020]"
+      ],
+      "parent_section_heading": "9-61.244 - National Stolen Property Act—Securities",
+      "source_update_notes": [
+        "[updated January 2020]"
+      ]
+    },
+    {
+      "heading": "9-61.300 - Theft From Interstate Shipment—18 U.S.C. §  659",
+      "section_id": "9-61.300",
+      "source_url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property",
+      "blocks": [
+        "Thefts from interstate shipment should be prosecuted under Federal laws where: (1) there is difficulty in establishing venue for State prosecution; (2) the thefts are systematic or widespread; (3) another related Federal offense is charged against the defendant; or (4) Federal prosecution would be advantageous to the administration of justice, such as in the detection, prevention, or prosecution of crimes generally. Major theft cases and cases involving repeat offenders should be given priority attention under 18 U.S.C. § 659. Since theft from interstate shipment is a concurrent jurisdiction offense, prosecutive agreements with State and local law enforcement authorities are appropriate.",
+        "The Federal Bureau of Investigation has investigative jurisdiction for offenses committed in violation of 18 U.S.C. § 659.",
+        "[updated April 2022]"
+      ],
+      "parent_section_heading": "9-61.300 - Theft From Interstate Shipment—18 U.S.C. §  659",
+      "source_update_notes": [
+        "[updated April 2022]"
+      ]
+    },
+    {
+      "heading": "9-61.400 - Fencing—Prosecution Policy",
+      "section_id": "9-61.400",
+      "source_url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property",
+      "blocks": [
+        "Unless there exists a special need, priority should be given to the prosecution of fences as opposed to the prosecution of thieves. For purposes of this subchapter, \"fences\" are defined as those who are alleged to have assisted in finding or dealing with more than one buyer for stolen property. Highest priority should be given to the prosecution of fences who operate legitimate businesses and sell stolen property to the public.",
+        "When preparing indictments against subjects involved in the redistribution of stolen property particular attention should be given to the provisions of 18 U.S.C. §§ 659, 2312, 2313, 2314, 2315, 2321, and the RICO statute (18 U.S.C. § 1961 et seq. ) where the fence operates through a legitimate business.",
+        "[updated January 2020]"
+      ],
+      "parent_section_heading": "9-61.400 - Fencing—Prosecution Policy",
+      "source_update_notes": [
+        "[updated January 2020]"
+      ]
+    },
+    {
+      "heading": "9-61.500 - Counterfeiting and Forging of State and Corporate Securities—18 U.S.C. § 513",
+      "section_id": "9-61.500",
+      "source_url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property",
+      "blocks": [
+        "The Federal Bureau of Investigation has investigative jurisdiction over offenses committed in violation of 18 U.S.C. § 513. The Fraud Section of the Criminal Division has supervisory authority over offenses arising under 18 U.S.C. § 513.",
+        "[updated January 2020]"
+      ],
+      "parent_section_heading": "9-61.500 - Counterfeiting and Forging of State and Corporate Securities—18 U.S.C. § 513",
+      "source_update_notes": [
+        "[updated January 2020]"
+      ]
+    },
+    {
+      "heading": "9-61.510 - Counterfeiting and Forging Securities—Prosecution Policy",
+      "section_id": "9-61.510",
+      "source_url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property",
+      "blocks": [
+        "Since 18 U.S.C. § 513 considerably expands Federal criminal jurisdiction over non-Federal securities that are counterfeited and forged, its constitutional basis may be challenged. Accordingly, for constitutional and policy reasons, several factors should be present before Federal jurisdiction is exercised under this provision.",
+        "First, the extent of the criminal activity should be sizeable and involve significant past or future interstate activity. Second, in regard to the counterfeiting of State securities, there should clearly be an interstate aspect. Third, common sense must be used, not only to sustain the constitutionality of this important provision, but also to control the number of cases filed in Federal courts. The general prosecution policies set forth in JM 9-61.210 relating to cases under the National Stolen Property Act should be applied to 18 U.S.C. § 513 offenses. Finally, as to the \"implement\" provision in subsection 513(b), such implements should bear some connection to State or corporate securities.",
+        "In short, the major responsibility for dealing with counterfeit and forged State and corporate securities should lie with State and local governments. In utilizing 18 U.S.C. § 513, the Federal government will be in the best position to defend against constitutional challenges if the statute is applied only to fact patterns clearly showing large-scale organized interstate criminal activity. In addition, each United States Attorney should develop prosecutive understandings concerning the counterfeiting and forgery of State and corporate securities with State and local authorities through the district's Law Enforcement Coordinating Committee."
+      ],
+      "parent_section_heading": "9-61.510 - Counterfeiting and Forging Securities—Prosecution Policy",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-61.600 - Bank Robbery and Bank Larceny—18 U.S.C. 2113",
+      "section_id": "9-61.600",
+      "source_url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property",
+      "blocks": [
+        "Title 18, section 2113 of the United States Code is the Federal criminal bank robbery statute. Section 2113 outlines and defines prohibited criminal conduct vis-a-vis federally protected financial institutions and concomitant penalties.",
+        "Investigative jurisdiction for bank robbery is vested in the Federal Bureau of Investigation (FBI). The Violent Crime and Racketeering Section has supervisory responsibility over violations of 18 U.S.C. § 2113.",
+        "[updated January 2020]"
+      ],
+      "parent_section_heading": "9-61.600 - Bank Robbery and Bank Larceny—18 U.S.C. 2113",
+      "source_update_notes": [
+        "[updated January 2020]"
+      ]
+    },
+    {
+      "heading": "9-61.601 - Bank Robbery—Disclosure of Information",
+      "section_id": "9-61.601",
+      "source_url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property",
+      "blocks": [
+        "Department of Justice personnel should not release information concerning amounts of monies taken in any bank robbery until it becomes a matter of public record by virtue of the return of an indictment or other charging document. See media guidelines in JM 1-7.000 et seq. , 28 CFR § 50.2."
+      ],
+      "parent_section_heading": "9-61.601 - Bank Robbery—Disclosure of Information",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-61.610 - Bank Robbery—Prosecution Policy",
+      "section_id": "9-61.610",
+      "source_url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property",
+      "blocks": [
+        "United States Attorneys and the Special Agent-In-Charge (SAC) of the local field division of the Federal Bureau of Investigation (FBI) should meet with their State and local counterparts to arrive at a proper allocation of investigative and prosecutive resources for bank robberies being committed in their respective districts. It continues to be Department policy to reduce Federal involvement in the bank robbery area, and make deliberate progress toward maximum feasible deferral of bank robbery matters to those State and local law enforcement agencies which are prepared to handle them. However, no case should be deferred in favor of State/local investigation or prosecution where the state/local law enforcement authorities will not adequately handle it."
+      ],
+      "parent_section_heading": "9-61.610 - Bank Robbery—Prosecution Policy",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-61.670 - Bank Extortion—Charging Policy",
+      "section_id": "9-61.670",
+      "source_url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property",
+      "blocks": [
+        "The first paragraph of 18 U.S.C. § 2113(a) makes criminal the obtaining or attempting to obtain bank property by extortion. The typical bank extortion arises where, by telephone call or other communication, an extortionist conveys a threat to a bank official, and instructs the bank official to deliver bank funds to a specified \"drop site,\" away from bank premises. Thus, many extortions involve no face to face confrontation. Because the bank robbery statute includes extortion and attempted extortion, the Hobbs Act should not be charged in such cases."
+      ],
+      "parent_section_heading": "9-61.670 - Bank Extortion—Charging Policy",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-61.700 - Motor Vehicle Theft Prevention Statutes",
+      "section_id": "9-61.700",
+      "source_url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property",
+      "blocks": [
+        "The National Highway Traffic Safety Administration (NHTSA) of the United States Department of Transportation (DOT) has investigative jurisdiction over the civil penalty provisions in 49 U.S.C §§ 33114 and 33115 relating to a manufacturer's or importer's failure to comply with passenger automobile theft prevention (parts marking) standards required under 49 U.S.C. §  Chapter 331 and implementing regulations. NHTSA also has investigative jurisdiction over civil penalties, under 49 U.S.C. § 33115, applicable to owning and operating a \"chop shop.\"",
+        "The Federal Bureau of Investigation has investigative jurisdiction over criminal offenses relating to altering or removing motor vehicle identification numbers (18 U.S.C. § 511), unauthorized application of theft prevention decals (18 U.S.C. § 511A), trafficking in motor vehicles and parts knowing that identification numbers have been removed (18 U.S.C. § 2321), and operating a chop shop (18 U.S.C. § 2322).",
+        "The United States Customs Service has investigative jurisdiction over the importation or exportation of stolen motor vehicles (18 U.S.C. § 553), as well as the civil penalty provisions in 19 U.S.C. § 1627a relating to importing or exporting stolen motor vehicles. The Customs Service also assists the NHTSA in the enforcement of the regulatory provisions applicable to importers of foreign manufactured vehicles.",
+        "[updated April 2022] [cited in JM 9-61.100 ]"
+      ],
+      "parent_section_heading": "9-61.700 - Motor Vehicle Theft Prevention Statutes",
+      "source_update_notes": [
+        "[updated April 2022]"
+      ]
+    },
+    {
+      "heading": "9-61.710 - Motor Vehicle Theft Prevention Offenses—Policy Considerations",
+      "section_id": "9-61.710",
+      "source_url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property",
+      "blocks": [
+        "Criminal offenses relating to altering, removing, or obliterating motor vehicle identification numbers, trafficking in motor vehicles or in motor vehicle parts having altered, removed, or obliterated identification numbers, operating a chop shop, and exporting or importing stolen motor vehicles are governed generally by the Department's prosecutive policy under the Dyer Act (18 U.S.C. §§ 2311 to 2313). See JM 9-61.111 through 9-61.114 . Each United States Attorney should develop prosecutive understandings on these criminal offenses with State and local authorities through the district's Law Enforcement Coordinating Committee."
+      ],
+      "parent_section_heading": "9-61.710 - Motor Vehicle Theft Prevention Offenses—Policy Considerations",
+      "source_update_notes": []
+    }
+  ],
+  "outgoing_references": [
+    {
+      "text": "9-61.010",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.010"
+    },
+    {
+      "text": "9-61.100",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.100"
+    },
+    {
+      "text": "9-61.111",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.111"
+    },
+    {
+      "text": "9-61.112",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.112"
+    },
+    {
+      "text": "9-61.113",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.113"
+    },
+    {
+      "text": "9-61.114",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.114"
+    },
+    {
+      "text": "9-61.200",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.200"
+    },
+    {
+      "text": "9-61.210",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.210"
+    },
+    {
+      "text": "9-61.244",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.244"
+    },
+    {
+      "text": "9-61.300",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.300"
+    },
+    {
+      "text": "9-61.400",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.400"
+    },
+    {
+      "text": "9-61.500",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.500"
+    },
+    {
+      "text": "9-61.510",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.510"
+    },
+    {
+      "text": "9-61.600",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.600"
+    },
+    {
+      "text": "9-61.601",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.601"
+    },
+    {
+      "text": "9-61.610",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.610"
+    },
+    {
+      "text": "9-61.670",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.670"
+    },
+    {
+      "text": "9-61.700",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.700"
+    },
+    {
+      "text": "9-61.710",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.710"
+    },
+    {
+      "text": "JM 9-61.700",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.700#9-61.700"
+    },
+    {
+      "text": "JM 9-61.710",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.710#9-61.710"
+    },
+    {
+      "text": "JM 9-61.113",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.113#9-61.113"
+    },
+    {
+      "text": "JM 9-61.114",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.114#9-61.114"
+    },
+    {
+      "text": "JM 9-61.112",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.112#9-61.112"
+    },
+    {
+      "text": "JM 9-61.112",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.112#9-61.112"
+    },
+    {
+      "text": "JM 9-61.710",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.710#9-61.710"
+    },
+    {
+      "text": "JM 9-43.000",
+      "url": "https://www.justice.gov/jm/jm-9-43000-mail-fraud-and-wire-fraud"
+    },
+    {
+      "text": "9-43.300",
+      "url": "https://www.justice.gov/jm/jm-9-43000-mail-fraud-and-wire-fraud#9-43.300#9-43.300"
+    },
+    {
+      "text": "JM 9-61.510",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.510#9-61.510"
+    },
+    {
+      "text": "JM 9-61.210",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.210#9-61.210"
+    },
+    {
+      "text": "JM 1-7.000",
+      "url": "https://www.justice.gov/jm/jm-1-7000-media-relations"
+    },
+    {
+      "text": "JM 9-61.100",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.100#9-61.100"
+    },
+    {
+      "text": "JM 9-61.111",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.111#9-61.111"
+    },
+    {
+      "text": "9-61.114",
+      "url": "https://www.justice.gov/jm/jm-9-61000-crimes-involving-property#9-61.114#9-61.114"
+    }
+  ],
+  "text": "9-61.000 - Crimes Involving Property\n\n9-61.010\tIntroduction\n9-61.100\tMotor Vehicle and Aircraft Theft—18 U.S.C. § § 2311-2313\n9-61.111\tMotor Vehicle and Aircraft Theft—Prosecution Policy\n9-61.112\tMotor Vehicle and Aircraft Theft—Prosecution Policy\n9-61.113\tMotor Vehicle and Aircraft Theft—Prosecution Policy\n9-61.114\tMotor Vehicle and Aircraft Theft—Notification Requirements\n9-61.200\tNational Stolen Property Act—18 U.S.C. §  2311, 2314, and 2315\n9-61.210\tNational Stolen Property Act—Prosecution Policy\n9-61.244\tNational Stolen Property Act—Securities\n9-61.300\tTheft From Interstate Shipment—18 U.S.C. §  659\n9-61.400\tFencing—Prosecution Policy\n9-61.500\tCounterfeiting and Forging of State and Corporate Securities—18 U.S.C. § 513\n9-61.510\tCounterfeiting and Forging Securities—Prosecution Policy\n9-61.600\tBank Robbery and Bank Larceny—18 U.S.C. 2113\n9-61.601\tBank Robbery—Disclosure of Information\n9-61.610\tBank Robbery—Prosecution Policy\n9-61.670\tBank Extortion—Charging Policy\n9-61.700\tMotor Vehicle Theft Prevention Statutes\n9-61.710\tMotor Vehicle Theft Prevention Offenses—Policy Considerations\n\n\n9-61.010 - Introduction\n\nThis chapter focuses on the law and policy relating to the investigation and prosecution of motor vehicle theft, stolen property offenses, thefts from interstate shipments, fencing, counterfeiting and forging of state and corporate securities, and bank robbery. The Violent Crime and Racketeering Section of the Criminal Division has supervisory authority over bank robbery.\n\n[updated April 2022]\n\n9-61.100 - Motor Vehicle and Aircraft Theft—18 U.S.C. § § 2311-2313\n\nTitle 18 U.S.C. § 2312 makes it an offense to transport in interstate or foreign commerce a motor vehicle or aircraft, knowing it to have been stolen. The receipt, possession, sale, or disposition of a motor vehicle or aircraft which crossed a state or United States boundary after being stolen, with knowledge of its stolen character is an offense punishable in 18 U.S.C. § 2313.\n\nFederal criminal jurisdiction also extends to a variety of other motor vehicle theft related activities. These include altering, removing or obliterating motor vehicle identification numbers, (18 U.S.C. §  511), trafficking in motor vehicles or motor vehicle parts with altered, removed or obliterated identification numbers (18 U.S.C. §  2321); and the exportation or importation of stolen motor vehicles, off-highway equipment, vessels and aircraft (18 U.S.C. § 553). See JM 9-61.700 .\n\nThe Federal Bureau of Investigation has investigatory responsibility for auto theft and aircraft theft-related offenses, including violations of 18 U.S.C. §§ 511, 553, 2312, 2313, and 2321.\n\n[updated January 2020]\n\n9-61.111 - Motor Vehicle and Aircraft Theft—Prosecution Policy\n\nConsistent with available resources, organized ring cases and multi-theft operations of motor vehicles involving an interstate or foreign aspect should be Federally investigated and prosecuted. To the extent possible, the investigation and prosecution of this type of professional criminal activity should be conducted in coordination and cooperation with State and local authorities. If the State or local authorities are unable to prosecute the jointly investigated cases, Federal prosecution should be undertaken insofar as is consistent with available resources.\n\n[cited in JM 9-61.710 ]\n\n9-61.112 - Motor Vehicle and Aircraft Theft—Prosecution Policy\n\nExcept as precluded by JM 9-61.113 , individual interstate and foreign motor vehicle theft cases involving exceptional circumstances may be considered for Federal prosecution if the local or State authorities are justifiably unable to institute a successful prosecution. Because of various other Federal prosecutive priorities, only a portion of the individual theft cases involving exceptional circumstances will qualify for Federal prosecution. In determining whether \"exceptional circumstances\" justifying Federal prosecution are present, the following examples may be considered illustrative but not exhaustive:\n\n1. The stolen vehicle is used in the commission of a separate felony for which punishment in the local courts would be expected to be less than for the Dyer Act offense;\n2. The stolen vehicle is demolished, sold, transported or exported to a foreign country, heavily stripped or grossly misused;\n3. An individual steals more than one vehicle in such a manner as to form a pattern of conduct; and\n4. The stolen vehicle is a heavy commercial vehicle or construction or farming equipment, such as a tractor truck, a farm tractor or a bulldozer.\n\nIn addition to the above exceptional circumstances, because of an aircraft's normally large monetary value and its ability to be used to commit other serious Federal criminal offenses, such as drug smuggling, each interstate or foreign transportation of a stolen aircraft should be judged for possible Federal prosecution based on its own individual prosecutive merits.\n\n[cited in JM 9-61.114 ]\n\n9-61.113 - Motor Vehicle and Aircraft Theft—Prosecution Policy\n\nExcept in situations where 18 U.S.C. § 5001 (surrender of youthful offenders to State authorities) is to be utilized or there are indications that organized ring activity may be involved, Federal process should not be filed against an individual, regardless of local prosecutive decisions, in the following instances where a stolen motor vehicle has been transported in interstate or foreign commerce:\n\n1. Cases involving joy-riding;\n2. Cases in which the individual to be charged is a juvenile (i.e., under 18 years of age); and\n3. Cases in which the individual to be charged is at least 18 but less than 21 years of age and cannot be defined as a recidivist. A \"recidivist\" for purposes of this policy is a person who has on at least two prior occasions been arrested for motor vehicle thefts and on one or more occasions has been convicted for motor vehicle theft or another criminal offense.\n\n[cited in JM 9-61.112 ]\n\n9-61.114 - Motor Vehicle and Aircraft Theft—Notification Requirements\n\nWhen Federal prosecution is declined for an individual Dyer Act violation, the Assistant United States Attorney making such decision shall notify the investigative agency of such decision and the reasons therefor. The Assistant United States Attorney shall also advise the investigative agency if \"exceptional circumstances\" were present in the matter. See JM 9-61.112 . In addition, the Assistant United States Attorney shall remind the investigative agency of the provisions of 18 U.S.C. § 5001, if such may be applicable. The Assistant United States Attorney shall request the investigating agency to notify the appropriate local authorities, including the appropriate local prosecutive office where a prosecutable case may be present, of his or her prosecutive determination, and shall request, in those situations involving exceptional circumstances, to be notified by the investigative agency as to what prosecutive action is being undertaken by the local authorities. If the local authorities do not prosecute a matter involving exceptional circumstances, the investigative agency shall so notify the Federal prosecutor. Upon receipt of such notification the United States Attorney should review the matter in accordance with these guidelines, the present caseload of his or her office, the availability of witnesses and the sufficiency of the evidence, and the agreements and understandings reached as a result of the Law Enforcement Coordinating Committee for his or her District to determine whether Federal prosecution is warranted.\n\n[cited in JM 9-61.710 ]\n\n9-61.200 - National Stolen Property Act—18 U.S.C. §  2311, 2314, and 2315\n\nThe Federal Bureau of Investigation has investigative jurisdiction for the stolen property offenses set forth in 18 U.S.C. §§  2311, 2314 and 2315.\n\n[updated April 2022]\n\n9-61.210 - National Stolen Property Act—Prosecution Policy\n\nProsecutions under the first two paragraphs of 18 U.S.C. § 2314 and the first paragraph of 18 U.S.C. § 2315 should be governed by the same factors that determine whether other non-governmental thefts or frauds (e.g., mail frauds or wire frauds) should be prosecuted Federally. See JM 9-43.000 and 9-43.300 . The $5,000 jurisdictional threshold figure, originally adopted in 1934, was selected to limit Federal involvement to significant cases. If the $5,000 figure had been indexed for inflation the comparable value in 1996 would be approximately $60,000. These figures are cited in order to provide a historical perspective for these sections. Of course, violations involving less than $60,000 should be prosecuted Federally where the situation warrants.\n\nThe monetary figures are more important when considering prosecution under the \"falsely made, forged, altered and counterfeit\" securities provisions of 18 U.S.C. §§ 2314 and 2315 which do not require any specific monetary amount to invoke Federal jurisdiction. However, prosecutive judgments under all provisions of 18 U.S.C. §§ 2314 and 2315 should be balanced. Although the \"forgery\" provisions permit Federal jurisdiction for one forged security, prosecutive discretion should be exercised in favor of those instances where there is some compelling reason to bring the matter in Federal courts. Hence, with regard to forged, falsely made, altered, or counterfeited securities under 18 U.S.C. § 2314 or § 2315, the Department's position is that such offenses are primarily within the purview of State law and should be prosecuted by State authorities where feasible, even though the requisites of Federal jurisdiction under the Act are present. However, Federal prosecution is recommended where particularly appropriate, as where the broad scope of defendant's activities (e.g., interstate \"paper hangers\") suggests a need for Federal investigative facilities or appears to render inadequate the punishment brought in conjunction with other Federal charges, or where successful State prosecution appears unlikely or the State fails or refuses to entertain prosecution.\n\n[cited in JM 9-61.510 ]\n\n9-61.244 - National Stolen Property Act—Securities\n\nThe Department takes the position that a stolen or fraudulently obtained credit card is not a security within the meaning of 18 U.S.C. §§ 2311, 2314, or 2315.\n\n[updated January 2020]\n\n9-61.300 - Theft From Interstate Shipment—18 U.S.C. §  659\n\nThefts from interstate shipment should be prosecuted under Federal laws where: (1) there is difficulty in establishing venue for State prosecution; (2) the thefts are systematic or widespread; (3) another related Federal offense is charged against the defendant; or (4) Federal prosecution would be advantageous to the administration of justice, such as in the detection, prevention, or prosecution of crimes generally. Major theft cases and cases involving repeat offenders should be given priority attention under 18 U.S.C. § 659. Since theft from interstate shipment is a concurrent jurisdiction offense, prosecutive agreements with State and local law enforcement authorities are appropriate.\n\nThe Federal Bureau of Investigation has investigative jurisdiction for offenses committed in violation of 18 U.S.C. § 659.\n\n[updated April 2022]\n\n9-61.400 - Fencing—Prosecution Policy\n\nUnless there exists a special need, priority should be given to the prosecution of fences as opposed to the prosecution of thieves. For purposes of this subchapter, \"fences\" are defined as those who are alleged to have assisted in finding or dealing with more than one buyer for stolen property. Highest priority should be given to the prosecution of fences who operate legitimate businesses and sell stolen property to the public.\n\nWhen preparing indictments against subjects involved in the redistribution of stolen property particular attention should be given to the provisions of 18 U.S.C. §§ 659, 2312, 2313, 2314, 2315, 2321, and the RICO statute (18 U.S.C. § 1961 et seq. ) where the fence operates through a legitimate business.\n\n[updated January 2020]\n\n9-61.500 - Counterfeiting and Forging of State and Corporate Securities—18 U.S.C. § 513\n\nThe Federal Bureau of Investigation has investigative jurisdiction over offenses committed in violation of 18 U.S.C. § 513. The Fraud Section of the Criminal Division has supervisory authority over offenses arising under 18 U.S.C. § 513.\n\n[updated January 2020]\n\n9-61.510 - Counterfeiting and Forging Securities—Prosecution Policy\n\nSince 18 U.S.C. § 513 considerably expands Federal criminal jurisdiction over non-Federal securities that are counterfeited and forged, its constitutional basis may be challenged. Accordingly, for constitutional and policy reasons, several factors should be present before Federal jurisdiction is exercised under this provision.\n\nFirst, the extent of the criminal activity should be sizeable and involve significant past or future interstate activity. Second, in regard to the counterfeiting of State securities, there should clearly be an interstate aspect. Third, common sense must be used, not only to sustain the constitutionality of this important provision, but also to control the number of cases filed in Federal courts. The general prosecution policies set forth in JM 9-61.210 relating to cases under the National Stolen Property Act should be applied to 18 U.S.C. § 513 offenses. Finally, as to the \"implement\" provision in subsection 513(b), such implements should bear some connection to State or corporate securities.\n\nIn short, the major responsibility for dealing with counterfeit and forged State and corporate securities should lie with State and local governments. In utilizing 18 U.S.C. § 513, the Federal government will be in the best position to defend against constitutional challenges if the statute is applied only to fact patterns clearly showing large-scale organized interstate criminal activity. In addition, each United States Attorney should develop prosecutive understandings concerning the counterfeiting and forgery of State and corporate securities with State and local authorities through the district's Law Enforcement Coordinating Committee.\n\n9-61.600 - Bank Robbery and Bank Larceny—18 U.S.C. 2113\n\nTitle 18, section 2113 of the United States Code is the Federal criminal bank robbery statute. Section 2113 outlines and defines prohibited criminal conduct vis-a-vis federally protected financial institutions and concomitant penalties.\n\nInvestigative jurisdiction for bank robbery is vested in the Federal Bureau of Investigation (FBI). The Violent Crime and Racketeering Section has supervisory responsibility over violations of 18 U.S.C. § 2113.\n\n[updated January 2020]\n\n9-61.601 - Bank Robbery—Disclosure of Information\n\nDepartment of Justice personnel should not release information concerning amounts of monies taken in any bank robbery until it becomes a matter of public record by virtue of the return of an indictment or other charging document. See media guidelines in JM 1-7.000 et seq. , 28 CFR § 50.2.\n\n9-61.610 - Bank Robbery—Prosecution Policy\n\nUnited States Attorneys and the Special Agent-In-Charge (SAC) of the local field division of the Federal Bureau of Investigation (FBI) should meet with their State and local counterparts to arrive at a proper allocation of investigative and prosecutive resources for bank robberies being committed in their respective districts. It continues to be Department policy to reduce Federal involvement in the bank robbery area, and make deliberate progress toward maximum feasible deferral of bank robbery matters to those State and local law enforcement agencies which are prepared to handle them. However, no case should be deferred in favor of State/local investigation or prosecution where the state/local law enforcement authorities will not adequately handle it.\n\n9-61.670 - Bank Extortion—Charging Policy\n\nThe first paragraph of 18 U.S.C. § 2113(a) makes criminal the obtaining or attempting to obtain bank property by extortion. The typical bank extortion arises where, by telephone call or other communication, an extortionist conveys a threat to a bank official, and instructs the bank official to deliver bank funds to a specified \"drop site,\" away from bank premises. Thus, many extortions involve no face to face confrontation. Because the bank robbery statute includes extortion and attempted extortion, the Hobbs Act should not be charged in such cases.\n\n9-61.700 - Motor Vehicle Theft Prevention Statutes\n\nThe National Highway Traffic Safety Administration (NHTSA) of the United States Department of Transportation (DOT) has investigative jurisdiction over the civil penalty provisions in 49 U.S.C §§ 33114 and 33115 relating to a manufacturer's or importer's failure to comply with passenger automobile theft prevention (parts marking) standards required under 49 U.S.C. §  Chapter 331 and implementing regulations. NHTSA also has investigative jurisdiction over civil penalties, under 49 U.S.C. § 33115, applicable to owning and operating a \"chop shop.\"\n\nThe Federal Bureau of Investigation has investigative jurisdiction over criminal offenses relating to altering or removing motor vehicle identification numbers (18 U.S.C. § 511), unauthorized application of theft prevention decals (18 U.S.C. § 511A), trafficking in motor vehicles and parts knowing that identification numbers have been removed (18 U.S.C. § 2321), and operating a chop shop (18 U.S.C. § 2322).\n\nThe United States Customs Service has investigative jurisdiction over the importation or exportation of stolen motor vehicles (18 U.S.C. § 553), as well as the civil penalty provisions in 19 U.S.C. § 1627a relating to importing or exporting stolen motor vehicles. The Customs Service also assists the NHTSA in the enforcement of the regulatory provisions applicable to importers of foreign manufactured vehicles.\n\n[updated April 2022] [cited in JM 9-61.100 ]\n\n9-61.710 - Motor Vehicle Theft Prevention Offenses—Policy Considerations\n\nCriminal offenses relating to altering, removing, or obliterating motor vehicle identification numbers, trafficking in motor vehicles or in motor vehicle parts having altered, removed, or obliterated identification numbers, operating a chop shop, and exporting or importing stolen motor vehicles are governed generally by the Department's prosecutive policy under the Dyer Act (18 U.S.C. §§ 2311 to 2313). See JM 9-61.111 through 9-61.114 . Each United States Attorney should develop prosecutive understandings on these criminal offenses with State and local authorities through the district's Law Enforcement Coordinating Committee."
+}

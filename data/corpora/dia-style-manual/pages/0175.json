@@ -1,0 +1,77 @@
+{
+  "pdf_page": 175,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header and footer; reading order: header, left column, middle column, right column, footer.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 7\n\nairway\nair wing\nairworthy\naka\na la carte\nalter ego\nalgae\nalign\nall-aged (um)\nall-American (etc)\nall-around (um)\nall-clear (n, um)\nall-day (um)\nall-encompassing\nall-inclusive (um)\nall-knowing\nall-out\nall ready (prepared)\n  already (previous)\nall right\nall-purpose (um)\nall-source (adj)\nall-star\nall-terrain (um)\nalltime (adj)\nall time (n)\nall together (collectively)\n  altogether (completely)\nall-weather\nallies, allied\n  but Allies, Allied\n  (WWI and WWII)\nalongshore\nalongside\nalphanumeric\nal-Qaida\nalso-ran\naltocumulus\naltostratus\nalumna, alumnae (fem)\nalumnus, alumni (masc)\nambassador at large\namber-colored (um)\nambi (cf)\n  all one word\namidships\namino (pref)\n  amino acid\n  as prefix, one word\namir (emir is preferred)\nampere-hour\n\namperemeter\nampere-second\namphi (pref)\n  all one word\nampoule\nanalogous\nanalogue\n  analog (science, computer)\nanchor light\nanemia\nanesthetic\naneurysm\nangio (cf)\n  all one word\nanglicize\nAnglo (cf)\n  Anglo-American (etc)\n  rest one word\nangstrom unit (etc)\nanhydr(o) (cf)\n  all one word\nankle-deep (um)\nannul, -led, ling\nannulment\nanomalous\nanonymous\nante (pref)\n  ante bellum (etc)\n  ante-Christian (etc)\nantedate\n  ante mortem\n  rest one word\nanteater\nantenna, antennas\n  antennae (zoology)\nantero (cf)\n  all one word\nanthill\nanthra (cf)\n  all one word\nanthropo (cf)\n  all one word\nanti (pref)\nantiaircraft\nanti-American (etc)\nantiapartheid\nantiarmor\nanti-arms-control\nantiballistic missile\nantichrist\nanti-cruise-missile\n\nantiestablishment\nantiextremist\nantigovernment\nanti-guided-missile\nantigunrunning\nanti-icer\nanti-imperial\nanti-inflationary\nanti-infrared\nanti-insurgent\nantijam\nantimissile\nanti-missile-missile (um)\nantinuclear\nanti-nuclear-weapons\nantioccupation\nantipersonnel\nantisatellite\nanti-Semitism\nanti-tactical-ballistic missile\nantitank\nanti-theater-ballistic missile\nantitrust\nantivirus\n  rest one word\nantro (cf)\n  all one word\nanybody\nanyhow\nanyone\nanyplace (adv)\nanyway (adv)\naorto (cf)\n  all one word\napo (pref)\n  all one word\nA-pole\nappall, -ed, -ing\napparatus, apparatuses\nappendix, appendixes\napplecart\na priori\napropos\naquaculture\naqualung\naquamarine\naquarium, aquariums\narabic numerals\narchbishop\narchduke\narched-roof (adj)\n\nUNCLASSIFIED\n\n162",
+  "word_count": 317,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 322,
+      "token_recall": 0.9285714285714286,
+      "token_precision": 0.943217665615142,
+      "missing_tokens": {
+        "anti": 2,
+        "a": 2,
+        "lone": 2,
+        "al": 2,
+        "unclassll": 1,
+        "if": 1,
+        "ampere": 1,
+        "meter": 1,
+        "extremist": 1,
+        "amphl": 1,
+        "jam": 1,
+        "f": 1,
+        "nwi": 1,
+        "an": 1,
+        "olloneword": 1,
+        "os": 1,
+        "uncl": 1,
+        "assiflf": 1,
+        "d": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 317,
+      "token_recall": 0.9779179810725552,
+      "token_precision": 0.9779179810725552,
+      "missing_tokens": {
+        "unclassh": 1,
+        "if": 1,
+        "unclassifif": 1,
+        "o": 1,
+        "alacarte": 1,
+        "wwi": 1,
+        "olf": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCLASSll If  )\n\n      CHAPTER 7\n\n\n                 airway                      ampere meter                      antiestablishment\n                     air wing                       ampere-second                        anti extremist\n                 airworthy                     amphl (pref)                      antigovernment\n                 aka                                                 all one word                         anti-guided-missile\n                 a la carte                      ampoule                           antigunrunning\n                    alter ego                        analogous                             anti-icer\n                  algae                           analogue                             anti-imperial\n                     align                               analog (science, computer)         anti-inflationary\n                   all-aged (um)                   anchor light                           anti-infrared\n                 all-American (etc)               anemia                              anti-insurgent\n                  all-around (um)                    anesthetic                              anti jam\n                     all-clear (n. um)                aneurysm                             antimissile\n                    all-day (um)                       angio (cf)                              anti-missile-missile (um)\n                 all-encompassing                     a/lone word                        antinuclear\n                     all-inclusive (um)                     anglicize                          anti-nuclear-weapons\n                  all-knowing                    Anglo (cf)                          antioccupation\n                    all-out                          Anglo-American (etc)             antipersonnel\n                           all ready (prepared)                    rest one word                          antisatellite\n                    already (previous)             angstrom unit (etc)                 anti-Semitism\n                           all right                           anhydr(o) (cf)                           anti-tactical-ballistic missile\n                  all-purpose (um)                     al/one word                        antitank\n                   all-source (adj)                  ankle-deep (um)                       anti-theater-ballistic missile\n                     all-star                             annul, -led, ling                       antitrust\n                     all-terrain (um)                 annulment                            antivirus\n                   alltime (adj)                    anomalous                                rest one word\n                           all time (n)                   anonymous                      antro (cf)\n                           all together (collectively)          ante (pref)                                    all one word\n                    altogether (completely)           ante bellum (etc)              anybody\n                  all-weather                         ante-Christian (etc)           anyhow\n                        allies. allied                        antedate                    anyone\n                     but Allies. Allied                   ante mortem                   anyplace (adv)\n                f'NWI and WWII)                   rest one word                 anyway (adv)\n                 alongshore                       anteater                        aorto (cf)\n                  alongside                         antenna, antennas                  an one word\n                alphanumeric                     antennae (zoology)           apo (pref)\n                 al-Qaida                        antero (cf)                        olloneword\n                  also-ran                              al/one word                    A-pole\n                 altocumulus                            anthill                                appall. -ed, -ing\n                   altostratus                       anthra (cf)                        apparatus, apparatuses\n                alumna, alumnae (fem)                     all one word                     appendix, appendixes\n                 alumnus, alumni (masc)          anthropo (cf)                     applecart\n               ambassador at large                  a/lone word                     a priori\n                amber-colored (um)                 anti (pref)                     apropos\n               ambi (cf)                                antiaircraft                     aquaculture\n                            all one word                      anti-American (etc)             aqualung\n                 amidships                           antiapartheid                 aquamarine\n               amino (pref)                      antiarmor                     aquarium, aquariums\n                 amino acid                        anti-arms-control                arabic numerals\n                     os prefix, one word                      antiballistic missile              archbishop\n                amir (emir is preferred)                antichrist                     archduke\n               ampere-hour                         anti-cruise-missile              arched-roof (adj)\n\n\n\n\nUNCl ASSIFlf D                                          162",
+  "tesseract_ocr": "UNCLASSH# IF >\n\nCHAPTER 7\n\nUNCLASSIFIF O\n\nairway\nair wing\nairworthy\naka\nalacarte\nalter ego\nalgae\nalign\nall-aged (um)\nall-American (etc)\nall-around (um)\nall-clear (n, um)\nall-day (um)\nall-encompassing\nall-inclusive (um)\nall-knowing\nall-out\nall ready (prepared)\nalready (previous)\nall right\nall-purpose (um)\nall-source (adj)\nall-star\nall-terrain (um)\nalltime (adj)\nall time (n)\nall together (collectively)\naltogether (completely)\nall-weather\nallies, allied\nbut Allies, Allied\n(WWI and WWI)\nalongshore\nalongside\nalphanumeric\nal-Qaida\nalso-ran\naltocumulus\naltostratus\nalumna, alumnae (fem)\nalumnus, alumni (masc)\nambassador at large\namber-colored (um)\nambi (cf)\nall one word\namidships\namino (pref)\namino acid\nas prefix, one word\namir (emir is preferred)\nampere-hour\n\namperemeter\nampere-second\namphi (pref)\nall one word\nampoule\nanalogous\nanalogue\nanalog (science, computer)\nanchor light\nanemia\nanesthetic\naneurysm\nangio (cf)\nall one word\nanglicize\nAnglo (cf)\nAnglo-American (etc)\nrest one word\nangstrom unit (etc)\nanhydr(o) (cf)\nall one word\nankle-deep (um)\nannul, -led, ling\nannulment\nanomalous\nanonymous\nante (pref)\nante bellum (etc)\nante-Christian (etc)\nantedate\nante mortem\nrest one word\nanteater\nantenna, antennas\nantennae (zoology)\nantero (cf)\nall one word\nanthill\nanthra (cf)\nall one word\nanthropo (cf)\nall one word\nanti (pref)\nantiaircraft\nanti-American (etc)\nantiapartheid\nantiarmor\nanti-arms-control\nantiballistic missile\nantichrist\nanti-cruise-missile\n\n162\n\nantiestablishment\nantiextremist\nantigovernment\nanti-guided-missile\nantigunrunning\nanti-icer\nanti-imperial\nanti-inflationary\nanti-infrared\nanti-insurgent\nantijam\nantimissile\nanti-missile-missile (um)\nantinuclear\nanti-nuclear-weapons\nantioccupation\nantipersonnel\nantisatellite\nanti-Semitism\nanti-tactical-ballistic missile\nantitank\nanti-theater-ballistic missile\nantitrust\nantivirus\nrest one word\n\nantro (cf)\nall one word\n\nanybody\n\nanyhow\n\nanyone\n\nanyplace (adv)\n\nanyway (adv)\n\naorto (cf)\nolf one word\n\napo (pref)\nall one word\n\nA-pole\n\nappall, -ed, -ing\n\napparatus, apparatuses\n\nappendix, appendixes\n\napplecart\n\na priori\n\napropos\n\naquaculture\n\naqualung\n\naquamarine\n\naquarium, aquariums\n\narabic numerals\n\narchbishop\n\narchduke\n\narched-roof (adj)",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2377,
+    "total_tokens": 5704,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 344.913818359375
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 25.96,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    175,
+    176,
+    177
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

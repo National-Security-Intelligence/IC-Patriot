@@ -1,0 +1,87 @@
+{
+  "pdf_page": 121,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single main text column with a boxed sidebar on the right; header at top, footer with page number at bottom.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 5\n\nis not a good substitute for population in a statement such as \"the population of the lower White River valley speaks a variant of French.\" See also people, persons, personnel for related usage issues.\n\nportal. See adit, entrance, entryway, entranceway, portal.\n\nportend, presage. Portend means \"to serve as an omen or warning.\" Presage connotes a feeling or premonition, a presentiment. Therefore, portend is preferable for use with something inanimate, such as an event: \"An increase in security violations could portend more serious problems within these forces.\"\n\npossibly. See qualifiers.\n\npractical, practicable. Practical indicates useful, effective, or sound. Practicable applies to things or concepts that are feasible or achievable and cannot apply to persons.\n\npredominant, predominate, predominantly, predominately. [See tone box.]\n\npresage. See portend.\n\npreventive, preventative. Use preventive.\n\nprimarily. See only.\n\nprincipally. See only.\n\nprincipal, principle. Principal is an adjective meaning \"most important\" or a noun referring to a key official or to money. Principle, always a noun, refers to a standard of conduct, an essential element, or a general truth.\n\nprioritize. To prioritize is to arrange items in order of priority, as in \"prioritize work, school, and family.\" Avoid using prioritize with a single item; in that case, try \"place a priority on\" or \"give priority to.\"\n\nprobably. See qualifiers.\n\npronouns for countries or ships. Use the gender-neutral forms it or its.\n\nproved, proven. Proved is the preferred past participle for the verb: \"The story has proved false.\" Proven is the preferred adjective: \"a proven success.\"\n\nprovided, providing. Either term is acceptable as a conjunction: \"You can use this method, provided [providing] your supervisor agrees.\" Neither should be used when the word if expresses a simple possibility: \"The ceremony will be canceled if the rain continues.\"\n\npublicly, publically. Use publicly.\n\npurportedly. See qualifiers.\n\npurposely, purposefully. Purposely means \"intentionally.\" Purposefully indicates determination to reach a goal.\n\nquagmire. Quagmire raises particular problems in intelligence writing. The standard definition is a difficult, precarious, or entrapping position. However, the word is so strongly associated with Vietnam that readers may question the parallels with that conflict. Try predicament or quandary instead.\n\nqualifiers. Intelligence analysts must use qualifiers to remain objective and accurate. They should not, however, habitually hide judgments behind words such as allegedly, apparently, conceivably, evidently, likely, may, might, perhaps, possibly, probably, purportedly, reportedly, reputedly, seemingly, and virtually. Conversely, they should not strengthen judgments based on weak evidence with words such as obviously, undoubtedly, and clearly. Moreover, multiple qualifiers (for example, may possibly) are never justified.\n\nRepresent\nThis means \"to depict\" or \"to symbolize,\" not \"to constitute.\" \"The dotted line represents the department boundary\" is proper usage. \"South African gold represents most of the world's output\" is not.\n\nUNCLASSIFIED\n\n108",
+  "word_count": 451,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 462,
+      "token_recall": 0.9458874458874459,
+      "token_precision": 0.9689578713968958,
+      "missing_tokens": {
+        "e": 3,
+        "uncl": 1,
+        "assll": 1,
+        "ii": 1,
+        "entronce": 1,
+        "enttyway": 1,
+        "entmnceway": 1,
+        "portdi": 1,
+        "pmctical": 1,
+        "predomi": 1,
+        "nantly": 1,
+        "fam": 1,
+        "ily": 1,
+        "pro": 1,
+        "vided": 1,
+        "presses": 1,
+        "idendy": 1,
+        "lik": 1,
+        "y": 1,
+        "ample": 1,
+        "unci": 1,
+        "assiflf": 1,
+        "i": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 456,
+      "token_recall": 0.9714912280701754,
+      "token_precision": 0.9822616407982262,
+      "missing_tokens": {
+        "unclassii": 1,
+        "if": 1,
+        "unci": 1,
+        "assifif": 1,
+        "id": 1,
+        "predomi": 1,
+        "nantly": 1,
+        "fam": 1,
+        "ily": 1,
+        "pro": 1,
+        "vided": 1,
+        "quegmire": 1,
+        "ralses": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCL ASSll II  )\n\n      CHAPTER 5\n\n\n                            is not a good substitute for population in a statement such as \"the population of the lower White River\n                     valley speaks a variant of French.\" See also people, persons, personnel for related usage issues.\n                 portal. See adit, entronce, enttyway. entmnceway. portDI.\n               portend, presage. Portend means \"to serve as an omen or warning.\" Presage connotes a feeling or\n                  premonition, a presentiment. Therefore, portend is preferable for use with something inanimate, such as an\n                event \"An increase in security violations could portend more serious problems within these forces.\"\n                 possibly. See qualifiers.\n                 practical, practicable. Pmctical indicates\n                    useful, effective, or sound. Practicable applies        Represent\n                  to things or concepts that are feasible or            This means \"to depict\" or \"to symbolize,\" not\n                  achievable and cannot apply to persons.             \"to constitute.\" \"The dotted line represents the\n                                                                 department boundary\" Is proper usage. \"South              predominant, predominate, predomi-                                                                            African gold represents most of the world's\n                nantly, predominately. [See tone box.]                                                                     output\" is not.\n               presage. See portend.\n               preventive, preventative. Use preventive.\n                primarily. See only.\n                 principally. See only.\n                  principal, principle. Principal is an adjective meaning \"most important\" or a noun referring to a key official\n                or to money. Principle, always a noun, refers to a standard of conduct, an essential element, or a general truth.\n                 prioritize. To prioritize is to arrange items in order of priority, as in \"prioritize work, school, and fam-\n                           ily.\" Avoid using prioritize with a single item: in that case, try \"place a priority on\" or \"give priority to.\"\n               probably. See qualifiers.\n             pronouns for countries or ships. Use the gender-neutral forms  it. or its.\n               proved, proven. Proved is the preferred past participle for the verb: \"The story has proved false.\"\n                   Proven is the preferred adjective: \"a proven success.\"\n               provided, providing. Either term is acceptable as a conjunction: \"You can use this method, pro-\n                 vided [providing] your supervisor agrees.• Neither should be used when the word if e)(presses a simple\n                     possibility: \"The ceremony will be canceled if the rain continues.\"\n                 publically, publicly. Use publicly.\n               purportedly. See qualifiers.\n               purposely, purposefully. Purposely means \"intentionally.\" Purposefully indicates determination to\n                 reach a goal.\n              quagmire. Quagmire raises particular problems In Intelligence writing. The standard definition is a difficult,\n                   precarious, or entrapping position. However, the word is so strongly associated with Vietnam that readers\n              may question the parallels with that conflict. Try predicament or quandary instead.\n                  qualifiers. Intelligence analysts must use qualifiers to remain objective and accurate. They should not,\n                 however, habitually hide judgments behind words such as allegedly, apparently. conceivably, e¥idendy. lik£/y.\n                 may, might. perhaps, possibly. probably, purportedly. reportedly, reputedly, seemingly, and virtually. Conversely.\n                 they should not strengthen judgments based on weak evidence with words such as obviously, undoubtedly.\n                and clearly. Moreover, multiple qualifiers (for e><ample, may possibly) are never justified.\n\n\n\n\n\nUNCI ASSIFlf I)                                          108",
+  "tesseract_ocr": "UNCLASSII IF >\n\nCHAPTER 5\n\nUNCI ASSIFIF ID\n\nis not a good substitute for population in a statement such as “the population of the lower White River\nvalley speaks a variant of French.” See also people, persons, personnel for related usage issues.\n\nportal. See adit, entrance, entryway, entranceway, portal.\n\nportend, presage. Portend means “to serve as an omen or warning.” Presage connotes a feeling or\nPremonition, a presentiment. Therefore, portend is preferable for use with something inanimate, such as an\nevent: “An increase in security violations could portend more serious problems within these forces.”\n\npossibly. See qualifiers.\npractical, practicable. Practical indicates\n\nuseful, effective, or sound. Practicable applies Represent\nto things or concepts that are feasible or This means “to depict” or “to symbolize,” not\nachievable and cannot apply to persons. “to constitute.” “The dotted line represents the\n\ndepartment boundary” is proper usage. “South\nAfrican gold represents most of the world’s\n\noutput” is not.\n\npredominant, predominate, predomi-\nnantly, predominately. [See tone box.]\n\npresage. See portend.\npreventive, preventative. Use preventive.\nprimarily. See only.\n\nprincipally. See only.\n\nprincipal, principle. Principal is an adjective meaning “most important” or a noun referring to a key official\nor to money. Principle, always a noun, refers to a standard of conduct, an essential element, or a general truth.\nPrioritize. To prioritize is to arrange items in order of priority, as in “prioritize work, school, and fam-\n\nily.” Avoid using prioritize with a single item; in that case, try “place a priority on” or “give priority to.”\nprobably. See qualifiers.\n\npronouns for countries or ships. Use the gender-neutral forms # or its.\n\nproved, proven. Proved is the preferred past participle for the verb: “The story has proved false.”\nProven is the preferred adjective: “a proven success.”\n\nprovided, providing. Either term is acceptable as a conjunction: “You can use this method, pro-\nvided [providing] your supervisor agrees.” Neither should be used when the word if expresses a simple\npossibility: “The ceremony will be canceled if the rain continues.”\n\npublically, publicly. Use publicly.\n\npurportedly. See qualifiers.\n\npurposely, purposefully. Purposely means “intentionally.” Purposefully indicates determination to\nreach a goal.\n\nquagmire. Quegmire ralses particular problems in intelligence writing. The standard definition is a difficult,\nprecarious, or entrapping position. However, the word is so strongly associated with Vietnam that readers\nmay question the parallels with that conflict. Try predicament or quandary instead.\n\nqualifiers. Intelligence analysts must use qualifiers to remain objective and accurate. They should not,\nhowever, habitually hide judgments behind words such as allegedly, apparently, conceivably, evidently, likely,\nmay, might, perhaps, possibly, probably, purportedly, reportedly, reputedly, seemingly, and virtually. Conversely,\nthey should not strengthen judgments based on weak evidence with words such as obviously, undoubtedly,\nand clearly. Moreover, multiple qualifiers (for example, may possibly) are never justified.\n\n108",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2326,
+    "total_tokens": 5653,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 339.3501892089844
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.93,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    121,
+    122,
+    123
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

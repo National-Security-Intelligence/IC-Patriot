@@ -1,0 +1,69 @@
+{
+  "pdf_page": 170,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with header, section heading, indented example lists, and a vertical sidebar tab on the right edge.",
+  "text": "UNCLASSIFIED\n\nPrefixes and Suffixes\nPrefixes (except ex, self, quasi, and vice) and suffixes (except free, designate, and elect) usually form a solid compound with a noncapitalized word.\n\n\tWith Prefixes\n\tbyproduct\t\tex-serviceman\n\tcooperate\t\tself-centered\n\tcounterintelligence\t\tquasi-military\n\thydroelectric\t\tvice-chairmanship\n\tmultipurpose\n\tneofascist\n\tnonferrous\n\n\tWith Suffixes\n\tclockwise\t\trent-free\n\tfourfold\t\tminister-designate\n\tlifelike\t\tPresident-elect Jones\n\tnorthward\t\tcouncilor-elect\n\tforcewide\n\tgeocentric\n\tbut youth-centric, brigade-centric, etc.\n\nHowever, retain hyphens that appear in proper names.\n\n\tDirectorate General for Inter-Services Intelligence\n\nExcept for the short prefixes co, de, pre, and re—which generally are written solid—use a hyphen to avoid doubling a vowel when adding a prefix or tripling a consonant when adding a suffix.\n\n\tWith Prefixes\n\tanti-insurgent\tbut\tcooperate\n\tcontra-acting\t\tdeescalate\n\tsemi-independent\t\tpreexisting\n\tultra-ambitious\t\treentry\n\n\tWith Suffixes\n\thull-less\tbut\tnonnuclear\n\tshell-like\t\tsubbasement\n\nEven for prefixes that normally form solid compounds, use a hyphen if its omission would lead to mispronunciation, cause confusion with a word spelled identically but without a hyphen, or create an illogical compound.\n\n\tmid-ice\n\tmini-state\n\tunder-ice\n\tco-op (but cooperate)\n\tmulti-ply (several plies)\n\tpre-position (position in advance)\n\tpro-state (in favor of the state)\n\tre-form (form again)\n\nSpelling and Compounding\n\n157\t\tUNCLASSIFIED",
+  "word_count": 209,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 213,
+      "token_recall": 0.9342723004694836,
+      "token_precision": 0.9521531100478469,
+      "missing_tokens": {
+        "unc": 2,
+        "assif": 1,
+        "1": 1,
+        "tee": 1,
+        "force": 1,
+        "wide": 1,
+        "prefdces": 1,
+        "mispronun": 1,
+        "ciation": 1,
+        "compcxn": 1,
+        "i": 1,
+        "assifi": 1,
+        "j": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 209,
+      "token_recall": 0.9712918660287081,
+      "token_precision": 0.9712918660287081,
+      "missing_tokens": {
+        "unc": 2,
+        "assifie": 1,
+        "mispronun": 1,
+        "dation": 1,
+        "assifi": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIF 1£  )\n\n\n\nPrefixes and Suffixes\nPrefixes (except ex, self. quasi, and vice) and suffixes (except (Tee, designate, and elect) usually form a\nsolid compound with a noncapitalized word.\n   With Prefixes\n   byproduct                                 ex-serviceman\n    cooperate                                     self-centered\n    counterintelligence                              quasi-military\n    hydroelectric                                vice-chairmanship\n    multipurpose\n    neofascist\n    nonferrous\n    With Suffixes\n    clockwise                                       rent-free\n    fourfold                                       minister-designate\n     lifelike                                         President-elect Jones\n    northward                                    councilor-elect\n    force wide\n    geocentric\n    but youth-centric, brigade-centric, etc.\n\nHowever, retain hyphens that appear in proper names.\n\n    Directorate General for Inter-Services Intelligence\nExcept for the short prefixes co. de, pre, and re--which generally are written solid-use a hyphen to\navoid doubling a vowel when adding a prefix or tripling a consonant when adding a suffix.\n    With Prefixes\n    anti-insurgent                                  but   cooperate\n    contra-acting                                      deescalate\n    semi-independent                                   preexisting\n    ultra-ambitious                                    reentry\n   With Suffixes\n     hull-less                                        but   nonnuclear\n     shell-like                                     subbasement\n\nEven for prefDces that normally form solid compounds. use a hyphen if its omission would lead to mispronun-\nciation, cause confusion with a word spelled identically but without a hyphen, or create an illogical compcxn:I.\n\n    mid-ice\n    mini-state\n    under-ice\n   co-op (but cooperate)\n    multi-ply (several plies)\n    pre-position {position in advance)\n    pro-state {in favor of the state)\n    re-form (form again)\n\n\n\n\n\n                                        157                              UNC ASSIFI   J",
+  "tesseract_ocr": "UNC ASSIFIE >\n\nPrefixes and Suffixes\nPrefixes (except ex, self, quasi, and vice) and suffixes (except free, designate, and elect) usually form a\nsolid compound with a noncapitalized word.\n\nWith Prefixes\n\nbyproduct ex-serviceman\ncooperate self-centered\ncounterintelligence quasi-military\nhydroelectric vice-chairmanship\nmultipurpose\n\nneofascist\n\nnonferrous\n\nWith Suffixes\n\nclockwise rent-free\n\nfourfold minister-designate\nlifelike President-elect Jones\nnorthward councilor-elect\nforcewide\n\ngeocentric\n\nbut youth-centric, brigade-centric, etc.\nHowever, retain hyphens that appear in proper names.\nDirectorate General for Inter-Services Intelligence\n\nExcept for the short prefixes co, de, pre, and re—which generally are written solid—use a hyphen to\navoid doubling a vowel when adding a prefix or tripling a consonant when adding a suffix.\n\nWith Prefixes\n\nanti-insurgent but cooperate\ncontra-acting deescalate\nsemi-independent preexisting\nultra-ambitious reentry\nWith Suffixes\n\nhull-less but —nonnuclear\nshell-like subbasement\n\nEven for prefixes that normally form solid compounds, use a hyphen if its omission would lead to mispronun-\ndation, cause confusion with a word spelled identically but without a hyphen, or create an illogical compound.\n\nmid-ice\n\nmini-state\n\nunder-ice\n\nco-op (but cooperate)\n\nmulti-ply (several plies)\npre-position (position in advance)\npro-state (in favor of the state)\nre-form (form again)\n\n157 UNC ASSIFI: >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1664,
+    "total_tokens": 4991,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 267.13201904296875
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 20.82,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    169,
+    170,
+    171
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

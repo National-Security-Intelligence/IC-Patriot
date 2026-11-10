@@ -1,0 +1,64 @@
+{
+  "pdf_page": 82,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with a right sidebar and a vertical tab on the right edge. Header at top right, footer at bottom center and bottom right.",
+  "text": "UNC ASSIFI\n\nCapitalize the names of wars, including coined names designating wars, but use lowercase for the word war when it stands alone or is used in a generic sense.\n\nWorld War II\nthe Korean War\npost-World War II\nthe Vietnam War\nWorld War I\nthe Iran-Iraq War\nthe Civil War\nthe Cold War\nthe Six-Day War; 1967 Arab-Israeli War\nthe Global War on Terrorism\nthe Yom Kippur War; the October War\nthe first Persian Gulf War; the first Gulf War; the first Iraq War\nbut the war; in the second world war; during two world wars; a civil war\n\nTitles of Persons\nWhen an individual's title immediately precedes the person's name, capitalize the title. However, when the title follows the name, including being in apposition to it, or replaces the name, use lowercase for the title. Do not confuse a description with a title. Similarly, capitalize only valid titles; use lowercase for terms identifying illegitimate actors.\n\nPrime Minister David Cameron; Prime\nMinister Cameron; the prime minister\nDefense Minister Juan Carlos Pinzon;\nDefense Minister Pinzon; the\ndefense minister; Juan Carlos Pinzon,\nColombia's defense minister\na meeting of the defense ministers of all\nthe region's nations\nspecial emissary Habib\nal-Qaida emir Zawahiri\nTaliban shadow governor Salam\n\nChief of the Defence Staff Lt Gen Thomas Lawson; the chief of the Defence Staff;\nThomas Lawson, the chief of the Defence Staff; the Defence Staff chief; the chief\nChilean Army Commander in Chief Gen Juan Miguel Fuente Alba; Commander in Chief\nGen Fuente Alba; the commander in chief; Gen Fuente Alba, the commander in chief of Chile's Army\n101st Airborne Division Commander Maj Gen James McConville; Maj Gen James McConville, com-\nmander of the 101st Airborne Division; the division commander; the commander\nbut the Supreme Allied Commander, Europe; the commander\nthe Chairman, Joint Chiefs of Staff [U.S.]; the chairman; the general\n\nIn official correspondence, use initial capitalization for titles of high-level officials, with or without a name.\n\nthe Deputy Under Secretary of Defense for Policy\nbut the workforce development program manager\n\nCapitalize Acting if it is part of an official title. Use lowercase for former, the prefixes ex- and then-, and the suffixes -designate and -elect.\n\nActing Party Chairman Spelling; the acting party chairman; the acting chairman\nformer Communist Party General Secretary Gorbachev; former party chief Gorbachev\nPrime Minister-elect Fields; the prime minister-elect\nthen-President Shorter; the then-president\n\nThe U.S. President\nFor U.S. presidents only, capitalize President except when using the term in a general sense or in a general reference to a group of U.S. presidents.\nPresident Barack Obama; President Obama; Barack Obama, the U.S. President; the President\nbut a meeting of all living U.S. presidents; the presidential election\n\nCapitalization\n\n69\nUNC ASSIFI",
+  "word_count": 470,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 477,
+      "token_recall": 0.9685534591194969,
+      "token_precision": 0.9829787234042553,
+      "missing_tokens": {
+        "i": 4,
+        "l": 2,
+        "0": 2,
+        "st": 2,
+        "asslf": 1,
+        "yorn": 1,
+        "uslns": 1,
+        "nc": 1,
+        "assih": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 467,
+      "token_recall": 0.9914346895074947,
+      "token_precision": 0.9851063829787234,
+      "missing_tokens": {
+        "ina": 1,
+        "aiba": 1,
+        "01st": 1,
+        "olst": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSlf l   )\n\n\n\n\nCapitalize the names of wars, including coined names designating wars, but use lowercase for the\nword war when it stands alone or is used in a generic sense.\n   World War II                              the Korean War\n    post-World War II                          the Vietnam War\n   World War I                                the Iran-Iraq War\n    the Civil War                               the Cold War\n    the Six-Day War: 1967 Arab-Israeli War      the Global War on Terrorism\n    the Yorn Kippur War; the October War\n    the first Persian Gulf War: the first Gulf War; the first Iraq War\n    but  the war; in the second world war: during two world wars; a civil war\n\nTitles of Persons\nWhen an individual's title immediately precedes the person's name, capitalize the title. However, when\nthe title follows the name, including being in apposition to it, or replaces the name, use lowercase for\nthe title. Do not confuse a description with a title. Similarly. capitalize only valid titles; use lowercase\nfor terms identifying illegitimate actors.\n\n   Prime Minister David Cameron: Prime         The U.S. President\n        Minister Cameron: the prime minister       For U.S. presidents only. capitalize President except\n   Defense Minister Juan Carlos Pinzon;          when uslns the term In a general sense or In a\n       Defense Minister Pinzon; the                 general reference to a group of U.S. presidents.\n        defense minister: Juan Carlos Pinzon,                                                       President Barack Obama; President Obama;\n       Colombia's defense minister                   Barack Obama. the U.S. President;\n   a meeting of the defense ministers of all            the President\n        the region's nations                             but  a meeting of all living U.S. presidents;\n    special emissary Habib                                 the presidential election\n    al-Qaida emir Zawahiri\n    Taliban shadow governor Salam\n   Chief of the Defence Staff Lt Gen Thomas Lawson; the chief of the Defence Staff;\n      Thomas Lawson, the chief of the Defence Staff; the Defence Staff chief; the chief\n    Chilean Army Commander in Chief Gen Juan Miguel Fuente Alba; Commander in Chief\n      Gen Fuente Alba; the commander in chief. Gen Fuente Alba, the commander in chief of Chile's Army\n       I 0 I st Airborne Division Commander Maj Gen James McConville; Maj Gen James McConville, com-\n      mander of the  I 0 I st Airborne Division: the division commander: the commander\n    but  the Supreme Allied Commander, Europe: the commander\n         the Chairman, Joint Chiefs of Staff (U.S.]; the chairman; the general\n\nIn official correspondence, use initial capitalization for titles of high-level officials, with or without a name.\n\n   the Deputy Under Secretary of Defense for Policy\n    but  the workforce development program manager\nCapitalize Acting if it is part of an official title. Use lowercase for former, the prefixes ex- and then-, and\nthe suffixes -designate and -elect\n\n    Acting Party Chairman Spelling; the acting party chairman; the acting chairman\n   former Communist Party General Secretary Gorbachev; former party chief Gorbachev\n   Prime Minister-elect Fields; the prime minister-elect\n    then-President Shorter: the then-president\n\n\n\n\n                                      69                                        L·NC ASSIH   )",
+  "tesseract_ocr": "UNC ASSIFI >\n\nCapitalize the names of wars, including coined names designating wars, but use lowercase for the\nword war when it stands alone or is used in a generic sense.\n\nWorld War II the Korean War\npost-World War II the Vietnam War\nWorld War | the Iran-iraq War\nthe Civil War the Cold War\n\nthe Six-Day War; 1967 Arab-Israeli War the Global War on Terrorism\nthe Yom Kippur War; the October War\n\nthe first Persian Gulf War; the first Gulf War; the first Iraq War\n\nbut the war; in the second world war; during two world wars; a civil war\n\nTitles of Persons\n\nWhen an individual's title immediately precedes the person's name, capitalize the title. However, when\nthe title follows the name, including being in apposition to it, or replaces the name. use lowercase for\nthe title. Do not confuse a description with a title. Similarly, capitalize only valid titles; use lowercase\nfor terms identifying illegitimate actors.\n\nPrime Minister David Cameron; Prime The U.S. President\nMinister Cameron; the prime minister For U.S. presidents only, capitalize President except\nDefense Minister Juan Carlos Pinzon; when using the term in a general sense or ina\nDefense Minister Pinzon; the general reference to a group of U.S. presidents.\ndefense minister; Juan Carlos Pinzon, President Barack Obama; President Obama;\nColombia's defense minister Barack Obama, the U.S. President:\na meeting of the defense ministers of all the President\nthe region's nations but a meeting of all living U.S. presidents;\nspecial emissary Habib the presidential election\nal-Qaida emir Zawahiri\nTaliban shadow governor Salam\n\nChief of the Defence Staff Lt Gen Thomas Lawson; the chief of the Defence Staff;\nThomas Lawson, the chief of the Defence Staff; the Defence Staff chief; the chief\nChilean Army Commander in Chief Gen Juan Miguel Fuente Aiba; Commander in Chief\nGen Fuente Alba; the commander in chief; Gen Fuente Alba, the commander in chief of Chile's Army\n(01st Airborne Division Commander Maj Gen James McConville; Maj Gen James McConville, com-\nmander of the |Olst Airborne Division; the division commander; the commander\n\nbut the Supreme Allied Commander, Europe; the commander\nthe Chairman, Joint Chiefs of Staff [U.S.]; the chairman; the general\n\nIn official correspondence, use initial capitalization for titles of high-level officials, with or without a name.\n\nthe Deputy Under Secretary of Defense for Policy\nbut the workforce development program manager\n\nCapitalize Acting if it is part of an official title. Use lowercase for former, the prefixes ex- and then-, and\nthe suffixes -designate and -elect.\n\nActing Party Chairman Spelling; the acting party chairman; the acting chairman\n\nformer Communist Party General Secretary Gorbachev; former party chief Gorbachev\nPrime Minister-elect Fields; the prime minister-elect\n\nthen-President Shorter; the then-president\n\n69 UNC ASSIFI >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2038,
+    "total_tokens": 5365,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 307.9320068359375
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 24.56,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    82,
+    83,
+    84
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

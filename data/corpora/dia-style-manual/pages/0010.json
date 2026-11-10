@@ -1,0 +1,112 @@
+{
+  "pdf_page": 10,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "1. Top-right header: \"UNC ASSIFI\"\n2. Main table-of-contents list (top to bottom):\n   - BE Numbers\n   - Geographic Coordinates\n   - Mathematical Expressions\n   - Numerical Designators\n   - Numbers in Proper Names\n   - Indefinite and Nonliteral Numbers\n   - Millions, Billions, and So Forth\n   - Ranges\n   - Approximation (indented sub-entry)\n   - Commas With Numbers\n   - Numbers With x To Stand for by\n   - Possessive Case With Numbers\n   - Decimals\n   - Fractions\n   - Mixed Numbers\n   - Numbers in Unit Modifiers\n   - Numbers Side by Side\n   - Singular and Plural Units With Numbers\n   - Quantities and Numbers as Subjects\n3. Section heading: \"CHAPTER 5: Current Usage\"\n4. Sub-list under Chapter 5 (top to bottom):\n   - Word Choices\n   - Among and Between (indented)\n   - Compose, Comprise, Constitute, Include (indented)\n   - Data (indented)\n   - Endemic, Indigenous, Native (indented)\n   - Instead of, Rather Than, Vice, Versus (indented)\n   - Leaders, Leadership (indented)\n   - Not Only ... But Also (indented)\n   - Parliamentarian (indented)\n   - Predominant, Predominate, Predominantly, Predominately (indented)\n   - Represent (indented)\n   - Omitting That (indented)\n   - Economy of Words\n   - Simple Words\n5. Section heading: \"CHAPTER 6: Punctuation\"\n6. Sub-list under Chapter 6 (top to bottom):\n   - Apostrophe\n   - For Possessives (indented)\n7. Bottom-center footer: \"vii\"\n8. Bottom-right footer: \"UNC ASSIFI\"",
+  "text": "UNC ASSIFI\n\nBE Numbers 82\nGeographic Coordinates 82\nMathematical Expressions 82\nNumerical Designators 82\nNumbers in Proper Names 82\nIndefinite and Nonliteral Numbers 83\nMillions, Billions, and So Forth 83\nRanges 83\n    Approximation 83\nCommas With Numbers 84\nNumbers With x To Stand for by 84\nPossessive Case With Numbers 84\nDecimals 84\nFractions 84\nMixed Numbers 85\nNumbers in Unit Modifiers 85\nNumbers Side by Side 85\nSingular and Plural Units With Numbers 85\nQuantities and Numbers as Subjects 86\n\nCHAPTER 5: Current Usage\nWord Choices 89\n    Among and Between 92\n    Compose, Comprise, Constitute, Include 96\n    Data 98\n    Endemic, Indigenous, Native 99\n    Instead of, Rather Than, Vice, Versus 102\n    Leaders, Leadership 103\n    Not Only ... But Also 105\n    Parliamentarian 106\n    Predominant, Predominate,\n    Predominantly, Predominately 107\n    Represent 108\n    Omitting That 109\nEconomy of Words 113\nSimple Words 118\n\nCHAPTER 6: Punctuation\nApostrophe 123\n    For Possessives 123\n\nvii\nUNC ASSIFI",
+  "word_count": 148,
+  "review_required": true,
+  "review_flags": [
+    "tesseract_disagreement"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 153,
+      "token_recall": 0.8888888888888888,
+      "token_precision": 0.918918918918919,
+      "missing_tokens": {
+        "i": 4,
+        "4": 2,
+        "assih": 1,
+        "approximat1on": 1,
+        "8l": 1,
+        "8": 1,
+        "endem1c": 1,
+        "lnd1genous": 1,
+        "02": 1,
+        "03": 1,
+        "06": 1,
+        "08": 1,
+        "vil": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 131,
+      "token_recall": 0.549618320610687,
+      "token_precision": 0.4864864864864865,
+      "missing_tokens": {
+        "number": 1,
+        "0": 1,
+        "20csccccascerseceseeee": 1,
+        "sc": 1,
+        "scsscssscssessescsscescsecussesssoerensseesansesnecsneccesersesssessssseessaseseestssseaseeas": 1,
+        "niuitieficdl": 1,
+        "desippiat": 1,
+        "1s": 1,
+        "teccsccccecccenssscaanssactsacanswoswaceswascacssesnancsassveaessatecscsesscsctivererereeineaaiessteseasciencd": 1,
+        "nendaneesensapanesnen": 1,
+        "nes": 1,
+        "sea": 1,
+        "s": 1,
+        "cccreesrececccst": 1,
+        "rarest": 1,
+        "tacenesneecanewsccccswea": 1,
+        "tina": 1,
+        "snseceasneoncvnoncvvanesnaicavecansssiad": 1,
+        "wavtcotuoes": 1,
+        "irn": 1,
+        "aetintetaaee": 1,
+        "ces": 1,
+        "cceeescssesetesesescorseeeeeeeseecensesscecseserenssasstesseeecerenegcegeeauasereceteeeetengeee": 1,
+        "numbefrs": 1,
+        "cccssesesessesssessescneenecsesesseseneseneseecseseensseaeeceeeren": 1,
+        "covarptfehens": 1,
+        "atrrdl": 1,
+        "niiirtbieres": 1,
+        "ms": 1,
+        "subbed": 1,
+        "cscs": 1,
+        "ccszsccccssncsansedsettoconnizestsnssbeeensetctncsatsvesseuesnssscetseetaeccassaoeseond": 1,
+        "10": 1,
+        "angst": 1,
+        "sons": 1,
+        "stt": 1,
+        "sores": 1,
+        "srr": 1,
+        "ses": 1,
+        "tis": 1,
+        "stetcs": 1,
+        "sscs": 1,
+        "ssssst": 1,
+        "otsego": 1,
+        "armompiarnth": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIH   )\n\n\n\n\nBE Numbers ............................................................................................................................... 82\nGeographic Coordinates ............................................................................................................ 82\nMathematical Expressions  ........................................................................................................• 82\nNumerical Designators .............................................................................................................. 82\nNumbers in Proper Names ........................................................................................................ 82\nIndefinite and Nonliteral Numbers  ........................................................................................... 83\nMillions, Billions, and So Forth ................................................................................................... 83\nRanges .....................................................................................................................................•.• 83\n    Approximat1on ............................................................................................................................................................8l\nCommas With Numbers  .......................................................................................................... 84\nNumbers With x To Stand for by .......................................................................................................$4\nPossessive Case With Numbers  ............................................................................................... 8'4\nDecimals .................................................................................................................................... 84\nFractions ..................................................................................................................................... 84\nMixed Numbers  ........................................................................................................................ 85\nNumbers in Unit Modifiers  ....................................................................................................... 85\nNumbers Side by Side ................................................................................................................ 85\nSingular and Plural Units With Numbers ................................................................................... 85\nQuantities and Numbers as Subjects ···········-········ ...........................................................................86\nCHAPTER 5: Current Usage\nWord Choices .......................................................................................................................................89\n   Among and Between................................................................................................................................................92\n   Compose, Comprise, Constitute, Include ....................................................................................................... 96\n    Data.................................................................................................................................................................................. 98\n    Endem1c. lnd1genous. Native .................................................................................................................................. 99\n     Instead of. Rather Than, Vice, Versus ............................................................................................................. I 02\n    Leaders, Leadership ................................................................................................................................................ I 03\n   Not Only ... But Also ........................................................................................................................................... 105\n    Parliamentarian ........................................................................................................................................................ I 06\n    Predominant. Predominate.\n    Predominantly. Predominately ........................................................................................................................... 107\n    Represent ................................................................................................................................................................... I 08\n    Omitting That ............................................................................................................................................ 109\nEconomy of Words ........................................................................................................................... 113\nSimple Words ..................................................................................................................................... 118\nCHAPTER 6: Punctuation\nApostrophe  ........................................................................................................................................ 123\nFor Possessives ........................................................................................................................ 123\n\n\n\n\n                                                              Vil                              UNC ASSIFI   )",
+  "tesseract_ocr": "BE Number .......0...20csccccascerseceseeee\n\nGeographic Coordinates........sc\nMathematical Expressions ........scsscssscssessescsscescsecussesssoerensseesansesnecsneccesersesssessssseessaseseestssseaseeas\n\nNiuitieficdl Desippiat 1s teccsccccecccenssscaanssactsacanswoswaceswascacssesnancsassveaessatecscsesscscTiVererereeineaaiessTeseasciencd\nNumbers in Proper Names\nIndefinite and Nonliteral Numbers .\n\nNumbers With x To Stand for by\nPossessive Case With Numbers\n\nnendaneesensapanesnen nes:\n\n(Sea S) cccreesrececccst rarest tacenesneecanewsccccswea tina snseceasneoncvnoncvvanesnaicavecansssiad WavTCOTUOES IRN aeTINTeTaaee Ces\n\nMixed Numbers\nNumbers in Unit Modifiers ...\nNumbers Side by Side... cceeescssesetesesescorseeeeeeeseecensesscecseserenssasstesseeecerenegcegeeauasereceteeeetengeee\n\nSingular and Plural Units With NUmbefrs.............cccssesesessesssessescneenecsesesseseneseneseecseseensseaeeceeeren 85\nCovarptfehens: atrrdl (NiiirtBieres Ms SUBBED cscs ccszsccccssncsansedsettoconnizestsnssbeeensetctncsatsvesseuesnssscetseeTaeccassaoeseOND\n\nCHAPTER 5: Current Usage\n\nWord Choices ......10.. angst Sons STT aS SORES SRR SES TIS STETCS SSCS SSSSST OTSEGO\nArmompiarnth Betw ee riissssssscssssnsserstoanescntssssisnsssesscesaamvvansomaesoenaiedSeaiszuesacisioancaasnovutetretieunenoibasonsen cote\nCompose, Comprise, Constitute, Include vscccssssssssesessssenssnscesssesosssssesensessssscesssnnesssesensssenssseievisnesetten 96\n\nDistalericsnsncnmicarinanrarmananar\n\nEndemic, indigenous, Native.\n\nNot Only ... But Also\n\nParliarmentariaty sssssssssesssssssssecssesenssssssnnenssasesssenvessaseat SaSraRORTETSnoSSTSOCSSSROSTEOTON\n\nPredominant. Predomnate,\nPredominantly, Predominately ...sscerssrcssssesnsnessssisnusssaeiasinnitssnnsinetacenensensssseneemunttomisnssensae [OF\n\nCHAPTER 6: Punctuation\n\nApostrophe ..........\nFor Possessives\n\nvil\n\nUNC ASSIFIE >\n\nUNC ASSIFI 2",
+  "layout_usage": {
+    "prompt_tokens": 1103,
+    "completion_tokens": 386,
+    "total_tokens": 1489,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "neurons": 72.19091033935547
+  },
+  "transcription_usage": {
+    "prompt_tokens": 1632,
+    "completion_tokens": 294,
+    "total_tokens": 1926,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 71.45018768310547
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 15.08,
+  "ocr_consensus_missing_tokens": {}
+}

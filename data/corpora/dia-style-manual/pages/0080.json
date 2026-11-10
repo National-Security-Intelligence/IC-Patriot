@@ -1,0 +1,59 @@
+{
+  "pdf_page": 80,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with a vertical sidebar on the right side. Header at top right, footer at bottom center and bottom right.",
+  "text": "UNC ASSIFI D)\n\nUse lowercase for religious terms used in nonreligious senses.\n\na bible for intelligence writing\nher catholic approaches to English usage\n\nGeographic Terms\nUse lowercase for terms denoting direction or position on the Earth.\n\nnorth\tnortherly\tnorthern Norway\nwest\tnorth-northwest\tthe polar region\nsouthwest\teast coast\tpolar icecap\neastward\tsouthern France\n\nCapitalization\n\nCapitalize geographic terms for definite regions and geographic features. For political or administrative\ngroupings, capitalize the term for the political/administrative grouping when it is used with a geographic\nterm to form a proper name—for example, province in Kandahar Province or governorate in Diyala\nGovernorate—but use lowercase for the political or administrative term when it is used generically—for\nexample, in \"European countries,\" \"the Maghreb states,\" \"Afghan provinces,\" and \"Iraqi governorates.\"\n\nthe North Atlantic\tKorean Peninsula\nthe West\tGaza Strip\nthe East\tEast-West dialogue\nthe Western Hemisphere\tMediterranean coast\nthe Middle East\tMidwestern states\nthe Continent [continental Europe]\tWestern countries\nCaribbean Basin\tPersian Gulf states; Gulf states\nNorth Pole\tBaltic states\nHoly Land\tformer Soviet republics\nEquator\tHelmand Province\nSan Andreas Fault\tAn Najaf Governorate\nNorth and South Poles\tSouth Sudan\nbut northern Sudan\n\nFor individual studies, particular attention may be focused on a locality, and a name may be coined to\ndistinguish that locality; in such a case, capitalize the coined name. This capitalization does not apply\nto general references to localities.\n\nthe cocaine industry in Peru's Upper Huallaga Valley [designating a particular locality for focused attention]\nbut farming along the lower Orinoco [a general reference to a locality]\n\nCapitalize geographic terms used to divide the world into groups of countries for intelligence writing.\n\nMiddle East; Middle Eastern\tWestern Europe; West European\nNorth Africa\tEastern Europe; East European\nSub-Saharan Africa\tCentral Europe; Central European\nWest Africa\tLatin America\nEast Africa\tMiddle America\nSouth Asia\tCentral America\nEast Asia\tbut southern Afghanistan\nCentral Asia\tcentral Russia\nnorthern France\n\n67\nUNC ASSIFI D)",
+  "word_count": 322,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 320,
+      "token_recall": 0.98125,
+      "token_precision": 0.9751552795031055,
+      "missing_tokens": {
+        "asslf": 1,
+        "i": 1,
+        "govemorate": 1,
+        "adantic": 1,
+        "tenns": 1,
+        "assih": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 319,
+      "token_recall": 0.9937304075235109,
+      "token_precision": 0.984472049689441,
+      "missing_tokens": {
+        "fowercase": 1,
+        "assif": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSlf I  )\n\n\n\n\nUse lowercase for religious terms used in nonreligious senses.\n    a bible for intelligence writing\n   her catholic approaches to English usage\n\nGeographic Terms\nUse lowercase for terms denoting direction or position on the Earth.\n    north                              northerly                       northern Norway\n   west                            north-northwest                  the polar region\n    southwest                         east coast                        polar icecap\n    eastward                        southern France\n\nCapitalize geographic terms for definite regions and geographic features. For political or administrative\ngroupings, capitalize the term for the political/administrative grouping when it is used with a geographic\nterm to form a proper name-for example. province in Kandahar Province or govemorate in Diyala\nGovernorate-but use lowercase for the political or administrative term when it is used generically-  for\nexample, in \"European countries,\" \"the Maghreb states,\" \"Afghan provinces,\" and \"Iraqi governorates.\"\n    the North Adantic                        Korean Peninsula\n    the West                             Gaza Strip\n    the East                                  East-West dialogue\n    the Western Hemisphere                   Mediterranean coast\n    the Middle East                           Midwestern states\n    the Continent [continental Europe]           Western countries\n    Caribbean Basin                               Persian Gulf states; Gulf states\n   North Pole                                        Baltic states\n    Holy Land                              former Soviet republics\n    Equator                              Helmand Province\n    San Andreas Fault                   An Najaf Governorate\n    North and South Poles                     South Sudan\n                                                 but  northern Sudan\nFor individual studies, particular attention may be focused on a locality, and a name may be coined to\ndistinguish that locality; in such a case, capitalize the coined name. This capitalization does not apply\nto general references to localities.\n    the cocaine industry in Peru's Upper Huallaga Valley (designating a particular locality for focused attention]\n    but farming along the lower Orinoco [a general reference to a locality)\nCapitalize geographic tenns used to divide the world into groups of countries for intelligence writing.\n    Middle East: Middle Eastern               Western Europe: West European\n    North Africa                                Eastern Europe; East European\n    Sub-Saharan Africa                          Central Europe; Central European\n   West Africa                                    Latin America\n     East Africa                                 Middle America\n    South Asia                                  Central America\n     East Asia                                      but   southern Afghanistan\n    Central Asia                                         central Russia\n                                                    northern France\n\n\n\n\n                                     67                               UNC ASSIH  ')",
+  "tesseract_ocr": "UNC ASSIFI >\n\nUse fowercase for religious terms used in nonreligious senses.\n\na bible for intelligence writing\nher catholic approaches to English usage\n\nGeographic Terms\nUse lowercase for terms denoting direction or position on the Earth.\n\nnorth northerly northern Norway\nwest north-northwest the polar region\nsouthwest east coast polar icecap\neastward southern France\n\nCapitalize geographic terms for definite regions and geographic features. For political or administrative\ngroupings, capitalize the term for the political/administrative grouping when it is used with a geographic\nterm to form a proper name—for example, province in Kandahar Province or governorate in Diyala\nGovernorate—but use lowercase for the political or administrative term when it is used generically—for\nexample, in “European countries,” “the Maghreb states,” “Afghan provinces,” and “Iraqi governorates.”\n\nthe North Atlantic Korean Peninsula\n\nthe West Gaza Strip\n\nthe East East-West dialogue\n\nthe Western Hemisphere Mediterranean coast\nthe Middle East Midwestern states\n\nthe Continent [continental Europe] Western countries\nCaribbean Basin Persian Gulf states; Gulf states\nNorth Pole Baltic states\n\nHoly Land former Soviet republics\nEquator Helmand Province\n\nSan Andreas Fault An Najaf Governorate\nNorth and South Poles South Sudan\n\nbut northern Sudan\n\nFor individual studies, particular attention may be focused on a locality, and a name may be coined to\ndistinguish that locality; in such a case, capitalize the coined name. This capitalization does not apply\nto general references to localities.\n\nthe cocaine industry in Peru's Upper Huallaga Valley (designating a particular locality for focused attention]\nbut farming along the lower Orinoco [a general reference to a locality]\n\nCapitalize geographic terms used to divide the world into groups of countries for intelligence writing.\n\nMiddle East; Middle Eastern Western Europe: West European\nNorth Africa Eastern Europe; East European\nSub-Saharan Africa Central Europe; Central European\nWest Africa Latin America\n\nEast Africa Middle America\n\nSouth Asia Central America\n\nEast Asia but southern Afghanistan\nCentral Asia central Russia\n\nnorthern France\n\n67 UNC ASSIF ‘>",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1773,
+    "total_tokens": 5100,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 279.0229187011719
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 18.47,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    79,
+    80,
+    81
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

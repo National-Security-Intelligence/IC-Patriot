@@ -1,0 +1,116 @@
+{
+  "pdf_page": 21,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two columns: left main text with indented Not/But examples; right sidebar boxed text. Header at top, footer at bottom.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 1\n\nSubject or Voice\nNot:\tThe troops hurried up the mountain path, and soon the camp came into their sight. [Subject shifts from troops to camp.]\nBut:\tThe troops hurried up the mountain path and soon saw the camp. [One subject only.]\nNot:\tThe soldier did not relish a reduction in pay, but confinement to barracks was seen as the harsher punishment. [Subject shifts from soldier to confinement as active voice shifts to passive voice.]\nBut:\tThe soldier did not relish a reduction in pay but saw confinement to barracks as the harsher punishment. [One subject only and both verbs active.]\n\nWork Toward a Common Goal: Readability\nMost writers and editors in the Intelligence Community have a common appreciation for the need to produce accurate, concise, clear intelligence for their readers, particularly busy policymakers and warfighters. Neither excessive pride of authorship nor heavyhanded editing helps to achieve that goal. Producers should keep two things in mind:\n• All analytic products are the work of the Defense Intelligence Agency, not solely of the analyst or office on the byline. Authors need to recognize that just as senior intelligence officers and other reviewers have a responsibility to ensure the quality of the analytic content, technical editors have a responsibility to ensure the readability and professionalism of the presentation.\n• At the same time, editors need to keep their changes focused on readability. Rather than altering the author’s voice, editors should keep changes to the minimum necessary to ensure clarity, consistency, conformance with DIA style and Intelligence Community standards, and good grammar and usage. Some products require more editing than others to achieve these objectives, but overediting risks introducing errors and should be avoided.\n\nPerson\nNot:\tAnalysts will find the new library hours a great convenience. You will have greater freedom to arrange your research time. [Shift from third to second person.]\nBut:\tAnalysts will find the new library hours a great convenience. They will have greater freedom to arrange their research time. [Constant third person.]\n\nNumber\nNot:\tThe United Nations deserves encouragement. Indeed, they deserve more than that. [If United Nations takes a singular verb in the first sentence, it cannot take a plural pronoun reference in the second sentence.]\nBut:\tThe United Nations deserves encouragement. Indeed, it deserves more than that. [United Nations and it correspond in number.]\n\nTone or Style\nNot:\tAnalysis of the main obstacles to harmony in the United Nations reveals that a group of nations refuses to play ball with the rest of the world. [Shift from formal to colloquial style.]\nBut:\tAnalysis of the main obstacles to harmony in the United Nations reveals that a group of nations refuses to cooperate with the rest of the world. [Consistent formal style.]\n\nUNCLASSIFIED\n\n8",
+  "word_count": 457,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 468,
+      "token_recall": 0.9358974358974359,
+      "token_precision": 0.9584245076586433,
+      "missing_tokens": {
+        "nci": 2,
+        "ass": 2,
+        "i": 2,
+        "ii": 1,
+        "c": 1,
+        "ommon": 1,
+        "comp": 1,
+        "coocise": 1,
+        "dear": 1,
+        "hut": 1,
+        "warllghters": 1,
+        "confine": 1,
+        "ment": 1,
+        "respon": 1,
+        "sibility": 1,
+        "sub": 1,
+        "ject": 1,
+        "s": 1,
+        "stan": 1,
+        "conve": 1,
+        "dards": 1,
+        "nience": 1,
+        "sentenee": 1,
+        "desene": 1,
+        "notions": 1,
+        "bui": 1,
+        "l": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 463,
+      "token_recall": 0.9632829373650108,
+      "token_precision": 0.975929978118162,
+      "missing_tokens": {
+        "nciass": 1,
+        "ft": 1,
+        "unc": 1,
+        "ass": 1,
+        "fit": 1,
+        "bul": 1,
+        "confine": 1,
+        "ment": 1,
+        "sub": 1,
+        "ject": 1,
+        "conve": 1,
+        "nience": 1,
+        "dear": 1,
+        "respon": 1,
+        "sibility": 1,
+        "stan": 1,
+        "dards": 1
+      }
+    }
+  },
+  "embedded_ocr": "NCI ASS   II  )\n\n      CHAPTER\n\n\n                Subject or Voice\n\n                      Not:     The troops hurried up the\n                            mountain path. and soon the     Work Toward a Common Goal: Readability\n                         camp came into their sight.                                                              Most writers and editors in the Intelligence\n                                      [Subject shifts from troops                                                            Community have a c.ommon appreciation for the\n                                     to comp.]                          need to produce accurate. coocise, dear intelligence\n                          Hut:      The troops hurried up the              for their readers, particularly busy policymakers and\n                              mountain path and soon saw           warllghters. Neither excessive pride ~ authorship\n                                 the camp. [One subject only.]           nor heavyhanded editing helps to achieve that goal.\n                                                                      Producers should keep two things in mind:\n                      Not:      The soldier did not relish a\n                                                                                             • All analytic products are the work of the\n                                 reduction in pay. but confine-                                                                 Defense Intelligence Agency. not solely of the\n                          ment to barracks was seen                                                                             analyst or office on the byline. Authors need\n                                 as the harsher punishment.                                                                            to recognize that just as senior intelligence\n                                       [Subject shifts from soldier to                officers and other reviewers have a respon-\n                                     confinement as active voice shifts               sibility to ensure the quality of the analytic\n                                     to passive voice.]                        content. technical editors have a responsibility\n                         But:      The soldier did not relish               to ensure the readability and professionalism\n                                   a reduction In pay but saw              of the presentation.\n                               confinement to barracks as the           • At the same time. editors need to keep their\n                                 harsher punishment. [One sub-         changes focused on readability. Rather than\n                                          ject only and both verbs active.]             altering the author's voice, editors should\n                                                                 keep changes to the minimum necessary tO\n               Person                                            ensure clarity. consistency, conformance with\n                        Not:       Analysts will find the new          DIA style and Intelligence Community stan-\n                                    library hours a great conve-           dards, and good grammar and usage. Some\n                                                                     products require more editing than others to                                 nience. You will have greater\n                                                                       achieve these objectives. but overediting risks                           freedom to arrange your\n                                                                          introducing errors and should be avoided.                               research time. [Shift from third\n                                   to second person.]\n                       But:       Analysts will find the new library hours a great convenience. They will have greater\n                           freedom to arrange their research time. [Constant third person.]\n\n            Number\n                      Not:     The United Nations deserves encouragement. Indeed, they deserve more than that.\n                                                      [If United Nations takes a singular verb in the first sentenee, it cannot take a plural pronoun reference\n                                            in the second sentence.]\n                      But:      The United Nations deseNe.S encouragement. Indeed, it deserves more than that\n                                      [United Notions and it correspond in number.]\n\n              Tone or Style\n                      Not:       Analysis of the main obstacles to harmony in the United Nations reveals that a group\n                                of nations refuses to play ball with the rest of the world. [Shift from formal to colloquial style.]\n                        Bui:       Analysis of the main obstacles to harmony in the United Nations reveals that a group\n                                of nations refuses to cooperate with the rest of the world. [Consistent formal style.]\n\n\n\n\n\nl,NCI ASS ~  I I  )                                         8",
+  "tesseract_ocr": "NCIASS ft >\n\nCHAPTER |\n\nUNC! ASS FIT >\n\nSubject or Voice\n\nNot:\n\nBut:\n\nNot:\n\nBut:\n\nPerson\nNot:\n\nBut:\n\nNumber\nNot:\n\nBut:\n\nTone or Style\nNot:\n\nBul:\n\nThe troops hurried up the\nmountain path, and soon the\ncamp came into their sight.\n(Subject shifts from troops\n\nto camp.]\n\nThe troops hurried up the\nMountain path and soon saw\nthe camp. [One subject only.]\n\nThe soldier did not relish a\nreduction in pay, but confine-\nment to barracks was seen\nas the harsher punishment.\n(Subject shifts from soldier to\nconfinement as active voice shifts\nto passive voice.)\n\nThe soldier did not relish\n\na reduction in pay but saw\nconfinement to barracks as the\nharsher punishment. [One sub-\nject only and both verbs active.]\n\nAnalysts will find the new\nlibrary hours a great conve-\nnience. You will have greater\nfreedom to arrange your\nresearch time. [Shift from third\nto second person.]\n\nWork Toward a Common Goal: Readability\nMost writers and editors in the Intelligence\nCommunity have a common appreciation for the\nneed to produce accurate, concise, dear intelligence\nfor their readers, particularly busy policymakers and\nwarfighters. Neither excessive pride of authorship\nnor heavyhanded editing helps to achieve that goal.\nProducers should keep two things in mind:\n\n* All analytic products are the work of the\nDefense Intelligence Agency, not solely of the\nanalyst or office on the byline. Authors need\nto recognize that just as senior intelligence\nofficers and other reviewers have a respon-\nsibility to ensure the quality of the analytic\ncontent, technical editors have a responsibility\nto ensure the readability and professionalism\nof the presentation.\n\n* At the same time, editors need to keep their\nchanges focused on readability. Rather than\naltering the author's voice, editors should\nkeep changes to the minimum necessary to\nensure clarity, consistency, conformance with\nDIA style and Intelligence Community stan-\ndards, and good grammar and usage. Some\nproducts require more editing than others to\nachieve these objectives, but overediting risks\nintroducing errors and should be avoided.\n\nAnalysts will find the new library hours a great convenience. They will have greater\nfreedom to arrange their research time. [Constant third person.]\n\nThe United Nations deserves encouragement. Indeed, they deserve more than that.\n{If United Nations takes a singular verb in the first sentence, it cannot take a plural pronoun reference\n\nin the second sentence.]\n\nThe United Nations deserves encouragement. Indeed, it deserves more than that.\n(United Nations and it correspond in number.)\n\nAnalysis of the main obstacles to harmony in the United Nations reveals that a group\nof nations refuses to play ball with the rest of the world. [Shift from formal to colloquial style.)\nAnalysis of the main obstacles to harmony in the United Nations reveals that a group\nof nations refuses to cooperate with the rest of the world. (Consistent formal style.]",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 2336,
+    "completion_tokens": 1324,
+    "total_tokens": 3660,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 201.30328369140625
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 23.57,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    20,
+    21
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "dear": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 6999,
+      "completion_tokens": 178,
+      "total_tokens": 7177,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 205.16836547851562
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 288,
+    "human_verified": false
+  }
+}

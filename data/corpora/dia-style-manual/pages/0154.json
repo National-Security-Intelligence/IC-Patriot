@@ -1,0 +1,66 @@
+{
+  "pdf_page": 154,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column body text with a right-margin vertical sidebar label; header and footer present.",
+  "text": "UNC ASSIFIED\n\nArabic Persons' Names. When al- is part of a person's name in Arabic, include the al- when writing out the individual's full name the first time, as in \"DIA judges that Iraqi Prime Minister Haydar al-Abadi will modify the plan.\" For subsequent references to the same individual, drop the al-, as in this secondary reference in the same paper: \"Diplomats have noted that Abadi expects the plan to include three phases.\"\n\nDIA normally does not use periods for the following:\n\n• With standalone headings. In-paragraph headings end with a period because body text immediately follows on the same line. Standalone headings, however, should have no such ending punctuation. See for example the first-level heading that comes below for \"Question Mark.\" The rare heading that is a question, however, should end with a question mark.\n• With table headings and for short comments within a \"remarks\" or \"comments\" type of table cell. However, if remarks are sufficiently lengthy or complex to require divisions within the comments, punctuation such as commas, semicolons, or even periods may be needed to separate parts of the table's comment field. Moreover, if periods are needed for one comments-type cell in a table, then use periods for all of that type of table cell in the same table.\n\nQuestion Mark\nUse a question mark (?) for the following:\n\n• At the end of a direct question.\n\nHow can the funds be raised?\n\nHowever, do not use a question mark with an indirect question.\n\nHe asked how the money could be raised.\n\n• To show uncertainty or ignorance. In a table this can be done by using a question mark rather than information in a data field. A similar application can be used in text, although such use should be avoided as much as possible.\n\nThe country's first prime minister, Dodson Wainwright (?–1721), began the custom.\n\n• For a title that asks a question.\n\n\"Military for Sale: Can Commercial Ventures Save the Armed Forces?\"\n\nQuotation Marks\nDouble Quotation Marks\nUse a set of double quotation marks (\" \") for the following:\n\n• To enclose a direct quotation.\n\nThe minister said, \"We want to avoid hostilities.\"\n\n\"At all cost,\" the minister said, \"we want to avoid hostilities.\"\n\n\"We want to avoid hostilities,\" the minister said.\n\nWhen a long quotation is set off by block indentation within the margins of a page or within a text column, the indentation serves as a set of quotation marks, so none is required unless the passage has internal quoted material. The block-indented passage below is a direct quotation, but the material has no quotation marks because the indentation represents a set of quotation marks. If something within the indented passage had quotation marks in the original, then double quotation marks should appear with that internal quotation.\n\n141\nUNC ASSIFIED\n\nPunctuation",
+  "word_count": 469,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 470,
+      "token_recall": 0.9851063829787234,
+      "token_precision": 0.9872068230277186,
+      "missing_tokens": {
+        "assif": 1,
+        "ie": 1,
+        "a": 1,
+        "infonnation": 1,
+        "1": 1,
+        "721": 1,
+        "assifll": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 469,
+      "token_recall": 0.9829424307036247,
+      "token_precision": 0.9829424307036247,
+      "missing_tokens": {
+        "ot": 1,
+        "a": 1,
+        "at": 1,
+        "721": 1,
+        "14": 1,
+        "assifie": 1,
+        "assifif": 1,
+        "9": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIF IE  )\n\n\n\n   Arabic Persons' Names. When al- is part of a person's name in Arabic, include the al-when\n    writing out the Individual's full name the first time, as In \"DIA judges that Iraqi Prime Minister\n   Haydar al-Abadi will modify the plan.\" For subsequent references to the same individual. drop\n    the  a/..., as in this secondary reference in the same paper: \"Diplomats have noted that Abadi\n    expects the plan to include three phases.\"\n\nDIA normally does not use periods for the following:\n• With standalone headings. In-paragraph headings end with a period because body text immediately\n  follows on the same line. Standalone headings, however, should have no such ending punctuation. See\n  for example the first-level heading that comes below for \"Question Mark.\" The rare heading that is a\n  question, however, should end with a question mark.\n• With table headings and for short comments within a \"remarks\" or \"comments\" type of table cell.\n  However, if remarks are sufficiently lengthy or complex to require divisions within the comments,\n  punctuation such as commas, semicolons, or even periods may be needed to separate parts of the\n  table's comment field. Moreover. if periods are needed for one comments-type cell in a table. then use\n  periods for all of that type of table cell in the same table.\n\nQuestion Mark\nUse a question mark (?) for the following:\n\n• At the end of a direct question.\n\n  How can the funds be raised?\n\n  However. do not use a question mark with an indirect question.\n\n   He asked how the money could be raised.\n\n• To show uncertainty or ignorance. In a table this can be done by using a question mark rather than\n  infonnation in a data field. A similar application can be used in text, although such use should be\n  avoided as much as possible.\n   The country's first prime minister, Dodson Wainwright (?-1 721 ). began the custom.\n\n• For a title that asks a question.\n\n    \"Military for Sale: Can Commercial Ventures Save the Armed Forces?\"\n\nQuotation Marks\nDouble Quotation Marks\nUse a set of double quotation marks (\" \") for the following:\n\n• To enclose a direct quotation.\n\n   The minister said, \"We want to avoid hostilities.\"\n\n   \"At all cost.\" the minister said, \"we want to avoid hostilities.\"\n\n  \"We want to avoid hostilities,\" the minister said.\n When a long quotation is set off by block indentation within the margins of a page or within a text\n  column, the indentation serves as a set of quotation marks, so none is required unless the passage has\n  internal quoted material. The block-indented passage below is a direct quotation, but the material has no\n  quotation marks because the indentation represents a set of quotation marks. If something within the\n  indented passage had quotation marks in the original, then double quotation marks should appear with\n  that internal quotation.\n\n\n\n\n                                               141                               UNC  ASSIFll  )",
+  "tesseract_ocr": "Arabic Persons’ Names. When ot is part of a person's name in Arabic, include the a+ when\nwriting out the individual's full name the first time, as in “DIA judges that Iraqi Prime Minister\nHaydar al-Abadi will modify the plan.” For subsequent references to the same individual, drop\nthe at, as in this secondary reference in the same paper: “Diplomats have noted that Abadi\nexpects the plan to include three phases.”\n\nDIA normally does not use periods for the following:\n\n« With standalone headings. In-paragraph headings end with a period because body text immediately\nfollows on the same line. Standalone headings, however, should have no such ending punctuation. See\nfor example the first-level heading that comes below for “Question Mark.” The rare heading that is a\nquestion, however, should end with a question mark.\n\n* With table headings and for short comments within a “remarks” or “comments” type of table cell.\nHowever, if remarks are sufficiently lengthy or complex to require divisions within the comments,\npunctuation such as commas, semicolons, or even periods may be needed to separate parts of the\ntable’s comment field. Moreover, if periods are needed for one comments-type cell in a table, then use\nperiods for all of that type of table cell in the same table.\n\nQuestion Mark\nUse a question mark (?) for the following:\n\n¢ At the end of a direct question.\nHow can the funds be raised?\nHowever, do not use a question mark with an indirect question.\nHe asked how the money could be raised.\n\n* To show uncertainty or ignorance. In a table this can be done by using a question mark rather than\ninformation in a data field. A similar application can be used in text, although such use should be\navoided as much as possible.\n\nThe country’s first prime minister, Dodson Wainwright (?~|721), began the custom.\n¢ For a title that asks a question.\n“Military for Sale: Can Commercial Ventures Save the Armed Forces?”\n\nQuotation Marks\nDouble Quotation Marks\n\nUse a set of double quotation marks (“ \") for the following:\n\n¢ To enclose a direct quotation.\nThe minister said, “We want to avoid hostilities.”\n“At all cost,” the minister said, “we want to avoid hostilities.”\n“We want to avoid hostilities,” the minister said.\n\nWhen a long quotation is set off by block indentation within the margins of a page or within a text\ncolumn, the indentation serves as a set of quotation marks, so none is required unless the passage has\ninternal quoted material. The block-indented passage below is a direct quotation, but the material has no\nquotation marks because the indentation represents a set of quotation marks. If something within the\nindented passage had quotation marks in the original, then double quotation marks should appear with\nthat internal quotation.\n\n14]\n\nUNC ASSIFIE >\n\nUNC ASSIFIF 9",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2181,
+    "total_tokens": 5508,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 323.5320129394531
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 25.16,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    154,
+    155,
+    156
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

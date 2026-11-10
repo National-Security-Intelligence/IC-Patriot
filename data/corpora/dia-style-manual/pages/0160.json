@@ -1,0 +1,60 @@
+{
+  "pdf_page": 160,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single centered title on otherwise blank page; header top right, footer page number bottom center, footer mark bottom right.",
+  "text": "UNC ASSIFI\n\nCHAPTER 7: Spelling and Compounding\n\n147\n[ILLEGIBLE]",
+  "word_count": 9,
+  "review_required": true,
+  "review_flags": [
+    "illegible_text"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 11,
+      "token_recall": 0.5454545454545454,
+      "token_precision": 0.6666666666666666,
+      "missing_tokens": {
+        "l": 1,
+        "nc": 1,
+        "asw": 1,
+        "i": 1,
+        "j": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 8,
+      "token_recall": 0.75,
+      "token_precision": 0.6666666666666666,
+      "missing_tokens": {
+        "1": 1,
+        "assifif": 1
+      }
+    }
+  },
+  "embedded_ocr": "l;NC ASW  •i\"J\n\n\n\n\n\nCHAPTER 7: Spelling and Compounding\n\n\n\n\n\n     147",
+  "tesseract_ocr": "CHAPTER 7: Spelling and Compounding\n\n147 1) ASSIFIF «",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1052,
+    "total_tokens": 4379,
+    "prompt_tokens_details": {
+      "cached_tokens": 3200
+    },
+    "neurons": 119.97270965576172
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 374.47,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    160,
+    161,
+    162
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

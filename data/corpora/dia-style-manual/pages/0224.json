@@ -1,0 +1,129 @@
+{
+  "pdf_page": 224,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header, footer, and a vertical sidebar on the right; reading order: header, left column, middle column, right column, sidebar, footer.",
+  "text": "UNC ASSIFI D\n\nthunderstorm\nthunderstruck\ntick-borne\nticketholder\nticket seller\ntidal wave\ntideland\ntidemark\ntidetable\ntidewater\ntide-worn (um)\ntieback (n)\ntied, tying\ntiedown (adj, n)\ntie-in (adj, n)\ntie in (v)\ntie-on (adj, n)\ntiepin\ntieup (adj, n)\ntie up (v)\ntightfisted\ntight-fitting (um)\ntightlipped\ntightrope\ntightwad\ntightwire\ntimberjack\ntimberland\ntime being\ntime bomb\ntimecard\ntimeclock\ntime-consuming (um)\ntimeframe\ntime-honored (um)\ntimekeep (v)\ntimekeeper\ntimekilling\ntimelag\ntimeline\ntimelock\ntimeout (adj, n)\ntimepiece\ntimesaver\ntimesaving\ntime-sensitive (um)\ntimeserver\ntime-share\ntimesheet\ntimeshift\ntimeshifting\n\ntimeslip\ntimeslot\ntimespan\ntime-stamp (v)\ntimetable\ntime-urgent (um)\ntimewaster\ntimewasting\ntimeworn\ntinfoil\ntinhorn\ntin-lined (um)\ntinpan\ntinplate\ntin-plated (um)\ntin-roofed (um)\ntintype\ntip-in (adj, n)\ntipoff (adj, n)\ntip off (v)\ntiptoe\ntiptop\ntip-up (um)\ntiresome\nT-iron\ntiter\ntit for tat\ntitleholder\ntitle-holding (um)\ntitle page\ntitle-winning (um)\nT-jetty\nto-and-fro\ntobacco(s)\ntobacco-growing (um)\ntoday\nto-do (adj, n)\ntoecap\ntoehold\ntoe-in (adj, n)\ntoenail\ntoeprint\ntoilsome\ntollbar\ntollbooth\ntoll bridge\ntollgate\ntoll line\ntoll road\ntolltaker\ntommygun\n\ntomorrow\ntone box\ntone-deaf (um)\ntoneup (adj, n)\ntongue-lash (v)\ntongue lashing\ntonguetied\ntongue twister\ntongue-twisting (um)\ntonight\nton-kilometer\nton-mile\nton-mileage\ntoolbag\ntoolbar\ntool-grinding (um)\ntoolkit\ntoolshed\ntoolshop\ntoolsmith\ntool steel\ntoolwork\ntoothache\ntooth and nail\ntoothbrush\ntoothmark\ntoothpaste\ntoothpick\toothsome\ntop brass\ntopcoat\ntop cover\ntop-down (um)\ntop drawer\ntopflight (adj)\ntophat\ntop-hatted (um)\ntopheavy\ntopknot\ntop-level (adj)\ntopline\ntopliner\ntopmark\ntopmast\ntopmost\ntopnotch (nonliteral)\ntopo (cf)\n    all one word\ntop-quality (adj)\ntopsail\ntop-secret (um)\n\nSpelling and\nCompounding\n\n211\n\nUNC ASSIFI D",
+  "word_count": 277,
+  "review_required": true,
+  "review_flags": [
+    "unapplied_proofread_suggestions",
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 280,
+      "token_recall": 0.9321428571428572,
+      "token_precision": 0.9422382671480144,
+      "missing_tokens": {
+        "tool": 3,
+        "top": 3,
+        "tinhom": 1,
+        "bag": 1,
+        "tie": 1,
+        "bar": 1,
+        "pin": 1,
+        "work": 1,
+        "toothsome": 1,
+        "hat": 1,
+        "heavy": 1,
+        "toe": 1,
+        "print": 1,
+        "liner": 1,
+        "al": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 267,
+      "token_recall": 0.9775280898876404,
+      "token_precision": 0.9422382671480144,
+      "missing_tokens": {
+        "titke": 1,
+        "toothsome": 1,
+        "assifl": 1,
+        "3": 1,
+        "2i1": 1,
+        "assifh": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFI  )\n\n\n\nthunderstorm                      timeslip                     tomorrow\nthunderstruck                    timeslot                        tone box\ntick-borne                      timespan                       tone-deaf (um)\nticketholder                    time-stamp (v)                 toneup (adj, n)\nticket seller                       timetable                        tongue-lash (v)\ntidal wave                        time-urgent (um)                tongue lashing\ntideland                        timewaster                      tonguetied\ntidemark                        timewasting                    tongue twister\ntidetable                      timeworn                        tongue-twisting (um)\ntidewater                                 tinfoil                             tonight\ntide-worn (um)                tinhom                         ton-kilometer\ntieback (n)                           tin-lined (um)                    ton-mile\ntied, tying                         tinpan                           ton-mileage\ntiedown (adj, n)                     tinplate                           tool bag\ntie-in (adj, n)                        tin-plated (um)                    tool bar\ntie in (v)                           tin-roofed (um)                    tool-grinding (um)\ntie-on (adj, n)                      tintype                             toolkit\ntie pin                                  tip-in (adj, n)                     toolshed\ntieup (adj, n)                         tipoff (adj, n)                    toolshop\ntie up (v)                               tip off (v)                        toolsmith\ntightfisted                         tiptoe                            tool steel\ntight-fitting (um)                   tiptop                             tool work\ntightlipped                         tip-up (um)                     toothache\ntightrope                       tiresome                        tooth and nail\ntightwad                          T-iron                         toothbrush\ntightwire                              titer                          toothmark\ntimberjack                                  tit for tat                        toothpaste\ntimberland                          titleholder                       toothpick\ntime being                           title-holding (um)               toothsome\ntime bomb                                title page                      top brass\ntimecard                            title-winning (um)                topcoat\ntimeclock                          T-jetty                        top cover\ntime-consuming (um)              to-and-fro                    top-down (um)\ntimeframe                        tobacco(s)                      top drawer\ntime-honored (um)              tobacco-growing (um)              topflight (adj)\ntimekeep (v)                    today                          top hat\ntimekeeper                     to-do (adj, n)                    top-hatted (um)\ntimekilling                      toecap                         top heavy\ntimelag                         toehold                        topknot\ntimeline                           toe-in (adj, n)                      top-level (adj)\ntimelock                            toenail                             topline\ntimeout (adj, n)                  toe print                       top liner\ntimepiece                        toilsome                     topmark\ntimesaver                           tollbar                        topmast\ntimesaving                        tollbooth                     topmost\ntime-sensitive (um)                     toll bridge                      topnotch (nonliteral)\ntimeserver                          tollgate                       topo (cf)\ntime-share                               toll line                              al/one word\ntimesheet                                toll road                          top-quality (adj)\ntimeshift                            tolltaker                             topsail\ntimeshifting                  tommygun                       top-secret (um)\n\n\n\n\n                                        211                              UNC ASSIFI   )",
+  "tesseract_ocr": "thunderstorm\nthunderstruck\ntick-borne\nticketholder\nticket seller\ntidal wave\ntideland\ntidemark\ntidetable\ntidewater\ntide-worn (um)\ntieback (n)\n\ntied, tying\ntiedown (adj, n)\ntie-in (adj, n)\ntie in (v)\n\ntie-on (adj, n)\ntiepin\n\ntieup (adj, n)\ntie up (v)\ntightfisted\ntight-fitting (um)\ntightlipped\ntightrope\ntightwad\ntightwire\ntimberjack\ntimberland\ntime being\ntime bomb\ntimecard\ntimeclock\ntime-consuming (um)\ntimeframe\ntime-honored (um)\ntimekeep (v)\ntimekeeper\ntimekilling\ntimelag\ntimeline\ntimelock\ntimeout (adj, n)\ntimepiece\ntimesaver\ntimesaving\ntime-sensitive (um)\ntimeserver\ntime-share\ntimesheet\ntimeshift\ntimeshifting\n\ntimeslip\ntimeslot\ntimespan\ntime-stamp (v)\ntimetable\ntime-urgent (um)\ntimewaster\ntimewasting\ntimeworn\ntinfoil\n\ntinhorn\ntin-lined (um)\ntinpan\n\ntinplate\ntin-plated (um)\ntin-roofed (um)\ntintype\n\ntip-in (adj, n)\ntipoff (adj, n)\ntip off (v)\ntiptoe\n\ntiptop\n\ntip-up (um)\ntiresome\nT-iron\n\ntiter\n\ntit for tat\ntitleholder\ntitke-holding (um)\ntitle page\ntitle-winning (um)\nT-jetty\nto-and-fro\ntobacco(s)\ntobacco-growing (um)\ntoday\n\nto-do (adj, n)\ntoecap\ntoehold\n\ntoe-in (adj, n)\ntoenail\ntoeprint\ntoilsome\ntollbar\ntollbooth\n\ntoll bridge\ntollgate\n\ntoll line\n\ntoll road\ntolltaker\ntommygun\n\ntomorrow\ntone box\ntone-deaf (um)\ntoneup (adj, n)\ntongue-lash (v)\ntongue lashing\ntonguetied\ntongue twister\ntongue-twisting (um)\ntonight\nton-kilometer\nton-mile\nton-mileage\ntoolbag\ntoolbar\ntool-grinding (um)\ntoolkit\ntoolshed\ntoolshop\ntoolsmith\n\ntool steel\ntoolwork\ntoothache\ntooth and nail\ntoothbrush\ntoothmark\ntoothpaste\ntoothpick\ntoothsome\n\ntop brass\ntopcoat\n\ntop cover\ntop-down (um)\ntop drawer\ntopflight (adj)\ntophat\ntop-hatted (um)\n\ntopliner\ntopmark\ntopmast\ntopmost\ntopnotch (nonliteral)\ntopo (cf)\n\nall one word\ntop-quality (adj)\ntopsail\ntop-secret (um)\n\nUNC ASSIFL 3\n\n2i1\n\nUNC ASSIFH >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2595,
+    "total_tokens": 5922,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 368.6956481933594
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 206.05,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    223,
+    224,
+    225
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "toothsome": 1
+  },
+  "original_vision_text": "UNC ASSIFI D\n\nthunderstorm\nthunderstruck\ntick-borne\nticket holder\nticket seller\ntidal wave\ntideland\ntidemark\ntidetable\ntidewater\ntide-worn (um)\ntieback (n)\ntied, tying\ntiedown (adj, n)\ntie-in (adj, n)\ntie in (v)\ntie-on (adj, n)\ntiepin\ntieup (adj, n)\ntie up (v)\ntightfisted\ntight-fitting (um)\ntightlipped\ntightrope\ntightwad\ntightwire\ntimberjack\ntimberland\ntime being\ntime bomb\ntimecard\ntimeclock\ntime-consuming (um)\ntimeframe\ntime-honored (um)\ntimekeep (v)\ntimekeeper\ntimekilling\ntimelag\ntimeline\ntimelock\ntimeout (adj, n)\ntimepiece\ntimesaver\ntimesaving\ntime-sensitive (um)\ntimeserver\ntime-share\ntimesheet\ntimeshift\ntimeshifting\n\ntimeslip\ntimeslot\ntimespan\ntime-stamp (v)\ntimetable\ntime-urgent (um)\ntimewaster\ntimewasting\ntimeworn\ntinfoil\t[ILLEGIBLE]\ntinhorn\ntin-lined (um)\ntinpan\ntinplate\ntin-plated (um)\ntin-roofed (um)\ntintype\ntip-in (adj, n)\ntipoff (adj, n)\ntip off (v)\ntiptoe\ntiptop\ntip-up (um)\ntiresome\nT-iron\ntiter\ntit for tat\ntitleholder\ntitle-holding (um)\ntitle page\ntitle-winning (um)\nT-jetty\nto-and-fro\ntobacco(s)\ntobacco-growing (um)\ntoday\nto-do (adj, n)\ntoecap\ntoehold\ntoe-in (adj, n)\ntoenail\ntoeprint\ntoilsome\ntollbar\ntollbooth\ntoll bridge\ntollgate\ntoll line\ntoll road\ntolltaker\ntommygun\n\ntomorrow\ntone box\ntone-deaf (um)\ntoneup (adj, n)\ntongue-lash (v)\ntongue lashing\ntonguetied\ntongue twister\ntongue-twisting (um)\ntonight\nton-kilometer\nton-mile\nton-mileage\ntoolbag\ntoolbar\ntool-grinding (um)\ntoolkit\ntoolshed\ntoolshop\ntoolsmith\ntool steel\ntoolwork\ntoothache\ntooth and nail\ntoothbrush\ntoothmark\ntoothpaste\ntoothpick\toothsome\ntop brass\ntopcoat\ntop cover\ntop-down (um)\ntop drawer\ntopflight (adj)\ntophat\ntop-hatted (um)\ntopheavy\ntopknot\ntop-level (adj)\ntopline\ntopliner\ntopmark\ntopmast\ntopmost\ntopnotch (nonliteral)\ntopo (cf)\n    all one word\ntop-quality (adj)\ntopsail\ntop-secret (um)\n\nSpelling and\nCompounding\n\n211\n\nUNC ASSIFI D",
+  "before_proofread_text": "UNC ASSIFI D\n\nthunderstorm\nthunderstruck\ntick-borne\nticket holder\nticket seller\ntidal wave\ntideland\ntidemark\ntidetable\ntidewater\ntide-worn (um)\ntieback (n)\ntied, tying\ntiedown (adj, n)\ntie-in (adj, n)\ntie in (v)\ntie-on (adj, n)\ntiepin\ntieup (adj, n)\ntie up (v)\ntightfisted\ntight-fitting (um)\ntightlipped\ntightrope\ntightwad\ntightwire\ntimberjack\ntimberland\ntime being\ntime bomb\ntimecard\ntimeclock\ntime-consuming (um)\ntimeframe\ntime-honored (um)\ntimekeep (v)\ntimekeeper\ntimekilling\ntimelag\ntimeline\ntimelock\ntimeout (adj, n)\ntimepiece\ntimesaver\ntimesaving\ntime-sensitive (um)\ntimeserver\ntime-share\ntimesheet\ntimeshift\ntimeshifting\n\ntimeslip\ntimeslot\ntimespan\ntime-stamp (v)\ntimetable\ntime-urgent (um)\ntimewaster\ntimewasting\ntimeworn\ntinfoil\t[ILLEGIBLE]\ntinhorn\ntin-lined (um)\ntinpan\ntinplate\ntin-plated (um)\ntin-roofed (um)\ntintype\ntip-in (adj, n)\ntipoff (adj, n)\ntip off (v)\ntiptoe\ntiptop\ntip-up (um)\ntiresome\nT-iron\ntiter\ntit for tat\ntitleholder\ntitle-holding (um)\ntitle page\ntitle-winning (um)\nT-jetty\nto-and-fro\ntobacco(s)\ntobacco-growing (um)\ntoday\nto-do (adj, n)\ntoecap\ntoehold\ntoe-in (adj, n)\ntoenail\ntoeprint\ntoilsome\ntollbar\ntollbooth\ntoll bridge\ntollgate\ntoll line\ntoll road\ntolltaker\ntommygun\n\ntomorrow\ntone box\ntone-deaf (um)\ntoneup (adj, n)\ntongue-lash (v)\ntongue lashing\ntonguetied\ntongue twister\ntongue-twisting (um)\ntonight\nton-kilometer\nton-mile\nton-mileage\ntoolbag\ntoolbar\ntool-grinding (um)\ntoolkit\ntoolshed\ntoolshop\ntoolsmith\ntool steel\ntoolwork\ntoothache\ntooth and nail\ntoothbrush\ntoothmark\ntoothpaste\ntoothpick\toothsome\ntop brass\ntopcoat\ntop cover\ntop-down (um)\ntop drawer\ntopflight (adj)\ntophat\ntop-hatted (um)\ntopheavy\ntopknot\ntop-level (adj)\ntopline\ntopliner\ntopmark\ntopmast\ntopmost\ntopnotch (nonliteral)\ntopo (cf)\n    all one word\ntop-quality (adj)\ntopsail\ntop-secret (um)\n\nSpelling and\nCompounding\n\n211\n\nUNC ASSIFI D",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "ticket holder",
+        "new": "ticketholder",
+        "reason": "Image shows 'ticketholder' as one word."
+      },
+      {
+        "old": "tinfoil\t[ILLEGIBLE]",
+        "new": "tinfoil",
+        "reason": "Image shows 'tinfoil' with no illegible text."
+      }
+    ],
+    "rejected": [
+      {
+        "old": "timeshift",
+        "new": "timeshift",
+        "reason": "Image shows 'timeshift'."
+      },
+      {
+        "old": "ton-mile",
+        "new": "ton-mile",
+        "reason": "Image shows 'ton-mile'."
+      },
+      {
+        "old": "toothsome",
+        "new": "toothsome",
+        "reason": "Image shows 'toothsome'."
+      },
+      {
+        "old": "topline",
+        "new": "topline",
+        "reason": "Image shows 'topline'."
+      }
+    ],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8141,
+      "completion_tokens": 4286,
+      "total_tokens": 12427,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "neurons": 682.748779296875
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

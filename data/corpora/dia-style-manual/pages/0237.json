@@ -1,0 +1,54 @@
+{
+  "pdf_page": 237,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "1. Top-left corner: \"UNCLASSIFIED\" marking.\n2. Lower-center, above the seal: \"DEFENSE INTELLIGENCE AGENCY\".\n3. Center, below the seal: \"DIA Style Manual\".\n4. Directly below the title: \"for Intelligence Production\".\n5. Below the subtitle: \"200 MacDill Blvd., Bldg 6000 | Washington, DC 20340-5100\".\n6. Bottom-left corner: \"UNCLASSIFIED\" marking.",
+  "text": "UNCLASSIFIED\nDEFENSE INTELLIGENCE AGENCY\nDIA Style Manual\nfor Intelligence Production\n200 MacDill Blvd., Bldg 6000 | Washington, DC 20340-5100\nUNCLASSIFIED",
+  "word_count": 20,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 0,
+      "token_recall": null,
+      "token_precision": 0.0,
+      "missing_tokens": {}
+    },
+    "tesseract": {
+      "word_count": 7,
+      "token_recall": 0.5714285714285714,
+      "token_precision": 0.2,
+      "missing_tokens": {
+        "td": 1,
+        "agenc": 1,
+        "manu": 1
+      }
+    }
+  },
+  "embedded_ocr": "",
+  "tesseract_ocr": "@)\n\ntd\n\nDEFENSE INTELLIGENCE AGENC\n\nDIA Style Manu",
+  "layout_usage": {
+    "prompt_tokens": 1103,
+    "completion_tokens": 104,
+    "total_tokens": 1207,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "neurons": 41.42727279663086
+  },
+  "transcription_usage": {
+    "prompt_tokens": 1350,
+    "completion_tokens": 50,
+    "total_tokens": 1400,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 37.141090393066406
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 4.94,
+  "ocr_consensus_missing_tokens": {}
+}

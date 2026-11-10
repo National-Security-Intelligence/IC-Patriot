@@ -1,0 +1,1431 @@
+{
+  "id": "jm-5-15000-land-acquisition-section",
+  "title": "5-15.000 - Land Acquisition Section",
+  "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+  "retrieved_at_utc": "2026-11-10T00:54:11.691939+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "e9170fc0c127ff6c36159e2223c488493f1cc404cff6e6c4ba5cc807046d2035",
+  "raw_file": "raw/jm-5-15000-land-acquisition-section.html",
+  "http_last_modified": "Sun, 08 Nov 2026 04:26:39 GMT",
+  "sections": [
+    {
+      "heading": "5-15.000 - Land Acquisition Section",
+      "section_id": "5-15.000",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "5-15.001\tArea of Responsibility\n5-15.002\tPolicy Regarding Consent to Trial of Condemnation Cases by United States Magistrate\n5-15.003\tPolicy Regarding Use of Alternative Dispute Resolution in Condemnation Cases\n5-15.100\tPrior Approval Requirements\n5-15.200\tOrganization of Land Acquisition Section\n5-15.201\tCategories of Litigation\n5-15.300\tDirect Referral Cases From Agencies to United States Attorney Offices Are Not Permitted\n5-15.320\tAssignment of Case Responsibility\n5-15.321\tCategory 1 Matters\n5-15.322\tCategory 2 Matters\n5-15.500\tGeneral Procedures in Land Acquisition Litigation\n5-15.511\tRule 71.1, Federal Rules of Civil Procedure\n5-15.512\tDeclaration of Taking Act\n5-15.514\tDivision Policy Regarding Trial of Land Condemnation Cases by United States Magistrates\n5-15.515\tTransmittal of Papers to the Land Acquisition Section\n5-15.516\tTransmittal of Record\n5-15.520\tInstitution of Actions—Initial Documents Sent to United States Attorney\n5-15.522\tPreparing and Filing Complaints\n5-15.523\tLand Subject to Options or Contracts of Sale by Acquiring Agency\n5-15.524\tNotice to be Recorded in Local Land Records\n5-15.525\tService\n5-15.526\tPossession\n5-15.530\tTitle Evidence—Purpose\n5-15.532\tTitle Evidence Supplied by Acquiring Agency\n5-15.533\tContinuation of Title Evidence\n5-15.538\tTitle Evidence—Curative Materials\n5-15.540\tObjections to Taking—Answer of Defendant\n5-15.542\tObjections to Taking—Notice of Appearance\n5-15.543\tAlteration of Estate Sought to Be Condemned\n5-15.544\tRevestment of Property Acquired by Declaration of Taking\n5-15.545\tStipulation of Revestment\n5-15.550\tDetermination and Payment of Just Compensation—Right to Trial by Jury or Commission\n5-15.552\tRetaining Independent Appraisers\n5-15.553\tDisbursement of Funds Deposited in Court\n5-15.554\tRefund of Excess Funds Deposited\n5-15.555\tRefund of Balance When Owner Not Locatable\n5-15.556\tReimbursement in Certain Cases for Moving, Relocation, and Related Expenses\n5-15.560\tPost-Trial Motions—Notification to Division of Awards\n5-15.562\tMotions for New Trial—Objections to Commission's Awards\n5-15.580\tJudgments\n5-15.581\tContents of Judgment\n5-15.582\tSatisfaction of Deficiency Judgments\n5-15.590\tRecommendation With Respect to Appeals\n5-15.592\tProcedure in Recommending Appeal\n5-15.600\tSettlement and Dismissal of Cases\n5-15.611\tPartial Settlements\n5-15.620\tSettlement Procedures\n5-15.630\tAuthority of United States Attorneys to Settle Condemnation Cases\n5-15.631\tLimitations on Delegations\n5-15.640\tTransmittal of Compromise Offer to Land Acquisition Section—Recommendations with Respect to Acceptance\n5-15.650\tDismissal or Abandonment of Condemnation Case\n5-15.964\tSelection of Qualified Appraisers and Other Experts"
+      ],
+      "parent_section_heading": "5-15.000 - Land Acquisition Section",
+      "source_update_notes": []
+    },
+    {
+      "heading": "5-15.001 - Area of Responsibility",
+      "section_id": "5-15.001",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "The Land Acquisition Section is responsible for the institution and prosecution of condemnation proceedings on behalf of the United States, and for approving title to land acquired by the United States by purchase or condemnation.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.001 - Area of Responsibility",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.002 - Policy Regarding Consent to Trial of Condemnation Cases by United States Magistrate",
+      "section_id": "5-15.002",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "It is the policy of the Division to encourage, in appropriate cases, consent to the conduct of condemnation trials by United States Magistrates if the attorney in charge of the case determines that trial before a magistrate would be in the litigating interests of the United States. For a complete statement of this policy, see ENRD Resource Manual, Section 3 .",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.002 - Policy Regarding Consent to Trial of Condemnation Cases by United States Magistrate",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.003 - Policy Regarding Use of Alternative Dispute Resolution in Condemnation Cases",
+      "section_id": "5-15.003",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "It is the policy of the Division to encourage, in appropriate cases, use of alternative dispute resolution in the conduct of litigation, including condemnations. For more information regarding ADR, consult the Office of Dispute Resolution (Web site at https://www.justice.gov/olp/alternative-dispute-resolution ).",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.003 - Policy Regarding Use of Alternative Dispute Resolution in Condemnation Cases",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.100 - Prior Approval Requirements",
+      "section_id": "5-15.100",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "Prior approval requirements for the Land Acquisition Section are set forth in JM 5-2.000 .",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.100 - Prior Approval Requirements",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.200 - Organization of Land Acquisition Section",
+      "section_id": "5-15.200",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "The Section is administered by a Chief, a Deputy Chief, and one or more Assistant Chiefs. The Section is divided into a number of units.",
+        "1. Litigation Unit. Attorneys assigned to the Litigation Unit litigate eminent domain cases for which responsibility is retained by the Land Acquisition Section. They also monitor and consult with responsible Assistant U.S. Attorneys on pre-trial, trial and post-trial activities in eminent domain cases where responsibility has been delegated to a U.S. Attorney's Office by the Land Acquisition Section.\n2. Title Unit. The Title Unit prepares opinions of title for land acquired by the United States by purchase pursuant to the provisions of 40 U.S.C. § 3111.\n3. Appraisal Unit. The Appraisal Unit is staffed by professional real estate appraisers. It reviews appraisals, settlement proposals and appraisal guidelines for cases in condemnation and provides assistance to Section attorneys and United States Attorneys in trial preparation and procedures.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.200 - Organization of Land Acquisition Section",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.201 – Categories of Litigation",
+      "section_id": "5-15.201",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "Much of the litigation of the Land Acquisition Section is conducted pursuant to the following authorities:",
+        "1. Act of August 1, 1888, c. 728, § 1, 25 Stat. 357, as amended, 40 U.S.C. § 3113 (Condemnation Act);\n2. Act of February 26, 1931, c. 307, § 1, 46 Stat. 1421, 40 U.S.C. § 3114 (Declaration of Taking Act);\n3. Fed. R. Civ. P. 71.1;\n4. 16 D.C. Code §§ 1351-1368 (1973 ed.) (federal land acquisition in the District of Columbia); and\n5. Joint Resolution of September 11, 1841, 5 Stat. 468, as amended, 40 U.S.C. § 3111 (Examination of Title Act).",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.201 – Categories of Litigation",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.300 - Direct Referral Cases From Agencies to United States Attorney Offices Are Not Permitted",
+      "section_id": "5-15.300",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "Acquiring agencies are required to send land acquisition cases to the Land Acquisition Section for initial review and subsequent assignment.  If a request to acquire an interest in real property by eminent domain is made directly to a United States Attorney Office, such request shall be forwarded by email to the Chief of the Land Acquisition Section.  Actions to acquire land may only be initiated by a United States Attorney after a referral to the United States Attorney by the Attorney General, through the Land Acquisition Section.",
+        "[cited in JM 5-15.520 ]",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.300 - Direct Referral Cases From Agencies to United States Attorney Offices Are Not Permitted",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.320 - Assignment of Case Responsibility",
+      "section_id": "5-15.320",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "The extent to which a United States Attorney is responsible for handling any condemnation case is determined by the Land Acquisition Section in accordance with ENRD Directive No. 2017-07 . Condemnation matters are classified into two categories, as described at JM 5-15.321 and 5-15.322 . A case may be reclassified at any time due to changed circumstances. When a case is the full responsibility of United States Attorney's Offices, the Land Acquisition Section will assign an attorney as the primary contact for transmittal and informational purposes in the transmittal letter.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.320 - Assignment of Case Responsibility",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.321 - Category 1 Matters",
+      "section_id": "5-15.321",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "Category 1 consists of cases in which there are no actual or anticipated policy questions, peculiar appraisal problems, novel legal questions, or claimed compensation in excess of $1,000,000. See ENRD Directive No. 2017-07 .  United States Attorneys will have full responsibility for Category 1 cases, subject only to:",
+        "1. Such assistance on tactical or legal matters as they may request from the Land Acquisition Section; and\n2. Pursuant to ENRD Directive No. 2024-02 , approval of the Department of Justice of any settlements in excess of $2,000,000 or under that amount when: For any reason, the compromise of a particular claim, as a practical matter, will control or adversely influence the disposition of related claims totaling an amount in excess of $2,000,000; or The revestment under 40 U.S.C. § 3117 of any land or improvements or any interests in land is involved, except in cases in which the land owner desires to remove buildings, trees and shrubs, crops, or fixtures attached to the realty which are not needed or desired by the government, provided that the exclusion has been approved by the local representative of the acquiring agency; or Because a novel issue of law or question of policy is presented, or for any other reason, the settlement offer should receive the attention of the Environment and Natural Resources Division of this Department.",
+        "The United States Attorney should email copies of proposed court papers to the assigned Land Acquisition Section attorney for information, comment, and suggestions as the case proceeds, and should cooperate in the reasonable implementation of all suggestions made.",
+        "[cited in JM 5-15.320 ]",
+        "[updated August 2024]"
+      ],
+      "parent_section_heading": "5-15.321 - Category 1 Matters",
+      "source_update_notes": [
+        "[updated August 2024]"
+      ]
+    },
+    {
+      "heading": "5-15.322 - Category 2 Matters",
+      "section_id": "5-15.322",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "Category 2 consists of cases in which there are actual or anticipated policy questions, peculiar appraisal problems, novel legal questions, or claimed compensation in excess of $1,000,000. See ENRD Directive No. 2017-07 .  Category 2 cases may be (1) the full responsibility of the Land Acquisition Section; (2) the joint responsibility of United States Attorneys' Offices and the Land Acquisition Section; or (3) the full responsibility of United States Attorney's Offices, subject to the consultation and reporting requirements set forth throughout JM 5-15.000 . The participation of the Land Acquisition Section may range from mere counsel and advice, on the one hand, to management of the case on the other, depending upon national interests. The provisions of JM 5-1.324 are applicable to Category 2 matters.",
+        "[cited in JM 5-15.320 ]",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.322 - Category 2 Matters",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.500 - General Procedures in Land Acquisition Litigation",
+      "section_id": "5-15.500",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "The instructions herein set forth deal in broad terms with general procedures peculiar to condemnation litigation.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.500 - General Procedures in Land Acquisition Litigation",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.511 - Rule 71.1, Federal Rules of Civil Procedure",
+      "section_id": "5-15.511",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "Rule 71.1 of the Federal Rules of Civil Procedure governs the procedure to be followed in all cases for the condemnation of property under the power of eminent domain. All condemnation cases must be prosecuted in strict conformity with this Rule. Rule 71.1 provides that the general Federal Rules of Civil Procedure shall apply to all cases, except as otherwise provided in Rule 71.1.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.511 - Rule 71.1, Federal Rules of Civil Procedure",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.512 - Declaration of Taking Act",
+      "section_id": "5-15.512",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "The Declaration of Taking Act ( see 40 U.S.C. § 3114) authorizes the United States to acquire an interest in land immediately upon the filing of a declaration of taking with a court and the deposit in the court of the estimated compensation stated in the declaration.",
+        "United States Attorneys must comply promptly with instructions from the Land Acquisition Section for filing of a declaration of taking and the deposit of estimated just compensation pursuant to the Declaration of Taking Act ( see 40 U.S.C. § 3114). The final judgment should contain a finding by the court of the filing of the declaration of taking and the deposit of estimated compensation, the dates thereof, and an adjudication that title to the exact extent of the estate or interest described in the declaration is vested in the United States. The judgment should also contain an order for the surrender of possession if requested by the acquiring agency. Cases should be resolved as soon as practicable, both to minimize costs to the government and to compensate the landowner for the property taken.",
+        "Under the Declaration of Taking Act and Rules 71.1(j), Fed. R. Civ. P., the court may order that the money deposited as estimated compensation, or any part thereof, shall be paid forthwith to the rightful claimant. The purpose of the Declaration of Taking Act is, first, to give the government title to and possession of the land and to relieve the government of the burden of interest accruing on the amount of the deposit, and second, and of equal importance, to make funds available for immediate distribution to the former owner in the discretion of the court.",
+        "In furtherance of this purpose and in accordance with Fed. R. Civ. P. 71.1(j), United States Attorneys are required to actively assist landowners and the court, as amici curiae, in effecting prompt distribution of funds deposited pursuant to the Declaration of Taking Act. Detailed instructions with respect to distribution are set forth in the ENRD Resource Manual at 13 .",
+        "Immediately upon the filing of a declaration of taking and the deposit of estimated compensation, the landowner and other parties interested should be notified by letter, by the United States Attorney of the deposit and the amount thereof and that government counsel will render assistance in effecting advance distribution without prejudice to the right of the landowner to claim a larger amount. A form letter with which there should be substantial conformance is found at the ENRD Resource Manual at 28 .",
+        "[cited in JM 5-15.544 ]",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.512 - Declaration of Taking Act",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.514 - Division Policy Regarding Trial of Land Condemnation Cases by United States Magistrates",
+      "section_id": "5-15.514",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "The Division issued a memorandum dated June 6, 1980, to all United States Attorneys, announcing the Department of Justice policy favoring consent to trial of land condemnation cases by United States Magistrates in appropriate circumstances, as defined in 28 U.S.C. § 50.11. The policy furthers the goals of the Federal Magistrates Act of 1979 (Pub. L. 96-82) and will also expedite trial in appropriate circumstances. All attorneys in the United States Attorneys' offices are encouraged to seek the consent of parties to trials, either by a magistrate or by a jury presided over by a magistrate, in appropriate cases. For a detailed statement of the Division's policy in this regard, see the ENRD Resource Manual .",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.514 - Division Policy Regarding Trial of Land Condemnation Cases by United States Magistrates",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.515 - Transmittal of Papers to the Land Acquisition Section",
+      "section_id": "5-15.515",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "The Land Acquisition Section must be informed promptly of all major steps taken in each case, such as the entry of scheduling orders, the dates of all trials and hearings and the results thereof, and the filing by the United States Attorney and any defendant of a notice of appeal or a motion for new trial. It is essential that there be strict observance of the foregoing rule.  Email to the attorney assigned by the Land Acquisition Section and to a designated case management email, as applicable, will satisfy this requirement.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.515 - Transmittal of Papers to the Land Acquisition Section",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.516 - Transmittal of Record",
+      "section_id": "5-15.516",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "The United States Attorney shall include the assigned monitoring attorney on Electronic Case Filing service list or alternatively transmit by email to the Land Acquisition Section, at the stages of the case hereinafter designated, successive partial transcripts to be combined at the conclusion of the case into a complete transcript of record. No documents included in one transcript need be duplicated in any subsequent transcript.",
+        "Initial Transcript. Upon the institution of the case there shall be transmitted to the Land Acquisition Section an initial transcript, which shall contain the following documents: the complaint ( see ENRD Resource Manual at 24 or 25 ) and the notice of condemnation ( see ENRD Resource Manual at 27 ).  If a declaration of taking is filed, the dated receipt of the clerk of the court for the money deposited as estimated compensation. If an order of possession ( see ENRD Resource Manual at 44 ) is obtained, the order, any other papers filed in connection with the institution of the case and evidencing recordation of the declaration of taking and/or lis pendens in the local land records.",
+        "Intermediate Transcript. Upon the entry of any judgment determining just compensation there shall be transmitted to the Land Acquisition Section an intermediate transcript consisting of:",
+        "1. the judgment together with a copy of the letter of transmittal if the judgment has been transmitted with a request for payment of a deficiency amount to the local representative of the acquiring agency as authorized at JM 5-15.582 ;\n2. all papers of whatever nature filed in the case prior to and including the date of entry of the judgment (but excluding copies of papers included in transcripts previously transmitted to the Land Acquisition Section);\n3. evidence of title, properly continued, see JM 5-15.533 ; and\n4. certificate as to parties in possession and mechanics’ liens. See JM 5-15.536 .",
+        "When an intermediate transcript is transmitted to the Land Acquisition Section, the United States Attorney should state in the accompanying letter of transmittal that the transcript constitutes, or when combined with partial transcripts previously transmitted will constitute, a complete transcript of the record of the case to date. If there is no deficiency the intermediate transcript may be combined with the final transcript.",
+        "Final Transcript. Upon the entry of a final judgment there shall be transmitted to the Land Acquisition Section a final transcript consisting of:",
+        "1. the initial judgment, unless copies of the judgment were previously transmitted to the Land Acquisition Section with the intermediate transcript;\n2. the dated receipt of the clerk of the court for any additional money deposited pursuant to a judgment determining compensation;\n3. evidence of title, properly continued as provided in JM 5-15.533 ;",
+        "All other related papers and curative data pertinent to the proceeding, such as affidavits, deeds, disclaimers ( See ENRD Resource Manual at 49 ), releases, etc., necessary to show resolution of each defendant's claim;",
+        "Evidence that distribution or retention by the court clerk for five years pursuant to 28 U.S.C. § 2042 has been ordered of all funds which have been deposited in court by the government; and the final judgment vesting title in the United States.",
+        "[cited in JM 5-15.536 ; ENRD Resource Manual 19 ]",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.516 - Transmittal of Record",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.520 - Institution of Actions—Initial Documents Sent to United States Attorney",
+      "section_id": "5-15.520",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "United States Attorneys will be advised when they have been authorized by the Land Acquisition Section under delegation of the Attorney General to acquire land on behalf of a federal agency. Accompanying the authorization to the United States Attorney to acquire the land will usually be the following documents, transmitted by email:",
+        "1. The government official's letter to the Attorney General requesting the institution of condemnation proceedings, and citing the authority for the taking;\n2. Where immediate title is required, a declaration of taking and one copy thereof, to which will be attached a description of the land to be acquired and a map showing the land;\n3. In cases where a declaration of taking is to be filed, a check for the estimated compensation, or instructions indicating how the check will be provided to the United States Attorney; and\n4. Advice as to classification of the case and division of responsibility for the prosecution of the case between the United States Attorney and attorneys in the Land Acquisition Section. See JM 5-15.300 .",
+        "On occasion the letter of transmittal may contain special instructions which will govern procedure if at variance with anything contained herein.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.520 - Institution of Actions—Initial Documents Sent to United States Attorney",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.522 - Preparing and Filing Complaints",
+      "section_id": "5-15.522",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "Upon receiving the letter authorizing the initiation of an action to condemn land, the United States Attorney shall:",
+        "1. Secure from the acquiring agency the materials described in the ENRD Resource Manual at 4 .\n2. Prepare the documents described in the ENRD Resource Manual at 5 .\n3. File the complaint pursuant to the instructions in the ENRD Resource Manual at 6 ."
+      ],
+      "parent_section_heading": "5-15.522 - Preparing and Filing Complaints",
+      "source_update_notes": []
+    },
+    {
+      "heading": "5-15.523 - Land Subject to Options or Contracts of Sale by Acquiring Agency",
+      "section_id": "5-15.523",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "When the land involved in a condemnation case is the subject of a valid accepted option or contract of sale, executed both by the presumptive owners and by a duly authorized representative of the acquiring agency prior to the institution of the condemnation case, the accepted option or contract is binding upon the signatories thereto in the condemnation case. The accepted option or contract should be pleaded in the complaint in condemnation. The United States Attorney is authorized without the prior approval of the Attorney General to have a judgment entered in the amount of the accepted option or contract provided that the local representative of the acquiring agency has advised in writing that the land has not decreased in value due to any action of the owners since the date of the option or contract, and all special and unusual conditions and requirements of the option or contract, if any, have been performed. It is also necessary that a determination shall have been made that the optionors in the accepted option or the vendors in the contract of sale are the sole and only parties entitled to the just compensation, other than taxing authorities, lienholders and encumbrancers whose claims may be satisfied from the award.",
+        "The procedure for summary judgments under Rule 56, Fed. R. Civ. P., should be utilized in obtaining the entry of consent judgments on options and contracts of sale, but only after the expiration of the time for filing of answers or appearance by defendants, see JM 5-15.540 and 5-15.542 .",
+        "[cited in ENRD Resource Manual 7 ; ENRD Resource Manual 11 ]",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.523 - Land Subject to Options or Contracts of Sale by Acquiring Agency",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.524 - Notice to be Recorded in Local Land Records",
+      "section_id": "5-15.524",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "In conclusion with the institution of condemnation proceedings, a notice of the pendency of the action, sometimes called a lis pendens shall be filed or recorded among the proper local records, except in any jurisdiction where the law is settled that the commencement of the action is notice to all persons affected. If more than one county or other recording jurisdiction is involved, a separate notice is necessary for each.",
+        "The steps necessary for the commencement of record notice are determined by the law of the particular state where the land is located. In some states, it may be advisable to record both a lis pendens and either the declaration of taking or (in a complaint-only case) the final judgment vesting title in the United States.",
+        "[cited in JM 5-15.530 ; JM 5-15.537 ; ENRD Resource Manual 5 ; ENRD Resource Manual 6 ; ENRD Resource Manual 7 ]",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.524 - Notice to be Recorded in Local Land Records",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.525 - Service",
+      "section_id": "5-15.525",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "Service of the notice of condemnation must be made in accordance with Fed. R. Civ. P. 4(c), (d), and (m).  A copy of the complaint need not be served with the notice of condemnation. The Soldiers' and Sailors' Civil Relief Act of 1940 (54 Stat. 1178), as amended, is in full force and effect and is applicable to condemnation cases. The United States Attorney must investigate to determine whether any defendant who has not answered or filed an appearance is in military service with the Armed Forces or is in public Health Service on duty with the Armed Forces. The United States Attorney must comply strictly with the provisions of the Act by filing necessary affidavits and moving for the appointment of an attorney ad litem, when required.",
+        "Complete instructions with respect to service are set forth in the ENRD Resource Manual at 8 .",
+        "[cited in ENRD Resource Manual 2 ; ENRD Resource Manual 7 ; ENRD Resource Manual 8 ]",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.525 - Service",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.526 - Possession",
+      "section_id": "5-15.526",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "Where a declaration of taking has been filed, United States Attorneys must comply with instructions from the Land Acquisition Section requesting the entry of an order for the surrender of possession of property to the government. See ENRD Manual at 44 . Unless the property is vacant the acquiring agency should be requested to advise that the necessary 90 days' written notice has been given of the date by which possession is required if any person lawfully occupying the property shall be required to move from a dwelling or to move his/her business or farm operation, as required by Section 301(5) of Public Law 91-646, approved January 2, 1971, 84 Stat. 1905. The acquiring agency should further be requested to provide an affidavit detailing the reason(s) the agency requires possession of the taken property.  The affidavit is for use by United States Attorneys in the motion for possession. Notice of the entry of the order ( ENRD Resource Manual at 44 ), and of the date provided therein for the surrender of possession are controlled by Fed. R. Civ. P. 5 and 77(d). Service of a copy of the order should be made upon the person in possession of the land in accordance with Fed. R. Civ. P. 5(b), or service should be made in the manner and within the time directed by the court in the order.",
+        "If the party in possession refuses to surrender possession as provided in the order, application should be made, in accordance with Fed. R. Civ. P. 70, for a writ of assistance to put the government in possession. Application for a citation in contempt under Rule 70 should not be made without the prior approval of the Land Acquisition Section.",
+        "[cited in ENRD Resource Manual 5 ]",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.526 - Possession",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.530 - Title Evidence—Purpose",
+      "section_id": "5-15.530",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "Federal Rule of Civil Procedure 71.1(c) provides that there shall be named defendants in condemnation cases all persons having or claiming an interest in the property condemned whose names can be ascertained by a reasonably diligent search of the local land records, considering the character and value of the property involved and the interest or estate to be acquired. Persons having an interest in property include those owning an estate in the land (e.g., fee owner, lessee, tenant) and those having a lien or encumbrance on the land (e.g., mortgagee, taxing authority, material person, mechanic). Evidence of title must, therefore, be obtained and examined for a determination of the necessary and proper parties defendant. Persons having (or claiming) an interest in the property at the time of the commencement of record notice, see JM 5-15.524 are necessary parties and must be joined in the action as defendants. By joining as defendants all persons disclosed by the title evidence as having a possible interest in the property as of the commencement of record notice, and, in the course of proceedings, by giving those parties notice and opportunity to be heard at the trial or hearing on just compensation, due process will have been afforded and the final judgment will be res judicata as to those parties. If the United States secures a judgment of condemnation fixing compensation and ordering distribution to the wrong person or to fewer than all persons entitled thereto, the party having a compensable interest who was omitted from the proceedings has been denied due process and is entitled to bring an action against the United States for just compensation. The United States may thus be compelled to pay twice for the same acquisition. Where the interest of the omitted party was a matter of record but was not disclosed by the title evidence, the United States may recover its loss from the title company or abstracter up to the limit of liability. See JM 5-15.534 .",
+        "[cited in JM 5-15.536 ; ENRD Resource Manual 4 ]",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.530 - Title Evidence—Purpose",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.532 - Title Evidence Supplied by Acquiring Agency",
+      "section_id": "5-15.532",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "In condemnation proceedings the necessary evidence of title is made available to the Department by the acquiring agency. Since title insurance is the most commonly used form of title evidence, it is likely that the initial or preliminary title evidence will be in the form of a title commitment or binder, and the final title evidence ( see JM 5-15.533 ) will be in the form of a title insurance policy. However, other forms of title evidence, such as abstracts or Certificates of Title ( see ENRD Resource Manual at 48 ), are also acceptable. Copies of recorded documents reported may accompany the commitment, or if not, may be requested. Detailed guidelines for the preparation of title evidence in land acquisitions by the United States of America are found in the Regulations of the Attorney General Governing the Review and Approval of Title for Federal Land Acquisitions (2016), a copy of which is available at: /media/1027231/dl?inline . Attention is directed to Part 9. Acquiring Title by Condemnation.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.532 - Title Evidence Supplied by Acquiring Agency",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.533 - Continuation of Title Evidence",
+      "section_id": "5-15.533",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "The evidence of title must be continued to a date subsequent to the recordation of the lis pendens or declaration of taking. On the basis of information, if any, disclosed by the continuation of the evidence of title, and the certificate of inspection and possession (see JM 5-15.536 ), any additional parties shown by the continuation to have, or who may claim to have, any interest in the estate taken must be joined as defendants in the case, and any changes in the naming of necessary and proper parties defendant must be effected. The procedure for adding, dropping, or substituting parties is by motion and order under Fed. R. Civ. P. 21 and 71.1(g) and (i). An amended complaint need not be filed. Detailed instructions with respect to continuing title evidence are set forth in the ENRD Resource Manual at 7 and in the Regulations of the Attorney General Governing the Review and Approval of Title for Federal Land Acquisitions (2016).",
+        "[cited in JM 5-15.516 ; ENRD Resource Manual 2 ]",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.533 - Continuation of Title Evidence",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.538 - Title Evidence—Curative Materials",
+      "section_id": "5-15.538",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "When transmitting title evidence to the Land Acquisition Section as part of a final transcript of record, there should be included evidence of the disposition of any outstanding compensable interests disclosed by the evidence of title which interests are not barred by the condemnation proceedings. For example, an official receipt for the payment of ad valorem taxes should accompany title evidence disclosing unpaid taxes which were a lien on property on the date of taking.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.538 - Title Evidence—Curative Materials",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.540 - Objections to Taking—Answer of Defendant",
+      "section_id": "5-15.540",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "If a defendant wishes to raise an objection to the taking, he/she must answer within 20 days from receipt of notice ( ENRD Resource Manual at 7 ), unless the time is extended. Detailed instructions with respect to responding to a challenge to the taking are set forth in the ENRD Resource Manual at 9 .",
+        "[cited in JM 5-15.523 ; ENRD Resource Manual 9 ]",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.540 - Objections to Taking—Answer of Defendant",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.542 - Objections to Taking—Notice of Appearance",
+      "section_id": "5-15.542",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "If a defendant does not object to the taking, but merely wishes to appear in the cause to assure notice of any future action to be taken therein, the United States Attorney may suggest that he/she file a notice of appearance, pursuant to Fed. R. Civ. P. 71.1(e)(1).",
+        "[cited in JM 5-15.523 ]",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.542 - Objections to Taking—Notice of Appearance",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.543 - Alteration of Estate Sought to Be Condemned",
+      "section_id": "5-15.543",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "It may occasionally be to the advantage of all concerned to modify or change the estate being condemned. The Land Acquisition Section should be informed promptly of any suggestions which either the United States Attorney or the property owners may have concerning modification, alteration, or change of the estate or description of the property to be condemned, but no alteration of the pleadings may be made except upon receipt of appropriate authorization from the Land Acquisition Section, and consultation with the acquiring agency.",
+        "[cited in JM 5-15.650 ]",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.543 - Alteration of Estate Sought to Be Condemned",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.544 - Revestment of Property Acquired by Declaration of Taking",
+      "section_id": "5-15.544",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "The Attorney General is authorized in any condemnation case to stipulate on behalf of the United States to revest in the landowner title to any property or any part thereof or interest therein which may have been taken by the United States by declaration of taking (40 U.S.C. § 3117). See JM 5-15.512 . The necessity for the revestment of property acquired by declaration of taking generally occurs in two classes of cases:",
+        "1. Where the estate taken is not the estate wanted. In cases in which through inadvertence or otherwise title has been taken to property or some portion thereof or an estate or interest therein not desired by the acquiring agency or found subsequently not to be needed for public use, United States Attorneys must obtain the prior authorization of the Land Acquisition Section for the revestment of property.\n2. Where a former landowner wishes to remove property not needed by government. In cases in which the landowner desires to remove buildings, trees and shrubs, crops, or fixtures attached to the realty which are not needed or desired by the government, United States Attorneys are authorized to enter into stipulations for the exclusion of property without securing the approval of the Land Acquisition Section provided that the exclusion has been approved by the local representative of the acquiring agency. However, if the property is of high value, the specific approval of the Land Acquisition Section should be obtained.",
+        "[cited in JM 5-15.545 ; JM 5-15.650 ]",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.544 - Revestment of Property Acquired by Declaration of Taking",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.545 - Stipulation of Revestment",
+      "section_id": "5-15.545",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "The authority of United States Attorneys to enter into revestments is governed by the nature of the property to be excluded ( see JM 5-15.544 ), but in the event of any question, specific instructions should be obtained from the Land Acquisition Section. Detailed instructions with respect to the exclusion or dismissal of land from proceedings are set forth in the ENRD Manual at 10 .",
+        "In all cases in which a stipulation is entered into for the revestment of property, the stipulation must contain either a provision fixing the amount by which the just compensation, whether already determined or to be determined, shall be reduced by reason of the exclusion, or a provision to the effect that no claim of whatever nature for just compensation will be asserted in the case or otherwise for the property excluded. If, in the opinion of the acquiring agency, the property to be revested is of no value or the exclusion will result in a savings to the government by the avoidance of demolition or removal costs, the provisions of this paragraph shall not apply.",
+        "A stipulation relating to the removal of property not needed by the government, see JM 5-15.544 , should also contain a provision limiting the time for removal by the owner of the property and providing that if the owner fails to remove the property within the prescribed time, the stipulation shall be of no force and effect.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.545 - Stipulation of Revestment",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.550 - Determination and Payment of Just Compensation—Right to Trial by Jury or Commission",
+      "section_id": "5-15.550",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "Federal Rule of Civil Procedure 71.1 provides that any party to a condemnation case may have a trial by a jury on the issue of just compensation by filing a demand therefor unless the court in its discretion orders that, because of the character, location or quantity of the properties to be condemned, or for other reasons in the interest of justice, the issue of just compensation should be determined by a commission of three persons appointed by the court. The rule further provides that trial of all issues shall otherwise be by the court.",
+        "In order to preserve the right to a trial by a jury or commission, a demand for a jury trial should be filed when the Land Acquisition Section requests such demand or the United States Attorney determines that it is in the interest of the United States that a jury trial should be demanded. In condemnation cases, the demand for a trial by jury should be endorsed upon the complaint in condemnation ( ENRD Resource Manual at 24 or 25 ), and notice of the demand should be included in the notice of condemnation. See ENRD Resource Manual at 27 .",
+        "United States Attorneys are authorized to waive jury trials if, in their discretion, it is in the interest of the United States to do so, except when contrary instructions are issued by the Land Acquisition Section as to a particular case.",
+        "If it is subsequently determined that the use of a commission is advisable, a motion should be made for the appointment of the commission. The motion should set forth the facts justifying the use of the commission. The order of court appointing the commission should include a finding of fact by the court as to the necessity for use of the commission. Instructions with respect to trial settings, or a hearing before a commission, are set forth in the ENRD Resource Manual at 11 .",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.550 - Determination and Payment of Just Compensation—Right to Trial by Jury or Commission",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.552 - Retaining Independent Appraisers",
+      "section_id": "5-15.552",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "Following review of the appraisal submitted by the acquiring agency with the case referral and the Land Acquisition Section Appraisal Review Unit's comments regarding that appraisal, a United States Attorney may find it necessary and advisable to retain the services of an independent appraiser. Land Acquisition Section attorneys and review appraisers may be consulted for recommendation of possible candidates.",
+        "[cited in ENRD Resource Manual 12 ]",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.552 - Retaining Independent Appraisers",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.553 - Disbursement of Funds Deposited in Court",
+      "section_id": "5-15.553",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "United States Attorneys are required to actively assist landowners and the court, as amicus curiae, in effecting prompt distribution of funds deposited into the registry of the court as just compensation. Copies of all orders of distribution ( ENRD Resource Manual at 41 ) should be promptly transmitted to the Land Acquisition Section. Federal Rule of Civil Procedure 71.1(j), which relates to distribution, provides that the court and attorneys shall expedite the proceedings for distribution and for the ascertainment and payment of just compensation in cases in which a deposit is made. Government counsel should obtain promptly and furnish to the court all information available as to the state of the title to the property and any liens, taxes, and encumbrances thereon. Government counsel should also assist landowners in the preparation of motions for, and orders of, distribution, see ENRD Resource Manual at 33 and 41 , and affidavits for execution by the claimants in support of motions for distribution. If landowners have counsel, government counsel should advise landowner’s counsel to prepare the motions, and work with landowner’s counsel to make certain that the Government’s interests are protected, i.e. by including distribution to lienholders if necessary.  Care should be taken to see that a proper order is entered for the payment of all taxes and assessments due and exigible at the time of vesting of title in the United States. Unless serious doubt exists as to the real ownership of the property, government counsel should not delay distribution of just compensation for any extended period for the procurement of curative material for the elimination of defects of title but should rely upon the condemnation procedure for that purpose. Instructions with respect to procedures in disbursing funds deposited in court are set forth in the ENRD Resource Manual at 13 .",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.553 - Disbursement of Funds Deposited in Court",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.554 - Refund of Excess Funds Deposited",
+      "section_id": "5-15.554",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "After a deposit has been made to the registry of the court and it becomes necessary to have a part or all of it returned to the government (because of an agreement for revestment or an over-deposit of estimated compensation), the check representing such refund must be made payable to the Treasurer of the United States and forwarded to the Land Acquisition Section for distribution to the proper agencies.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.554 - Refund of Excess Funds Deposited",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.555 - Refund of Balance When Owner Not Locatable",
+      "section_id": "5-15.555",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "When funds cannot be disbursed because the owner cannot be located, or for other reasons, an order should be sought, as promptly as the court will entertain such orders, for the refund of the undistributed balance to the Treasury of the United States at the expiration of the five-year period pursuant to 28 U.S.C. § 2042. Action pursuant to this section becomes a ministerial duty of the clerk of the court. In the event a subsequent order is entered for a redeposit of the money for the purposes of withdrawal, it will be the duty of the clerk of the court to submit the court's order directly to the audit section of the Administrative Office of the United States Courts for processing with the Treasury Department. A copy of this order should also be sent to the Land Acquisition Section so that the records of the case will be complete. Although the United States Attorneys should assist the landowners in filing the motion to redeposit the funds and advise the court with reference thereto, no further action thereon by either the United States Attorney or the Department will be required to obtain the redeposit.",
+        "[cited in ENRD Resource Manual 13 ]",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.555 - Refund of Balance When Owner Not Locatable",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.556 - Reimbursement in Certain Cases for Moving, Relocation and Related Expenses",
+      "section_id": "5-15.556",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "The Uniform Relocation Assistance and Real Property Acquisition Policies Act of 1970 requires the payment by acquiring agencies of moving, replacement, relocation and related expenses of property owners and for certain expenses incidental to the transfer of title to the United States, including reimbursement to the owner for the pro-rata portion of real property taxes paid which are allocable to the period subsequent to the date of vesting title in the United States or the effective date of possession of such real property by the United States, whichever is earlier. Section 102(a) of this Act provides as follows:",
+        "The provisions of section 301 of title III of this Act create no rights or liabilities and shall not affect the validity of any property acquisitions by purchase or condemnation.",
+        "And, Section 102(b) provides as follows:",
+        "Nothing in this Act shall be construed as creating in any condemnation proceedings brought under the power of eminent domain, any element of value or of damage not in existence immediately prior to the date of enactment of this Act.",
+        "Representatives of acquiring agencies have been instructed to coordinate their activities under the authorizing statute with representatives of the Department of Justice to insure that no duplication of payment will result.",
+        "All inquiries by owners or tenants with respect to reimbursements under this statute should be referred to the local representative of the acquiring agency. No changes in existing practices and procedures in handling condemnation cases and particularly in negotiating for settlements in condemnation cases are required by this authorizing statute. However, United States Attorneys should advise the local representatives of the acquiring agency of any case in which an owner or tenant asserts a claim for expenses and other loss and damage alleged to have been incurred by such owner or tenant as a result of the moving of themselves, their families and possessions because of the acquisition of the land. This requirement for notice to representatives of the acquiring agency is particularly applicable in cases for the condemnation of the temporary use of property wherein claims may be asserted for moving costs under the rule established in General Motors Corporation v. United States, 323 U.S. 373 (1945).",
+        "[cited in JM 5-15.650 ; ENRD Resource Manual 10 ]",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.556 - Reimbursement in Certain Cases for Moving, Relocation and Related Expenses",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.560 - Post-Trial Motions—Notification to Division of Awards",
+      "section_id": "5-15.560",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "Immediately after hearing or trial, send executed Form LDN-18 ( see ENRD Resource Manual at 62 ), together with a detailed report of the trial or hearing to the Land Acquisition Section with specific recommendations for future action. The ENRD Appellate Section will normally represent the United States on appeal.",
+        "[Updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.560 - Post-Trial Motions—Notification to Division of Awards",
+      "source_update_notes": [
+        "[Updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.562 - Motions for New Trial—Objections to Commission's Awards",
+      "section_id": "5-15.562",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "The usual course of action, when awards materially exceed the government's testimony, is to move for a new trial, where the award was made by a jury, or to object to the award made by a commission. Procedures for United States Attorneys to follow with respect to motions for new trials and objections to a commission's award are set forth in the ENRD Resource Manual at 14 .",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.562 - Motions for New Trial—Objections to Commission's Awards",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.580 - Judgments",
+      "section_id": "5-15.580",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "The United States Attorney should take care that judgments in condemnation cases include an adjudication of all issues within the jurisdiction of the court. Separate judgments on the several issues in the case should be avoided whenever possible, thus, for example, an order of distribution should be included in a judgment determining compensation. Judgments should not contain recitals of pleadings, reports of commissions or the record of prior proceedings.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.580 - Judgments",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.581 - Contents of Judgment",
+      "section_id": "5-15.581",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "Judgments determining compensation should contain:",
+        "1. A finding and adjudication of the right of the United States to condemn the property involved for public use;\n2. An adjudication that title to the exact estate or interest condemned is vested in the United States if the declaration of taking procedure has been used, or, if not, an adjudication that title to the exact estate or interest will vest in the United States upon payment of the just compensation into the registry of the court and entry of an order vesting title;\n3. Confirmation of the stipulation between the government and the landowners fixing the amount of just compensation or confirmation of the verdict of the jury or the award of a commission appointed by the court to determine compensation;\n4. An accurate legal description of the property, which may be referenced to the complaint or declaration of taking;\n5. A finding and adjudication of the right of the defendants to distribution of the just compensation;\n6. Provision for the payment of interest, if any, for which the government may be legally liable;\n7. Provision for any refund of money deposited into the registry of the court to which the government may be entitled; and\n8. An adjudication of any other issue not previously ruled upon formally by the court.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.581 - Contents of Judgment",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.582 - Satisfaction of Deficiency Judgments",
+      "section_id": "5-15.582",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "Upon the entry of judgments fixing compensation and ordering the deposit of deficiencies, the United States Attorney shall request a check for the necessary amount from local representative of the acquiring agency.",
+        "[cited in JM 5-15.516 ]",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.582 - Satisfaction of Deficiency Judgments",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.590 - Recommendation With Respect to Appeals",
+      "section_id": "5-15.590",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "In any case where he/she believes substantial error has been committed, the United States Attorney shall immediately advise the Land Acquisition Section and the Division’s Appellate Section, and give his/her recommendations regarding appeal.",
+        "[Updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.590 - Recommendation With Respect to Appeals",
+      "source_update_notes": [
+        "[Updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.592 - Procedure in Recommending Appeal",
+      "section_id": "5-15.592",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "If a United States Attorney wishes to recommend that a judgment be appealed, he/she should:",
+        "1. Send the order of the court to the Land Acquisition Section and to the Division’s Appellate Section.\n2. Prepare a recommendation including a statement of the factual and legal issues involved, the rulings of the court which may be grounds for an appeal, and the reasons for his/her recommendations. The date from which the time for appeal runs should also be stated.\n3. Unless otherwise instructed, file a protective notice of appeal just prior to the expiration of the time within which such notice may be filed, but not before then. This is to allow the Department the benefit of the full period of time for appeal to study the case and reach a decision. The notice of appeal should be forwarded to the Land Acquisition Section and the Appellate Section immediately after filing.",
+        "The Department will advise the United States Attorney whether to order the transcript of testimony. Note the instructions at JM 5-8.000 and in JM Title 2 , regarding the handling of appeals.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.592 - Procedure in Recommending Appeal",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.600 - Settlement and Dismissal of Cases",
+      "section_id": "5-15.600",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "Except as set forth in JM 5-15.620 no case under the jurisdiction of the Land Acquisition Section may be settled or dismissed without specific or delegated authority from the Attorney General.",
+        "[cited in JM 5-5.210 ; JM 5-8.600 ]",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.600 - Settlement and Dismissal of Cases",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.611 - Partial Settlements",
+      "section_id": "5-15.611",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "Overall settlements for all interest in a tract in a pending condemnation proceeding are much to be preferred over separate settlements for partial interests. Offers not including all interests in a tract will be approved only in exceptional cases and should be explained and justified fully.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.611 - Partial Settlements",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.620 - Settlement Procedures",
+      "section_id": "5-15.620",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "Negotiations for compromise settlement should be undertaken by the United States Attorney with the cooperation of the local office of the acquiring agency. Negotiations should be initiated or entered into only after the appraisals have been thoroughly examined and found to be sound. If evaluations vary greatly, then consultations with appraisers first should be had to clarify or correct any possible misapplication of the facts or legal principles involved. If the appraisals are not satisfactory, or vary greatly, the United States Attorney should engage additional appraisers.",
+        "Settlement should never be sought for statistical purposes. Where settlement negotiations lead to an offer in any case that is deemed by the condemnation attorney to be a reasonable reflection of fair market value, in light of the pertinent appraisal reports, the risks and costs of trial and the effect of the settlement upon other pending cases, he/she is encouraged to consummate the settlement with dispatch, if it is within his/her authority to do so ( see JM 5-15.630 ), or to furnish the settlement offer to the Land Acquisition Section for approval ( see JM 5-15.640 ).",
+        "Detailed procedures with respect to settlements are set forth in the ENRD Resource Manual at 17 .",
+        "[cited in JM 5-15.600 ; ENRD Resource Manual 11 ]",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.620 - Settlement Procedures",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.630 - Authority of United States Attorneys to Settle Condemnation Cases",
+      "section_id": "5-15.630",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "The United States Attorneys are authorized, pursuant to ENRD Directive No. 2024-02 , and subject to the limitations imposed in JM 5-15.631 , to accept or reject offers in compromise, without the prior approval of the Environment and Natural Resources Division, of claims against the United States for just compensation in condemnation proceedings in any case in which:",
+        "1. The gross amount of the proposed settlement does not exceed $2,000,000.\n2. The compromise is approved in writing (the written approval to be retained in the file of the United States Attorney concerned) by the authorized field representative of the acquiring agency, if the amount of the settlement exceeds the amount deposited with the declaration of taking as to the particular tract of land involved;\n3. The amount of the compromise is compatible with the sound appraisal or appraisals upon which the United States would rely as evidence in the event of trial, with due regard for probable minimum trial costs and risks;\n4. The case does not involve the revestment of any land or improvements or any interest, or interests, in land under the Act of October 21, 1942, 56 Stat. 797 (40 U.S.C. § 3117); and\n5. The case does not involve a novel issue of condemnation law or question of condemnation practice and policy, or for any other reason, which would necessitate that the settlement offer should receive the attention of ENRD.",
+        "The United States Attorney concerned shall immediately forward by email to the Chief of the Land Acquisition Section an electronic report, in the form of an email, letter or memorandum, stating the action taken and the reasons therefore. Special care shall be taken to ensure that the report contains a statement as to what the valuation testimony of the United States and the landowners would have been if the case had been tried.",
+        "[cited in JM 5-15.620 ; JM 5-15.640 ; ENRD Resource Manual 2 ; ENRD Resource Manual 17 ; ENRD Resource Manual 18 ]",
+        "[updated August 2024]"
+      ],
+      "parent_section_heading": "5-15.630 - Authority of United States Attorneys to Settle Condemnation Cases",
+      "source_update_notes": [
+        "[updated August 2024]"
+      ]
+    },
+    {
+      "heading": "5-15.631 - Limitations on Delegations",
+      "section_id": "5-15.631",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "The United States Attorney's authority to settle land acquisition cases may not be exercised under the circumstances specified in ENRD Directive No. 2024-02 , including when:",
+        "1. For any reason, the compromise of a particular claim, as a practical matter, will control or adversely influence the disposition of other claims;\n2. A novel question of condemnation law or a question of condemnation practice and policy is presented, or for any other reason, the settlement offer should receive the personal attention of the Assistant Attorney General in charge of the Environment and Natural Resources Division; or\n3. The agency or agencies involved are opposed to the proposed closing or dismissal of a case, or acceptance or rejection of the offer in compromise.",
+        "If any of the conditions listed above exists, the matter shall be emailed for resolution to the Assistant Attorney General, Environment and Natural Resources Division, in care of the Chief of the Land Acquisition Section.",
+        "[cited in JM 5-15.630 ]",
+        "[updated August 2024]"
+      ],
+      "parent_section_heading": "5-15.631 - Limitations on Delegations",
+      "source_update_notes": [
+        "[updated August 2024]"
+      ]
+    },
+    {
+      "heading": "5-15.640 - Transmittal of Compromise Offer to Land Acquisition Section—Recommendations with Respect to Acceptance",
+      "section_id": "5-15.640",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "Every offer of compromise in a condemnation case, with the exception of those offers within the authority of the United States Attorney to accept or reject ( see JM 5-15.630 ), which the United States Attorney considers may be recommended for acceptance must be submitted emailed to the Department for consideration and acceptance or rejection. The United States Attorney shall submit to the Land Acquisition Section with the offer in compromise his/her recommendation and what the valuation testimony of the United States and the landowners would have been if the case had been tried.  Additional pertinent materials are all available appraisal reports.",
+        "The Land Acquisition Section should be advised of the recommendation of the local representative of the acquiring agency with respect to the proposed settlement. See the ENRD Manual at 43 for suggested forms of stipulation and judgment thereon. The forms for offers involving the revestment of property under 40 U.S.C. § 3117 ( see ENRD Resource Manual at 30 ) must include the appraisals of the property to be revested and the appraised value of the interest to be retained by the United States.",
+        "[cited in JM 5-15.620 ]",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.640 - Transmittal of Compromise Offer to Land Acquisition Section—Recommendations with Respect to Acceptance",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.650 - Dismissal or Abandonment of Condemnation Case",
+      "section_id": "5-15.650",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "Condemnation cases must not be dismissed as to any of the land included in the instructions to condemn, nor may there be any change as to the interest or estate to be acquired unless expressly authorized by the Land Acquisition Section. ( see JM 5-15.543 and 5-15.544 ). Orders of dismissal must be entered without prejudice. In the absence of a stipulation with the property owner in which he/she waives the right to costs, the federal court may award to the owner of any right, title or interest in such real property such sum as will in the opinion of the court reimburse such owner for his/her reasonable costs, disbursements and expenses, including reasonable attorney, appraisal, and engineering fees, actually incurred because of the condemnation proceeding, if the proceeding is abandoned by the United States. See Section 304(a), Uniform Relocation Assistance and Real Property Acquisition Policies Act of 1970, 42 U.S.C. § 4654 ( see JM 5-15.556) . The procedure for dismissal is set forth in Rule 71.1(i), Federal Rules of Civil Procedure. See ENRD Resource Manual at 31 for forms of stipulation and order.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.650 - Dismissal or Abandonment of Condemnation Case",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "5-15.964 - Selection of Qualified Appraisers and Other Experts",
+      "section_id": "5-15.964",
+      "source_url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section",
+      "blocks": [
+        "The selection and approval of competent, well-qualified appraisers and other experts for use at trial should be a joint effort of the litigating attorney and the Appraisal Unit of the Land Acquisition Section. Where full cooperation is not being received from an acquiring agency in regard to the employment of experts, the matter should be referred to the Land Acquisition Section for resolution.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "5-15.964 - Selection of Qualified Appraisers and Other Experts",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    }
+  ],
+  "outgoing_references": [
+    {
+      "text": "5-15.001",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.001"
+    },
+    {
+      "text": "5-15.002",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.002"
+    },
+    {
+      "text": "5-15.003",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.003"
+    },
+    {
+      "text": "5-15.100",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.100"
+    },
+    {
+      "text": "5-15.200",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.200"
+    },
+    {
+      "text": "5-15.201",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.201"
+    },
+    {
+      "text": "5-15.300",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.300"
+    },
+    {
+      "text": "5-15.320",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.320"
+    },
+    {
+      "text": "5-15.321",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.321"
+    },
+    {
+      "text": "5-15.322",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.322"
+    },
+    {
+      "text": "5-15.500",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.500"
+    },
+    {
+      "text": "5-15.511",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.511"
+    },
+    {
+      "text": "5-15.512",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.512"
+    },
+    {
+      "text": "5-15.514",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.514"
+    },
+    {
+      "text": "5-15.515",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.515"
+    },
+    {
+      "text": "5-15.516",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.516"
+    },
+    {
+      "text": "5-15.520",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.520"
+    },
+    {
+      "text": "5-15.522",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.522"
+    },
+    {
+      "text": "5-15.523",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.523"
+    },
+    {
+      "text": "5-15.524",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.524"
+    },
+    {
+      "text": "5-15.525",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.525"
+    },
+    {
+      "text": "5-15.526",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.526"
+    },
+    {
+      "text": "5-15.530",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.530"
+    },
+    {
+      "text": "5-15.532",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.532#5-15.532"
+    },
+    {
+      "text": "5-15.533",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.533"
+    },
+    {
+      "text": "5-15.538",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.538"
+    },
+    {
+      "text": "5-15.540",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.540"
+    },
+    {
+      "text": "5-15.542",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.542"
+    },
+    {
+      "text": "5-15.543",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.543"
+    },
+    {
+      "text": "5-15.544",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.544"
+    },
+    {
+      "text": "5-15.545",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.545#5-15.545"
+    },
+    {
+      "text": "5-15.550",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.550#5-15.550"
+    },
+    {
+      "text": "5-15.552",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.552#5-15.552"
+    },
+    {
+      "text": "5-15.553",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.553#5-15.553"
+    },
+    {
+      "text": "5-15.554",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.554#5-15.554"
+    },
+    {
+      "text": "5-15.555",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.555"
+    },
+    {
+      "text": "5-15.556",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.556"
+    },
+    {
+      "text": "5-15.560",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.560"
+    },
+    {
+      "text": "5-15.562",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.562"
+    },
+    {
+      "text": "5-15.580",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.580"
+    },
+    {
+      "text": "5-15.581",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.581#5-15.581"
+    },
+    {
+      "text": "5-15.582",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.582"
+    },
+    {
+      "text": "5-15.590",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.590"
+    },
+    {
+      "text": "5-15.592",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.592"
+    },
+    {
+      "text": "5-15.600",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.600"
+    },
+    {
+      "text": "5-15.611",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.611"
+    },
+    {
+      "text": "5-15.620",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.620"
+    },
+    {
+      "text": "5-15.630",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.630"
+    },
+    {
+      "text": "5-15.631",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.631"
+    },
+    {
+      "text": "5-15.640",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.640"
+    },
+    {
+      "text": "5-15.650",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.650"
+    },
+    {
+      "text": "5-15.964",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.964"
+    },
+    {
+      "text": "ENRD Resource Manual, Section 3",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-3-trial-condemnation-cases-us-magistrates"
+    },
+    {
+      "text": "https://www.justice.gov/olp/alternative-dispute-resolution",
+      "url": "https://www.justice.gov/archives/olp/alternative-dispute-resolution"
+    },
+    {
+      "text": "JM 5-2.000",
+      "url": "https://www.justice.gov/usam/usam-5-2000-prior-approvals"
+    },
+    {
+      "text": "JM 5-15.520",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.520"
+    },
+    {
+      "text": "ENRD Directive No. 2017-07",
+      "url": "https://www.justice.gov/media/940331/dl?inline"
+    },
+    {
+      "text": "JM 5-15.321",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.321"
+    },
+    {
+      "text": "5-15.322",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.322"
+    },
+    {
+      "text": "ENRD Directive No. 2017-07",
+      "url": "https://www.justice.gov/media/940331/dl?inline"
+    },
+    {
+      "text": "ENRD Directive No. 2024-02",
+      "url": "https://www.justice.gov/d9/2024-08/directive_no._2024-02.pdf"
+    },
+    {
+      "text": "JM 5-15.320",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.320"
+    },
+    {
+      "text": "ENRD Directive No. 2017-07",
+      "url": "https://www.justice.gov/media/940331/dl?inline"
+    },
+    {
+      "text": "JM 5-15.000",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section"
+    },
+    {
+      "text": "JM 5-1.324",
+      "url": "https://www.justice.gov/jm/jm-5-1000-policy#5-1.324"
+    },
+    {
+      "text": "JM 5-15.320",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.320"
+    },
+    {
+      "text": "ENRD Resource Manual at 13",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-13-procedure-distribution-funds-deposited-court"
+    },
+    {
+      "text": "ENRD Resource Manual at 28",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-28-letter-advising-landowners-filing-action-and-deposit-funds"
+    },
+    {
+      "text": "JM 5-15.544",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.544"
+    },
+    {
+      "text": "ENRD Resource Manual",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-3-trial-condemnation-cases-us-magistrates"
+    },
+    {
+      "text": "ENRD Resource Manual at 24",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-24-complaint-condemnation"
+    },
+    {
+      "text": "25",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-25-complaint-condemnation-districts-which-have-adopted-judicial-conference"
+    },
+    {
+      "text": "ENRD Resource Manual at 27",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-27-notice-condemnation"
+    },
+    {
+      "text": "ENRD Resource Manual at 44",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-44-order-delivery-possession"
+    },
+    {
+      "text": "JM 5-15.582",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.582"
+    },
+    {
+      "text": "JM 5-15.533",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.533"
+    },
+    {
+      "text": "JM 5-15.536",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.536"
+    },
+    {
+      "text": "JM 5-15.533",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.533"
+    },
+    {
+      "text": "ENRD Resource Manual at 49",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-49-disclaimer"
+    },
+    {
+      "text": "JM 5-15.536",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.536"
+    },
+    {
+      "text": "ENRD Resource Manual 19",
+      "url": "https://www.justice.gov/archives/jm/enrd-resource-manual-19-finalizing-settlement"
+    },
+    {
+      "text": "JM 5-15.300",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.300"
+    },
+    {
+      "text": "ENRD Resource Manual at 4",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-4-materials-be-secured-acquiring-agency-united-states"
+    },
+    {
+      "text": "ENRD Resource Manual at 5",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-5-documents-be-prepared-usas-prior-filing-condemnation-actions"
+    },
+    {
+      "text": "ENRD Resource Manual at 6",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-6-procedures-filing-complaints-condemnation"
+    },
+    {
+      "text": "JM 5-15.540",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.540"
+    },
+    {
+      "text": "5-15.542",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.542"
+    },
+    {
+      "text": "ENRD Resource Manual 7",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-7-procedures-continuing-title-evidence"
+    },
+    {
+      "text": "ENRD Resource Manual 11",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-11-procedure-ascertainment-just-compensation"
+    },
+    {
+      "text": "JM 5-15.530",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.530"
+    },
+    {
+      "text": "JM 5-15.537",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.537"
+    },
+    {
+      "text": "ENRD Resource Manual 5",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-5-documents-be-prepared-usas-prior-filing-condemnation-actions"
+    },
+    {
+      "text": "ENRD Resource Manual 6",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-6-procedures-filing-complaints-condemnation"
+    },
+    {
+      "text": "ENRD Resource Manual 7",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-7-procedures-continuing-title-evidence"
+    },
+    {
+      "text": "ENRD Resource Manual at 8",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-8-procedures-serving-notices-condemnation"
+    },
+    {
+      "text": "ENRD Resource Manual 2",
+      "url": "https://www.justice.gov/archives/jm/enrd-resource-manual-2-9-point-program-settlement-or-dismissal-within-one-year"
+    },
+    {
+      "text": "ENRD Resource Manual 7",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-7-procedures-continuing-title-evidence"
+    },
+    {
+      "text": "ENRD Resource Manual 8",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-8-procedures-serving-notices-condemnation"
+    },
+    {
+      "text": "ENRD Manual at 44",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-44-order-delivery-possession"
+    },
+    {
+      "text": "ENRD Resource Manual at 44",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-44-order-delivery-possession"
+    },
+    {
+      "text": "ENRD Resource Manual 5",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-5-documents-be-prepared-usas-prior-filing-condemnation-actions"
+    },
+    {
+      "text": "JM 5-15.524",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.524"
+    },
+    {
+      "text": "JM 5-15.534",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.534"
+    },
+    {
+      "text": "JM 5-15.536",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.536"
+    },
+    {
+      "text": "ENRD Resource Manual 4",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-4-materials-be-secured-acquiring-agency-united-states"
+    },
+    {
+      "text": "JM 5-15.533",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.533"
+    },
+    {
+      "text": "ENRD Resource Manual at 48",
+      "url": "https://www.justice.gov/archives/jm/enrd-resource-manual-48-certificate-title"
+    },
+    {
+      "text": "/media/1027231/dl?inline",
+      "url": "https://www.justice.gov/media/1027231/dl?inline"
+    },
+    {
+      "text": "JM 5-15.536",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.536"
+    },
+    {
+      "text": "ENRD Resource Manual at 7",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-7-procedures-continuing-title-evidence"
+    },
+    {
+      "text": "JM 5-15.516",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.516"
+    },
+    {
+      "text": "ENRD Resource Manual 2",
+      "url": "https://www.justice.gov/archives/jm/enrd-resource-manual-2-9-point-program-settlement-or-dismissal-within-one-year"
+    },
+    {
+      "text": "ENRD Resource Manual at 7",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-7-procedures-continuing-title-evidence"
+    },
+    {
+      "text": "ENRD Resource Manual at 9",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-9-responses-challenges-taking"
+    },
+    {
+      "text": "JM 5-15.523",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.523"
+    },
+    {
+      "text": "ENRD Resource Manual 9",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-9-responses-challenges-taking"
+    },
+    {
+      "text": "JM 5-15.523",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.523"
+    },
+    {
+      "text": "JM 5-15.650",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.650"
+    },
+    {
+      "text": "JM 5-15.512",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.512"
+    },
+    {
+      "text": "JM 5-15.545",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.545"
+    },
+    {
+      "text": "JM 5-15.650",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.650"
+    },
+    {
+      "text": "JM 5-15.544",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.544"
+    },
+    {
+      "text": "ENRD Manual at 10",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-10-procedures-excluding-or-dismissing-land-condemnation-proceeding"
+    },
+    {
+      "text": "JM 5-15.544",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.544"
+    },
+    {
+      "text": "ENRD Resource Manual at 24",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-24-complaint-condemnation"
+    },
+    {
+      "text": "25",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-25-complaint-condemnation-districts-which-have-adopted-judicial-conference"
+    },
+    {
+      "text": "ENRD Resource Manual at 27",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-27-notice-condemnation"
+    },
+    {
+      "text": "ENRD Resource Manual at 11",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-11-procedure-ascertainment-just-compensation"
+    },
+    {
+      "text": "ENRD Resource Manual 12",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-12-procedure-retaining-services-independent-appraiser"
+    },
+    {
+      "text": "ENRD Resource Manual at 41",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-41-order-disbursement-funds"
+    },
+    {
+      "text": "ENRD Resource Manual at 33",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-33-motion-disbursement-funds"
+    },
+    {
+      "text": "41",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-41-order-disbursement-funds"
+    },
+    {
+      "text": "ENRD Resource Manual at 13",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-13-procedure-distribution-funds-deposited-court"
+    },
+    {
+      "text": "ENRD Resource Manual 13",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-13-procedure-distribution-funds-deposited-court"
+    },
+    {
+      "text": "JM 5-15.650",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.650"
+    },
+    {
+      "text": "ENRD Resource Manual 10",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-10-procedures-excluding-or-dismissing-land-condemnation-proceeding"
+    },
+    {
+      "text": "ENRD Resource Manual at 62",
+      "url": "https://www.justice.gov/archives/jm/enrd-resource-manual-62-form-ldn-18-report-condemnation-award-or-verdict"
+    },
+    {
+      "text": "ENRD Resource Manual at 14",
+      "url": "https://www.justice.gov/archives/jm/enrd-resource-manual-14-moving-new-trial-or-objection-commissions-award"
+    },
+    {
+      "text": "JM 5-15.516",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.516"
+    },
+    {
+      "text": "JM 5-8.000",
+      "url": "https://www.justice.gov/usam/usam-5-8000-appellate-section"
+    },
+    {
+      "text": "JM Title 2",
+      "url": "https://www.justice.gov/jm/title-2-appeals"
+    },
+    {
+      "text": "JM 5-15.620",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.620"
+    },
+    {
+      "text": "JM 5-5.210",
+      "url": "https://www.justice.gov/jm/jm-5-5000-procedures#5-5.210"
+    },
+    {
+      "text": "JM 5-8.600",
+      "url": "https://www.justice.gov/jm/jm-5-8000-appellate-section#5-8.600"
+    },
+    {
+      "text": "JM 5-15.630",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.630"
+    },
+    {
+      "text": "JM 5-15.640",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.640"
+    },
+    {
+      "text": "ENRD Resource Manual at 17",
+      "url": "https://www.justice.gov/archives/jm/enrd-resource-manual-17-settlement-offer-within-authority"
+    },
+    {
+      "text": "JM 5-15.600",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.600"
+    },
+    {
+      "text": "ENRD Resource Manual 11",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-11-procedure-ascertainment-just-compensation"
+    },
+    {
+      "text": "ENRD Directive No. 2024-02",
+      "url": "https://www.justice.gov/d9/2024-08/directive_no._2024-02.pdf"
+    },
+    {
+      "text": "JM 5-15.631",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.631"
+    },
+    {
+      "text": "JM 5-15.620",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.620"
+    },
+    {
+      "text": "JM 5-15.640",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.640"
+    },
+    {
+      "text": "ENRD Resource Manual 2",
+      "url": "https://www.justice.gov/archives/jm/enrd-resource-manual-2-9-point-program-settlement-or-dismissal-within-one-year"
+    },
+    {
+      "text": "ENRD Resource Manual 17",
+      "url": "https://www.justice.gov/archives/jm/enrd-resource-manual-17-settlement-offer-within-authority"
+    },
+    {
+      "text": "ENRD Resource Manual 18",
+      "url": "https://www.justice.gov/archives/jm/enrd-resource-manual-18-settlement-offer-exceeds-authority-lack-agency-concurrence"
+    },
+    {
+      "text": "ENRD Directive No. 2024-02",
+      "url": "https://www.justice.gov/d9/2024-08/directive_no._2024-02.pdf"
+    },
+    {
+      "text": "JM 5-15.630",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.630"
+    },
+    {
+      "text": "JM 5-15.630",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.630"
+    },
+    {
+      "text": "ENRD Manual at 43",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-43-judgment-stipulation-just-compensation"
+    },
+    {
+      "text": "ENRD Resource Manual at 30",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-30-stipulation-revestment"
+    },
+    {
+      "text": "JM 5-15.620",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.620"
+    },
+    {
+      "text": "JM 5-15.543",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.543"
+    },
+    {
+      "text": "5-15.544",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.544"
+    },
+    {
+      "text": "JM 5-15.556)",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.556"
+    },
+    {
+      "text": "ENRD Resource Manual at 31",
+      "url": "https://www.justice.gov/usam/enrd-resource-manual-31-stipulation-and-joint-motion-dismiss"
+    }
+  ],
+  "text": "5-15.000 - Land Acquisition Section\n\n5-15.001\tArea of Responsibility\n5-15.002\tPolicy Regarding Consent to Trial of Condemnation Cases by United States Magistrate\n5-15.003\tPolicy Regarding Use of Alternative Dispute Resolution in Condemnation Cases\n5-15.100\tPrior Approval Requirements\n5-15.200\tOrganization of Land Acquisition Section\n5-15.201\tCategories of Litigation\n5-15.300\tDirect Referral Cases From Agencies to United States Attorney Offices Are Not Permitted\n5-15.320\tAssignment of Case Responsibility\n5-15.321\tCategory 1 Matters\n5-15.322\tCategory 2 Matters\n5-15.500\tGeneral Procedures in Land Acquisition Litigation\n5-15.511\tRule 71.1, Federal Rules of Civil Procedure\n5-15.512\tDeclaration of Taking Act\n5-15.514\tDivision Policy Regarding Trial of Land Condemnation Cases by United States Magistrates\n5-15.515\tTransmittal of Papers to the Land Acquisition Section\n5-15.516\tTransmittal of Record\n5-15.520\tInstitution of Actions—Initial Documents Sent to United States Attorney\n5-15.522\tPreparing and Filing Complaints\n5-15.523\tLand Subject to Options or Contracts of Sale by Acquiring Agency\n5-15.524\tNotice to be Recorded in Local Land Records\n5-15.525\tService\n5-15.526\tPossession\n5-15.530\tTitle Evidence—Purpose\n5-15.532\tTitle Evidence Supplied by Acquiring Agency\n5-15.533\tContinuation of Title Evidence\n5-15.538\tTitle Evidence—Curative Materials\n5-15.540\tObjections to Taking—Answer of Defendant\n5-15.542\tObjections to Taking—Notice of Appearance\n5-15.543\tAlteration of Estate Sought to Be Condemned\n5-15.544\tRevestment of Property Acquired by Declaration of Taking\n5-15.545\tStipulation of Revestment\n5-15.550\tDetermination and Payment of Just Compensation—Right to Trial by Jury or Commission\n5-15.552\tRetaining Independent Appraisers\n5-15.553\tDisbursement of Funds Deposited in Court\n5-15.554\tRefund of Excess Funds Deposited\n5-15.555\tRefund of Balance When Owner Not Locatable\n5-15.556\tReimbursement in Certain Cases for Moving, Relocation, and Related Expenses\n5-15.560\tPost-Trial Motions—Notification to Division of Awards\n5-15.562\tMotions for New Trial—Objections to Commission's Awards\n5-15.580\tJudgments\n5-15.581\tContents of Judgment\n5-15.582\tSatisfaction of Deficiency Judgments\n5-15.590\tRecommendation With Respect to Appeals\n5-15.592\tProcedure in Recommending Appeal\n5-15.600\tSettlement and Dismissal of Cases\n5-15.611\tPartial Settlements\n5-15.620\tSettlement Procedures\n5-15.630\tAuthority of United States Attorneys to Settle Condemnation Cases\n5-15.631\tLimitations on Delegations\n5-15.640\tTransmittal of Compromise Offer to Land Acquisition Section—Recommendations with Respect to Acceptance\n5-15.650\tDismissal or Abandonment of Condemnation Case\n5-15.964\tSelection of Qualified Appraisers and Other Experts\n\n5-15.001 - Area of Responsibility\n\nThe Land Acquisition Section is responsible for the institution and prosecution of condemnation proceedings on behalf of the United States, and for approving title to land acquired by the United States by purchase or condemnation.\n\n[updated April 2018]\n\n5-15.002 - Policy Regarding Consent to Trial of Condemnation Cases by United States Magistrate\n\nIt is the policy of the Division to encourage, in appropriate cases, consent to the conduct of condemnation trials by United States Magistrates if the attorney in charge of the case determines that trial before a magistrate would be in the litigating interests of the United States. For a complete statement of this policy, see ENRD Resource Manual, Section 3 .\n\n[updated April 2018]\n\n5-15.003 - Policy Regarding Use of Alternative Dispute Resolution in Condemnation Cases\n\nIt is the policy of the Division to encourage, in appropriate cases, use of alternative dispute resolution in the conduct of litigation, including condemnations. For more information regarding ADR, consult the Office of Dispute Resolution (Web site at https://www.justice.gov/olp/alternative-dispute-resolution ).\n\n[updated April 2018]\n\n5-15.100 - Prior Approval Requirements\n\nPrior approval requirements for the Land Acquisition Section are set forth in JM 5-2.000 .\n\n[updated April 2018]\n\n5-15.200 - Organization of Land Acquisition Section\n\nThe Section is administered by a Chief, a Deputy Chief, and one or more Assistant Chiefs. The Section is divided into a number of units.\n\n1. Litigation Unit. Attorneys assigned to the Litigation Unit litigate eminent domain cases for which responsibility is retained by the Land Acquisition Section. They also monitor and consult with responsible Assistant U.S. Attorneys on pre-trial, trial and post-trial activities in eminent domain cases where responsibility has been delegated to a U.S. Attorney's Office by the Land Acquisition Section.\n2. Title Unit. The Title Unit prepares opinions of title for land acquired by the United States by purchase pursuant to the provisions of 40 U.S.C. § 3111.\n3. Appraisal Unit. The Appraisal Unit is staffed by professional real estate appraisers. It reviews appraisals, settlement proposals and appraisal guidelines for cases in condemnation and provides assistance to Section attorneys and United States Attorneys in trial preparation and procedures.\n\n[updated April 2018]\n\n5-15.201 – Categories of Litigation\n\nMuch of the litigation of the Land Acquisition Section is conducted pursuant to the following authorities:\n\n1. Act of August 1, 1888, c. 728, § 1, 25 Stat. 357, as amended, 40 U.S.C. § 3113 (Condemnation Act);\n2. Act of February 26, 1931, c. 307, § 1, 46 Stat. 1421, 40 U.S.C. § 3114 (Declaration of Taking Act);\n3. Fed. R. Civ. P. 71.1;\n4. 16 D.C. Code §§ 1351-1368 (1973 ed.) (federal land acquisition in the District of Columbia); and\n5. Joint Resolution of September 11, 1841, 5 Stat. 468, as amended, 40 U.S.C. § 3111 (Examination of Title Act).\n\n[updated April 2018]\n\n5-15.300 - Direct Referral Cases From Agencies to United States Attorney Offices Are Not Permitted\n\nAcquiring agencies are required to send land acquisition cases to the Land Acquisition Section for initial review and subsequent assignment.  If a request to acquire an interest in real property by eminent domain is made directly to a United States Attorney Office, such request shall be forwarded by email to the Chief of the Land Acquisition Section.  Actions to acquire land may only be initiated by a United States Attorney after a referral to the United States Attorney by the Attorney General, through the Land Acquisition Section.\n\n[cited in JM 5-15.520 ]\n\n[updated April 2018]\n\n5-15.320 - Assignment of Case Responsibility\n\nThe extent to which a United States Attorney is responsible for handling any condemnation case is determined by the Land Acquisition Section in accordance with ENRD Directive No. 2017-07 . Condemnation matters are classified into two categories, as described at JM 5-15.321 and 5-15.322 . A case may be reclassified at any time due to changed circumstances. When a case is the full responsibility of United States Attorney's Offices, the Land Acquisition Section will assign an attorney as the primary contact for transmittal and informational purposes in the transmittal letter.\n\n[updated April 2018]\n\n5-15.321 - Category 1 Matters\n\nCategory 1 consists of cases in which there are no actual or anticipated policy questions, peculiar appraisal problems, novel legal questions, or claimed compensation in excess of $1,000,000. See ENRD Directive No. 2017-07 .  United States Attorneys will have full responsibility for Category 1 cases, subject only to:\n\n1. Such assistance on tactical or legal matters as they may request from the Land Acquisition Section; and\n2. Pursuant to ENRD Directive No. 2024-02 , approval of the Department of Justice of any settlements in excess of $2,000,000 or under that amount when: For any reason, the compromise of a particular claim, as a practical matter, will control or adversely influence the disposition of related claims totaling an amount in excess of $2,000,000; or The revestment under 40 U.S.C. § 3117 of any land or improvements or any interests in land is involved, except in cases in which the land owner desires to remove buildings, trees and shrubs, crops, or fixtures attached to the realty which are not needed or desired by the government, provided that the exclusion has been approved by the local representative of the acquiring agency; or Because a novel issue of law or question of policy is presented, or for any other reason, the settlement offer should receive the attention of the Environment and Natural Resources Division of this Department.\n\nThe United States Attorney should email copies of proposed court papers to the assigned Land Acquisition Section attorney for information, comment, and suggestions as the case proceeds, and should cooperate in the reasonable implementation of all suggestions made.\n\n[cited in JM 5-15.320 ]\n\n[updated August 2024]\n\n5-15.322 - Category 2 Matters\n\nCategory 2 consists of cases in which there are actual or anticipated policy questions, peculiar appraisal problems, novel legal questions, or claimed compensation in excess of $1,000,000. See ENRD Directive No. 2017-07 .  Category 2 cases may be (1) the full responsibility of the Land Acquisition Section; (2) the joint responsibility of United States Attorneys' Offices and the Land Acquisition Section; or (3) the full responsibility of United States Attorney's Offices, subject to the consultation and reporting requirements set forth throughout JM 5-15.000 . The participation of the Land Acquisition Section may range from mere counsel and advice, on the one hand, to management of the case on the other, depending upon national interests. The provisions of JM 5-1.324 are applicable to Category 2 matters.\n\n[cited in JM 5-15.320 ]\n\n[updated April 2018]\n\n5-15.500 - General Procedures in Land Acquisition Litigation\n\nThe instructions herein set forth deal in broad terms with general procedures peculiar to condemnation litigation.\n\n[updated April 2018]\n\n5-15.511 - Rule 71.1, Federal Rules of Civil Procedure\n\nRule 71.1 of the Federal Rules of Civil Procedure governs the procedure to be followed in all cases for the condemnation of property under the power of eminent domain. All condemnation cases must be prosecuted in strict conformity with this Rule. Rule 71.1 provides that the general Federal Rules of Civil Procedure shall apply to all cases, except as otherwise provided in Rule 71.1.\n\n[updated April 2018]\n\n5-15.512 - Declaration of Taking Act\n\nThe Declaration of Taking Act ( see 40 U.S.C. § 3114) authorizes the United States to acquire an interest in land immediately upon the filing of a declaration of taking with a court and the deposit in the court of the estimated compensation stated in the declaration.\n\nUnited States Attorneys must comply promptly with instructions from the Land Acquisition Section for filing of a declaration of taking and the deposit of estimated just compensation pursuant to the Declaration of Taking Act ( see 40 U.S.C. § 3114). The final judgment should contain a finding by the court of the filing of the declaration of taking and the deposit of estimated compensation, the dates thereof, and an adjudication that title to the exact extent of the estate or interest described in the declaration is vested in the United States. The judgment should also contain an order for the surrender of possession if requested by the acquiring agency. Cases should be resolved as soon as practicable, both to minimize costs to the government and to compensate the landowner for the property taken.\n\nUnder the Declaration of Taking Act and Rules 71.1(j), Fed. R. Civ. P., the court may order that the money deposited as estimated compensation, or any part thereof, shall be paid forthwith to the rightful claimant. The purpose of the Declaration of Taking Act is, first, to give the government title to and possession of the land and to relieve the government of the burden of interest accruing on the amount of the deposit, and second, and of equal importance, to make funds available for immediate distribution to the former owner in the discretion of the court.\n\nIn furtherance of this purpose and in accordance with Fed. R. Civ. P. 71.1(j), United States Attorneys are required to actively assist landowners and the court, as amici curiae, in effecting prompt distribution of funds deposited pursuant to the Declaration of Taking Act. Detailed instructions with respect to distribution are set forth in the ENRD Resource Manual at 13 .\n\nImmediately upon the filing of a declaration of taking and the deposit of estimated compensation, the landowner and other parties interested should be notified by letter, by the United States Attorney of the deposit and the amount thereof and that government counsel will render assistance in effecting advance distribution without prejudice to the right of the landowner to claim a larger amount. A form letter with which there should be substantial conformance is found at the ENRD Resource Manual at 28 .\n\n[cited in JM 5-15.544 ]\n\n[updated April 2018]\n\n5-15.514 - Division Policy Regarding Trial of Land Condemnation Cases by United States Magistrates\n\nThe Division issued a memorandum dated June 6, 1980, to all United States Attorneys, announcing the Department of Justice policy favoring consent to trial of land condemnation cases by United States Magistrates in appropriate circumstances, as defined in 28 U.S.C. § 50.11. The policy furthers the goals of the Federal Magistrates Act of 1979 (Pub. L. 96-82) and will also expedite trial in appropriate circumstances. All attorneys in the United States Attorneys' offices are encouraged to seek the consent of parties to trials, either by a magistrate or by a jury presided over by a magistrate, in appropriate cases. For a detailed statement of the Division's policy in this regard, see the ENRD Resource Manual .\n\n[updated April 2018]\n\n5-15.515 - Transmittal of Papers to the Land Acquisition Section\n\nThe Land Acquisition Section must be informed promptly of all major steps taken in each case, such as the entry of scheduling orders, the dates of all trials and hearings and the results thereof, and the filing by the United States Attorney and any defendant of a notice of appeal or a motion for new trial. It is essential that there be strict observance of the foregoing rule.  Email to the attorney assigned by the Land Acquisition Section and to a designated case management email, as applicable, will satisfy this requirement.\n\n[updated April 2018]\n\n5-15.516 - Transmittal of Record\n\nThe United States Attorney shall include the assigned monitoring attorney on Electronic Case Filing service list or alternatively transmit by email to the Land Acquisition Section, at the stages of the case hereinafter designated, successive partial transcripts to be combined at the conclusion of the case into a complete transcript of record. No documents included in one transcript need be duplicated in any subsequent transcript.\n\nInitial Transcript. Upon the institution of the case there shall be transmitted to the Land Acquisition Section an initial transcript, which shall contain the following documents: the complaint ( see ENRD Resource Manual at 24 or 25 ) and the notice of condemnation ( see ENRD Resource Manual at 27 ).  If a declaration of taking is filed, the dated receipt of the clerk of the court for the money deposited as estimated compensation. If an order of possession ( see ENRD Resource Manual at 44 ) is obtained, the order, any other papers filed in connection with the institution of the case and evidencing recordation of the declaration of taking and/or lis pendens in the local land records.\n\nIntermediate Transcript. Upon the entry of any judgment determining just compensation there shall be transmitted to the Land Acquisition Section an intermediate transcript consisting of:\n\n1. the judgment together with a copy of the letter of transmittal if the judgment has been transmitted with a request for payment of a deficiency amount to the local representative of the acquiring agency as authorized at JM 5-15.582 ;\n2. all papers of whatever nature filed in the case prior to and including the date of entry of the judgment (but excluding copies of papers included in transcripts previously transmitted to the Land Acquisition Section);\n3. evidence of title, properly continued, see JM 5-15.533 ; and\n4. certificate as to parties in possession and mechanics’ liens. See JM 5-15.536 .\n\nWhen an intermediate transcript is transmitted to the Land Acquisition Section, the United States Attorney should state in the accompanying letter of transmittal that the transcript constitutes, or when combined with partial transcripts previously transmitted will constitute, a complete transcript of the record of the case to date. If there is no deficiency the intermediate transcript may be combined with the final transcript.\n\nFinal Transcript. Upon the entry of a final judgment there shall be transmitted to the Land Acquisition Section a final transcript consisting of:\n\n1. the initial judgment, unless copies of the judgment were previously transmitted to the Land Acquisition Section with the intermediate transcript;\n2. the dated receipt of the clerk of the court for any additional money deposited pursuant to a judgment determining compensation;\n3. evidence of title, properly continued as provided in JM 5-15.533 ;\n\nAll other related papers and curative data pertinent to the proceeding, such as affidavits, deeds, disclaimers ( See ENRD Resource Manual at 49 ), releases, etc., necessary to show resolution of each defendant's claim;\n\nEvidence that distribution or retention by the court clerk for five years pursuant to 28 U.S.C. § 2042 has been ordered of all funds which have been deposited in court by the government; and the final judgment vesting title in the United States.\n\n[cited in JM 5-15.536 ; ENRD Resource Manual 19 ]\n\n[updated April 2018]\n\n5-15.520 - Institution of Actions—Initial Documents Sent to United States Attorney\n\nUnited States Attorneys will be advised when they have been authorized by the Land Acquisition Section under delegation of the Attorney General to acquire land on behalf of a federal agency. Accompanying the authorization to the United States Attorney to acquire the land will usually be the following documents, transmitted by email:\n\n1. The government official's letter to the Attorney General requesting the institution of condemnation proceedings, and citing the authority for the taking;\n2. Where immediate title is required, a declaration of taking and one copy thereof, to which will be attached a description of the land to be acquired and a map showing the land;\n3. In cases where a declaration of taking is to be filed, a check for the estimated compensation, or instructions indicating how the check will be provided to the United States Attorney; and\n4. Advice as to classification of the case and division of responsibility for the prosecution of the case between the United States Attorney and attorneys in the Land Acquisition Section. See JM 5-15.300 .\n\nOn occasion the letter of transmittal may contain special instructions which will govern procedure if at variance with anything contained herein.\n\n[updated April 2018]\n\n5-15.522 - Preparing and Filing Complaints\n\nUpon receiving the letter authorizing the initiation of an action to condemn land, the United States Attorney shall:\n\n1. Secure from the acquiring agency the materials described in the ENRD Resource Manual at 4 .\n2. Prepare the documents described in the ENRD Resource Manual at 5 .\n3. File the complaint pursuant to the instructions in the ENRD Resource Manual at 6 .\n\n5-15.523 - Land Subject to Options or Contracts of Sale by Acquiring Agency\n\nWhen the land involved in a condemnation case is the subject of a valid accepted option or contract of sale, executed both by the presumptive owners and by a duly authorized representative of the acquiring agency prior to the institution of the condemnation case, the accepted option or contract is binding upon the signatories thereto in the condemnation case. The accepted option or contract should be pleaded in the complaint in condemnation. The United States Attorney is authorized without the prior approval of the Attorney General to have a judgment entered in the amount of the accepted option or contract provided that the local representative of the acquiring agency has advised in writing that the land has not decreased in value due to any action of the owners since the date of the option or contract, and all special and unusual conditions and requirements of the option or contract, if any, have been performed. It is also necessary that a determination shall have been made that the optionors in the accepted option or the vendors in the contract of sale are the sole and only parties entitled to the just compensation, other than taxing authorities, lienholders and encumbrancers whose claims may be satisfied from the award.\n\nThe procedure for summary judgments under Rule 56, Fed. R. Civ. P., should be utilized in obtaining the entry of consent judgments on options and contracts of sale, but only after the expiration of the time for filing of answers or appearance by defendants, see JM 5-15.540 and 5-15.542 .\n\n[cited in ENRD Resource Manual 7 ; ENRD Resource Manual 11 ]\n\n[updated April 2018]\n\n5-15.524 - Notice to be Recorded in Local Land Records\n\nIn conclusion with the institution of condemnation proceedings, a notice of the pendency of the action, sometimes called a lis pendens shall be filed or recorded among the proper local records, except in any jurisdiction where the law is settled that the commencement of the action is notice to all persons affected. If more than one county or other recording jurisdiction is involved, a separate notice is necessary for each.\n\nThe steps necessary for the commencement of record notice are determined by the law of the particular state where the land is located. In some states, it may be advisable to record both a lis pendens and either the declaration of taking or (in a complaint-only case) the final judgment vesting title in the United States.\n\n[cited in JM 5-15.530 ; JM 5-15.537 ; ENRD Resource Manual 5 ; ENRD Resource Manual 6 ; ENRD Resource Manual 7 ]\n\n[updated April 2018]\n\n5-15.525 - Service\n\nService of the notice of condemnation must be made in accordance with Fed. R. Civ. P. 4(c), (d), and (m).  A copy of the complaint need not be served with the notice of condemnation. The Soldiers' and Sailors' Civil Relief Act of 1940 (54 Stat. 1178), as amended, is in full force and effect and is applicable to condemnation cases. The United States Attorney must investigate to determine whether any defendant who has not answered or filed an appearance is in military service with the Armed Forces or is in public Health Service on duty with the Armed Forces. The United States Attorney must comply strictly with the provisions of the Act by filing necessary affidavits and moving for the appointment of an attorney ad litem, when required.\n\nComplete instructions with respect to service are set forth in the ENRD Resource Manual at 8 .\n\n[cited in ENRD Resource Manual 2 ; ENRD Resource Manual 7 ; ENRD Resource Manual 8 ]\n\n[updated April 2018]\n\n5-15.526 - Possession\n\nWhere a declaration of taking has been filed, United States Attorneys must comply with instructions from the Land Acquisition Section requesting the entry of an order for the surrender of possession of property to the government. See ENRD Manual at 44 . Unless the property is vacant the acquiring agency should be requested to advise that the necessary 90 days' written notice has been given of the date by which possession is required if any person lawfully occupying the property shall be required to move from a dwelling or to move his/her business or farm operation, as required by Section 301(5) of Public Law 91-646, approved January 2, 1971, 84 Stat. 1905. The acquiring agency should further be requested to provide an affidavit detailing the reason(s) the agency requires possession of the taken property.  The affidavit is for use by United States Attorneys in the motion for possession. Notice of the entry of the order ( ENRD Resource Manual at 44 ), and of the date provided therein for the surrender of possession are controlled by Fed. R. Civ. P. 5 and 77(d). Service of a copy of the order should be made upon the person in possession of the land in accordance with Fed. R. Civ. P. 5(b), or service should be made in the manner and within the time directed by the court in the order.\n\nIf the party in possession refuses to surrender possession as provided in the order, application should be made, in accordance with Fed. R. Civ. P. 70, for a writ of assistance to put the government in possession. Application for a citation in contempt under Rule 70 should not be made without the prior approval of the Land Acquisition Section.\n\n[cited in ENRD Resource Manual 5 ]\n\n[updated April 2018]\n\n5-15.530 - Title Evidence—Purpose\n\nFederal Rule of Civil Procedure 71.1(c) provides that there shall be named defendants in condemnation cases all persons having or claiming an interest in the property condemned whose names can be ascertained by a reasonably diligent search of the local land records, considering the character and value of the property involved and the interest or estate to be acquired. Persons having an interest in property include those owning an estate in the land (e.g., fee owner, lessee, tenant) and those having a lien or encumbrance on the land (e.g., mortgagee, taxing authority, material person, mechanic). Evidence of title must, therefore, be obtained and examined for a determination of the necessary and proper parties defendant. Persons having (or claiming) an interest in the property at the time of the commencement of record notice, see JM 5-15.524 are necessary parties and must be joined in the action as defendants. By joining as defendants all persons disclosed by the title evidence as having a possible interest in the property as of the commencement of record notice, and, in the course of proceedings, by giving those parties notice and opportunity to be heard at the trial or hearing on just compensation, due process will have been afforded and the final judgment will be res judicata as to those parties. If the United States secures a judgment of condemnation fixing compensation and ordering distribution to the wrong person or to fewer than all persons entitled thereto, the party having a compensable interest who was omitted from the proceedings has been denied due process and is entitled to bring an action against the United States for just compensation. The United States may thus be compelled to pay twice for the same acquisition. Where the interest of the omitted party was a matter of record but was not disclosed by the title evidence, the United States may recover its loss from the title company or abstracter up to the limit of liability. See JM 5-15.534 .\n\n[cited in JM 5-15.536 ; ENRD Resource Manual 4 ]\n\n[updated April 2018]\n\n5-15.532 - Title Evidence Supplied by Acquiring Agency\n\nIn condemnation proceedings the necessary evidence of title is made available to the Department by the acquiring agency. Since title insurance is the most commonly used form of title evidence, it is likely that the initial or preliminary title evidence will be in the form of a title commitment or binder, and the final title evidence ( see JM 5-15.533 ) will be in the form of a title insurance policy. However, other forms of title evidence, such as abstracts or Certificates of Title ( see ENRD Resource Manual at 48 ), are also acceptable. Copies of recorded documents reported may accompany the commitment, or if not, may be requested. Detailed guidelines for the preparation of title evidence in land acquisitions by the United States of America are found in the Regulations of the Attorney General Governing the Review and Approval of Title for Federal Land Acquisitions (2016), a copy of which is available at: /media/1027231/dl?inline . Attention is directed to Part 9. Acquiring Title by Condemnation.\n\n[updated April 2018]\n\n5-15.533 - Continuation of Title Evidence\n\nThe evidence of title must be continued to a date subsequent to the recordation of the lis pendens or declaration of taking. On the basis of information, if any, disclosed by the continuation of the evidence of title, and the certificate of inspection and possession (see JM 5-15.536 ), any additional parties shown by the continuation to have, or who may claim to have, any interest in the estate taken must be joined as defendants in the case, and any changes in the naming of necessary and proper parties defendant must be effected. The procedure for adding, dropping, or substituting parties is by motion and order under Fed. R. Civ. P. 21 and 71.1(g) and (i). An amended complaint need not be filed. Detailed instructions with respect to continuing title evidence are set forth in the ENRD Resource Manual at 7 and in the Regulations of the Attorney General Governing the Review and Approval of Title for Federal Land Acquisitions (2016).\n\n[cited in JM 5-15.516 ; ENRD Resource Manual 2 ]\n\n[updated April 2018]\n\n5-15.538 - Title Evidence—Curative Materials\n\nWhen transmitting title evidence to the Land Acquisition Section as part of a final transcript of record, there should be included evidence of the disposition of any outstanding compensable interests disclosed by the evidence of title which interests are not barred by the condemnation proceedings. For example, an official receipt for the payment of ad valorem taxes should accompany title evidence disclosing unpaid taxes which were a lien on property on the date of taking.\n\n[updated April 2018]\n\n5-15.540 - Objections to Taking—Answer of Defendant\n\nIf a defendant wishes to raise an objection to the taking, he/she must answer within 20 days from receipt of notice ( ENRD Resource Manual at 7 ), unless the time is extended. Detailed instructions with respect to responding to a challenge to the taking are set forth in the ENRD Resource Manual at 9 .\n\n[cited in JM 5-15.523 ; ENRD Resource Manual 9 ]\n\n[updated April 2018]\n\n5-15.542 - Objections to Taking—Notice of Appearance\n\nIf a defendant does not object to the taking, but merely wishes to appear in the cause to assure notice of any future action to be taken therein, the United States Attorney may suggest that he/she file a notice of appearance, pursuant to Fed. R. Civ. P. 71.1(e)(1).\n\n[cited in JM 5-15.523 ]\n\n[updated April 2018]\n\n5-15.543 - Alteration of Estate Sought to Be Condemned\n\nIt may occasionally be to the advantage of all concerned to modify or change the estate being condemned. The Land Acquisition Section should be informed promptly of any suggestions which either the United States Attorney or the property owners may have concerning modification, alteration, or change of the estate or description of the property to be condemned, but no alteration of the pleadings may be made except upon receipt of appropriate authorization from the Land Acquisition Section, and consultation with the acquiring agency.\n\n[cited in JM 5-15.650 ]\n\n[updated April 2018]\n\n5-15.544 - Revestment of Property Acquired by Declaration of Taking\n\nThe Attorney General is authorized in any condemnation case to stipulate on behalf of the United States to revest in the landowner title to any property or any part thereof or interest therein which may have been taken by the United States by declaration of taking (40 U.S.C. § 3117). See JM 5-15.512 . The necessity for the revestment of property acquired by declaration of taking generally occurs in two classes of cases:\n\n1. Where the estate taken is not the estate wanted. In cases in which through inadvertence or otherwise title has been taken to property or some portion thereof or an estate or interest therein not desired by the acquiring agency or found subsequently not to be needed for public use, United States Attorneys must obtain the prior authorization of the Land Acquisition Section for the revestment of property.\n2. Where a former landowner wishes to remove property not needed by government. In cases in which the landowner desires to remove buildings, trees and shrubs, crops, or fixtures attached to the realty which are not needed or desired by the government, United States Attorneys are authorized to enter into stipulations for the exclusion of property without securing the approval of the Land Acquisition Section provided that the exclusion has been approved by the local representative of the acquiring agency. However, if the property is of high value, the specific approval of the Land Acquisition Section should be obtained.\n\n[cited in JM 5-15.545 ; JM 5-15.650 ]\n\n[updated April 2018]\n\n5-15.545 - Stipulation of Revestment\n\nThe authority of United States Attorneys to enter into revestments is governed by the nature of the property to be excluded ( see JM 5-15.544 ), but in the event of any question, specific instructions should be obtained from the Land Acquisition Section. Detailed instructions with respect to the exclusion or dismissal of land from proceedings are set forth in the ENRD Manual at 10 .\n\nIn all cases in which a stipulation is entered into for the revestment of property, the stipulation must contain either a provision fixing the amount by which the just compensation, whether already determined or to be determined, shall be reduced by reason of the exclusion, or a provision to the effect that no claim of whatever nature for just compensation will be asserted in the case or otherwise for the property excluded. If, in the opinion of the acquiring agency, the property to be revested is of no value or the exclusion will result in a savings to the government by the avoidance of demolition or removal costs, the provisions of this paragraph shall not apply.\n\nA stipulation relating to the removal of property not needed by the government, see JM 5-15.544 , should also contain a provision limiting the time for removal by the owner of the property and providing that if the owner fails to remove the property within the prescribed time, the stipulation shall be of no force and effect.\n\n[updated April 2018]\n\n5-15.550 - Determination and Payment of Just Compensation—Right to Trial by Jury or Commission\n\nFederal Rule of Civil Procedure 71.1 provides that any party to a condemnation case may have a trial by a jury on the issue of just compensation by filing a demand therefor unless the court in its discretion orders that, because of the character, location or quantity of the properties to be condemned, or for other reasons in the interest of justice, the issue of just compensation should be determined by a commission of three persons appointed by the court. The rule further provides that trial of all issues shall otherwise be by the court.\n\nIn order to preserve the right to a trial by a jury or commission, a demand for a jury trial should be filed when the Land Acquisition Section requests such demand or the United States Attorney determines that it is in the interest of the United States that a jury trial should be demanded. In condemnation cases, the demand for a trial by jury should be endorsed upon the complaint in condemnation ( ENRD Resource Manual at 24 or 25 ), and notice of the demand should be included in the notice of condemnation. See ENRD Resource Manual at 27 .\n\nUnited States Attorneys are authorized to waive jury trials if, in their discretion, it is in the interest of the United States to do so, except when contrary instructions are issued by the Land Acquisition Section as to a particular case.\n\nIf it is subsequently determined that the use of a commission is advisable, a motion should be made for the appointment of the commission. The motion should set forth the facts justifying the use of the commission. The order of court appointing the commission should include a finding of fact by the court as to the necessity for use of the commission. Instructions with respect to trial settings, or a hearing before a commission, are set forth in the ENRD Resource Manual at 11 .\n\n[updated April 2018]\n\n5-15.552 - Retaining Independent Appraisers\n\nFollowing review of the appraisal submitted by the acquiring agency with the case referral and the Land Acquisition Section Appraisal Review Unit's comments regarding that appraisal, a United States Attorney may find it necessary and advisable to retain the services of an independent appraiser. Land Acquisition Section attorneys and review appraisers may be consulted for recommendation of possible candidates.\n\n[cited in ENRD Resource Manual 12 ]\n\n[updated April 2018]\n\n5-15.553 - Disbursement of Funds Deposited in Court\n\nUnited States Attorneys are required to actively assist landowners and the court, as amicus curiae, in effecting prompt distribution of funds deposited into the registry of the court as just compensation. Copies of all orders of distribution ( ENRD Resource Manual at 41 ) should be promptly transmitted to the Land Acquisition Section. Federal Rule of Civil Procedure 71.1(j), which relates to distribution, provides that the court and attorneys shall expedite the proceedings for distribution and for the ascertainment and payment of just compensation in cases in which a deposit is made. Government counsel should obtain promptly and furnish to the court all information available as to the state of the title to the property and any liens, taxes, and encumbrances thereon. Government counsel should also assist landowners in the preparation of motions for, and orders of, distribution, see ENRD Resource Manual at 33 and 41 , and affidavits for execution by the claimants in support of motions for distribution. If landowners have counsel, government counsel should advise landowner’s counsel to prepare the motions, and work with landowner’s counsel to make certain that the Government’s interests are protected, i.e. by including distribution to lienholders if necessary.  Care should be taken to see that a proper order is entered for the payment of all taxes and assessments due and exigible at the time of vesting of title in the United States. Unless serious doubt exists as to the real ownership of the property, government counsel should not delay distribution of just compensation for any extended period for the procurement of curative material for the elimination of defects of title but should rely upon the condemnation procedure for that purpose. Instructions with respect to procedures in disbursing funds deposited in court are set forth in the ENRD Resource Manual at 13 .\n\n[updated April 2018]\n\n5-15.554 - Refund of Excess Funds Deposited\n\nAfter a deposit has been made to the registry of the court and it becomes necessary to have a part or all of it returned to the government (because of an agreement for revestment or an over-deposit of estimated compensation), the check representing such refund must be made payable to the Treasurer of the United States and forwarded to the Land Acquisition Section for distribution to the proper agencies.\n\n[updated April 2018]\n\n5-15.555 - Refund of Balance When Owner Not Locatable\n\nWhen funds cannot be disbursed because the owner cannot be located, or for other reasons, an order should be sought, as promptly as the court will entertain such orders, for the refund of the undistributed balance to the Treasury of the United States at the expiration of the five-year period pursuant to 28 U.S.C. § 2042. Action pursuant to this section becomes a ministerial duty of the clerk of the court. In the event a subsequent order is entered for a redeposit of the money for the purposes of withdrawal, it will be the duty of the clerk of the court to submit the court's order directly to the audit section of the Administrative Office of the United States Courts for processing with the Treasury Department. A copy of this order should also be sent to the Land Acquisition Section so that the records of the case will be complete. Although the United States Attorneys should assist the landowners in filing the motion to redeposit the funds and advise the court with reference thereto, no further action thereon by either the United States Attorney or the Department will be required to obtain the redeposit.\n\n[cited in ENRD Resource Manual 13 ]\n\n[updated April 2018]\n\n5-15.556 - Reimbursement in Certain Cases for Moving, Relocation and Related Expenses\n\nThe Uniform Relocation Assistance and Real Property Acquisition Policies Act of 1970 requires the payment by acquiring agencies of moving, replacement, relocation and related expenses of property owners and for certain expenses incidental to the transfer of title to the United States, including reimbursement to the owner for the pro-rata portion of real property taxes paid which are allocable to the period subsequent to the date of vesting title in the United States or the effective date of possession of such real property by the United States, whichever is earlier. Section 102(a) of this Act provides as follows:\n\nThe provisions of section 301 of title III of this Act create no rights or liabilities and shall not affect the validity of any property acquisitions by purchase or condemnation.\n\nAnd, Section 102(b) provides as follows:\n\nNothing in this Act shall be construed as creating in any condemnation proceedings brought under the power of eminent domain, any element of value or of damage not in existence immediately prior to the date of enactment of this Act.\n\nRepresentatives of acquiring agencies have been instructed to coordinate their activities under the authorizing statute with representatives of the Department of Justice to insure that no duplication of payment will result.\n\nAll inquiries by owners or tenants with respect to reimbursements under this statute should be referred to the local representative of the acquiring agency. No changes in existing practices and procedures in handling condemnation cases and particularly in negotiating for settlements in condemnation cases are required by this authorizing statute. However, United States Attorneys should advise the local representatives of the acquiring agency of any case in which an owner or tenant asserts a claim for expenses and other loss and damage alleged to have been incurred by such owner or tenant as a result of the moving of themselves, their families and possessions because of the acquisition of the land. This requirement for notice to representatives of the acquiring agency is particularly applicable in cases for the condemnation of the temporary use of property wherein claims may be asserted for moving costs under the rule established in General Motors Corporation v. United States, 323 U.S. 373 (1945).\n\n[cited in JM 5-15.650 ; ENRD Resource Manual 10 ]\n\n[updated April 2018]\n\n5-15.560 - Post-Trial Motions—Notification to Division of Awards\n\nImmediately after hearing or trial, send executed Form LDN-18 ( see ENRD Resource Manual at 62 ), together with a detailed report of the trial or hearing to the Land Acquisition Section with specific recommendations for future action. The ENRD Appellate Section will normally represent the United States on appeal.\n\n[Updated April 2018]\n\n5-15.562 - Motions for New Trial—Objections to Commission's Awards\n\nThe usual course of action, when awards materially exceed the government's testimony, is to move for a new trial, where the award was made by a jury, or to object to the award made by a commission. Procedures for United States Attorneys to follow with respect to motions for new trials and objections to a commission's award are set forth in the ENRD Resource Manual at 14 .\n\n[updated April 2018]\n\n5-15.580 - Judgments\n\nThe United States Attorney should take care that judgments in condemnation cases include an adjudication of all issues within the jurisdiction of the court. Separate judgments on the several issues in the case should be avoided whenever possible, thus, for example, an order of distribution should be included in a judgment determining compensation. Judgments should not contain recitals of pleadings, reports of commissions or the record of prior proceedings.\n\n[updated April 2018]\n\n5-15.581 - Contents of Judgment\n\nJudgments determining compensation should contain:\n\n1. A finding and adjudication of the right of the United States to condemn the property involved for public use;\n2. An adjudication that title to the exact estate or interest condemned is vested in the United States if the declaration of taking procedure has been used, or, if not, an adjudication that title to the exact estate or interest will vest in the United States upon payment of the just compensation into the registry of the court and entry of an order vesting title;\n3. Confirmation of the stipulation between the government and the landowners fixing the amount of just compensation or confirmation of the verdict of the jury or the award of a commission appointed by the court to determine compensation;\n4. An accurate legal description of the property, which may be referenced to the complaint or declaration of taking;\n5. A finding and adjudication of the right of the defendants to distribution of the just compensation;\n6. Provision for the payment of interest, if any, for which the government may be legally liable;\n7. Provision for any refund of money deposited into the registry of the court to which the government may be entitled; and\n8. An adjudication of any other issue not previously ruled upon formally by the court.\n\n[updated April 2018]\n\n5-15.582 - Satisfaction of Deficiency Judgments\n\nUpon the entry of judgments fixing compensation and ordering the deposit of deficiencies, the United States Attorney shall request a check for the necessary amount from local representative of the acquiring agency.\n\n[cited in JM 5-15.516 ]\n\n[updated April 2018]\n\n5-15.590 - Recommendation With Respect to Appeals\n\nIn any case where he/she believes substantial error has been committed, the United States Attorney shall immediately advise the Land Acquisition Section and the Division’s Appellate Section, and give his/her recommendations regarding appeal.\n\n[Updated April 2018]\n\n5-15.592 - Procedure in Recommending Appeal\n\nIf a United States Attorney wishes to recommend that a judgment be appealed, he/she should:\n\n1. Send the order of the court to the Land Acquisition Section and to the Division’s Appellate Section.\n2. Prepare a recommendation including a statement of the factual and legal issues involved, the rulings of the court which may be grounds for an appeal, and the reasons for his/her recommendations. The date from which the time for appeal runs should also be stated.\n3. Unless otherwise instructed, file a protective notice of appeal just prior to the expiration of the time within which such notice may be filed, but not before then. This is to allow the Department the benefit of the full period of time for appeal to study the case and reach a decision. The notice of appeal should be forwarded to the Land Acquisition Section and the Appellate Section immediately after filing.\n\nThe Department will advise the United States Attorney whether to order the transcript of testimony. Note the instructions at JM 5-8.000 and in JM Title 2 , regarding the handling of appeals.\n\n[updated April 2018]\n\n5-15.600 - Settlement and Dismissal of Cases\n\nExcept as set forth in JM 5-15.620 no case under the jurisdiction of the Land Acquisition Section may be settled or dismissed without specific or delegated authority from the Attorney General.\n\n[cited in JM 5-5.210 ; JM 5-8.600 ]\n\n[updated April 2018]\n\n5-15.611 - Partial Settlements\n\nOverall settlements for all interest in a tract in a pending condemnation proceeding are much to be preferred over separate settlements for partial interests. Offers not including all interests in a tract will be approved only in exceptional cases and should be explained and justified fully.\n\n[updated April 2018]\n\n5-15.620 - Settlement Procedures\n\nNegotiations for compromise settlement should be undertaken by the United States Attorney with the cooperation of the local office of the acquiring agency. Negotiations should be initiated or entered into only after the appraisals have been thoroughly examined and found to be sound. If evaluations vary greatly, then consultations with appraisers first should be had to clarify or correct any possible misapplication of the facts or legal principles involved. If the appraisals are not satisfactory, or vary greatly, the United States Attorney should engage additional appraisers.\n\nSettlement should never be sought for statistical purposes. Where settlement negotiations lead to an offer in any case that is deemed by the condemnation attorney to be a reasonable reflection of fair market value, in light of the pertinent appraisal reports, the risks and costs of trial and the effect of the settlement upon other pending cases, he/she is encouraged to consummate the settlement with dispatch, if it is within his/her authority to do so ( see JM 5-15.630 ), or to furnish the settlement offer to the Land Acquisition Section for approval ( see JM 5-15.640 ).\n\nDetailed procedures with respect to settlements are set forth in the ENRD Resource Manual at 17 .\n\n[cited in JM 5-15.600 ; ENRD Resource Manual 11 ]\n\n[updated April 2018]\n\n5-15.630 - Authority of United States Attorneys to Settle Condemnation Cases\n\nThe United States Attorneys are authorized, pursuant to ENRD Directive No. 2024-02 , and subject to the limitations imposed in JM 5-15.631 , to accept or reject offers in compromise, without the prior approval of the Environment and Natural Resources Division, of claims against the United States for just compensation in condemnation proceedings in any case in which:\n\n1. The gross amount of the proposed settlement does not exceed $2,000,000.\n2. The compromise is approved in writing (the written approval to be retained in the file of the United States Attorney concerned) by the authorized field representative of the acquiring agency, if the amount of the settlement exceeds the amount deposited with the declaration of taking as to the particular tract of land involved;\n3. The amount of the compromise is compatible with the sound appraisal or appraisals upon which the United States would rely as evidence in the event of trial, with due regard for probable minimum trial costs and risks;\n4. The case does not involve the revestment of any land or improvements or any interest, or interests, in land under the Act of October 21, 1942, 56 Stat. 797 (40 U.S.C. § 3117); and\n5. The case does not involve a novel issue of condemnation law or question of condemnation practice and policy, or for any other reason, which would necessitate that the settlement offer should receive the attention of ENRD.\n\nThe United States Attorney concerned shall immediately forward by email to the Chief of the Land Acquisition Section an electronic report, in the form of an email, letter or memorandum, stating the action taken and the reasons therefore. Special care shall be taken to ensure that the report contains a statement as to what the valuation testimony of the United States and the landowners would have been if the case had been tried.\n\n[cited in JM 5-15.620 ; JM 5-15.640 ; ENRD Resource Manual 2 ; ENRD Resource Manual 17 ; ENRD Resource Manual 18 ]\n\n[updated August 2024]\n\n5-15.631 - Limitations on Delegations\n\nThe United States Attorney's authority to settle land acquisition cases may not be exercised under the circumstances specified in ENRD Directive No. 2024-02 , including when:\n\n1. For any reason, the compromise of a particular claim, as a practical matter, will control or adversely influence the disposition of other claims;\n2. A novel question of condemnation law or a question of condemnation practice and policy is presented, or for any other reason, the settlement offer should receive the personal attention of the Assistant Attorney General in charge of the Environment and Natural Resources Division; or\n3. The agency or agencies involved are opposed to the proposed closing or dismissal of a case, or acceptance or rejection of the offer in compromise.\n\nIf any of the conditions listed above exists, the matter shall be emailed for resolution to the Assistant Attorney General, Environment and Natural Resources Division, in care of the Chief of the Land Acquisition Section.\n\n[cited in JM 5-15.630 ]\n\n[updated August 2024]\n\n5-15.640 - Transmittal of Compromise Offer to Land Acquisition Section—Recommendations with Respect to Acceptance\n\nEvery offer of compromise in a condemnation case, with the exception of those offers within the authority of the United States Attorney to accept or reject ( see JM 5-15.630 ), which the United States Attorney considers may be recommended for acceptance must be submitted emailed to the Department for consideration and acceptance or rejection. The United States Attorney shall submit to the Land Acquisition Section with the offer in compromise his/her recommendation and what the valuation testimony of the United States and the landowners would have been if the case had been tried.  Additional pertinent materials are all available appraisal reports.\n\nThe Land Acquisition Section should be advised of the recommendation of the local representative of the acquiring agency with respect to the proposed settlement. See the ENRD Manual at 43 for suggested forms of stipulation and judgment thereon. The forms for offers involving the revestment of property under 40 U.S.C. § 3117 ( see ENRD Resource Manual at 30 ) must include the appraisals of the property to be revested and the appraised value of the interest to be retained by the United States.\n\n[cited in JM 5-15.620 ]\n\n[updated April 2018]\n\n5-15.650 - Dismissal or Abandonment of Condemnation Case\n\nCondemnation cases must not be dismissed as to any of the land included in the instructions to condemn, nor may there be any change as to the interest or estate to be acquired unless expressly authorized by the Land Acquisition Section. ( see JM 5-15.543 and 5-15.544 ). Orders of dismissal must be entered without prejudice. In the absence of a stipulation with the property owner in which he/she waives the right to costs, the federal court may award to the owner of any right, title or interest in such real property such sum as will in the opinion of the court reimburse such owner for his/her reasonable costs, disbursements and expenses, including reasonable attorney, appraisal, and engineering fees, actually incurred because of the condemnation proceeding, if the proceeding is abandoned by the United States. See Section 304(a), Uniform Relocation Assistance and Real Property Acquisition Policies Act of 1970, 42 U.S.C. § 4654 ( see JM 5-15.556) . The procedure for dismissal is set forth in Rule 71.1(i), Federal Rules of Civil Procedure. See ENRD Resource Manual at 31 for forms of stipulation and order.\n\n[updated April 2018]\n\n5-15.964 - Selection of Qualified Appraisers and Other Experts\n\nThe selection and approval of competent, well-qualified appraisers and other experts for use at trial should be a joint effort of the litigating attorney and the Appraisal Unit of the Land Acquisition Section. Where full cooperation is not being received from an acquiring agency in regard to the employment of experts, the matter should be referred to the Land Acquisition Section for resolution.\n\n[updated April 2018]"
+}

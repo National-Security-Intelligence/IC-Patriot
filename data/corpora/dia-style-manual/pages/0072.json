@@ -1,0 +1,68 @@
+{
+  "pdf_page": 72,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column body text with headings, bulleted list, indented example list, and a shaded sidebar box on the right; header top right, footer page number bottom center, footer text bottom right.",
+  "text": "UNC ASSI\n\nCHAPTER 3: Capitalization\nThe trend in American publishing has been to reduce the amount of capitalization in text. Proper\nnouns still are capitalized, of course, but often words derived from them are printed with lowercase\nwithout damage to clarity or significance.\n\nBeginnings\nBegin each sentence with a capital letter.\n\nBegin each item in an indented listing with a capital letter. This applies to bulleted lists, lists marked\nwith em- or en-dashes or other symbols in place of bullets, numbered lists, and nonbulleted lists—\nand it applies whether the items are full sentences, clauses, phrases, or single words.\n\nThe rule applies to the following types of indented lists:\n• Lists marked with bullets (•), numbers, or other symbols (such as >) that are equivalents of bullets.\n• Lists marked with em (—) or en (–) dashes.\n• Lists that are indented but that lack initial markings.\nNote: This rule generally has not been applied in this style manual so that fragmentary samples can illustrate\ndesired combinations of uppercase and lowercase letters.\n\nProper Names\nCapitalize proper names, also known as proper nouns.\n\nMany authors feel a need to treat a common noun (the type of noun that identifies one or all of the members\nof a class of persons, places, things, qualities, or actions) as a proper noun (the type of noun that identifies a\nunique person, place, thing, quality, or action)\nbecause the author is writing about the thing or\nthings a common noun represents. For example,\nan author discussing activities at a forward\noperating base in Afghanistan may feel a need\nto capitalize forward operating base because that\ntype of thing is the focus of the author's atten-\ntion. Nevertheless, the noun (or noun phrase)\nremains a common noun—and should not be\ncapitalized—unless the author uses the name of\na specific item from the class (a proper noun),\nsuch as Forward Operating Base Kala Gush.\n\nCapitalizing Plurals\nCapitalize the plural form of a common noun\nwhen it follows the proper adjective portion of\ntwo or more proper names.\nBaltic and Black Seas\nTigris and Euphrates Rivers\nHelsinki and Turku Naval Bases\nHelmand and Kandahar Provinces\n\nForward Operating Base Kala Gush\nbut a forward operating base; three forward operating bases\nNinawa Reconstruction Team\nbut a provincial reconstruction team; two provincial reconstruction teams\nKarbala Provincial Council\nbut a provincial council; affecting all provincial councils\nUN Security Council Resolution 1600\nbut a UN Security Council resolution; UN Security Council resolutions\n\nMost decisions on capitalizing names are concerned with common nouns that occur as parts\nof proper names, derivatives of proper names, and particles with names.\n\nCapitalization\n\n59\nUNC ASSI",
+  "word_count": 435,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 440,
+      "token_recall": 0.9636363636363636,
+      "token_precision": 0.9747126436781609,
+      "missing_tokens": {
+        "marl": 3,
+        "ed": 2,
+        "asslf": 1,
+        "i": 1,
+        "as": 1,
+        "ings": 1,
+        "fohows": 1,
+        "operoting": 1,
+        "kola": 1,
+        "s9": 1,
+        "l": 1,
+        "nc": 1,
+        "ifi": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 435,
+      "token_recall": 0.9908045977011494,
+      "token_precision": 0.9908045977011494,
+      "missing_tokens": {
+        "assif": 1,
+        "9": 1,
+        "fee": 1,
+        "assifi": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSlf I   )\n\n\n\nCHAPTER 3: Capitalization\nThe trend in American publishing has been to reduce the amount of capitalization in text. Proper\nnouns still are capitalized, of course, but often words derived from them are printed with lowercase\nwithout damage to clarity or significance.\n\nBeginnings\nBegin each sentence with a capital letter.\n\nBegin each item in an indented listing with a capital letter. This applies to bulleted lists. lists marked\nwith em- or en-dashes or other symbols in place of bullets, numbered lists, and nonbulleted lists-\nand it applies whether the items are full sentences, clauses, phrases, or single words.\n\nThe rule applies to the following types of Indented lists:\n\n• Lists marl<ed with bullets(•), numbers, or other symbols (such as>) that are equivalents of bullets.\n• Lists marl<ed with em(-) or en(-) dashes.\n• Lists that are indented but that lack initial marl<ings.\n\nNote: This rule generally has not been applied in this style manual so that fragmentary samples can illustrate\ndesired combinations of uppercase and lowercase letters.\n\nProper Names\nCapitalize proper names. also known as proper nouns.\nMany authors feel a need to treat a common noun (the type of noun that identifies one or all of the members\nof a class of persons, places, things, qualities, or actions) as a proper noun (the type of noun that identifies a\nunique person, place. thing, quality, or action)\nbecause the author is writing about the thing or\nthings a common noun represents. For example,        Capitalizing Plurals\nan author discussing activities at a forward               Capitalize the plural form of a common noun\noperating base in Afghanistan may feel a need        when it foHows the proper adjective portion of\n                                            two or more proper names.to capitalize forward operating base because that\ntype of thing is the focus of the author's atten-             Baltic and Black Seas\ntion. Nevertheless, the noun (or noun phrase)            Tigris and Euphrates Rivers\nremains a common noun-and should not be            Helsinki and Turku Naval Bases\ncapitalized-unless the author uses the name of        Helmand and Kandahar Provinces\na specific item from the class (a proper noun),\nsuch as Forward Operoting Base Kola Gush.\n   Forward Operating Base Kala Gush\n        but  a forward operating base; three forward operating bases\n   Ninawa Reconstruction Team\n        but  a provincial reconstruction team; two provincial reconstruction teams\n    Karbala Provincial Council\n        but  a provincial council; affecting all provincial councils\n  UN Security Council Resolution 1600\n        but  a UN Security Council resolution; UN Security Council resolutions\n\nMost decisions on capitalizing names are concerned with common nouns that occur as parts\nof proper names, derivatives of proper names, and particles with names.\n\n\n\n\n\n                                        S9                                         L,NC AS~IFI   )",
+  "tesseract_ocr": "UNC ASSIF! 9\n\nCHAPTER 3: Capitalization\n\nThe trend in American publishing has been to reduce the amount of capitalization in text. Proper\nnouns still are capitalized, of course, but often words derived from them are printed with lowercase\nwithout damage to clarity or significance.\n\nBeginnings\nBegin each sentence with a capital letter.\n\nBegin each item in an indented listing with a capital letter. This applies to bulleted lists, lists marked\nwith em- or en-dashes or other symbols in place of bullets, numbered lists, and nonbulleted lists—\nand it applies whether the items are full sentences, clauses, phrases, or single words.\n\nThe rule applies to the following types of indented lists:\n\n* Lists marked with bullets (*), numbers, or other symbols (such as >) that are equivalents of bullets.\n* Lists marked with em (—) or en (—) dashes.\n* Lists that are indented but that lack initial markings.\n\nNote: This rule generally has not been applied in this style manual so that fragmentary samples can illustrate\ndesired combinations of uppercase and lowercase letters.\n\nProper Names\nCapitalize proper names, also known as proper nouns.\n\nMany authors fee! a need to treat a common noun (the type of noun that identifies one or all of the members\nof a class of persons, places, things, qualities, or actions) as a proper noun (the type of noun that identifies a\nunique person, place, thing, quality, or action)\n\nbecause the author is writing about the thing or\n\nthings a common noun represents. For example, Capitalizing Plurals\nan author discussing activities at a forward Capitalize the plural form of a common noun\noperating base in Afghanistan may feel a need when it follows the proper adjective portion of\nto capitalize forward operating base because that two or more proper names.\ntype of thing is the focus of the author's atten- Baltic and Black Seas\ntion. Nevertheless, the noun (or noun phrase) Tigris and Euphrates Rivers\nremains a common noun—and should not be Helsinki and Turku Naval Bases\ncapitalized—unless the author uses the name of Helmand and Kandahar Provinces\na specific item from the class (a proper noun),\nsuch as Forward Operating Base Kala Gush.\nForward Operating Base Kala Gush\n\nbut a forward operating base; three forward operating bases\n\nNinawa Reconstruction Team\nbut a provincial reconstruction team; two provincial reconstruction teams\n\nKarbala Provincial Council\nbut a provincial council; affecting all provincial councils\n\nUN Security Council Resolution 1600\nbut a UN Security Council resolution; UN Security Council resolutions\n\nMost decisions on capitalizing names are concerned with common nouns that occur as parts\nof proper names, derivatives of proper names, and particles with names.\n\n59 UNC ASSIFI >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 816,
+    "total_tokens": 4143,
+    "prompt_tokens_details": {
+      "cached_tokens": 3200
+    },
+    "neurons": 94.22725677490234
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 83.38,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    70,
+    71,
+    72
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

@@ -1,0 +1,52 @@
+{
+  "pdf_page": 5,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "1. Top-left corner: small classification marking.\n2. Center: large white rectangular box; at its upper-left edge, a small text label.\n3. Below the box, centered: main title line, then subtitle line.\n4. Bottom-left corner: small classification marking.",
+  "text": "UNCLASSIFIED\n(b)(3)10 USC 424\nDIA Style Manual\nfor Intelligence Production\nUNCLASSIFIED",
+  "word_count": 13,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 0,
+      "token_recall": null,
+      "token_precision": 0.0,
+      "missing_tokens": {}
+    },
+    "tesseract": {
+      "word_count": 6,
+      "token_recall": 0.8333333333333334,
+      "token_precision": 0.38461538461538464,
+      "missing_tokens": {
+        "productio": 1
+      }
+    }
+  },
+  "embedded_ocr": "",
+  "tesseract_ocr": "DIA Style Manual\n\nfor Intelligence Productio",
+  "layout_usage": {
+    "prompt_tokens": 1103,
+    "completion_tokens": 57,
+    "total_tokens": 1160,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "neurons": 36.30000305175781
+  },
+  "transcription_usage": {
+    "prompt_tokens": 1303,
+    "completion_tokens": 26,
+    "total_tokens": 1329,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 31.530546188354492
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 5.2,
+  "ocr_consensus_missing_tokens": {}
+}

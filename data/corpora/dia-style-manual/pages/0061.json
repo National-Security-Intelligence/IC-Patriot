@@ -1,0 +1,102 @@
+{
+  "pdf_page": 61,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation-definition list; header at top, footer at bottom.",
+  "text": "UNCLASIF [ILLEGIBLE]\n\nCHAPTER 2\n\nRC South\tRegional Command South [Afghanistan]\nRC West\tRegional Command West [Afghanistan]\nrd\tround(s)\nR&D*\tresearch and development\nRDA\tresearch, development, and acquisition\nRDD\tradiological dispersal device\nRDF\tradio direction finding\nrd/min\tround(s) per minute\nRDT&E\tresearch, development, testing, and evaluation\nREC\tradioelectronic combat\nrecon\treconnaissance\nref*\treference\nregt\tregiment\nRet*\tretired [used with rank]\nRF\tradiofrequency\nRFI\trequest for information\nRFID\tradiofrequency identification\nRFP\trequest for proposal\nRFW\tradiofrequency weapon\nRGF\tremote ground facility\nRHAW\tradar homing and warning\nRHIB\trigid-hulled inflatable boat\nRIF\treduction in force\nRL\trocket launcher\nRM\tresponse memo; risk management\nRMR\trock-mass rating\nROE\trules of engagement\nRO/RO\troll-on/roll-off\nRPG*\trocket-propelled grenade\nrpm*\trevolution(s) per minute\nRPV\tremotely piloted vehicle\nRRF\trapid-reaction force\n\nRSMA\tRESOLUTE SUPPORT Mission Afghanistan\nRSP\trender-safe procedure\nRSS*\tReally Simple Syndication\nRSTA\treconnaissance, surveillance, and target acquisition\nrte\troute\nRTP\trail transfer point; rail transshipment point\nRTU\tremote terminal unit; remote telemetry unit\nRV\treentry vehicle\nRWR\tradar warning receiver\nrwy\trunway\n\nS\n\ns*\tsecond(s)\nSACEUR\tSupreme Allied Commander, Europe [NATO]\nSACLANT\tSupreme Allied Command(er), Atlantic [NATO]\nSACLOS\tsemiautomatic command to line-of-sight\nSADC\tSouthern African Development Community\nSAFF\tsafing, arming, fuzing, and firing\nSAM*\tsurface-to-air missile\nSAMOB\tsurface-to-air missile order of battle\nSAP\tspecial access program\nSAR\tsearch and rescue; synthetic aperture radar\nSARS\tsevere acute respiratory syndrome\nSASM\tstrategic air-to-surface missile\nSATCOM\tsatellite communications\nSATNAV\tsatellite navigation\n\nUNCLASIF [ILLEGIBLE]\n48",
+  "word_count": 260,
+  "review_required": true,
+  "review_flags": [
+    "illegible_text",
+    "proofread_uncertainty",
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 269,
+      "token_recall": 0.9182156133828996,
+      "token_precision": 0.95,
+      "missing_tokens": {
+        "sac": 3,
+        "l": 2,
+        "uncl": 1,
+        "assi": 1,
+        "if": 1,
+        "rod": 1,
+        "rof": 1,
+        "rer": 1,
+        "eur": 1,
+        "lant": 1,
+        "adantic": 1,
+        "los": 1,
+        "southem": 1,
+        "sa": 1,
+        "mob": 1,
+        "i": 1,
+        "nci": 1,
+        "assl": 1,
+        "f": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 258,
+      "token_recall": 0.9767441860465116,
+      "token_precision": 0.9692307692307692,
+      "missing_tokens": {
+        "unciassi": 1,
+        "if": 1,
+        "rof": 1,
+        "unc": 1,
+        "assifif": 1,
+        "adantic": 1
+      }
+    }
+  },
+  "embedded_ocr": "uNCl ASSI  If  )\n\n      CHAPTER 2\n\n\n            RC South         Regional Command           RSMA         RESOLUTE SUPPORT\n                                South [Afghanistan]                                    Mission Afghanistan\n            RC West         Regional Command             RSP              render-safe procedure\n                           West [Afghanistan]                                                              RSS*              Really Simple Syndication\n                 rd               round(s)                                                     RSTA             reconnaissance, surveillance,\n            R&D•            research and development                         and target acquisition\n           RDA             research, development,              rte               route\n                                and acquisition                                                      RTP                    rail transfer point;\n          ROD              radiological dispersal device                                       rail transshipment point\n            ROF             radio direction finding          RTU           remote terminal unit;\n                                                                            remote telemetry unit                rd/min           round(s) per minute\n                                                    RV               reentry vehicle            RDT&E           research, development,\n                                         testing. and evaluation        RWR            radar warning receiver\n            REC              radioelectronic combat          rwy            runway\n                 recon            reconnaissance\n                rer              reference                            s                  regt             regiment\n                                                                                   s•                second(s)\n                Ret•               retired [used with rank]\n                                                  SAC EUR       Supreme Allied\n              RF               radiofrequency                                                                       Commander, Europe [NATO]\n                 RFI              request for information                                                   SAC LANT      Supreme Allied Command(er),\n              RFID            radiofrequency identification                           Adantic [NATO]\n             RFP             request for proposal           SAC LOS         semiautomatic command\n          RFW            radiofrequency weapon                               to line-of-sight\n            RGf           remote ground facility         SADC         Southem African\n                                                                           Development Community\n          RHAW          radar homing and warning\n                                                        SAFF               safing. arming. fuzing,\n              RHIB              rigid-hulled inflatable boat\n                                                                               and firing\n                 RIF              reduction in force\n                                                   SAM*             surface-to-air missile\n              RL              rocket launcher                                                      SA MOB          surface-to-air missile\n           RM             response memo;                                  order of battle\n                                          risk management\n                                                     SAP               special access program\n           RMR            rock-mass rating\n                                                   SAR             search and rescue;\n            ROE              rules of engagement                                    synthetic aperture radar\n            RO/RO           roll-on I roll-off                SARS            severe acute\n             RPG*            rocket-propelled grenade                              respiratory syndrome\n              rpm•              revolution(s) per minute        SASM             strategic air-to-surface\n                                                                                                  missile\n             RPV             remotely piloted vehicle\n                                              SATCOM           satellite communications\n             RRF              rapid-reaction force\n                                                 SATNAV           satellite navigation\n\n\n\n\nl;NCI ASSl~  l f  )                                       48",
+  "tesseract_ocr": "UNCIASSI IF >\n\nCHAPTER 2\n\nRC South\n\nRC West\n\nrd\nR&D*\nRDA\n\nRDD\nROF\nrd/min\nRDT&E\n\nREC\nrecon\nref*\nregt\nRet*\nRF\nRFI\nRFID\nRFP\nRFW\nRGF\nRHAW\nRHIB\nRIF\nRL\n\nRMR\nROE\nRO/RO\nRPG*\n\nRPV\nRRF\n\nUNC! ASSIFIF >\n\nRegional Command\nSouth [Afghanistan]\n\nRegional Command\n\nWest [Afghanistan]\nround(s)\n\nresearch and development\n\nresearch, development,\nand acquisition\n\nradiological dispersal device\nradio direction finding\nround(s) per minute\n\nresearch, development,\ntesting, and evaluation\n\nradioelectronic combat\nreconnaissance\n\nreference\n\nregiment\n\nretired [used with rank]\nradiofrequency\n\nrequest for information\nradiofrequency identification\nrequest for proposal\nradiofrequency weapon\nremote ground facility\nradar homing and warning\nrigid-hulled inflatable boat\nreduction in force\n\nrocket launcher\n\nresponse memo;\nrisk management\n\nrock-mass rating\n\nrules of engagement\nroll-on/roll-off\nrocket-propelled grenade\nrevolution(s) per minute\nremotely piloted vehicle\n\nrapid-reaction force\n\n48\n\nRSMA\n\nRSP\nRss*\nRSTA\n\nrte\nRTP\n\nRTU\n\nRV\nRWR\n\nrwy\n\nS\ns*\nSACEUR\n\nSACLANT\nSACLOS\nSADC\nSAFF\n\nSAM*\nSAMOB\n\nSAP\nSAR\n\nSARS\nSASM\n\nSATCOM\nSATNAV\n\nRESOLUTE SUPPORT\nMission Afghanistan\n\nrender-safe procedure\nReally Simple Syndication\n\nreconnaissance, surveillance,\nand target acquisition\n\nroute\n\nrail transfer point:\nrail transshipment point\n\nremote terminal unit;\nremote telemetry unit\n\nreentry vehicle\nradar warning receiver\n\nrunway\n\nsecond(s)\n\nSupreme Allied\nCommander, Europe [NATO]\n\nSupreme Allied Command(er),\nAdantic [NATO]\n\nsemiautomatic command\nto line-of-sight\n\nSouthern African\nDevelopment Community\n\nsafing, arming, fuzing,\nand firing\n\nsurface-to-air missile\n\nsurface-to-air missile\norder of battle\n\nspecial access program\n\nsearch and rescue;\nsynthetic aperture radar\n\nsevere acute\nrespiratory syndrome\n\nstrategic air-to-surface\nmissile\n\nsatellite communications\n\nsatellite navigation",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1737,
+    "total_tokens": 5064,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 273.3851013183594
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 20.47,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    61,
+    62,
+    63
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "adantic": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [
+      "Header/footer classification markings are illegible; left as [ILLEGIBLE]"
+    ],
+    "usage": {
+      "prompt_tokens": 6738,
+      "completion_tokens": 108,
+      "total_tokens": 6846,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 190.413818359375
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

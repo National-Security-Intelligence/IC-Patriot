@@ -1,0 +1,91 @@
+{
+  "pdf_page": 151,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "single column with two-column term lists, header and footer",
+  "text": "UNCI ASSIFIED\n\nCHAPTER 6\n\nprima facie\tShiite, Shia [both noun and adjective]\npro forma\tshura(s)\nprotege(s)\tsic\nquid pro quo, quid pro quos\tsine qua non, sine qua nons\nQuran\tsoiree(s)\nRamadan\tstatus quo\nrapporteur(s)\tSunna\nrapprochement(s)\tSunni(s)\nraykom(s)\ttete-a-tete(s)\nrayon(s)\tulama (variant of ulema)\nregime(s)\tulema (plural noun)\nrisque\tverbatim\nsamizdat(s)\tvice versa\nseance(s)\tvis-a-vis\nsharia\tzakat\nShiism\n\nDo not use italic type for the following terms, which were “foreign” but which have been brought into English, but do use diacritical markings as indicated, as these terms have entered English with diacritical markings from the original languages:\n\nattaché\témigré(s)\nchargé d’affaires, chargés d’affaires\tentrepôt(s)\ndéjà vu\texposé (s)\ndémarche(s)\tprécis [singular and plural]\ndétente(s)\traison d’être, raisons d’être\n\trésumé(s)\n\n• For imeni (“named after”) in names of Russian organizations or institutes.\n\n the Leningrad Naval Institute imeni A.K. Popov\n\nHowever, do not italicize the original language or English translation of names of foreign organizations, institutes, governmental bodies, political parties, educational institutes, corporations, Internet service providers, and the like when a name is being used as if it were an English-language name for a similar type of entity. Because DIA’s writing focuses on foreign information, we of course write about numerous foreign organizations, businesses, etc., as a normal part of our production. For most of these foreign proper names, then, we treat them as if they are in English and do not italicize elements of the proper names that are in or translated from a foreign language.\n\n The Russian natural gas company Gazprom debated in the Bundestag\n the Cuban news agency Prensa Latina the Parti Quebecois\n the Buddhist organization Soka Gakkai the Al-Aqsa Mosque\n\nNevertheless, if you clearly are providing the foreign language translation for something, show the foreign words in italics even though the subject of the discussion may be a foreign organization, institute, governmental body, political party, educational institute, corporation, Internet service provider, etc.\n\n Gazprom is a contraction from Gazovaya Promyshlennost, or “gas industry.”\n The Gestapo (Geheime Staatspolizei, or “Secret State Police”) was Nazi Germany’s official secret police organization.\n\nUNCI ASSIFIED\n138",
+  "word_count": 372,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 377,
+      "token_recall": 0.9177718832891246,
+      "token_precision": 0.9301075268817204,
+      "missing_tokens": {
+        "etre": 2,
+        "uncl": 1,
+        "ass": 1,
+        "f": 1,
+        "lf": 1,
+        "proforma": 1,
+        "u": 1,
+        "ema": 1,
+        "for": 1,
+        "diacriti": 1,
+        "cal": 1,
+        "attache": 1,
+        "emigre": 1,
+        "charge": 1,
+        "charges": 1,
+        "entrep0t": 1,
+        "deja": 1,
+        "expose": 1,
+        "deman": 1,
+        "he": 1,
+        "precis": 1,
+        "detente": 1,
+        "resume": 1,
+        "rnamed": 1,
+        "noi": 1,
+        "dearly": 1,
+        "eign": 1,
+        "gazovoyo": 1,
+        "srootspolizei": 1,
+        "assiflf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 374,
+      "token_recall": 0.9705882352941176,
+      "token_precision": 0.9758064516129032,
+      "missing_tokens": {
+        "étre": 2,
+        "unclassified": 1,
+        "assififd": 1,
+        "for": 1,
+        "diacriti": 1,
+        "cal": 1,
+        "entrepot": 1,
+        "déja": 1,
+        "_": 1,
+        "eign": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCL ASS!F lf )\n\n      CHAPTER 6\n\n\n                       prima facie                                                  Shiite, Shia [both noun and adjective]\n                     proforma                                           shura(s)\n                          protege(s)                                                  sic\n                         quid pro quo, quid pro quos                          sine qua non, sine qua nons\n                    Quran                                                 soiree(s)\n                    Ramadan                                              status quo\n                         rapporteur( s)                                 Sunna\n                        rapprochement{s)                                    Sunni(s)\n                        raykom(s)                                              tete-a-tete{s)\n                          rayon(s)                                      ulama (variant of u/ema)\n                          regime(s)                                     ulema (plural noun)\n                           risque                                           verbatim\n                          samizdat{s)                                           vice versa\n                          seance(s)                                                   vis-a-vis\n                            sharia                                             zakat\n                         Shiism\n            Do not use italic type for the following terms, which were \"foreign\" but which have been brought into\n                      English, but do use diacritical markings as indicated, as these terms have entered English with diacriti-\n                       cal markings from the original languages:\n\n                      attache                                      emigre(s)\n                     charge d'affaires, charges d'affaires           entrep0t{s)\n                      deja vu                                 expose (s)\n                      deman::he(s)                                   precis [singular and plural]\n                      detente(s)                                    raison d'etre, raisons d'etre\n                                                              resume(s)\n                        • For imeni rnamed after·) in names of Russian organizations or institutes.\n                     the Leningrad Naval Institute imeni A.K. Popov\n\n                 However, do noi: italicize the original language or English translation of names of foreign organizations,\n                        institutes. governmental bodies, political parties, educational institutes, corporations, Internet service\n                     providers, and the like when a name is being used as if it were an English-language name for a similar\n                   type of entity. Because DIA's writing focuses on foreign information, we of course write about\n                numerous foreign organizations. businesses. etc .. as a normal part of our production. For most of\n                   these foreign proper names, then, we treat them as if they are in English and do not italicize elements\n                  of the proper names that are in or translated from a foreign language.\n                 The Russian natural gas company Gazprom   debated in the Bundestag\n                      the Cuban news agency Prensa Latina        the Parti Quebecois\n                     the Buddhist organization Soka Gakkai        the Al-Aqsa Mosque\n                    Nevertheless. if you dearly are providing the foreign language translation for something. show the for-\n                     eign words in italics even though the subject of the discussion may be a foreign organization. institute,\n                  governmental body, political party, educational institute, corporation, Internet service provider, etc.\n                Gazprom is a contraction from Gazovoyo Promyshlennost, or \"gas industry.\"\n                 The Gestapo (Geheime Srootspolizei, or \"Secret State Police\") was Nazi Germany's official secret\n                           police organization.\n\n\n\n\n\nUNCI ASSIFlf [)                                          138",
+  "tesseract_ocr": "UNCLASSIFIED\n\nCHAPTER 6\n\nUNCI ASSIFIFD\n\nprima facie Shiite, Shia [both noun and adjective]\npro forma shura(s)\n\nprotege(s) sic\n\nquid pro quo, quid pro quos sine qua non, sine qua nons\nQuran soiree(s)\n\nRamadan status quo\n\nrapporteur(s) Sunna\n\nrapprochement(s) Sunni(s)\n\nraykom(s) tete-a-tete(s)\n\nrayon(s) ulama (variant of ulema)\nregime(s) ulema (plural noun)\n\nrisque verbatim\n\nsamizdat(s) vice versa\n\nseance(s) vis-a-vis\n\nsharia zakat\n\nShiism\n\nDo not use italic type for the following terms, which were “foreign” but which have been brought into\nEnglish, but do use diacritical markings as indicated, as these terms have entered English with diacriti-\ncal markings from the original languages:\n\nattaché émigré(s)\n\nchargé d'affaires, chargés d'affaires entrepot(s)\n\ndéja vu exposé (s)\n\ndémarche(s) précis [singular and plural]\n\ndétente(s) raison d’étre, raisons d’étre\nrésumé(s)\n\n* For imeni (“named after\") in names of Russian organizations or institutes.\nthe Leningrad Naval Institute imeni A.K. Popov\n\nHowever, do not italicize the original language or English translation of names of foreign organizations,\ninstitutes, governmental bodies, political parties, educational institutes, corporations, Internet service\nproviders, and the like when a name is being used as if it were an English-language name for a similar\ntype of entity. Because DIA’s writing focuses on foreign information, we of course write about\nnumerous foreign organizations, businesses, etc., as a normal part of our production. For most of\nthese foreign proper names, then, we treat them as if they are in English and do not italicize elements\nof the proper names that are in or translated from a foreign language.\n\nThe Russian natural gas company Gazprom _ debated in the Bundestag\nthe Cuban news agency Prensa Latina the Parti Quebecois\nthe Buddhist organization Soka Gakkai the Al-Aqsa Mosque\n\nNevertheless, if you clearly are providing the foreign language translation for something, show the for-\neign words in italics even though the subject of the discussion may be a foreign organization, institute,\ngovernmental body, political party, educational institute, corporation, Internet service provider, etc.\n\nGazprom is a contraction from Gazovaya Promyshlennost, or “gas industry.”\nThe Gestapo (Geheime Staatspolizei, or “Secret State Police”) was Nazi Germany's official secret\npolice organization.\n\n138",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2169,
+    "total_tokens": 5496,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 320.51239013671875
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 30.89,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    151,
+    152,
+    153
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

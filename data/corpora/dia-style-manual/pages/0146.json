@@ -1,0 +1,62 @@
+{
+  "pdf_page": 146,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single main column with a sidebar box in the middle. Header at top right, footer at bottom center and bottom right. A vertical sidebar tab on the right edge.",
+  "text": "UNC ASSIFI D\n\n• To set off a province, state, or country from a city name; Jr., from a person’s name; and Inc, Ltd, or SA,\nfrom a corporate name.\n    Born in Baltimore, Maryland, Franco Garibaldi, Jr., now directs Recycling, Inc.\n• To separate digits in the thousands, millions, and so on—except for years, military unit designators,\nclock time, most serial numbers, fractional portions of decimal numbers, page numbers, and radiofre-\nquencies in the thousands of kilohertz.\n    2,973                                   but   during 2009\n    3,946,834                                     the 1028th Brigade\n                                                  1400 hours\n                                                  job number 518225/10\n                                                  3,732.14592\n                                                  pages 3614 and 3617\n                                                  1812 kHz (but 15,117 kHz and 1,832 MHz)\n\nDashes and the Hyphen\nDashes—the em-dash and the en-dash—and the hyphen differ in length. Theoretically a hyphen is half\nthe length of an en-dash, which is half the length of an em-dash. However, various typefaces do not\nnecessarily produce these length relationships exactly. The most we can be sure of is that an em-dash\n(—) is longer than an en-dash (–), which is longer than a hyphen (-).\nMore important are the differences in uses for these punctuation marks. This chapter covers em- and\nen-dashes. Hyphens are used in compounding, which Chapter 7 covers in detail.\nAll three marks are produced without spaces on either side:\n    em-dash:        She participated in this attack—as she did in four earlier attacks.\n    en-dash:        13 December 2009–5 January 2010\n    hyphen:         self-propelled\n\nDashes\nEm-Dash\nUse an em-dash (—) for the following:\n• As with commas or parentheses, to set off an interrupter in a sentence. If the interruption ends the\nsentence, only one dash, at the beginning, sets off the material. When an interrupter occurs inside a sen-\ntence, a set of dashes is required. Em-dashes that set off interrupting material emphasize the interrupter.\nThe interrupter could be an appositive that the writer wishes to emphasize, as in the third sample below,\nor a point that abruptly changes the flow of thought in a sentence, as in the fourth sample.\n    He was a key player in upsetting the coup attempt—as he was with two previous attempts.\n    In this coup attempt—as with two previous attempts—he was a key player in upsetting the work of\n        the coup plotters.\n    Before Saddam Husayn was captured, his two sons who were significant in his regime—Uday and\n        Qusay—died in a firefight with U.S. troops in Mosul.\n    Workers completed construction in April—almost half a year later than projected.\n\n133\nUNC ASSIFI D\n\nPunctuation",
+  "word_count": 430,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 429,
+      "token_recall": 0.9790209790209791,
+      "token_precision": 0.9767441860465116,
+      "missing_tokens": {
+        "i": 2,
+        "bom": 1,
+        "028th": 1,
+        "0": 1,
+        "cowrs": 1,
+        "partieipated": 1,
+        "20": 1,
+        "i0": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 427,
+      "token_recall": 0.9929742388758782,
+      "token_precision": 0.986046511627907,
+      "missing_tokens": {
+        "haff": 1,
+        "assifl": 1,
+        "assifie": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFI   )\n\n\n\n• To set off a province. state, or country from a city name; Jr., from a person's name; and Inc, Ltd, or~.\n  from a corporate name.\n  Bom in Baltimore, Maryland, Franco Garibaldi, Jr., now directs Recycling, Inc.\n• To separate digits in the thousands, millions, and so on-except for years, military unit designators,\n  clock time, most serial numbers, fractional portions of decimal numbers, page numbers, and radiofre-\n  quencies in the thousands of kilohertz.\n    2,973                                           but   during 2009\n   3,946,834                                          the I 028th Brigade\n                                                1400 hours\n                                                     job number 518225/ I 0\n                                                  3,732.14592\n                                                    pages 3614 and 3617\n                                                 1812 kHz (but 15, 117 kHz and 1,832 MHz)\n\n\n  Dashes and the Hyphen\n  Dashes-the em-dash and the en-dash-and the hyphen differ in length. Theoretically a hyphen is half\n   the length of an en-dash, which Is half the length of an em-dash. However, various typefaces do not\n   necessarily produce these length relationships exactly. The most we can be sure of is that an em-dash\n  (-) is longer than an en-dash (-). which is longer than a hyphen (-).\n  More important are the differences in uses for these punctuation marks. This chapter cowrs em- and\n   en-dashes. Hyphens are used In compounding, which Chapter 7 covers in detail.\n    All three marks are produced without spaces on either side:\n     em-dash:      She partieipated in this attack-as she did in four earlier attacks.\n      en-dash:        13 December 2009-5 January 20 I0\n     hyphen:         self-propelled\n\n\nDashes\nEm-Dash\nUse an em-dash (-)for the following:\n• As with commas or parentheses, to set off an interrupter in a sentence. If the interruption ends the\n  sentence, only one dash, at the beginning. sets off the material. When an interrupter occurs inside a sen-\n  tence, a set of dashes is required. Em-dashes that set off interrupting material emphasize the interrupter.\n  The interrupter could be an appositive that the writer wishes to emphasize, as in the third sample below,\n  or a point that abruptly changes the flow of thought in a sentence, as In the fourth sample.\n   He was a key player in upsetting the coup attempt-  as he was with two previous attempts.\n     In this coup attempt-  as with two previous attempts-he was a key player in upsetting the work of\n        the coup plotters.\n    Before Saddam Husayn was captured, his two sons who were significant in his regime-Uday and\n      Qusay-died in a firefight with U.S. troops in Mosul.\n   Workers completed construction in April-almost half a year later than projected.\n\n\n\n\n\n                                          133                               UNC ASSIFI   )",
+  "tesseract_ocr": "* To set off a province, state, or country from a city name; jr., from a person's name; and Inc, Ltd, or SA,\nfrom a corporate name.\n\nBorn in Baltimore, Maryland, Franco Garibaldi, Jr., now directs Recycling, Inc.\n\n* To separate digits in the thousands, millions, and so on—except for years, military unit designators,\nclock time, most serial numbers, fractional portions of decimal numbers, page numbers, and radiofre-\nquencies in the thousands of kilohertz.\n\n2,973 but during 2009\n\n3,946,834 the 1028th Brigade\n1400 hours\njob number 518225/10\n3,732.14592\n\npages 3614 and 3617\n1812 kHz (but 15,117 kHz and 1,832 MHz)\n\nDashes and the Hyphen\nDashes—the em-dash and the en-dash—and the hyphen differ in length. Theoretically a hyphen is haff\nthe length of an en-dash, which is half the length of an em-dash. However, various typefaces do not\nnecessarily produce these length relationships exactly. The most we can be sure of is that an em-dash\n(—) is longer than an en-dash (—), which is longer than a hyphen (-).\nMore important are the differences in uses for these punctuation marks. This chapter covers em- and\nen-dashes. Hyphens are used in compounding, which Chapter 7 covers in detail.\nAll three marks are produced without spaces on either side:\n\nem-dash: She participated in this attack—as she did in four earlier attacks.\n\nen-dash: 13 December 2009-5 January 2010\n\nhyphen: self-propelled\n\nDashes\nEm-Dash\n\nUse an em-dash (—) for the following:\n\n* As with commas or parentheses, to set off an interrupter in a sentence. If the interruption ends the\nsentence, only one dash, at the beginning, sets off the material. When an interrupter occurs inside a sen-\ntence, a set of dashes is required. Em-dashes that set off interrupting material emphasize the interrupter.\nThe interrupter could be an appositive that the writer wishes to emphasize, as in the third sample below,\nor a point that abruptly changes the flow of thought in a sentence, as in the fourth sample.\n\nHe was a key player in upsetting the coup attempt—as he was with two previous attempts.\n\nIn this coup attempt—as with two previous attempts—he was a key player in upsetting the work of\nthe coup plotters.\n\nBefore Saddam Husayn was captured, his two sons who were significant in his regime—Uday and\nQusay—died in a firefight with U.S. troops in Mosul.\n\nWorkers completed construction in April—almost half a year later than projected.\n\n133\n\nUNC ASSIFL >\n\nUNC ASSIFIE >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2262,
+    "total_tokens": 5589,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 332.3683776855469
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 30.59,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    145,
+    146,
+    147
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

@@ -1,0 +1,109 @@
+{
+  "pdf_page": 8,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single-column table of contents with right-aligned page numbers; header at top right, footer at bottom center and bottom right.",
+  "text": "UNC ASSIFI D\n\nPrefixes and Suffixes With Abbreviations.........................................................................................................14\nHyphenation When Introducing Abbreviations..................................................................................................15\nArticles Accompanying Abbreviations ..............................................................................................................15\n    A or An?......................................................................................................................................................15\n    Nix GOx Abbreviations...............................................................................................................................16\nAvoiding Redundancy........................................................................................................................................16\nCountry Names .................................................................................................................................................16\nMilitary Rank/Rate............................................................................................................................................16\n    U.S. Army Officers/Warrant Officers ........................................................................................................16\n    U.S. Navy and Coast Guard Officers/Warrant Officers ............................................................................17\n    U.S. Air Force Officers ..............................................................................................................................17\n    U.S. Marine Corps Officers/Warrant Officers...........................................................................................17\n    U.S. Army Enlisted Personnel ..................................................................................................................18\n    U.S. Navy and Coast Guard Enlisted Personnel ......................................................................................18\n    U.S. Air Force Enlisted Personnel.............................................................................................................18\n    U.S. Marine Corps Enlisted Personnel .....................................................................................................19\n    Foreign Military Officers ...........................................................................................................................19\nUnits of Measure ..............................................................................................................................................20\nMonths and Days ..............................................................................................................................................21\n    Percent and Other Symbols........................................................................................................................21\nAbbreviation List ..............................................................................................................................................22\n\nCHAPTER 3: Capitalization\nBeginnings ........................................................................................................................................................59\nProper Names ...................................................................................................................................................59\n    Capitalizing Plurals....................................................................................................................................59\nCommon Nouns in Proper Names ....................................................................................................................60\nDerivatives of Proper Names............................................................................................................................60\nParticles With Proper Names ...........................................................................................................................61\nOrganized Bodies ..............................................................................................................................................63\nGovernmental Bodies .......................................................................................................................................63\n    Parliament .................................................................................................................................................63\nMilitary Forces .................................................................................................................................................64\nU.S. Military Services and Combatant Commands ..........................................................................................65\nInternational Organizations ..............................................................................................................................65\nDiplomatic and Consular Units .........................................................................................................................65\n    The Agency................................................................................................................................................66\nDIA-Specific Capitalization ..............................................................................................................................66\nPolitical Parties and Philosophies ....................................................................................................................66\nParty Names .....................................................................................................................................................66\n\nv\nUNC ASSIFI D",
+  "word_count": 189,
+  "review_required": true,
+  "review_flags": [
+    "tesseract_disagreement"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 194,
+      "token_recall": 0.9072164948453608,
+      "token_precision": 0.9312169312169312,
+      "missing_tokens": {
+        "i": 6,
+        "1": 2,
+        "_": 2,
+        "asslf": 1,
+        "4": 1,
+        "is": 1,
+        "7": 1,
+        "8": 1,
+        "cap1tal1zing": 1,
+        "6": 1,
+        "assif": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 282,
+      "token_recall": 0.4326241134751773,
+      "token_precision": 0.6455026455026455,
+      "missing_tokens": {
+        "4": 2,
+        "ee": 2,
+        "0": 2,
+        "eee": 2,
+        "ea": 2,
+        "see": 2,
+        "c": 1,
+        "s": 1,
+        "csseen": 1,
+        "gs": 1,
+        "sr": 1,
+        "tosoter": 1,
+        "tet": 1,
+        "eos": 1,
+        "rtt": 1,
+        "a": 1,
+        "uotottmstntsttond": 1,
+        "aoe": 1,
+        "ccssssscsssrsesstssssesssssssecseceearecseceenessneesers": 1,
+        "wae": 1,
+        "5": 1,
+        "abdreviatios": 1,
+        "cssuessnsnsisinsiintnensnitneeniansteteeee": 1,
+        "eo": 1,
+        "off": 1,
+        "ers": 1,
+        "cccscssessssescseesseestenseecaccsceeseescassesesocerssessencavene": 1,
+        "uss": 1,
+        "csecsesscsssesescceescreeseresseseneneenseeee": 1,
+        "gece": 1,
+        "pep": 1,
+        "in": 1,
+        "nen": 1,
+        "cnn": 1,
+        "nn": 1,
+        "sonnnvenensaesecrnorsmeaeaenee": 1,
+        "ted": 1,
+        "egs": 1,
+        "8": 1,
+        "ccssscsssssessescsssesscensesssseesessesecseereesseqesenseeneaes": 1,
+        "mb": 1,
+        "mets": 1,
+        "bondaps": 1,
+        "scdesessccisecssvscscawepsumnvaccnsaswsassensiesauts": 1,
+        "sytbols": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSlf I  )\n\n\n\n\nPrefixes and Suffixes With Abbreviations .................................................................................. I '4\nHyphenation When Introducing Abbreviations ......................... ................................................ IS\nArticles Accompanying Abbreviations  ...................................................................................... 15\n  A or An? ......................................................................................................................................................................... 15\n    Nix GOx Abbreviations .......................................................................................................................................... 16\nAvoiding Redundancy ................................................................................................................. 16\nCountry Names ......................................................................................................................... 16\nMilitary Rank/Rate ..................................................................................................................... 16\n    U.S. Army Officers/Warrant Officers ................................................................................ 16\n    U.S. Navy and Coast Guard Officers/Warrant Officers .................................................... 17\n    U.S. Air Force Officers  ....................................................................................................... I 1\n    U.S. Marine Corps Officers/Warrant Officers ................................................................... I 7\n     U.S. Army Enlisted Personnel  ............................................................................................. 18\n    U.S. Navy and Coast Guard Enlisted Personnel ................................................................. I 8\n    U.S. Air Force Enlisted Personnel. ....................................................................................... 18\n    U.S. Marine Corps Enlisted Personnel  ............................................................................... 19\n    Foreign Military Officers  .. ................................................................................................... 19\nUnits of Measure ....................................................................................................................... 20\nMonths and Days  ...................................................................................................................... 21\n    Percent and Other Symbols .................................................................................................................................. 21\nAbbreviation List  .................................................................................................................................. 22\nCHAPTER 3: Capitalization\nBeginnings ··-····-······--··-······-··········-·····-···-····················-·········· ..............................................._..59\nProper Names  ·-·····-·-···--·-·-........................................ - ............................................................... ....59\n     Cap1tal1zing Plurals ..................................................................................................................................................... 59\nCommon Nouns in Proper Names ........................................................................................... 60\nDerivatives of Proper Names .................................................................................................... 60\nParticles With Proper Names  ................................................................................................... 6 I\nOrganized Bodies  .................................................................................................................................63\nGovernmental Bodies  ............................................................................................................... 63\n    Parliament ..................................................................................................................................................................... 63\nMilitary Forces  ........................................................................................................................... 64\nU.S. Military Services and Combatant Commands  ................................................................... 65\nInternational Organizations ....................................................................................................... 65\nDiplomatic and Consular Units  ................................................................................................. 65\n   The Agency ...................................................................................................................................................................~\nDIA-Specific Capitalization ........................................................................................................ 66\nPolitical Parties and Philosophies  ..... _............................................................................................... 66\nParty Names .............................................................................................................................. 66\n\n\n\n                                                             UNC  ASSIF-1   )",
+  "tesseract_ocr": "Prefixes and Suffixes With Abbreviations ...........c:s:csseen gS SR TOSOTER TET EOS RTT a UOTOTTMSTNTSTTOND aoe \\4\nHyphenation When Introducing Abbreviations............ccssssscsssrsesstssssesssssssecseceearecseceenessneesers (S\nArticles Accompanying Abbreviations\n\nwae 5\nNix GOx AbDreviatiOs..cssuessnsnsisinsiintnensnitneeniansteteeee ee eo 16\nAvoiding Redundancy\nCountry Names ......\nMilitary Rank/Rate\n\nU.S. Army Officers /Warrant Off ers ...........cccscssessssescseesseestenseecaccsceeseescassesesocerssessencavene\nU.S. Navy and Coast Guard Officers/Warrant Officers\nUSS. Air Force Officers... csecsesscsssesescceescreeseresseseneneenseeee\nU.S. Marine Corps Officers/ Warrant Officers\n\nU.S. Army Enlisted Personnel ..........0.0+ gece PEP in nen cnn nn sonnnvenensaesecrnorsmeaeaeneE TED EGS 8\nU.S. Navy and Coast Guard Enlisted Personnel ..............4\n\nU.S. Air Force Enlisted Personnel\n\nU.S. Marine Corps Enlisted Personnel ........-.ccssscsssssessescsssesscensesssseesessesecseereesseqesenseeneaes 19\n\nForeign Military Officers\n\nUnits of Measure ......\n(MB METS BONDAPS scdesessccisecssvscscawepsumnvaccnsaswsassensiesauts\n\nPercent and Other SytbolS.scssscssnsecsssesascecssssensssarssssotsstessussonassssetssssaranseseeastssnsesesoenssesiassseesseecsgnsesty DE\nPAAR VI. cits ensevrnn natives toni scbae esas renee Seay nse T Ce eT AC as sa TCAs SO san OD\n\nCHAPTER 3: Capitalization\n\nee er\n\nVSI DIINO sc cssexan ote vnenestnccsss ovr vesaarvomeovcesssuvnsenasvovvannebtanes sansa onartesameovsnassvennarenavesesacess TW\n\nCapitalizing Plurals.....\nCommon Nouns in Proper Names .\n\nDerIVAE MES OR RiGper Nanves sas. ccorvesescoescseewczeecenscmmsmaravanenorsteaseaeereraveversiear etree naa nea vaseaT esti\nParticles: WWithi Pro per (Nant | senses ccxccreereererscereeremeetecs erties enereee eee eee ea\nOrganized Bodies ......ssseesssersnerresresnenssnsssnnreens\n\nGovernmental Bodies .......ccssesssssssssseerersvosessseensecsnensserenssneanensrsectassesensedsontsorrensnasigosrteseneseeseses\n\nParllaMentt vosscssrsserseeee Se TESTES F NST TST ESS CASTS TSS SATS\n\nIU RRar gy ESNICEE) ses... nesnszsnsvosivsivnverossHEtisodena te MNencRo.y\nU.S. Military Services and Combatant Commands\nGV ten eaten Af CO pre a ae ews see acme ec rarewancnrceseapameancm sacasimenacasaceanseatinesmeessemmaae\nDiplomatic and Consular Units ........sssese+\n\nThe Agency ssierssess\n\nDIA-Specific Capitalization ............eeeeeee\nPolitical Parties and PHHGsOphies: .......csscesssnsccctsensenscentsernsstecsucesseropernensosssnessoesorsctnaccraseenersacysnstyesesss iD\nParty INGITES .. ceseiscseasercaseracesnsassisess ea vacate see TSaRTeCaeSeUaTSIURTNTTRNG RNAS TEIN TONES (asevenais rouse weStans tt Row aeeausoas 66\n\nUNC ASSIF| >\n\nUNC ASSIFII >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3339,
+    "completion_tokens": 1290,
+    "total_tokens": 4629,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "neurons": 231.79092407226562
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 13.38,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    8,
+    9,
+    11
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

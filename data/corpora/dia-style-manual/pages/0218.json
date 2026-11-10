@@ -1,0 +1,95 @@
+{
+  "pdf_page": 218,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header, footer, and a vertical sidebar on the right.",
+  "text": "UNC ASSIFI D\n\nskyward\tsmall-unit (adj)\tsnowscape\nskywave\tsmart aleck\tsnowshoe\nskywriting\tsmart-alecky (adj)\tsnowstorm\nslab-sided (um)\tsmart card\tsnowsuit\nslapdash\tsmartphone\tsnow-topped (um)\nslapdown (adj, n)\tsmart set\tsnow-white (um)\nslaphappy\tsmashup (adj, n)\tso-and-so\nslapstick\tsmear culture\tsoapbox\nslaveholding\tsmoke-blinded (um)\tsoap opera\nslaveowner\tsmokebomb\tsober-minded (um)\nslave trade\tsmoke-dried (um)\tsob story\nSlavo-Hungarian (etc)\tsmoke-filled (um)\tso-called (um)\nsledgehammer\tsmokepot\tsocial-networking (adj)\nsleepwalking\tsmokeproof\tsocial network (n)\nsleetstorm\tsmokescreen\tsocial work\nslideknot\tsmokestack\tsocial worker\nslide rule\tsmolder\tsocio (cf)\nslideshow\tsmoothbore\t    socio-official\nslingshot\tsmooth-tongued (um)\t    socioeconomic\nslipcase\tsmooth-working (um)\t        rest one word\nslipcover\tsnackbar\tsod house\nslipknot\tsnail mail\tsoftball\nslip-on (adj, n)\tsnail-paced\tsoft-boiled (um)\nslip proof (printing)\tsnail's pace\tsoft coal\nslipproof\tsnakebite\tsoftcopy\nslipring\tsnake-bitten (um)\tsoft goods\nslipsheet\tsnakepit\tsofthearted\nslipshod\tsnap-on (adj, n)\tsoft-pedal (v)\nslipstream\tsnapout (adj, n)\tsoft-power (um)\nslip-up (adj, n)\tsnapshot\tsoft sell (n)\nslipway\tsnap-up (um)\tsoft-sell (adj, v)\nslowdown (adj, n)\tsniveled, -ing\tsoft-shelled (um)\nslow-footed (um)\tsnowball\tsoft-soap (nonliteral) (v)\nslowgoing (adj)\tsnowbank\tsoft-soaped\nslow-motion (adj)\tsnowblind\tsoft-spoken (um)\nslow time\tsnow blindness\tsoiree\nslowup (adj, n)\tsnow-blocked (um)\tsolid-propellant (adj)\nslow-witted (um)\tsnowblower\tsolid-state (adj)\nsluice gate\tsnowcapped\tsomebody\nslumdweller\tsnowclad (um)\tsomeday\nslumlord\tsnow cover\tsomehow\nsmall arms (n)\tsnow-covered (um)\tsomeone (anyone)\nsmall-arms (adj)\tsnowdrift\t    some one (distributive)\nsmall-boat (adj)\tsnowfall\tsomeplace (adv)\nsmall business\tsnowflake\tsomething\nsmall businessman\tsnowline\tsometime (adj, adv)\nsmall-caliber (um)\tsnowmelt\tsome time (n)\nsmallpox\tsnow-melting (um)\tsometimes (adv)\nsmall-scale (adj)\tsnowmobile\tsomewhat\nsmalltalk\tsnowpack\tsomewhere\nsmalltown (adj)\tsnowplow\tson-in-law\n\nSpelling and\nCompounding\n\n205\tUNC ASSIFI D",
+  "word_count": 307,
+  "review_required": true,
+  "review_flags": [
+    "proofread_uncertainty"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 308,
+      "token_recall": 0.9577922077922078,
+      "token_precision": 0.9609120521172638,
+      "missing_tokens": {
+        "j": 2,
+        "smartaleck": 1,
+        "snow": 1,
+        "smoke": 1,
+        "pot": 1,
+        "slides": 1,
+        "how": 1,
+        "slip": 1,
+        "snake": 1,
+        "sheet": 1,
+        "pit": 1,
+        "pack": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 303,
+      "token_recall": 0.9933993399339934,
+      "token_precision": 0.9804560260586319,
+      "missing_tokens": {
+        "smatltown": 1,
+        "assif": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFI  J\n\n\n\nskyward                            small-unit (adj)                 snowscape\nskywave                        smartaleck                   snowshoe\nskywriting                        smart-alecky (adj)              snowstorm\nslab-sided (um)                 smart card                      snowsuit\nslapdash                      smartphone                   snow-topped (um)\nslapdown (adj, n)                smart set                      snow-white (um)\nslaphappy                     smashup (adj, n)                 so-and-so\nslapstick                      smear culture                  soapbox\nslaveholding                     smoke-blinded (um)             soap opera\nslaveowner                  smokebomb                   sober-minded (um)\nslave trade                      smoke-dried (um)              sob story\nSlavo-Hungarian (etc)              smoke-filled (um)                  so-called (um)\nsledgehammer                smoke pot                        social-networking (adj)\nsleepwalking                  smokeproof                        social network (n)\nsleetstorm                     smokescreen                        social work\nslideknot                      smokestack                          social worker\nslide rule                      smolder                          socio (cf)\nslides how                     smoothbore                           socio-official\nslingshot                      smooth-tongued (um)             socioeconomic\nslipcase                       smooth-working (um)                  rest one word\nslipcover                        snackbar                      sod house\nslipknot                                snail mail                             softball\nslip-on (adj, n)                     snail-paced                         soft-boiled (um)\nslip proof (printing)                   snail's pace                         soft coal\nslipproof                         snakebite                        softcopy\nslipring                            snake-bitten (um)                  soft goods\nslip sheet                        snake pit                         softhearted\nslipshod                        snap-on (adj, n)                    soft-pedal (v)\nslipstream                      snapout (adj, n)                  soft-power (um)\nslip-up (adj, n)                   snapshot                           soft sell (n)\nslipway                         snap-up (um)                          soft-sell (adj, v)\nslowdown (adj, n)                   sniveled, -ing                       soft-shelled (um)\nslow-footed (um)                 snowball                          soft-soap (nonliteral) (v)\nslowgoing (adj)                snowbank                       soft-soaped\nslow-motion (adj)                snowblind                        soft-spoken (um)\nslow time                   snow blindness                    soiree\nslowup (adj, n)                  snow-blocked (um)                solid-propellant (adj)\nslow-witted (um)               snowblower                        solid-state (adj)\nsluice gate                    snowcapped                 somebody\nslumdweller                    snowclad (um)                someday\nslumlord                    snow cover                 somehow\nsmall arms (n)                  snow-covered (um)            someone (anyone)\nsmall-arms (adj)                   snowdrift                    some one (distributive)\nsmall-boat (adj)                    snowfall                       someplace (adv)\nsmall business                   snowflake                      something\nsmall businessman                snowline                     sometime (adj, adv)\nsmall-caliber (um)               snowmelt                  some time (n)\nsmallpox                        snow-melting (um)              sometimes (adv)\nsmall-scale (adj}                snowmobile                  somewhat\nsmalltalk                    snow pack                   somewhere\nsmalltown (adj)                snowplow                        son-in-law\n\n\n\n\n                                     205                               UNC ASSIFI   J",
+  "tesseract_ocr": "skyward\nskywave\nskywriting\nslab-sided (um)\nslapdash\nslapdown (adj, n)\nslaphappy\nslapstick\nslaveholding\nslaveowner\n\nslave trade\nSlavo-Hungarian (etc)\nsledgehammer\nsleepwalking\nsleetstorm\nslideknot\n\nslide rule\nslideshow\nslingshot\n\nslipcase\n\nslipcover\n\nslipknot\n\nslip-on (adj, n)\nslip proof (printing)\nslipproof\n\nslipring\n\nslipsheet\n\nslipshod\nslipstream\nslip-up (adj, n)\nslipway\nslowdown (adj, n)\nslow-footed (um)\nslowgoing (adj)\nslow-motion (adj)\nslow time\n\nslowup (adj, n)\nslow-witted (um)\nsluice gate\nslumdweller\nslumlord\n\nsmall arms (n)\nsmall-arms (adj)\nsmall-boat (adj)\nsmall business\nsmall businessman\nsmall-caliber (um)\nsmallpox\nsmall-scale (adj}\nsmalltalk\nsmatltown (adj)\n\nsmall-unit (adj)\nsmart aleck\nsmart-alecky (adj)\nsmart card\nsmartphone\nsmart set\nsmashup (adj, n)\nsmear culture\nsmoke-blinded (um)\nsmokebomb\nsmoke-dried (um)\nsmoke-filled (um)\nsmokepot\nsmokeproof\nsmokescreen\nsmokestack\nsmolder\n\n« smoothbore\n\nsmooth-tongued (um)\nsmooth-working (um)\nsnackbar\n\nsnail mail\nsnail-paced\n\nsnail's pace\nsnakebite\nsnake-bitten (um)\nsnakepit\n\nsnap-on (adj, n)\nsnapout (adj, n)\nsnapshot\n\nsnap-up (um)\nsniveled, -ing\nsnowball\nsnowbank\nsnowblind\n\nsnow blindness\nsnow-blocked (um)\nsnowblower\nsnowcapped\nsnowclad (um)\nsnow cover\nsnow-covered (um)\nsnowdrift\n\nsnowfall\n\nsnowflake\nsnowline\nsnowmelt\nsnow-melting (um)\nsnowmobile\nsnowpack\nsnowplow\n\n205\n\nsnowscape\nsnowshoe\nsnowstorm\nsnowsuit\nsnow-topped (um)\nsnow-white (um)\nso-and-so\nsoapbox\nsoap opera\nsober-minded (um)\nsob story\nso-called (um)\nsocial-networking (adj)\nsocial network (n)\nsocial work\nsocial worker\nsocio (cf)\nsocio-official\nsocioeconomic\nrest one word\nsod house\nsoftball\nsoft-boiled (um)\nsoft coal\nsoftcopy\nsoft goods\nsofthearted\nsoft-pedal (v)\nsoft-power (um)\nsoft sell (n)\nsoft-sell (adj, v)\nsoft-shelled (um)\nsoft-soap (nonliteral) (v)\nsoft-soaped\nsoft-spoken (um)\nsoiree\nsolid-propellant (adj)\nsolid-state (adj)\nsomebody\nsomeday\nsomehow\nsomeone (anyone)\nsome one (distributive)\nsomeplace (adv)\nsomething\nsometime (adj, adv)\nsome time (n)\nsometimes (adv)\nsomewhat\nsomewhere\nson-in-law\n\nUNC ASSIF! D\n\nUNC ASSIFi >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2556,
+    "total_tokens": 5883,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 364.44110107421875
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 44.61,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    217,
+    218,
+    219
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNC ASSIFI D\n\nskyward\tsmall-unit (adj)\tsnowscape\nskywave\tsmart aleck\tsnowshoe\nskywriting\tsmart-alecky (adj)\tsnowstorm\nslab-sided (um)\tsmart card\tsnowsuit\nslapdash\tsmartphone\tsnow-topped (um)\nslapdown (adj, n)\tsmart set\tsnow-white (um)\nslaphappy\tsmashup (adj, n)\tso-and-so\nslapstick\tsmear culture\tsoapbox\nslaveholding\tsmoke-blinded (um)\tsoap opera\nslaveowner\tsmokebomb\tsober-minded (um)\nslave trade\tsmoke-dried (um)\tsob story\nSlavo-Hungarian (etc)\tsmoke-filled (um)\tso-called (um)\nsledgehammer\tsmokepot\tsocial-networking (adj)\nsleepwalking\tsmokeproof\tsocial network (n)\nsleetstorm\tsmokescreen\tsocial work\nslideknot\tsmokestack\tsocial worker\nslide rule\tsmolder\tsocio (cf)\nslideshow\tsmoothbore\t    socio-official\nslingshot\tsmooth-tongued (um)\t    socioeconomic\nslipcase\tsmooth-working (um)\t        rest one word\nslipcover\tsnackbar\tsod house\nslipknot\tsnail mail\tsoftball\nslip-on (adj, n)\tsnail-paced\tsoft-boiled (um)\nslip proof (printing)\tsnail's pace\tsoft coal\nslipproof\tsnakebite\tsoftcopy\nslipping\tsnake-bitten (um)\tsoft goods\nslipsheet\tsnakepit\tsofthearted\nslipshod\tsnap-on (adj, n)\tsoft-pedal (v)\nslipstream\tsnapout (adj, n)\tsoft-power (um)\nslip-up (adj, n)\tsnapshot\tsoft sell (n)\nslipway\tsnap-up (um)\tsoft-sell (adj, v)\nslowdown (adj, n)\tsniveled, -ing\tsoft-shelled (um)\nslow-footed (um)\tsnowball\tsoft-soap (nonliteral) (v)\nslowgoing (adj)\tsnowbank\tsoft-soaped\nslow-motion (adj)\tsnowblind\tsoft-spoken (um)\nslow time\tsnow blindness\tsoiree\nslowup (adj, n)\tsnow-blocked (um)\tsolid-propellant (adj)\nslow-witted (um)\tsnowblower\tsolid-state (adj)\nsluice gate\tsnowcapped\tsomebody\nslumdweller\tsnowclad (um)\tsomeday\nslumlord\tsnow cover\tsomehow\nsmall arms (n)\tsnow-covered (um)\tsomeone (anyone)\nsmall-arms (adj)\tsnowdrift\t    some one (distributive)\nsmall-boat (adj)\tsnowfall\tsomeplace (adv)\nsmall business\tsnowflake\tsomething\nsmall businessman\tsnowline\tsometime (adj, adv)\nsmall-caliber (um)\tsnowmelt\tsome time (n)\nsmallpox\tsnow-melting (um)\tsometimes (adv)\nsmall-scale (adj)\tsnowmobile\tsomewhat\nsmalltalk\tsnowpack\tsomewhere\nsmalltown (adj)\tsnowplow\tson-in-law\n\nSpelling and\nCompounding\n\n205\tUNC ASSIFI D",
+  "before_proofread_text": "UNC ASSIFI D\n\nskyward\tsmall-unit (adj)\tsnowscape\nskywave\tsmart aleck\tsnowshoe\nskywriting\tsmart-alecky (adj)\tsnowstorm\nslab-sided (um)\tsmart card\tsnowsuit\nslapdash\tsmartphone\tsnow-topped (um)\nslapdown (adj, n)\tsmart set\tsnow-white (um)\nslaphappy\tsmashup (adj, n)\tso-and-so\nslapstick\tsmear culture\tsoapbox\nslaveholding\tsmoke-blinded (um)\tsoap opera\nslaveowner\tsmokebomb\tsober-minded (um)\nslave trade\tsmoke-dried (um)\tsob story\nSlavo-Hungarian (etc)\tsmoke-filled (um)\tso-called (um)\nsledgehammer\tsmokepot\tsocial-networking (adj)\nsleepwalking\tsmokeproof\tsocial network (n)\nsleetstorm\tsmokescreen\tsocial work\nslideknot\tsmokestack\tsocial worker\nslide rule\tsmolder\tsocio (cf)\nslideshow\tsmoothbore\t    socio-official\nslingshot\tsmooth-tongued (um)\t    socioeconomic\nslipcase\tsmooth-working (um)\t        rest one word\nslipcover\tsnackbar\tsod house\nslipknot\tsnail mail\tsoftball\nslip-on (adj, n)\tsnail-paced\tsoft-boiled (um)\nslip proof (printing)\tsnail's pace\tsoft coal\nslipproof\tsnakebite\tsoftcopy\nslipping\tsnake-bitten (um)\tsoft goods\nslipsheet\tsnakepit\tsofthearted\nslipshod\tsnap-on (adj, n)\tsoft-pedal (v)\nslipstream\tsnapout (adj, n)\tsoft-power (um)\nslip-up (adj, n)\tsnapshot\tsoft sell (n)\nslipway\tsnap-up (um)\tsoft-sell (adj, v)\nslowdown (adj, n)\tsniveled, -ing\tsoft-shelled (um)\nslow-footed (um)\tsnowball\tsoft-soap (nonliteral) (v)\nslowgoing (adj)\tsnowbank\tsoft-soaped\nslow-motion (adj)\tsnowblind\tsoft-spoken (um)\nslow time\tsnow blindness\tsoiree\nslowup (adj, n)\tsnow-blocked (um)\tsolid-propellant (adj)\nslow-witted (um)\tsnowblower\tsolid-state (adj)\nsluice gate\tsnowcapped\tsomebody\nslumdweller\tsnowclad (um)\tsomeday\nslumlord\tsnow cover\tsomehow\nsmall arms (n)\tsnow-covered (um)\tsomeone (anyone)\nsmall-arms (adj)\tsnowdrift\t    some one (distributive)\nsmall-boat (adj)\tsnowfall\tsomeplace (adv)\nsmall business\tsnowflake\tsomething\nsmall businessman\tsnowline\tsometime (adj, adv)\nsmall-caliber (um)\tsnowmelt\tsome time (n)\nsmallpox\tsnow-melting (um)\tsometimes (adv)\nsmall-scale (adj)\tsnowmobile\tsomewhat\nsmalltalk\tsnowpack\tsomewhere\nsmalltown (adj)\tsnowplow\tson-in-law\n\nSpelling and\nCompounding\n\n205\tUNC ASSIFI D",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "slipping\tsnake-bitten (um)",
+        "new": "slipring\tsnake-bitten (um)",
+        "reason": "image shows 'slipring', not 'slipping'"
+      }
+    ],
+    "rejected": [],
+    "unresolved": [
+      "Header text 'UNC ASSIFI D' is partially faded; not altered"
+    ],
+    "usage": {
+      "prompt_tokens": 8109,
+      "completion_tokens": 2724,
+      "total_tokens": 10833,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 513.1865844726562
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

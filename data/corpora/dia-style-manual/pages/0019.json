@@ -1,0 +1,70 @@
+{
+  "pdf_page": 19,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "1. Top-left header: \"UNCI ASS II )\"\n2. Chapter heading: \"CHAPTER I\"\n3. Section heading: \"Avoid Nouns That Stifle Verbs\"\n4. Paragraph under that heading\n5. Example block: \"Weak:\" / \"Strong:\" / \"Weak:\" / \"Strong:\"\n6. Section heading: \"Use Qualifiers Judiciously\"\n7. Paragraph under that heading\n8. Example block: \"Not:\" / \"But:\" / \"Or:\"\n9. Section heading: \"Avoid Cliched Concepts and Jargon\"\n10. First paragraph under that heading\n11. Second paragraph under that heading\n12. Third paragraph under that heading\n13. Section heading: \"Keep Parallel Ideas in Parallel Form\"\n14. First paragraph under that heading\n15. Second paragraph under that heading\n16. Example block: \"Not:\" / \"But:\" / \"Not:\" / \"But:\"\n17. Closing paragraph under that heading\n18. Bottom-left footer: \"UNCI ASS II )\"\n19. Bottom-center page number: \"6\"",
+  "text": "UNCI ASS II )\nCHAPTER I\n\nAvoid Nouns That Stifle Verbs\nStrong writing requires strong verbs, so don't bury verbs inside nouns by attaching -ion, -tion, -ment, -ance, and -ence.\nWeak: Chemical attacks are in violation of the treaty.\nStrong: Chemical attacks violate the treaty.\nWeak: North Korea has made a commitment to resume talks.\nStrong: North Korea has committed to resuming talks.\n\nUse Qualifiers Judiciously\nQualifiers are often necessary for accuracy in intelligence writing, but multiple qualifiers impede clarity. Words that already express a degree of judgment—for instance, imply, indicate, and suggest—should not be combined with qualifiers such as may, likely, and probably.\nNot: The lull in attacks may indicate the rebels are ready to negotiate.\nBut: The lull in attacks indicates the rebels are ready to negotiate.\nOr: The lull in attacks may mean the rebels are ready to negotiate.\n\nAvoid Cliched Concepts and Jargon\nWhen we discuss cliches, we usually think of overused comparisons like \"blind as a bat\" or \"older than dirt\"—phrases most of us know to avoid. However, cliches also can be stale words or phrases that indicate concepts in intelligence writing. Watch out for terms such as \"paradigm\" or \"center of gravity\"; they can be the words you need at times, but overuse can turn them into unhelpful catchphrases.\nAlong similar lines, avoid jargon that is familiar to a particular community but not to your entire audience. If an editor needs a term explained, chances are many other readers will as well.\nAs you choose the terms for your intelligence papers, be sure the concepts are fresh, accurate, and appropriate. Think twice about using a term just because you've seen it in a number of other papers—it may not be the right wording for your product.\n\nKeep Parallel Ideas in Parallel Form\nParallelism is particularly important for headings and bulleted lists. Readers expect headings to be in parallel form. Parallelism is even more important in lists, since their purpose is to emphasize a pattern of organization.\nReaders grasp parallel ideas more quickly when they are in parallel form. Nouns should be parallel with nouns, active verbs with active verbs, infinitive phrases with infinitive phrases, subordinate clauses with subordinate clauses, and so on.\nNot: The general's success has resulted from the allegiance of his troops and how he has treated the civilians in his region to gain their acceptance. [Noun paralleled with clause.]\nBut: The general's success has resulted from the allegiance of his troops and the acceptance of the civilians in his region. [Noun paralleled with noun.]\nNot: As a soldier he had been in Japan, fighting in Vietnam, and following his general to the Middle East. [Verb paralleled with participles.]\nBut: As a soldier he had been in Japan, had fought in Vietnam, and had followed his general to the Middle East. [Verb paralleled with verbs.]\nWhen it will help make the parallelism clear, repeat a preposition, an article, a helping verb, the to of an infinitive, or the introductory word of a long phrase.\n\nUNCI ASS II )\n6",
+  "word_count": 513,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 516,
+      "token_recall": 0.9786821705426356,
+      "token_precision": 0.9844054580896686,
+      "missing_tokens": {
+        "ui": 1,
+        "cl": 1,
+        "once": 1,
+        "erice": 1,
+        "indi": 1,
+        "cate": 1,
+        "tum": 1,
+        "audi": 1,
+        "ljnci": 1,
+        "asslf": 1,
+        "11": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 511,
+      "token_recall": 0.9863013698630136,
+      "token_precision": 0.9824561403508771,
+      "missing_tokens": {
+        "urciass": 1,
+        "assifil": 1,
+        "ence": 1,
+        "indi": 1,
+        "cate": 1,
+        "audi": 1,
+        "lf": 1
+      }
+    }
+  },
+  "embedded_ocr": "UI\\ Cl ASS   II  )\n\n      CHAPTER  I\n\n           Avoid Nouns That Stifle Verbs\n                Strong writing requires strong verbs. so don't bury verbs inside nouns by attaching -ion, -tion, -ment.\n                    -once, and -erice.\n\n                     Weak:     Chemical attacks are in violation of the treaty.\n                        Strong:    Chemical attacks violate the treaty.\n\n                     Weak:    North Korea has made a commitment to resume talks.\n                        Strong:    North Korea has committed to resuming talks.\n\n           Use Qualifiers Judiciously\n                   Qualifiers are often necessary for accuracy in intelligence writing. but multiple qualifiers impede\n                      clarity. Words that already express a degree of judgment-for instance, imply. indicate, and suggest-\n                 should not be combined with qualifiers such as may. likely. and probably.\n                        Not:      The lull in attacks may indicate the rebels are ready to negotiate.\n                        But:      The lull in attacks indicates the rebels are ready to negotiate.\n                       Or:      The lull in attacks may mean the rebels are ready to negotiate.\n\n           Avoid Cliched Concepts and Jargon\n            When we discuss cliches, we usually think of overused comparisons like \"blind as a bat\" or \"older than\n                    dirt\" -  phrases most of us know to avoid. However. cliches also can be stale words or phrases that indi-\n                  cate concepts in intelligence writing. Watch out for terms such as \"paradigm\" or \"center of gravity\"; they\n                 can be the words you need at times. but overuse can tum them into unhelpful catchphrases.\n\n               Along similar lines, avoid jargon that is familiar to a particular community but not to your entire audi-\n                 ence. If an editor needs a term explained, chances are many other readers will as well.\n              As you choose the terms for your intelligence papers, be sure the concepts are fresh. accurate,\n               and appropriate. Think twice about using a term just because you've seen it in a number of other\n                 papers-   it may not be the right wording for your product.\n\n           Keep Parallel Ideas in Parallel Form\n                   Parallelism is particularly important for headings and bulleted lists. Readers expect headings to be\n                     in parallel form. Parallelism is even more important in lists. since their purpose is to emphasize a\n                 pattern of organization.\n\n                Readers grasp parallel ideas more quickly when they are in parallel form. Nouns should be parallel\n                 with nouns, active verbs with active verbs, infinitive phrases with infinitive phrases, subordinate\n                  clauses with subordinate clauses, and so on.\n                        Not:      The general's success has resulted from the allegiance of his troops and how he has\n                                  treated the civilians in his region to gain their acceptance. [Noun paralleled with clause.]\n                         But:      The general's success has resulted from the allegiance of his troops and the acceptance\n                               of the civilians in his region. [Noun paralleled with noun.]\n                        Not:     As a soldier he had been in Japan. fighting in Vietnam, and following his general to the\n                              Middle East. [Verb paralleled with participles.]\n                        But:      As a soldier he had been in Japan, had fought in Vietnam. and had followed his general\n                                 to the Middle East. [Verb paralleled with verbs.]\n            When it will help make the parallelism clear, repeat a preposition, an article, a helping verb. the to of\n                an infinitive. or the introductory word of a long phrase.\n\n\n\n\nlJNCI ASSlf-11  )                                         6",
+  "tesseract_ocr": "URCIASS II)\n\nCHAPTER |\n\nUNCI ASSIFIL >\n\nAvoid Nouns That Stifle Verbs\nStrong writing requires strong verbs, so don't bury verbs inside nouns by attaching -ion, -tion, -ment,\n-ance, and -ence.\n\nWeak: Chemical attacks are in violation of the treaty.\nStrong: Chemical attacks violate the treaty.\n\nWeak: North Korea has made a commitment to resume talks.\nStrong: North Korea has committed to resuming talks.\n\nUse Qualifiers Judiciously\n\nQualifiers are often necessary for accuracy in intelligence writing, but multiple qualifiers impede\nclarity. Words that already express a degree of judgment—for instance, imply, indicate, and suggest—\nshould not be combined with qualifiers such as may, likely, and probably.\n\nNot: The lull in attacks may indicate the rebels are ready to negotiate.\nBut: The lull in attacks indicates the rebels are ready to negotiate.\nOr: The lull in attacks may mean the rebels are ready to negotiate.\n\nAvoid Cliched Concepts and Jargon\n\nWhen we discuss cliches, we usually think of overused comparisons like “blind as a bat\" or “older than\ndirt\"—phrases most of us know to avoid, However, cliches also can be stale words or phrases that indi-\ncate concepts in intelligence writing. Watch out for terms such as “paradigm” or “center of gravity”; they\ncan be the words you need at times, but overuse can turn them into unhelpful catchphrases.\n\nAlong similar lines, avoid jargon that is familiar to a particular community but not to your entire audi-\nence. lf an editor needs a term explained, chances are many other readers will as well.\n\nAs you choose the terms for your intelligence papers, be sure the concepts are fresh, accurate,\nand appropriate. Think twice about using a term just because you've seen it in a number of other\nPapers—it may not be the right wording for your product.\n\nKeep Parallel Ideas in Parallel Form\n\nParallelism is particularly important for headings and bulleted lists. Readers expect headings to be\nin parallel form. Parallelism is even more important in lists, since their purpose is to emphasize a\npattern of organization.\n\nReaders grasp parallel ideas more quickly when they are in parallel form. Nouns should be parallel\nwith nouns, active verbs with active verbs, infinitive phrases with infinitive phrases, subordinate\nclauses with subordinate clauses, and so on.\n\nNot: The general's success has resulted from the allegiance of his troops and how he has\ntreated the civilians in his region to gain their acceptance. [Noun paralleled with clause.]\n\nBut: The general's success has resulted from the allegiance of his troops and the acceptance\nof the civilians in his region. [Noun paralleled with noun.]\n\nNot: As a soldier he had been in Japan, fighting in Vietnam, and following his general to the\nMiddle East. [Verb paralleled with participles.)\n\nBut: As a soldier he had been in Japan, had fought in Vietnam, and had followed his general\n\nto the Middle East. [Verb paralleled with verbs.]\n\nWhen it will help make the parallelism clear, repeat a preposition, an article, a helping verb, the to of\nan infinitive, or the introductory word of a long phrase.",
+  "layout_usage": {
+    "prompt_tokens": 1103,
+    "completion_tokens": 222,
+    "total_tokens": 1325,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "neurons": 54.30000305175781
+  },
+  "transcription_usage": {
+    "prompt_tokens": 1468,
+    "completion_tokens": 654,
+    "total_tokens": 2122,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 104.53962707519531
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 15.26,
+  "ocr_consensus_missing_tokens": {}
+}

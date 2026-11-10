@@ -1,0 +1,94 @@
+{
+  "pdf_page": 91,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with a sidebar on the right side of the lower half. Header at top left, footer at bottom left and page number at bottom center.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 4\n\n• Cubic meters and kilograms are preferred for volume and mass, but liters and metric tons are preferred for fuel capacity and bulk mass (wheat, coal, and others). Bushels, barrels, and barrels per day may be used.\n• Use square meters for floor areas within buildings and for other covered structures, including caves, and small open-air storage areas less than 10,000 square meters. Use hectares for large open storage areas (equal to or greater than 10,000 square meters, since 1 hectare equals 10,000 square meters) and cropland (except for small gardens), forests, etc. Use square kilometers for land areas of large political units (urban areas, districts, provinces, states, countries, etc.), for areas of military operations, and for enclosed bodies of water (unless the body of water is so small, as with a pond, that showing square meters is more appropriate).\n• Use kilotons and megatons for nuclear weapon yields.\n• Weights for standard U.S. bombs usually are given in pounds rather than kilograms—for example, “a 5,000-lb penetrating warhead.”\n• Use degrees (rather than radians) for azimuth, beamwidth, inclination, reentry angle, and other angles for which degrees customarily have been used.\n• For very short distances and very small pressures, use micrometers, not microns.\n• Preferred units for radius, range, speed, and altitude vary depending on the applications:\n– Nautical miles and knots or mach continue to be used for naval and aircraft-related parameters and for radius, range, or distance associated with aircraft and ship operations. Showing metric units in addition is not required but sometimes may be appropriate. If altitudes are associated with distances in nautical miles, those altitudes should be in feet.\n– Use nautical miles for ranges of territorial waters and economic zones at sea.\n– Use meters for wave heights (showing feet in parentheses also may be appropriate).\n– Metric units (kilometers and kilometers per hour) should be used where more appropriate, such as when discussing flight activity originally reported in kilometers, when describing radar scopes and other items calibrated in kilometers, when citing data from foreign documents with distances in kilometers, and when reporting estimates originally calculated in metric units. Showing values in nautical miles in addition to values in kilometers is not required; however, key characteristics—maximum range, maximum speed, and others—should be stated in nautical miles and knots as well as in metric units. Altitude capability should be expressed in meters (rather than kilometers).\n– Use kilometers for ballistic missiles and space-related parameters such as range, apogee, and perigee.\n– Use meters for circular error probable (CEP). CEP is a measure of locational accuracy; it represents the radius of a circle into which half of the projectiles—bombs, missile warheads, bullets, etc.—are expected to impact.\n– Use meters per second for velocity and g for acceleration.\n– Use kilometers and kilometers per hour where statute miles and miles per hour customarily would have been used, such as for highway and rail travel, landline distances, and “roadmap” distances between sites. Use meters for altitude for land-related locations.\n\nMetric and Nonmetric\nTake particular care within a document not to mix metric and nonmetric units unnecessarily so that readers are left with confusing data. For example, in discussions of air-land operations, do not mix nautical mile data for aircraft and kilometers for units and objects on the ground. If you indicate that a target is 500 kilometers from Airbase X and that the combat radius of the fighter-bombers at that base is 300 nautical miles, can the aircraft reach the target without refueling? Because the units of measure are mixed, the answer is not obvious. In such cases, convert all measurements to metric data or provide both metric and nonmetric measurements for the data customarily expressed in nonmetric units.\n\nUNCLASSIFIED\n78",
+  "word_count": 627,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 638,
+      "token_recall": 0.957680250783699,
+      "token_precision": 0.9744816586921851,
+      "missing_tokens": {
+        "i": 3,
+        "0": 2,
+        "uncl": 1,
+        "ass": 1,
+        "if": 1,
+        "metric": 1,
+        "pre": 1,
+        "ferred": 1,
+        "i0": 1,
+        "s": 1,
+        "max": 1,
+        "imum": 1,
+        "mbc": 1,
+        "accu": 1,
+        "racy": 1,
+        "mis": 1,
+        "sile": 1,
+        "mues": 1,
+        "mbced": 1,
+        "non": 1,
+        "eustomarily": 1,
+        "unci": 1,
+        "assiflf": 1,
+        "d": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 635,
+      "token_recall": 0.9700787401574803,
+      "token_precision": 0.9824561403508771,
+      "missing_tokens": {
+        "uncl": 1,
+        "ass": 1,
+        "ie": 1,
+        "unc": 1,
+        "assifif": 1,
+        "id": 1,
+        "metric": 1,
+        "pre": 1,
+        "ferred": 1,
+        "0": 1,
+        "ib": 1,
+        "max": 1,
+        "imum": 1,
+        "accu": 1,
+        "racy": 1,
+        "mis": 1,
+        "sile": 1,
+        "hf": 1,
+        "non": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASS!  If  )\n\n      CHAPTER 4\n\n\n                     • Cubic meters and kilograms are preferred for volume and mass, but liters and metric tons are pre-\n                    ferred for fuel capacity and bulk mass (wheat, coal, and others). Bushels, barrels, and barrels per day\n               may be used.\n                     • Use square meters for floor areas within buildings and for other covered structures, including caves.\n                 and small open-air storage areas less than I 0,000 square meters. Use hectares for large open storage\n                    areas (equal to or greater than I0,000 square meters. since I hectare equals I 0.000 square meters)\n                 and cropland (except for small gardens), forests, etc. Use square kilometers for land areas of large\n                        political units (urban areas. districts, provinces, states, countries, etc.). for areas of military operations.\n                 and for enclosed bodies of water (unless the body of water is so small. as with a pond. that showing\n                   square meters is more appropriate).\n                     • Use kilotons and megatons for nuclear weapon yields.\n                     • Weights for standard U.S. bombs usually are given in pounds rather than kilograms-for example, \"a\n                    S,000-lb penetrating warhead.\"\n                     • Use degrees (rather than radians) for azimuth, beamwidth. inclination, reentry angle, and other angles\n                    for which degrees customarily have been used.\n                     • For very short distances and very small pressures, use micrometers, not microns.\n                     • Preferred units for radius. range. speed, and altitude vary depending on the applications:\n                        -  Nautical miles and knots or mach continue to be used for naval and aircraft-related parameters\n                   and for radius, range. or distance associated with aircraft and ship operations. Showing metric\n                        units in addition Is not required but sometimes may be appropriate. If altitudes are associated with\n                      distances in nautical miles. those altitudes should be in feet.\n                        - Use nautical miles for ranges of territorial waters and economic zones at sea.\n                        - Use meters for wave heights (showing feet in parentheses also may be appropriate).\n                        -  Metric units (kilometers and kilometers per hour) should be used where more appropriate, such\n                      as when discussing flight activity originally reported in kilometers. when describing radar scopes\n                   and other items calibrated in kilometers. when citing data from foreign documents with distances\n                          in kilometers, and when reporting estimates originally calculated in metric units. Showing values in\n                        nautical miles in addition to values in kilometers is not required; however, key characteristics- max-\n                imum range. maximum speed, and others-should be stated in nautical miles and knots as well as in\n                     metric units. Altitude capability should be expressed in meters (rather than kilometers).\n                        -  Use kilometers for ballistic missiles and\n                       space-related parameters such as range.\n                                                                 Metric and Nonmetric                     apogee, and perigee.\n                        - Use meters for circular error probable          Take particular care within a document not to mbc\n                     (CEP). CEP is a measure of locational accu-      metric and nonmetric units unnecessarily so that\n                       racy: it represents the radius of a circle into      readers are left with confusing data. For example,\n                   which half of the projectiles-bombs, mis-        in discussions of air-land operations. do not mix\n                             sile warheads, bullets. etc.-are expected         nautical mile data for aircraft and kilometers for\n                      to impact.                                             units and objects on the ground. If you indicate\n                                                                             that a target is 500 kilometers from Airbase X and                        - Use meters per second for velocity and g\n                                                                             that the combat radius of the fighter-bombers                       for acceleration.\n                                                                               at that base is 300 nautical mUes. can the aircraft                        -  Use kilometers and kilometers per hour\n                                                                       reach the target without refueling? Because the                  where statute miles and miles per hour\n                                                                                  units of measure are mbced. the answer is not                      customarily would have been used, such as\n                                                                          obvious. In such cases. convert all measurements                       for highway and rail travel, landline distances,\n                                                                      to metric data or provide both metric and non-                    and \"roadmap\" distances between sites. Use\n                                                                        metric measurements for the data eustomarily                    meters for altitude for land-related locations.\n                                                                    expressed in nonmetric units.\n\n\n\n\n\nUNCI ASSIFlf D                                         78",
+  "tesseract_ocr": "UNCL ASS! IE >\n\nCHAPTER 4\n\nUNC! ASSIFIF ID\n\n* Cubic meters and kilograms are preferred for volume and mass, but liters and metric tons are pre-\nferred for fuel capacity and bulk mass (wheat, coal, and others). Bushels, barrels, and barrels per day\n\nmay be used.\n\n* Use square meters for floor areas within buildings and for other covered structures, including caves,\nand small open-air storage areas less than |0,000 square meters. Use hectares for large open storage\nareas (equal to or greater than 10,000 square meters, since | hectare equals 10,000 square meters)\nand cropland (except for small gardens), forests, etc. Use square kilometers for land areas of large\npolitical units (urban areas, districts, provinces, states, countries, etc.), for areas of military operations,\nand for enclosed bodies of water (unless the body of water is so small, as with a pond, that showing\n\nsquare meters is more appropriate).\n\n* Use kilotons and megatons for nuclear weapon yields.\n+ Weights for standard U.S. bombs usually are given in pounds rather than kilograms—for example, “a\n\n5,000-ib penetrating warhead.”\n\n¢ Use degrees (rather than radians) for azimuth, beamwidth, inclination, reentry angle, and other angles\n\nfor which degrees customarily have been used.\n\n¢ For very short distances and very small pressures, use micrometers, not microns.\n* Preferred units for radius, range, speed, and altitude vary depending on the applications:\n\n~ Nautical miles and knots or mach continue to be used for naval and aircraft-related parameters\nand for radius, range, or distance associated with aircraft and ship operations. Showing metric\nunits in addition is not required but sometimes may be appropriate. If altitudes are associated with\ndistances in nautical miles, those altitudes should be in feet.\n\n~ Use nautical miles for ranges of territorial waters and economic zones at sea.\n\n— Use meters for wave heights (showing feet in parentheses also may be appropriate).\n\nMetric units (kilometers and kilometers per hour) should be used where more appropriate, such\n\nas when discussing flight activity originally reported in kilometers, when describing radar scopes\nand other items calibrated in kilometers, when citing data from foreign documents with distances\n\nin kilometers, and when reporting estimates originally calculated in metric units. Showing values in\nnautical miles in addition to values in kilometers is not required, however, key characteristics—max-\nimum range, maximum speed, and others—should be stated in nautical miles and knots as well as in\n\nmetric units. Altitude capability should be expressed in meters (rather than kilometers).\n\n— Use kilometers for ballistic missiles and\nspace-related parameters such as range,\napogee, and perigee.\n\n~ Use meters for circular error probable\n(CEP). CEP is a measure of locational accu-\nracy; it represents the radius of a circle into\nwhich half of the projectiles—bombs, mis-\nsile warheads, bullets, etc.—are expected\nto impact.\n\n~ Use meters per second for velocity and g\nfor acceleration.\n\n— Use kilometers and kilometers per hour\nwhere statute miles and miles per hour\ncustomarily would have been used, such as\nfor highway and rail travel, landline distances,\nand “roadmap” distances between sites. Use\nmeters for altitude for land-related locations.\n\nMetric and Nonmetric\n\nTake particular care within a document not to mix\nmetric and nonmetric units unnecessarily so that\nreaders are left with confusing data. For example,\nin discussions of air-land operations, do not mix\nnautical mile data for aircraft and kilometers for\nunits and objects on the ground. Hf you indicate\nthat a target is 500 kilometers from Airbase X and\nthat the combat radius of the fighter-bombers\nat that base is 300 nautical miles, can the aircraft\nreach the target without refueling? Because the\nunits of measure are mixed, the answer is not\nobvious. In such cases, convert all measurements\nto metric data or provide both metric and non-\nmetric measurements for the data customarily\nexpressed in nonmetric units.\n\n78",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2196,
+    "total_tokens": 5523,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 325.16839599609375
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 19.05,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    91,
+    92,
+    93
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

@@ -1,0 +1,29 @@
+1/237 | PDF page 4: cached
+2/237 | PDF page 5: 13 words; 5.2s; flags=[]
+3/237 | PDF page 3: 65 words; 6.02s; flags=[]
+4/237 | PDF page 6: 246 words; 6.11s; flags=[]
+5/237 | PDF page 1: 253 words; 7.76s; flags=[]
+6/237 | PDF page 2: 329 words; 8.67s; flags=[]
+7/237 | PDF page 7: 188 words; 8.11s; flags=['tesseract_disagreement']
+8/237 | PDF page 13: 2 words; 9.25s; flags=['illegible_text']
+9/237 | PDF page 10: 148 words; 15.08s; flags=['tesseract_disagreement']
+ERROR page 12: Workers AI returned HTTP 429: {"errors":[{"message":"AiError: AiError: rate limiting: inference request per min rate reached (4777a562-9d44-4fec-a92a-d889b8a71cc7)","code":3021}],"success":false,"result":{},"messages":[]}
+11/237 | PDF page 16: cached
+12/237 | PDF page 14: 9 words; 7.03s; flags=[]
+13/237 | PDF page 18: cached
+ERROR page 9: Workers AI returned HTTP 429: {"errors":[{"message":"AiError: AiError: rate limiting: inference request per min rate reached (b53b1e82-4da4-4d6a-a76a-55504961603f)","code":3021}],"success":false,"result":{},"messages":[]}
+ERROR page 8: Workers AI returned HTTP 429: {"errors":[{"message":"AiError: AiError: rate limiting: inference request per min rate reached (19fa4aef-9fb7-494e-85ea-e973cf355f58)","code":3021}],"success":false,"result":{},"messages":[]}
+ERROR page 11: Workers AI returned HTTP 429: {"errors":[{"message":"AiError: AiError: rate limiting: inference request per min rate reached (10706458-0ffa-4f2b-b78c-c45fca81a99a)","code":3021}],"success":false,"result":{},"messages":[]}
+17/237 | PDF page 17: 553 words; 12.53s; flags=[]
+ERROR page 15: Workers AI returned HTTP 429: {"errors":[{"message":"AiError: AiError: rate limiting: inference request per min rate reached (79a58f37-8f67-4e33-b50e-e88b0b55877f)","code":3021}],"success":false,"result":{},"messages":[]}
+19/237 | PDF page 19: 513 words; 15.26s; flags=[]
+ERROR page 21: Workers AI returned HTTP 429: {"errors":[{"message":"AiError: AiError: rate limiting: inference request per min rate reached (a473eb32-e58c-4c11-9ab7-0dd35546fc8e)","code":3021}],"success":false,"result":{},"messages":[]}
+ERROR page 20: Workers AI returned HTTP 429: {"errors":[{"message":"AiError: AiError: rate limiting: inference request per min rate reached (dd694fd0-686a-41d6-bbac-8858b7151244)","code":3021}],"success":false,"result":{},"messages":[]}
+ERROR page 22: Workers AI returned HTTP 429: {"errors":[{"message":"AiError: AiError: rate limiting: inference request per min rate reached (a5ca9822-2aa4-4d36-86b2-171366e5acec)","code":3021}],"success":false,"result":{},"messages":[]}
+23/237 | PDF page 23: 102 words; 12.13s; flags=['illegible_text']
+ERROR page 24: Workers AI returned HTTP 429: {"errors":[{"message":"AiError: AiError: rate limiting: inference request per min rate reached (dda196cf-def9-4084-bd43-57da3f4ddc76)","code":3021}],"success":false,"result":{},"messages":[]}
+25/237 | PDF page 27: 428 words; 15.8s; flags=[]
+ERROR page 28: Workers AI returned HTTP 429: {"errors":[{"message":"AiError: AiError: rate limiting: inference request per min rate reached (2fc94515-0a11-4f6b-8db7-2ef398bd6c1d)","code":3021}],"success":false,"result":{},"messages":[]}
+ERROR page 26: Workers AI returned HTTP 429: {"errors":[{"message":"AiError: AiError: rate limiting: inference request per min rate reached (bf87fff8-bd53-4911-b405-7c45be4a382e)","code":3021}],"success":false,"result":{},"messages":[]}
+ERROR page 25: Workers AI returned HTTP 429: {"errors":[{"message":"AiError: AiError: rate limiting: inference request per min rate reached (50dc8f0f-6bd9-411b-997f-05e3bc9901aa)","code":3021}],"success":false,"result":{},"messages":[]}
+29/237 | PDF page 29: 436 words; 14.99s; flags=[]

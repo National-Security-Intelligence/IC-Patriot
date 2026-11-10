@@ -1,0 +1,149 @@
+{
+  "pdf_page": 182,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Header; left column top to bottom; middle column top to bottom; right column top to bottom; side tab and footer.",
+  "text": "UNC ASSIFIED\n\nclaymore\nclaypit\nclayworks\nclean-cut (um)\ncleanhanded\ncleanout (adj, n)\nclean room\nclean-shaved (um)\nclean-smelling (um)\ncleanup (adj, n)\nclean up (v)\nclear-cut (distinct)\nclearcut (forestry) (n, v)\nclear-eyed (um)\nclearheaded\nclearinghouse\nclear-sighted (um)\nclearup (n)\nclear up (v)\nclew (nautical)\n  clue (other)\ncliche\ncliffdweller\ncliff-dwelling (um)\ncliffhanger\ncliffside\nclifftop\nclip art\ncloak-and-dagger (adj, n)\nclockface\nclockwatcher\nclockwise\nclose air support\nclose-connected (um)\nclose-cut (um)\nclosed-circuit (adj)\nclosed-door (um)\nclosedown (n)\nclosed shop\nclosefisted\nclose-hold (adj)\nclose-in (um)\nclose-knit\ncloseminded\nclosemouthed\ncloseout (adj, n)\nclose out (v)\nclose-quarters (um)\ncloseup (n, um)\nclose up (v)\ncloth-backed (um)\nclotheshorse\n\nclothesline\nclothespin\ncloudbase\ncloudburst\ncloudcap\ncloud-hidden (um)\ncloverleaf\ncloud cover\ncloud-covered (um)\nclubfoot\nclub-shaped (um)\nco (pref)\n  coauthor\n  cochair\n  cohost\n  co-op\n  cooperate\n  co-opt\n  co-optation\n  co-orbital\n  co-owner\n  coproduction\n  rest one word\ncoal-black (um)\ncoalboat\ncoal car\ncoalfield\ncoal-fired (um)\ncoal gas\ncoalition (generic)\n  Coalition (specific\n    U.S.-led alliance)\ncoal-laden (um)\ncoal loader\ncoal mine\ncoal miner\ncoal-mining (um)\ncoalpit\ncoal-slurry (um)\ncoast guard\ncoastline\ncoastside\ncoathanger\ncoatrack\ncoattails\ncobweb\ncoca grower\ncoca-growing (um)\ncocaine\ncockeyed\ncockfight\ncockpit\n\ncocksure\ncock-tailed (um)\ncoconut\ncodename\ncodenamed\ncodeword\ncoffeebreak\ncoffee-colored (um)\ncoffeegrower\ncoffee-growing (um)\ncoffeehouse\ncoffeepot\ncofferdam\ncogwheel\ncoin-operated (um)\ncoke oven\ncoldblooded\ncoldbloodedness\ncold-chisel (v)\ncoldcuts\ncold-flow (v)\ncold-forge (v)\ncold-hammer (v)\ncold-hammered (um)\ncoldpack\ncold-press (v)\ncold-roll (v)\ncold-rolled (um)\ncold-shoulder (v)\nCold War\ncold-work (v)\ncoli (cf)\n  all one word\ncollarbone\ncollateral\ncolocated\ncolo (cf)\n  all one word\ncolorblind\ncolorblindness\ncolor-code (v)\ncolorfast\ncombatant\ncombat arms\ncombat-capable (um)\ncombated, -ing\ncombat-ready (um)\ncombat support (adj, n)\ncombined-arms (adj)\ncomeback (adj, n)\ncome-between (n)\ncomedown (n)\n\nSpelling and\nCompounding\n\n169\nUNC ASSIFIED",
+  "word_count": 320,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 323,
+      "token_recall": 0.9009287925696594,
+      "token_precision": 0.909375,
+      "missing_tokens": {
+        "dose": 7,
+        "j": 2,
+        "dear": 2,
+        "cold": 2,
+        "coal": 2,
+        "al": 2,
+        "assif": 1,
+        "if": 1,
+        "dean": 1,
+        "dub": 1,
+        "dew": 1,
+        "cuts": 1,
+        "diffdweller": 1,
+        "boat": 1,
+        "pack": 1,
+        "difftop": 1,
+        "dosed": 1,
+        "pit": 1,
+        "coastguard": 1,
+        "coasdine": 1,
+        "assifi": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 316,
+      "token_recall": 0.9873417721518988,
+      "token_precision": 0.975,
+      "missing_tokens": {
+        "dlifftop": 1,
+        "assifie": 1,
+        "assifi": 1,
+        "d": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIF If J\n\n\n\nclaymore                           clothesline                      cocksure\nclaypit                            clothespin                         cock-tailed (um)\nclayworks                       cloudbase                     coconut\nclean-cut (um)                    cloudburst                   codename\ncleanhanded                     cloudcap                    codenamed\ncleanout (adj, n)                  cloud-hidden (um)             codeword\nclean room                         cloverleaf                       coffeebreak\ndean-shaved (um)                cloud cover                      coffee-colored (um)\nclean-smelling (um)               cloud-covered (um)              coffeegrower\ncleanup (adj, n)                    clubfoot                         coffee-growing (um)\nclean up (v)                    dub-shaped (um)                coffeehouse\nclear-cut (distinct)              co (pref)                        coffeepot\nclearcut (forestry) (n, v)            coauthor                      cofferdam\nclear-eyed (um)                     cochair                      cogwheel\nclearheaded                      cohost                        coin-operated (um)\nclearinghouse                    co-op                       coke oven\ndear-sighted (um)                 cooperate                    coldblooded\nclearup (n)                       co-opt                       coldbloodedness\ndear up (v)                        co-optation                      cold-chisel (v)\ndew (nautical)                       co-orbital                       cold cuts\n  clue (other)                   co-owner                       cold-flow (v)\ncliche                            coproduction                   cold-forge (v)\ndiffdweller                               rest one word                 cold-hammer (v)\ncliff-dwelling (um)                  coal-black (um)                cold-hammered (um)\ncliffhanger                          coal boat                         cold pack\ncliffside                             coal car                          cold-press (v)\ndifftop                               coalfield                             cold-roll (v)\nclip art                              coal-fired (um)                     cold-rolled (um)\ncloak-and-dagger (adj, n)           coal gas                          cold-shoulder (v)\nclockface                            coalition (generic)              Cold War\nclockwatcher                       Coalition (specific             cold-work (v)\nclockwise                              U.S.-led alliance)                 coli (cf)\nclose air support                  coal-laden (um)                      al/one word\ndose-connected (um)              coal loader                       collarbone\ndose-cut (um)                      coal mine                            collateral\nclosed-circuit (adj)                 coal miner                       colocated\ndosed-door (um)                 coal-mining (um)                 colo (cf)\nclosedown (n)                      coal pit                               al/one word\nclosed shop                        coal-slurry (um)                   colorblind\nclosefisted                      coastguard                       colorblindness\ndose-hold (adj)                  coasdine                        color-code (v)\nclose-in (um)                      coastside                          colorfast\ndose-knit                       coathanger                    combatant\ncloseminded                     coatrack                     combat arms\nclosemouthed                       coattails                        combat-capable (um)\ncloseout (adj. n)               cobweb                       combated. -ing\ndose out (v)                    coca grower                    combat-ready (um)\ndose-quarters (um)              coca-growing (um)             combat support (adj, n)\ncloseup (n, um)                   cocaine                       combined-arms (adj)\ndose up (v)                     cockeyed                    comeback (adj, n)\ncloth-backed {um)                 cockfight                     come-between (n)\nclotheshorse                      cockpit                    comedown (n)\n\n\n\n                                        169                              UNC ASSIFI  J",
+  "tesseract_ocr": "claymore\nclaypit\nclayworks\nclean-cut (um)\ncleanhanded\ncleanout (adj, n)\nclean room\nclean-shaved (um)\nclean-smelling (um)\ncleanup (adj, n)\nclean up (v)\nclear-cut (distinct)\nclearcut (forestry) (n, v)\nclear-eyed (um)\nclearheaded\nclearinghouse\nclear-sighted (um)\nclearup (n)\nclear up (v)\nclew (nautical)\nclue (other)\ncliche\ncliffdweller\ncliff-dwelling (um)\ncliffhanger\ncliffside\ndlifftop\nclip art\ncloak-and-dagger (adj, n)\nclockface\nclockwatcher\nclockwise\nclose air support\nclose-connected (um)\nclose-cut (um)\nclosed-circuit (adj)\nclosed-door (um)\nclosedown (n)\nclosed shop\nclosefisted\nclose-hold (adj)\nclose-in (um)\nclose-knit\ncloseminded\nclosemouthed\ncloseout (adj, n)\nclose out (v)\nclose-quarters (um)\ncloseup (n, um)\nclose up (v)\ncloth-backed (um)\nclotheshorse\n\nclothesline\n\nclothespin\n\ncloudbase\n\ncloudburst\n\ncloudcap\n\ncloud-hidden (um)\n\ncloverleaf\n\ncloud cover\n\ncloud-covered (um)\n\nclubfoot\n\nclub-shaped (um)\n\nco (pref)\ncoauthor\ncochair\ncohost\nco-op\ncooperate\nco-opt\nco-optation\nco-orbital\nco-owner\ncoproduction\nrest one word\n\ncoal-black (um)\n\ncoalboat\n\ncoal car\n\ncoalfield\n\ncoal-fired (um)\n\ncoal gas\n\ncoalition (generic)\nCoalition (specific\n\nU.S.-led alliance)\n\ncoal-laden (um)\n\ncoal loader\n\ncoal mine\n\ncoal miner\n\ncoal-mining (um)\n\ncoalpit\n\ncoal-slurry (um)\n\ncoast guard\n\ncoastline\n\ncoastside\n\ncoathanger\n\ncoatrack\n\ncoattails\n\ncobweb\n\ncoca grower\n\ncoca-growing (um)\n\ncocaine\n\ncockeyed\n\n169\n\ncocksure\ncock-tailed (um)\ncoconut\ncodename\ncodenamed\ncodeword\ncoffeebreak\ncoffee-colored (um)\ncoffeegrower\ncoffee-growing (um)\ncoffeehouse\ncoffeepot\ncofferdam\ncogwheel\ncoin-operated (um)\ncoke oven\ncoldblooded\ncoldbloodedness\ncold-chisel (v)\ncoldcuts\ncold-flow (v)\ncold-forge (v)\ncold-hammer (v)\ncold-hammered (um)\ncoldpack\ncold-press (v)\ncold-roll (v)\ncold-rolled (um)\ncold-shoulder (v)\nCold War\ncold-work (v)\ncoli (cf)\n\nall one word\ncollarbone\ncollateral\ncolocated\ncolo (cf)\n\nall one word\ncolorblind\ncolorblindness\ncolor-code (v)\ncolorfast\ncombatant\ncombat arms\ncombat-capable (um)\ncombated, -ing\ncombat-ready (um)\ncombat support (adj, n)\ncombined-arms (adj)\ncomeback (adj, n)\ncome-between (n)\ncomedown (n)\n\nUNC ASSIFIE >\n\nUNC ASSIFI' D>",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 2336,
+    "completion_tokens": 1652,
+    "total_tokens": 3988,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 237.08509826660156
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 16.17,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    182,
+    183
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNC ASSIFIED\n\nclaymore\tclothesline\tcocksure\nclaypit\tclothespin\tcock-tailed (um)\nclayworks\tcloudbase\tcoconut\nclean-cut (um)\tcloudburst\tcodename\ncleanhanded\tcloudcap\tcodenamed\ncleanout (adj, n)\tcloud-hidden (um)\tcodeword\nclean room\tcloverleaf\tcoffeebreak\nclean-shaved (um)\tcloud cover\tcoffee-colored (um)\nclean-smelling (um)\tcloud-covered (um)\tcoffeegrower\ncleanup (adj, n)\tclubfoot\tcoffee-growing (um)\nclean up (v)\tclub-shaped (um)\tcoffeehouse\nclear-cut (distinct)\tco (pref)\tcoffeepot\nclearcut (forestry) (n, v)\tcoauthor\tcofferdam\nclear-eyed (um)\tcochair\tcogwheel\nclearheaded\tcohost\tcoin-operated (um)\nclearinghouse\tco-op\tcoke oven\nclear-sighted (um)\tcooperate\tcoldblooded\nclearup (n)\tco-opt\tcoldbloodedness\nclear up (v)\tco-optation\tcold-chisel (v)\nclew (nautical)\tco-orbital\tcoldcuts\n  clue (other)\tco-owner\tcold-flow (v)\ncliche\tcoproduction\tcold-forge (v)\ncliffdweller\trest one word\tcold-hammer (v)\ncliff-dwelling (um)\tcoal-black (um)\tcold-hammered (um)\ncliffhanger\tcoalboat\tcoldpack\ncliffside\tcoal car\tcold-press (v)\nclifftop\tcoalfield\tcold-roll (v)\nclip art\tcoal-fired (um)\tcold-rolled (um)\ncloak-and-dagger (adj, n)\tcoal gas\tcold-shoulder (v)\nclockface\tcoalition (generic)\tCold War\nclockwatcher\t  Coalition (specific\tcold-work (v)\nclockwise\t  U.S.-led alliance)\tcoli (cf)\nclose air support\tcoal-laden (um)\t  all one word\nclose-connected (um)\tcoal loader\tcollarbone\nclose-cut (um)\tcoal mine\tcollateral\nclosed-circuit (adj)\tcoal miner\tcolocated\nclosed-door (um)\tcoal-mining (um)\tcolo (cf)\nclosedown (n)\tcoalpit\t  all one word\nclosed shop\tcoal-slurry (um)\tcolorblind\nclosefisted\tcoast guard\tcolorblindness\nclose-hold (adj)\tcoastline\tcolor-code (v)\nclose-in (um)\tcoastside\tcolorfast\nclose-knit\tcoathanger\tcombatant\ncloseminded\tcoattrack\tcombat arms\nclosemouthed\tcoattails\tcombat-capable (um)\ncloseout (adj, n)\tcobweb\tcombated, -ing\nclose out (v)\tcoca grower\tcombat-ready (um)\nclose-quarters (um)\tcoca-growing (um)\tcombat support (adj, n)\ncloseup (n, um)\tcocaine\tcombined-arms (adj)\nclose up (v)\tcockeyed\tcomeback (adj, n)\ncloth-backed (um)\tcockfight\tcome-between (n)\nclotheshorse\tcockpit\tcomedown (n)\n\nSpelling and\nCompounding\n\n169\nUNC ASSIFIED",
+  "before_column_repair_text": "UNC ASSIFIED\n\nclaymore\tclothesline\tcocksure\nclaypit\tclothespin\tcock-tailed (um)\nclayworks\tcloudbase\tcoconut\nclean-cut (um)\tcloudburst\tcodename\ncleanhanded\tcloudcap\tcodenamed\ncleanout (adj, n)\tcloud-hidden (um)\tcodeword\nclean room\tcloverleaf\tcoffeebreak\nclean-shaved (um)\tcloud cover\tcoffee-colored (um)\nclean-smelling (um)\tcloud-covered (um)\tcoffeegrower\ncleanup (adj, n)\tclubfoot\tcoffee-growing (um)\nclean up (v)\tclub-shaped (um)\tcoffeehouse\nclear-cut (distinct)\tco (pref)\tcoffeepot\nclearcut (forestry) (n, v)\tcoauthor\tcofferdam\nclear-eyed (um)\tcochair\tcogwheel\nclearheaded\tcohost\tcoin-operated (um)\nclearinghouse\tco-op\tcoke oven\nclear-sighted (um)\tcooperate\tcoldblooded\nclearup (n)\tco-opt\tcoldbloodedness\nclear up (v)\tco-optation\tcold-chisel (v)\nclew (nautical)\tco-orbital\tcoldcuts\n  clue (other)\tco-owner\tcold-flow (v)\ncliche\tcoproduction\tcold-forge (v)\ncliffdweller\trest one word\tcold-hammer (v)\ncliff-dwelling (um)\tcoal-black (um)\tcold-hammered (um)\ncliffhanger\tcoalboat\tcoldpack\ncliffside\tcoal car\tcold-press (v)\nclifftop\tcoalfield\tcold-roll (v)\nclip art\tcoal-fired (um)\tcold-rolled (um)\ncloak-and-dagger (adj, n)\tcoal gas\tcold-shoulder (v)\nclockface\tcoalition (generic)\tCold War\nclockwatcher\t  Coalition (specific\tcold-work (v)\nclockwise\t  U.S.-led alliance)\tcoli (cf)\nclose air support\tcoal-laden (um)\t  all one word\nclose-connected (um)\tcoal loader\tcollarbone\nclose-cut (um)\tcoal mine\tcollateral\nclosed-circuit (adj)\tcoal miner\tcolocated\nclosed-door (um)\tcoal-mining (um)\tcolo (cf)\nclosedown (n)\tcoalpit\t  all one word\nclosed shop\tcoal-slurry (um)\tcolorblind\nclosefisted\tcoast guard\tcolorblindness\nclose-hold (adj)\tcoastline\tcolor-code (v)\nclose-in (um)\tcoastside\tcolorfast\nclose-knit\tcoathanger\tcombatant\ncloseminded\tcoattrack\tcombat arms\nclosemouthed\tcoattails\tcombat-capable (um)\ncloseout (adj, n)\tcobweb\tcombated, -ing\nclose out (v)\tcoca grower\tcombat-ready (um)\nclose-quarters (um)\tcoca-growing (um)\tcombat support (adj, n)\ncloseup (n, um)\tcocaine\tcombined-arms (adj)\nclose up (v)\tcockeyed\tcomeback (adj, n)\ncloth-backed (um)\tcockfight\tcome-between (n)\nclotheshorse\tcockpit\tcomedown (n)\n\nSpelling and\nCompounding\n\n169\nUNC ASSIFIED",
+  "column_repair": {
+    "method": "three_independent_image_crops",
+    "columns": [
+      {
+        "column": 1,
+        "text": "claymore\nclaypit\nclayworks\nclean-cut (um)\ncleanhanded\ncleanout (adj, n)\nclean room\nclean-shaved (um)\nclean-smelling (um)\ncleanup (adj, n)\nclean up (v)\nclear-cut (distinct)\nclearcut (forestry) (n, v)\nclear-eyed (um)\nclearheaded\nclearinghouse\nclear-sighted (um)\nclearup (n)\nclear up (v)\nclew (nautical)\n  clue (other)\ncliche\ncliffdweller\ncliff-dwelling (um)\ncliffhanger\ncliffside\nclifftop\nclip art\ncloak-and-dagger (adj, n)\nclockface\nclockwatcher\nclockwise\nclose air support\nclose-connected (um)\nclose-cut (um)\nclosed-circuit (adj)\nclosed-door (um)\nclosedown (n)\nclosed shop\nclosefisted\nclose-hold (adj)\nclose-in (um)\nclose-knit\ncloseminded\nclosemouthed\ncloseout (adj, n)\nclose out (v)\nclose-quarters (um)\ncloseup (n, um)\nclose up (v)\ncloth-backed (um)\nclotheshorse"
+      },
+      {
+        "column": 2,
+        "text": "clothesline\nclothespin\ncloudbase\ncloudburst\ncloudcap\ncloud-hidden (um)\ncloverleaf\ncloud cover\ncloud-covered (um)\nclubfoot\nclub-shaped (um)\nco (pref)\n  coauthor\n  cochair\n  cohost\n  co-op\n  cooperate\n  co-opt\n  co-optation\n  co-orbital\n  co-owner\n  coproduction\n  rest one word\ncoal-black (um)\ncoalboat\ncoal car\ncoalfield\ncoal-fired (um)\ncoal gas\ncoalition (generic)\n  Coalition (specific\n    U.S.-led alliance)\ncoal-laden (um)\ncoal loader\ncoal mine\ncoal miner\ncoal-mining (um)\ncoalpit\ncoal-slurry (um)\ncoast guard\ncoastline\ncoastside\ncoathanger\ncoattrack\ncoattails\ncobweb\ncoca grower\ncoca-growing (um)\ncocaine\ncockeyed\ncockfight\ncockpit"
+      },
+      {
+        "column": 3,
+        "text": "cocksure\ncock-tailed (um)\ncoconut\ncodename\ncodenamed\ncodeword\ncoffeebreak\ncoffee-colored (um)\ncoffeegrower\ncoffee-growing (um)\ncoffeehouse\ncoffeepot\ncofferdam\ncogwheel\ncoin-operated (um)\ncoke oven\ncoldblooded\ncoldbloodedness\ncold-chisel (v)\ncoldcuts\ncold-flow (v)\ncold-forge (v)\ncold-hammer (v)\ncold-hammered (um)\ncoldpack\ncold-press (v)\ncold-roll (v)\ncold-rolled (um)\ncold-shoulder (v)\nCold War\ncold-work (v)\ncoli (cf)\n  all one word\ncollarbone\ncollateral\ncolocated\ncolo (cf)\n  all one word\ncolorblind\ncolorblindness\ncolor-code (v)\ncolorfast\ncombatant\ncombat arms\ncombat-capable (um)\ncombated, -ing\ncombat-ready (um)\ncombat support (adj, n)\ncombined-arms (adj)\ncomeback (adj, n)\ncome-between (n)\ncomedown (n)"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2809,
+      "completion_tokens": 823,
+      "total_tokens": 3632,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "neurons": 166.3909149169922
+    },
+    "finish_reason": "stop",
+    "crop_boxes": [
+      [
+        108,
+        85,
+        248,
+        700
+      ],
+      [
+        248,
+        85,
+        378,
+        700
+      ],
+      [
+        378,
+        85,
+        562,
+        700
+      ]
+    ]
+  },
+  "before_proofread_text": "UNC ASSIFIED\n\nclaymore\nclaypit\nclayworks\nclean-cut (um)\ncleanhanded\ncleanout (adj, n)\nclean room\nclean-shaved (um)\nclean-smelling (um)\ncleanup (adj, n)\nclean up (v)\nclear-cut (distinct)\nclearcut (forestry) (n, v)\nclear-eyed (um)\nclearheaded\nclearinghouse\nclear-sighted (um)\nclearup (n)\nclear up (v)\nclew (nautical)\n  clue (other)\ncliche\ncliffdweller\ncliff-dwelling (um)\ncliffhanger\ncliffside\nclifftop\nclip art\ncloak-and-dagger (adj, n)\nclockface\nclockwatcher\nclockwise\nclose air support\nclose-connected (um)\nclose-cut (um)\nclosed-circuit (adj)\nclosed-door (um)\nclosedown (n)\nclosed shop\nclosefisted\nclose-hold (adj)\nclose-in (um)\nclose-knit\ncloseminded\nclosemouthed\ncloseout (adj, n)\nclose out (v)\nclose-quarters (um)\ncloseup (n, um)\nclose up (v)\ncloth-backed (um)\nclotheshorse\n\nclothesline\nclothespin\ncloudbase\ncloudburst\ncloudcap\ncloud-hidden (um)\ncloverleaf\ncloud cover\ncloud-covered (um)\nclubfoot\nclub-shaped (um)\nco (pref)\n  coauthor\n  cochair\n  cohost\n  co-op\n  cooperate\n  co-opt\n  co-optation\n  co-orbital\n  co-owner\n  coproduction\n  rest one word\ncoal-black (um)\ncoalboat\ncoal car\ncoalfield\ncoal-fired (um)\ncoal gas\ncoalition (generic)\n  Coalition (specific\n    U.S.-led alliance)\ncoal-laden (um)\ncoal loader\ncoal mine\ncoal miner\ncoal-mining (um)\ncoalpit\ncoal-slurry (um)\ncoast guard\ncoastline\ncoastside\ncoathanger\ncoattrack\ncoattails\ncobweb\ncoca grower\ncoca-growing (um)\ncocaine\ncockeyed\ncockfight\ncockpit\n\ncocksure\ncock-tailed (um)\ncoconut\ncodename\ncodenamed\ncodeword\ncoffeebreak\ncoffee-colored (um)\ncoffeegrower\ncoffee-growing (um)\ncoffeehouse\ncoffeepot\ncofferdam\ncogwheel\ncoin-operated (um)\ncoke oven\ncoldblooded\ncoldbloodedness\ncold-chisel (v)\ncoldcuts\ncold-flow (v)\ncold-forge (v)\ncold-hammer (v)\ncold-hammered (um)\ncoldpack\ncold-press (v)\ncold-roll (v)\ncold-rolled (um)\ncold-shoulder (v)\nCold War\ncold-work (v)\ncoli (cf)\n  all one word\ncollarbone\ncollateral\ncolocated\ncolo (cf)\n  all one word\ncolorblind\ncolorblindness\ncolor-code (v)\ncolorfast\ncombatant\ncombat arms\ncombat-capable (um)\ncombated, -ing\ncombat-ready (um)\ncombat support (adj, n)\ncombined-arms (adj)\ncomeback (adj, n)\ncome-between (n)\ncomedown (n)\n\nSpelling and\nCompounding\n\n169\nUNC ASSIFIED",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "coattrack",
+        "new": "coatrack",
+        "reason": "Image shows 'coatrack'."
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 7954,
+      "completion_tokens": 212,
+      "total_tokens": 8166,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "neurons": 233.21237182617188
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

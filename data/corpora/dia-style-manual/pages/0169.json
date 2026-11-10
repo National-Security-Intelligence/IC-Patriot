@@ -1,0 +1,80 @@
+{
+  "pdf_page": 169,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with header, section headings, indented example lists, and a shaded sidebar box near the bottom.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 7\n\nProper Nouns\nDo not use a hyphen or en-dash in a compound proper noun or capitalized coined name used as a unit modifier (unless the basic noun form includes a hyphen or en-dash).\n\nCold War tension\tbut\tSpanish-American heritage\nLatin American states\t\tFrench-English descent\nIraqi Army operations\t\tFranco-Prussian War\nWorld War II period\t\tNorth American–South American sphere\n\nQuotation Marks\nDo not use hyphens in a unit modifier enclosed in quotation marks unless the modifier normally is hyphenated, and do not use quotation marks in lieu of hyphens.\n\n\ta \"spare the rod\" approach to parenthood\n\tthe \"one-man woman\" plots of many operas\n\tbut\ta right-to-work law\n\nChemical Terms\nDo not use a hyphen in a unit modifier composed of chemical terms.\n\n\tcarbon monoxide poisoning\t\tmethyl bromide solution\n\nLetter or Number Elements\nExcept in established military equipment designators, do not use a hyphen in a unit modifier with a letter or numeral as its second element.\n\n\tAnnex B maps\tbut\tAn-22 transport\n\tArticle III provisions\t\tMiG-29 fighter\n\tMod 3 missile\t\tT-80 tank\n\tNumber 2 fuel oil\n\nCommon Basic Elements\nWhen two or more hyphenated compounds in a series have a common basic element and this element is omitted in all but the last or first term, retain the hyphens.\n\n\t2- or 3-year period\tbut\tmid- and late 1990s but mid-to-late 1990s\n\t8-, 10-, and 16-km segments\t\tearly or mid-1990s but early-to-mid 1990s\n\tground- and air-launched missiles\n\tU.S.-owned and -operated companies\n\tlow- to high-altitude coverage\n\tmedium- to long-range missiles\n\nSuspending Hyphens\nWhen two or more solid compounds in a series have a common basic element and this element is omitted in all but the last or first term, use a suspending hyphen with the incomplete forms.\n\tfirst- and secondhand access\n\tlow- and midlevel operatives\n\tpostearthquake and –tsunami operations\n\tbut\n\toil and gas fields or oilfields and gasfields (not oil and gasfields)\n\nUNCLASSIFIED\t\t156",
+  "word_count": 337,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 345,
+      "token_recall": 0.9449275362318841,
+      "token_precision": 0.9673590504451038,
+      "missing_tokens": {
+        "uncl": 2,
+        "i": 2,
+        "assi": 1,
+        "if": 1,
+        "ill": 1,
+        "ele": 1,
+        "ment": 1,
+        "0": 1,
+        "990s": 1,
+        "omit": 1,
+        "ted": 1,
+        "mt": 1,
+        "tenn": 1,
+        "fonns": 1,
+        "arst": 1,
+        "assif": 1,
+        "lf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 341,
+      "token_recall": 0.9648093841642229,
+      "token_precision": 0.9762611275964391,
+      "missing_tokens": {
+        "unclass": 1,
+        "if": 1,
+        "unci": 1,
+        "assifif": 1,
+        "untess": 1,
+        "worid": 1,
+        "il": 1,
+        "ill": 1,
+        "ele": 1,
+        "ment": 1,
+        "omit": 1,
+        "ted": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCL ASSI  If  )\n\n      CHAPTER 7\n\n\n                Proper Nouns\n            Do not use a hyphen or en-dash in a compound proper noun or capitalized coined name used as a\n                   unit modifier (unless the basic noun form Includes a hyphen or en-dash).\n\n                   Cold War tension                             but   Spanish-American heritage\n                        Latin American states                               French-English descent\n                           Iraqi Army operations                             Franco-Prussian War\n                 World War II period                         North American-South American sphere\n                Quotation Marks\n            Do not use hyphens in a unit modifier enclosed in quotation marks unless the modifier normally is\n                hyphenated, and do not use quotation marks in lieu of hyphens.\n\n                   a \"spare the rod\" approach to parenthood\n                     the \"one-man woman\" plots of many operas\n                       but  a right-to-work law\n               Chemical Terms\n            Do not use a hyphen in a unit modifier composed of chemical terms.\n\n                    carbon monoxide poisoning                methyl bromide solution\n                 Letter or Number Elements\n                 Except in established military equipment designators, do not use a hyphen in a unit modifier with a\n                    letter or numeral as its second element.\n                 Annex B maps                                but  An-22 transport\n                        Article Ill provisions                          MiG-29 fighter\n               Mod 3 missile                                 T-80 tank\n                Number 2 fuel oil\n            Common Basic Elements\n            When two or more hyphenated compounds in a series have a common basic element and this ele-\n              ment is omitted in all but the last or first term, retain the hyphens.\n                       2- or 3-year period                            but   mid- and late 1990s but mid-to-late 1990s\n                           8-,  I 0-, and 16-km segments                         early or mid- I 990s but early-to-mid 1990s\n                    ground- and air-launched missiles\n                    U.S.-owned and -operated companies\n                     low- to high-altitude coverage\n                  medium- to long-range missiles\n\n\n                   Suspending Hyphens\n               When two or more solid compounds in a series have a common basic element and this element Is omit-\n                      ted in all but the last or mt tenn, use a suspending hyphen with the incomplete fonns.\n                               Arst- and secondhand access\n                         low- and midlevel operatives\n                         postearthquake and -tsunami operations\n                            but\n                                     oil and gas fields or oilfields and gasfields (not oil and gasfields)\n\n\n\n\n\n UNCl ASSIF lf )                                          156",
+  "tesseract_ocr": "UNCLASS! IF\n\nCHAPTER 7\n\nUNCI ASSIFIF >\n\nProper Nouns\n\nDo not use a hyphen or en-dash in a compound proper noun or capitalized coined name used as a\nunit modifier (untess the basic noun form includes a hyphen or en-dash).\n\nCold War tension but — Spanish-American heritage\n\nLatin American states French-English descent\n\nIraqi Army operations Franco-Prussian War\n\nWorid War Il period North American-South American sphere\n\nQuotation Marks\nDo not use hyphens in a unit modifier enclosed in quotation marks unless the modifier normally is\nhyphenated, and do not use quotation marks in lieu of hyphens.\n\na “spare the rod” approach to parenthood\nthe “one-man woman” plots of many operas\nbut a right-to-work law\n\nChemical Terms\nDo not use a hyphen in a unit modifier composed of chemical terms.\n\ncarbon monoxide poisoning methyl bromide solution\n\nLetter or Number Elements\n\nExcept in established military equipment designators, do not use a hyphen in a unit modifier with a\nletter or numeral as its second element.\n\nAnnex B maps but An-22 transport\nArticle Ill provisions MiG-29 fighter\nMod 3 missile T-80 tank\nNumber 2 fuel oil\n\nCommon Basic Elements\n\nWhen two or more hyphenated compounds in a series have a common basic element and this ele-\nment is omitted in all but the last or first term, retain the hyphens.\n\n2- or 3-year period but mid- and late 1990s but mid-to-late 1990s\n8-, 10-, and 16-km segments early or mid-1990s but early-to-mid 1990s\nground- and air-launched missiles\n\nU,S.-owned and -operated companies\n\nlow- to high-altitude coverage\n\nmedium- to long-range missiles\n\nSuspending Hyphens\nWhen two or more solid compounds in a series have a common basic element and this element is omit-\nted in all but the last or first term, use a suspending hyphen with the incomplete forms.\n\nfirst- and secondhand access\n\nlow- and midlevel operatives\n\npostearthquake and —tsunami operations\n\nbut\n\noil and gas fields or oilfields and gasfields (not oil and gasfields)\n\n156",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1664,
+    "total_tokens": 4991,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 267.13201904296875
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 20.82,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    169,
+    170,
+    171
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

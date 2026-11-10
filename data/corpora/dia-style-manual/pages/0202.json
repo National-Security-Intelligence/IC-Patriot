@@ -1,0 +1,62 @@
+{
+  "pdf_page": 202,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header, footer, and a vertical sidebar on the right.",
+  "text": "UNC ASSIFIED\n\nlike-minded (um)\nlimekiln\nlinchpin\nline-of-sight (um)\nlineup (adj, n)\nline up (v)\nlinkup (adj, n)\nlink up (v)\nlionhearted\nlipread\nlipservice\nliquefy\nliquid-fueled (adj)\nliquid-propellant (adj)\nliquid-propelled (um)\nlitho (cf)\n    litho-offset\n    rest one word\nlittle-known (um)\nlittle-used (um)\nlivable\nlive-fire (um)\nlive load\nlivestock\nlive wire\n    livewire (nonliteral)\nliving costs\nloadmeter\nloadout (adj, n)\nloath (adj)\n    loathe (v)\nlockjaw\nlocknut\nlockon (adj, n)\nlock on (v)\nlockout (adj, n)\nlockstep\nlockup (adj, n)\nlocker room\nlocus, loci\nlodestar\nlodestone\nlodgment\nlogbook\nloggerheads\nlogin (adj, n)\nlog in (v)\nlogjam\nlogout (adj, n)\nlog out (v)\nlogsheet\n\nlogo (cf)\n    all one word\nlone-wolf (um)\nlong ago (adv, um)\nlong-awaited (um)\nlong-bed (truck)\nlongbow\nlong-distance (adj)\nlong-drawn (um)\nlongfelt\nlong-haired (um)\nlonghand (nonliteral)\nlong-handled (um)\nlong-lasting (um)\nlong-lived (um)\nlong-past (um)\nlong-pending (um)\nlongplaying (um)\nlong-range (um)\nlong-run (adj)\nlongstanding (adj)\nlong-term (adj)\nlongtime\nlongwave (radio)\nlongways\nlongwinded\nlook-alike\nlook angle (n)\nlookdown (adj, n)\nlookdown-shootdown (adj)\nlook-in (adj, n)\nlookout (adj, n)\nlookthrough (adj, n)\nlookup (adj, n)\nlook up (v)\nloophole\nlooseleaf\nloose-tongued (um)\nlopsided\nloudmouthed\nloudspeaker (radio)\nloud-voiced (um)\nlouver\nlow-altitude (um)\nlowborn\nlowboy\nlow-built (um)\nlowdown (n, um)\nlow Earth orbit\nlow-enriched uranium\nlowercase (printing)\n\nlower-class (um)\nlower-grade (um)\nlower-income (um)\nlower-level (um)\nlower-middle-class (um)\nlowermost\nlow-end (adj)\nlow-fat (um)\nlow frequency (n)\nlow-frequency (um)\nlow-income (um)\nlow-intensity (um)\nlow-key (adj)\nlowland (adj, n)\nlow-level (adj)\nlow-lying (um)\nlow-observable\n    (adj, n)\nlow-power (um)\nlow-pressure (um)\nlow-priced (um)\nlow-quality (um)\nlow-ranking (um)\nlow-technology (um)\nlow water\nL-shaped\nL-square\nlukewarm\nlumberjack\nlumber room\nlumberyard\nlunchtime\nluster\nlying-in (adj, n)\n\nM\nmacadamized road\nmach 2 (etc)\nmachine building (n)\nmachine-building (um)\nmachine-finished (um)\nmachinegun\nmachine-hour\nmachine-made (um)\nmachine shop\nmachine tool\nmachine work\nmachismo (n)\nmacho (adj)\nmacro (cf)\n    all one word\n\nSpelling and\nCompounding\n\n189\nUNC ASSIFIED",
+  "word_count": 359,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 355,
+      "token_recall": 0.9802816901408451,
+      "token_precision": 0.9693593314763231,
+      "missing_tokens": {
+        "assiflf": 1,
+        "lip": 1,
+        "service": 1,
+        "lookup": 1,
+        "logout": 1,
+        "al": 1,
+        "assifie": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 356,
+      "token_recall": 0.9859550561797753,
+      "token_precision": 0.9777158774373259,
+      "missing_tokens": {
+        "assifie": 2,
+        "timekiln": 1,
+        "tionhearted": 1,
+        "fowborn": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFlf  )\n\n\n\n\nlike-minded (um)                  logo (cf)                          lower-class (um)\nlimekiln                                         all one word                    lower-grade (um)\nlinchpin                          lone-wolf (um)                  lower-income (um)\nline-of-sight (um)                 long ago (adv, um)                 lower-level (um)\nlineup (adj, n)                     long-awaited (um)                 lower-middle-class (um)\nline up (v)                       long-bed (truck)                lowermost\nlinkup (adj, n)                  longbow                      low-end (adj)\nlink up (v)                         long-distance (adj)                 low-fat (um)\nlionhearted                     long-drawn (um)               low frequency (n)\nlipread                              longfelt                         low-frequency (um)\nlip service                         long-haired (um)                low-income (um)\nliquefy                          longhand (nonliteral)               low-intensity (um)\nliquid-fueled (adj)                 long-handled (um)               low-key (adj)\nliquid-propellant (adj)               long-lasting (um)                 lowland (adj, n)\nliquid-propelled (um)               long-lived (um)                    low-level (adj)\nlitho (cf)                          long-past (um)                     low-lying (um)\n  litho-offset                     long-pending (um)                low-observable\n  rest one word                      longplaying (um)                         (adj, n)\nlittle-known (um)                 long-range (um)                low-power (um)\nlittle-used (um)                   long-run (adj)                    low-pressure (um)\nlivable                            longstanding (adj)                low-priced (um)\nlive-fire (um)                     long-term (adj)                    low-quality (um)\nlive load                         longtime                        low-ranking (um)\nlivestock                       longwave (radio)                 low-technology (um)\nlive wire                        longways                     low water\n  livewire (nonliteral)            longwinded                     L-shaped\nliving costs                          look-alike                        L-square\nloadmeter                      look angle (n)                  lukewarm\nloadout (adj, n)                lookdown (adj, n)                lumberjack\nloath (adj)                     lookdown-shootdown (adj)       lumber room\n  loathe (v)                        look-in (adj, n)  ·                 lumberyard\nlockjaw                         lookout (adj, n)                   lunchtime\nlocknut                         lookthrough (adj, n)                luster\nlockon (adj, n)                   lookup (adj, n)                        lying-in (adj, n)\nlock on (v)                    lookup (v)\nlockout (adj, n)                  loophole\nlockstep                          looseleaf       M\nlockup (adj. n)                   loose-tongued (um)             macadamized road\nlocker room                      lopsided                    mach 2 (etc)\nlocus, loci                     loudmouthed                  machine building (n)\nlodestar                        loudspeaker (radio)               machine-building (um)\nlodestone                        loud-voiced (um)                  machine-finished (um)\nlodgment                        louver                        machinegun\nlogbook                           low-altitude (um)                machine-hour\nloggerheads                   lowborn                      machine-made (um)\nlogin (adj, n)                   lowboy                       machine shop\nlog in (v)                           low-built (um)                  machine tool\nlogjam                      lowdown (n, um)               machine work\nlogout (adj, n)                  low Earth orbit                machismo (n)\nlogout (v)                       low-enriched uranium          macho (adj)\nlogsheet                        lowercase (printing)            macro (cf)\n                                                                           al/one word\n\n\n\n\n                                        189                              UNC ASSIFIE  )",
+  "tesseract_ocr": "like-minded (um)\ntimekiln\nlinchpin\nline-of-sight (um)\nlineup (adj, n)\nline up (v)\nlinkup (adj, n)\nlink up (v)\ntionhearted\nlipread\nlipservice\nliquefy\nliquid-fueled (adj)\nliquid-propellant (adj)\nliquid-propelled (um)\nlitho (cf)\nlitho-offset\nrest one word\nlittle-known (um)\nlittle-used (um)\nlivable\nlive-fire (um)\nlive load\nlivestock\nlive wire\nlivewire (nonliteral)\nliving costs\nloadmeter\nloadout (adj, n)\nloath (adj)\nloathe (v)\nlockjaw\nlocknut\nlockon (adj, n)\nlock on (v)\nlockout (adj, n)\nlockstep\nlockup (adj, n)\nlocker room\nlocus, loci\nlodestar\nlodestone\nlodgment\nlogbook\nloggerheads\nlogin (adj, n)\nlog in (v)\nlogjam\nlogout (adj, n)\nlog out (v)\nlogsheet\n\nlogo (cf)\n\nall one word\nlone-wolf (um)\nlong ago (adv, um)\nlong-awaited (um)\nlong-bed (truck)\nlongbow\nlong-distance (adj)\nlong-drawn (um)\nlongfelt\nlong-haired (um)\nlonghand (nonliteral)\nlong-handled (um)\nlong-lasting (um)\nlong-lived (um)\nlong-past (um)\nlong-pending (um)\nlongplaying (um)\nlong-range (um)\nlong-run (adj)\nlongstanding (adj)\nlong-term (adj)\nlongtime\nlongwave (radio)\nlongways\nlongwinded\nlook-alike\nlook angle (n)\nlookdown (adj, n)\nlookdown-shootdown (adj)\nlook-in (adj, n)\nlookout (adj, n)\nlookthrough (adj, n)\nlookup (adj, n)\nlook up (v)\nloophole\nlooseleaf\nloose-tongued (um)\nlopsided\nloudmouthed\nloudspeaker (radio)\nloud-voiced (um)\nlouver\nlow-altitude (um)\nfowborn\nlowboy\nlow-built (um)\nlowdown (n, um)\nlow Earth orbit\nlow-enriched uranium\nlowercase (printing)\n\nlower-class (um)\nlower-grade (um)\nlower-income (um)\nlower-level (um)\nlower-middle-class (um)\nlowermost\nlow-end (adj)\nlow-fat (um)\nlow frequency (n)\nlow-frequency (um)\nlow-income (um)\nlow-intensity (um)\nlow-key (adj)\nlowland (adj, n)\nlow-level (adj)\nlow-lying (um)\nlow-observable\n(adj, n)\nlow-power (um)\nlow-pressure (um)\nlow-priced (um)\nlow-quality (um)\nlow-ranking (um)\nlow-technology (um)\nlow water\nL-shaped\nL-square\nlukewarm\nlumberjack\nlumber room\nlumberyard\nlunchtime\nluster\nlying-in (adj, n)\n\nM\n\nmacadamized road\nmach 2 (etc)\nmachine building (n)\nmachine-building (um)\nmachine-finished (um)\nmachinegun\nmachine-hour\nmachine-made (um)\nmachine shop\nmachine tool\nmachine work\nmachismo (n)\nmacho (adj)\nmacro (cf)\n\nall one word\n\nUNC ASSIFIE >\n\n189\n\nUNC ASSIFIE >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2547,
+    "total_tokens": 5874,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 363.45928955078125
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 20.75,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    202,
+    203,
+    204
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

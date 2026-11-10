@@ -1,0 +1,68 @@
+{
+  "pdf_page": 212,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header and footer; left column first, then middle, then right; vertical sidebar label on right edge.",
+  "text": "UNCLASSIFIED\n\nquasi (cf)\n  quasi-judicial\n  quasi-military\n  all hyphenated\nqueue, queued,\n  queuing\nquick-change (um, v)\nquick-drawn (um, v)\nquickfreeze (um, v)\nquicklime\nquick-reaction (adj)\nquick-response (adj)\nquicksand\nquickset\nquicksilver\nquickstep\nquick time\nquick-witted (um)\nquid pro quo(s)\nquisling\nquixotic\nquonset hut\nQuran\n\nR\nrabble-rouser\nracecourse\nracehorse\nracetrack\nracket (all meanings)\nradar cross section\nradar-imaging (um)\nradarscope\nradar tracking\nradio (cf)\n  radio amplifier\n  radio antenna\n  radio channel\n  radio\n    communication(s)\n  radio control\n  radioelectronic\n  radio engineer\n  radio engineering\n  radiofrequency\n  radioisotope\n  radio link\n  radio navigation\n  radio range\n  radio receiver\n  radio-relay\n\nradio set\nradio station\nradiotelegraph\nradiotelephone\nradio transmitter\nradio tube\nradio wave\n  rest two words\nradiumtherapy\nradius, radii\nradix, radixes\nragtag\nrailborne\nrailcar\nrailguard\nrailhead\nrail line\nrail-mobile (um)\nrail net\nrailroad\nrail shed\nrailsplitter\nrail spur\nrail train\nrailway\nrailyard\nrainbow\nraincheck\nraincoat\nraindrop\nrainfall\nrainforest\nrainmaking\nrainproof\nrainshower\nrainspout\nrainstorm\nrainwash\nrainwater\nraison(s) d'être\nRamadan\nramjet\nramrod\nramshackle\nrangefinder\nrangehead\nrank and file (n)\nrank-and-file (adj)\nrapid fire\nrapid-reaction (um)\nrapid transit\n\nrappel, -led, -ling\nrapporteur\nrapprochement\nrare-earth (um)\nratable\nrate-cutting (um)\nrate-fixing (um)\nratepayer\nrate-raising (um)\nratesetting\nrat-infested (um)\nrat race\nrattlesnake\nrattrap\nraveled, -ing\nrawboned\nrawhide\nrazor-sharp (um)\nrazzle-dazzle\nraykom\nrayon\nre (pref)\n  re-cover (cover again)\n  re-create (create\n    again)\n  re-cross-examination\nredirect\nreengineer\nreentry\nreequip\nreevaluate\nreexport\nre-form (form again)\nre-ice\nreignite\nre-ink\nreman\nre-present (present\n  again)\nreprocess\nre-redirect\n  rest one word\nreachback (adj, n)\nread ahead\nreading room\nreadme file\nreadout (n)\nread-through (adj, n)\nready-built (um)\nreadymade\nready reference\n\nSpelling and\nCompounding\n\n199\n\nUNCLASSIFIED",
+  "word_count": 279,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 278,
+      "token_recall": 0.9532374100719424,
+      "token_precision": 0.9498207885304659,
+      "missing_tokens": {
+        "unc": 2,
+        "asslf": 1,
+        "i": 1,
+        "r": 1,
+        "wo": 1,
+        "railwayrailyard": 1,
+        "examinationagain": 1,
+        "etre": 1,
+        "readmefile": 1,
+        "ready": 1,
+        "made": 1,
+        "assifie": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 278,
+      "token_recall": 0.9784172661870504,
+      "token_precision": 0.974910394265233,
+      "missing_tokens": {
+        "unc": 2,
+        "ail": 1,
+        "étre": 1,
+        "assifit": 1,
+        "assifie": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSlf I  )\n\n\n\nquasi (cf)                            radio set                         rappel, -led, -ling\n  quasi-judicial                      radio station                  rapporteur\n  quasi-military                     radiotelegraph                rapprochement\n   all hyphenated                    radiotelephone                 rare-earth (um)\nqueue, queued,                     radio transmitter                ratable\n  queuing                           radio tube                        rate-cutting (um)\nquick-change (um. v)                 radio wave                        rate-fixing (um)\nquick-drawn (um, v)                    rest r:wo words                   ratepayer\nquickfreeze (um, v)               radiumtherapy                      rate-raising (um)\nquicklime                            radius, radii                         ratesetting\nquick-reaction (adj)                 radix, radixes                       rat-infested (um)\nquick-response (adj)               ragtag                               rat race\nquicksand                         railborne                          rattlesnake\nquickset                              railcar                             rattrap\nquicksilver                          railguard                           raveled, -ing\nquickstep                          railhead                     rawboned\nquick time                                 rail line                        rawhide\nquick-witted (um)                  rail-mobile (um)                  razor-sharp (um)\nquid pro quo(s)                           rail net                            razzle-dazzle\nquisling                             railroad                      raykom\nquixotic                                     rail shed                        rayon\nquonset hut                            railsplitter                         re (pref)\nQuran                                     rail spur                          re-cover (cover again)\n                                               rail train                            re-create (create\nR                                railwayrailyard                            re-cross-examinationagain)\nrabble-rouser                  rainbow                            redirect\nracecourse                       raincheck                         reengineer\nracehorse                         raincoat                           reentry\nracetrack                        raindrop                          reequip\nracket (all meanings)                   rainfall                             reevaluate\nradar cross section                 rainforest                        reexport\nradar-imaging (um)               rainmaking                       re-form (form again}\nradarscope                       rainproof                            re-ice\nradar tracking                   rainshower                            reignite\nradio (cf)                         rainspout                            re-ink\n  radio amplifier                 rainstorm                     reman\n  radio antenna                  rainwash                          re-present (present\n  radio channel                   rainwater                               again)\n  radio                               raison(s} d'etre                    reprocess\n   communication(s)           Ramadan                            re-redirect\n  radio control                   ramjet                                    rest one word\n  radioelectronic               ramrod                         reachback (adj, n)\n  radio engineer                 ramshackle                      read ahead\n  radio engineering                rangefinder                      reading room\n  radiofrequency                rangehead                      readmefile\n  radioisotope                  rank and file (n)                  readout(n)\n  radio link                         rank-and-file (adj)                read-through (adj, n)\n  radio navigation                  rapid fire                          ready-built (um)\n  radio range                      rapid-reaction (um)              ready made\n  radio receiver                   rapid transit                     ready reference\n  radio-relay\n\n\n\n\n                                       199                             UNC ASSIFIE )",
+  "tesseract_ocr": "quasi (cf)\n\nquasi-judicial\nquasi-military\nail hyphenated\nqueue, queued,\nqueuing\nquick-change (um, v)\nquick-drawn (um, v)\nquickfreeze (um, v)\nquicklime\nquick-reaction (adj)\nquick-response (adj)\nquicksand\nquickset\nquicksilver\nquickstep\nquick time\nquick-witted (um)\nquid pro quo{s)\nquisling\nquixotic\nquonset hut\nQuran\n\nR\n\nrabble-rouser\nracecourse\nracehorse\nracetrack\nracket (all meanings)\nradar cross section\nradar-imaging (um)\nradarscope\nradar tracking\nradio (cf)\nradio amplifier\nradio antenna\nradio channel\nradio\ncommunication(s)\nradio control\nradioelectronic\nradio engineer\nradio engineering\nradiofrequency\nradioisotope\nradio link\nradio navigation\nradio range\nradio receiver\n\nradio-relay\n\nradio set\nradio station\nradiotelegraph\nradiotelephone\nradio transmitter\nradio tube\nradio wave\nrest two words\nradiumtherapy\nradius, radii\nradix, radixes\nragtag\nrailborne\nrailcar\nrailguard\nrailhead\nrail line\nrail-mobile (um)\nrail net\nrailroad\nrail shed\nrailsplitter\nrail spur\nrail train\nrailway\nrailyard\nrainbow\nraincheck\nraincoat\nraindrop\nrainfall\nrainforest\nrainmaking\nrainproof\nrainshower\nrainspout\nrainstorm\nrainwash\nrainwater\nraison(s) d’étre\nRamadan\nramjet\nramrod\nramshackle\nrangefinder\nrangehead\nrank and file (n)\nrank-and-file (adj)\nrapid fire\nrapid-reaction (um)\nrapid transit\n\nrappel, -led, -ling\nrapporteur\nrapprochement\nrare-earth (um)\nratable\nrate-cutting (um)\nrate-fixing (um)\nratepayer\nrate-raising (um)\nratesetting\nrat-infested (um)\nrat race\nrattlesnake\nrattrap\nraveled, -ing\nrawboned\nrawhide\nrazor-sharp (um)\nrazzle-dazzle\nraykom\nrayon\nre (pref)\n\nre-cover (cover again)\n\nre-create (create\n\nagain)\n\nre-cross-examination\n\nredirect\n\nreengineer\n\nreentry\n\nreequip\n\nreevaluate\n\nreexport\n\nre-form (form again)\n\nre-ice\n\nreignite\n\nre-ink\n\nreman\n\nre-present (present\n\nagain)\n\nreprocess\n\nre-redirect\n\nrest one word\nreachback (adj, n)\nread ahead\nreading room\nreadme file\nreadout (n)\nread-through (adj, n)\nready-built (um)\nreadymade\nready reference\n\nUNC ASSIFIt >\n\n199\n\nUNC ASSIFIE >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2424,
+    "total_tokens": 5751,
+    "prompt_tokens_details": {
+      "cached_tokens": 2112
+    },
+    "neurons": 298.7247314453125
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 312.11,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    211,
+    212,
+    213
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

@@ -1,0 +1,59 @@
+{
+  "pdf_page": 233,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single centered block quote with attribution, on otherwise blank page; header top left; footer bottom left.",
+  "text": "NC A II\n\nAlthough an appendix is not an essential part of every book, the possibilities and uses of the device are many. Some kinds of material properly relegated to an appendix are explanations and elaborations that are not essential parts of the text but are helpful to a reader seeking further clarification; texts of documents, laws, and so forth, illustrating the text; and long lists, survey questionnaires, or sometimes even charts or tables. The appendix should not be a repository for raw data that the author was unable to work into the text.\n\n—The Chicago Manual of Style\n\n[ILLEGIBLE]",
+  "word_count": 100,
+  "review_required": true,
+  "review_flags": [
+    "illegible_text"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 102,
+      "token_recall": 0.9509803921568627,
+      "token_precision": 0.97,
+      "missing_tokens": {
+        "unci": 1,
+        "assi": 1,
+        "l": 1,
+        "nci": 1,
+        "assiflf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 98,
+      "token_recall": 0.9897959183673469,
+      "token_precision": 0.97,
+      "missing_tokens": {
+        "fl": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCI ASSI   II  )\n\n\n\n\n\n                Although an appendix is not an essential part of\n                 every book, the possibilities and uses of the device\n                   are many. Some kinds of material properly relegated\n                   to an appendix are explanations and elaborations\n                   that are not essential parts of the text but are helpful\n                   to a reader seeking further clarification; texts of\n                documents, laws, and so forth, illustrating the text;\n               and long lists, survey questionnaires, or sometimes\n                even charts or tables. The appendix should not be a\n                  repository for raw data that the author was unable to\n               work into the text.\n\n                                           -The Chicago Manual of Style\n\n\n\n\n\n l NCI ASSIFlf  )",
+  "tesseract_ocr": "NC\n\n(FL\n\nAlthough an appendix is not an essential part of\nevery book, the possibilities and uses of the device\nare many. Some kinds of material properly relegated\nto an appendix are explanations and elaborations\nthat are not essential parts of the text but are helpful\nto a reader seeking further clarification; texts of\ndocuments, laws, and so forth, illustrating the text;\nand long lists, survey questionnaires, or sometimes\neven charts or tables. The appendix should not be a\nrepository for raw data that the author was unable to\nwork into the text.\n\n—The Chicago Manual of Style",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 675,
+    "total_tokens": 4002,
+    "prompt_tokens_details": {
+      "cached_tokens": 3200
+    },
+    "neurons": 78.8454360961914
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 110.83,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    232,
+    233,
+    234
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

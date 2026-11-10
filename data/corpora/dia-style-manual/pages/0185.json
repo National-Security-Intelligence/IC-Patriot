@@ -1,0 +1,100 @@
+{
+  "pdf_page": 185,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with chapter header, footer, and a section heading 'D' in the third column.",
+  "text": "UNC ASSIFI D\n\nCHAPTER 7\n\ncyber command\ncybercommunication\ncyber community\ncyber components\ncyber concern\ncyberconflict\ncybercrime\ncybercriminals\ncyber customer\ncyberdata\ncyberdefense\ncyber deterrence\ncyber doctrine\ncyber domain\ncyberdominance\ncyber economy\ncybereffort\ncyber element\ncyber emir\ncyber enterprise\ncyberentity\ncyberenvironment\ncyberespionage\ncyberevent\ncyber expert\ncyberexploitation\ncyberfirm\ncyberforce\ncyberfraud\ncyber fusion\ncyber geographics\ncyber geolocation\ncyber hardware\ncyberhostilities\ncyber implications\ncyberincident\ncyber indications and warning\ncyberinformation\n   (information in the cyber realm)\ncyber information\n   (information about the\n   cyber infrastructure)\ncyber information assurance\ncyber infrastructure\ncyber initiative\ncyberintelligence\ncyberintrusion\ncyber investment\ncyberism\ncyber issue\ncyberland\n\ncyber law\ncyber means\ncybermercenaries\ncyber mission\ncyber modeling\ncyber national\n   signatures\ncyber national strategy\ncybernetwork\ncyber offensive and\n   defensive operations\ncyberoperation\ncyber operator\ncyber order of battle\ncyber organization\ncyber pact\ncyberpenetration\ncyber plan\ncyber platform\ncyber police\ncyber policy\ncyber position\ncyber posture\ncyber power\ncyberproduction\ncyber-proficient foreign\n   actors (etc)\ncyber program\ncyber realm\ncyber reconnaissance\ncyber-related data (etc)\ncyber requirement\ncyber research and\n   development\ncyber resources\ncyber role\ncybersabotage\ncyber safeguard\ncybersecurity\ncyber service\ncyber signature\ncyber situational\n   awareness\ncyber skills\ncyber solution\ncyberspace\ncyber staff\ncyberstrategy\ncyber support\ncybersystem\ncyber target\n\ncyber tactics,\n   techniques, and\n   procedures\ncyber team\ncybertechnique\ncyber technology\ncyber terminology\ncyberterrorism\ncyberthreat\ncybertool\ncyber toolkit\ncyber training\ncyber unit\ncybervisualization\ncybervulnerability\ncyberwar\ncyberwarfare\ncyberweapon\ncyber word\ncyber world\ncyber year\ncyclo (cf)\n   all one word\ncysto (cf)\n   all one word\ncyto (cf)\n   all one word\nczar\n\nD\ndairy farm\ndamping-off (n, um)\ndamsite\ndancehall\ndanger line\ndaredevil\ndaresay\ndark-eyed (um)\ndarkhorse (nonliteral)\ndata bank\ndatabase\ndata flow\ndatalink\ndata-mine (v)\ndata-mining (um)\ndata mining (n)\ndata point\ndata print\ndata-processing (um)\ndata set\ndateline\n\nUNC ASSIFI D\n172",
+  "word_count": 283,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 275,
+      "token_recall": 0.9127272727272727,
+      "token_precision": 0.8869257950530035,
+      "missing_tokens": {
+        "a": 3,
+        "lone": 3,
+        "assif": 2,
+        "uncl": 1,
+        "if": 1,
+        "cyberlaw": 1,
+        "cyberteam": 1,
+        "cybercrimlnals": 1,
+        "cyberunlt": 1,
+        "cyberemir": 1,
+        "cyberword": 1,
+        "cyberworld": 1,
+        "cyberyear": 1,
+        "cyberpower": 1,
+        "geographies": 1,
+        "infonnation": 1,
+        "cyberlntrusion": 1,
+        "unci": 1,
+        "ifd": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 271,
+      "token_recall": 0.981549815498155,
+      "token_precision": 0.9399293286219081,
+      "missing_tokens": {
+        "assifif": 2,
+        "uncl": 1,
+        "batde": 1,
+        "pian": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSIF If  )\n\n      CHAPTER 7\n\n\n                cyber command                cyberlaw                      cyber tactics,\n                cybercommunication             cyber means                       techniques, and\n                cyber community                cybermercenaries                 procedures\n                cyber components               cyber mission                 cyberteam\n                cyber concern                  cyber modeling                  cybertechnique\n                  cyberconflict                   cyber national                  cyber technology\n                cybercrime                          signatures                    cyber terminology\n                 cybercrimlnals                  cyber national strategy           cyberterrorism\n                cyber customer                cybernetwork                   cyberthreat\n                 cyberdata                      cyber offensive and               cybertool\n                cyberdefense                       defensive operations           cyber toolkit\n                cyber deterrence                cyberoperation                 cyber training\n                cyber doctrine                  cyber operator                  cyberunlt\n                cyber domain                   cyber order of battle               cybervisualization\n               cyberdominance                cyber organization                 cybervulnerability\n                cyber economy                 cyber pact                    cyberwar\n                  cybereffort                      cyberpenetration                cyberwarfare\n                cyber element                  cyber plan                    cyberweapon\n               cyberemir                     cyber platform                cyberword\n                cyber enterprise                cyber police                   cyberworld\n                 cyberentity                     cyber policy                   cyberyear\n                cyberenvironment               cyber position                     cyclo (cf)\n                cyberespionage                 cyber posture                        a/lone word\n                cyberevent                   cyberpower                     cysto (cf)\n                cyber expert                    cyberproduction                     a/lone word\n                  cyberexploitation                  cyber-proficient foreign           cyto (cf)\n                 cyberfirm                          actors (etc)                         a/lone word\n                 cyberforce                     cyber program                   czar\n                 cyberfraud                     cyber realm\n                                               cyber                                                        reconnaissance                cyber                        fusion\n                                                    cyber-related                                                              data (etc)    D                cyber                      geographies\n                cyber geolocation               cyber requirement                dairy farm\n                cyber hardware                 cyber research and               damping-off (n, um)\n                   cyberhostilities                  development                  damsite\n                cyber implications               cyber resources                   dancehall\n                 cyberincident                   cyber role                      danger line\n                 cyber indications and warning       cybersabotage                    daredevil\n                 cyberinformation                cyber safeguard                  daresay\n                     (infonnation in the cyber realm)    cybersecurity                    dark-eyed (um)\n                cyber information               cyber service                   darkhorse (nonliteral)\n                    (information about the         cyber signature                   data bank\n                  cyber infrastructure)           cyber situational                 database\n                cyber information assurance        awareness                     data flow\n                cyber infrastructure             cyber skills                         datalink\n                cyber initiative                  cyber solution                   data-mine (v)\n                   cyberintelligence                 cyberspace                      data-mining (um)\n                  cyberlntrusion                  cyber staff                       data mining (n)\n                cyber investment                 cyberstrategy                    data point\n                cyberism                       cyber support                    data print\n                cyber issue                     cybersystem                     data-processing (um)\n                 cyberland                      cyber target                     data set\n                                                                                          dateline\n\n\n\n\nUNCI ASSIF IFD                                          172",
+  "tesseract_ocr": "UNC ASSIFIF/>\n\nCHAPTER 7\n\nUNCL ASSIFIF [>\n\ncyber command\ncybercommunication\ncyber community\ncyber components\n\ncybercriminals\n\ncyber customer\n\ncyberdata\n\ncyberdefense\n\ncyber deterrence\n\ncyber doctrine\n\ncyber domain\n\ncyberdominance\n\ncyber economy\n\ncybereffort\n\ncyber element\n\ncyber emir\n\ncyber enterprise\n\ncyberentity\n\ncyberenvironment\n\ncyberespionage\n\ncyberevent\n\ncyber expert\n\ncyberexploitation\n\ncyberfirm\n\ncyberforce\n\ncyberfraud\n\ncyber fusion\n\ncyber geographics\n\ncyber geolocation\n\ncyber hardware\n\ncyberhostilities\n\ncyber implications\n\ncyberincident\n\ncyber indications and warning\n\ncyberinformation\n(information in the cyber realm)\n\ncyber information\n(information about the\ncyber infrastructure)\n\ncyber information assurance\n\ncyber infrastructure\n\ncyber initiative\n\ncyberintelligence\n\ncyberintrusion\n\ncyber investment\n\ncyberism\n\ncyber issue\n\ncyberland\n\ncyber law\n\ncyber means\n\ncybermercenaries\n\ncyber mission\n\ncyber modeling\n\ncyber national\nsignatures\n\ncyber national strategy\n\ncybernetwork\n\ncyber offensive and\ndefensive operations\n\ncyberoperation\n\ncyber operator\n\ncyber order of batde\n\ncyber organization\n\ncyber pact\n\ncyberpenetration\n\ncyber pian\n\ncyber platform\n\ncyber police\n\ncyber policy\n\ncyber position\n\ncyber posture\n\ncyber power\n\ncyberproduction\n\ncyber-proficient foreign\nactors (etc)\n\ncyber program\n\ncyber realm\n\ncyber reconnaissance\n\ncyber-related data (etc)\n\ncyber requirement\n\ncyber research and\ndevelopment\n\ncyber resources\n\ncyber role\n\ncybersabotage\n\ncyber safeguard\n\ncybersecurity\n\ncyber service\n\ncyber signature\n\ncyber situational\nawareness\n\ncyber skills\n\ncyber solution\n\ncyberspace\n\ncyber staff\n\ncyberstrategy\n\ncyber support\n\ncybersystem\n\ncyber target\n\n172\n\ncyber tactics,\ntechniques, and\nprocedures\ncyber team\ncybertechnique\ncyber technology\ncyber terminology\ncyberterrorism\n\ncyber unit\ncybervisualization\ncybervulnerability\ncyberwar\ncyberwarfare\ncyberweapon\ncyber word\ncyber world\ncyber year\ncyclo (cf)\n\nall one word\ncysto (cf)\n\nall one word\ncyto (cf)\n\nall one word\nczar\n\nD\n\ndairy farm\ndamping-off (n, um)\ndamsite\n\ndancehall\n\ndanger line\ndaredevil\n\ndaresay\n\ndark-eyed (um)\ndarkhorse (nonliteral)\ndata bank\n\ndatabase\n\ndata flow\n\ndatalink\n\ndata-mine (v)\ndata-mining (um)\ndata mining (n)\ndata point\n\ndata print\ndata-processing (um)\ndata set\n\ndateline",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2477,
+    "total_tokens": 5804,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 355.8229064941406
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 23.42,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    184,
+    185,
+    186
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNC ASSIFI D\n\nCHAPTER 7\n\ncyber command\ncybercommunication\ncyber community\ncyber components\ncyber concern\ncyberconflict\ncybercrime\ncybercriminals\ncyber customer\ncyberdata\ncyberdefense\ncyber deterrence\ncyber doctrine\ncyber domain\ncyberdominance\ncyber economy\ncybereffort\ncyber element\ncyber emir\ncyber enterprise\ncyberentity\ncyberenvironment\ncyberespionage\ncyberevevent\ncyber expert\ncyberexploitation\ncyberfirm\ncyberforce\ncyberfraud\ncyber fusion\ncyber geographics\ncyber geolocation\ncyber hardware\ncyberhostilities\ncyber implications\ncyberincident\ncyber indications and warning\ncyberinformation\n   (information in the cyber realm)\ncyber information\n   (information about the\n   cyber infrastructure)\ncyber information assurance\ncyber infrastructure\ncyber initiative\ncyberintelligence\ncyberintrusion\ncyber investment\ncyberism\ncyber issue\ncyberland\n\ncyber law\ncyber means\ncybermercenaries\ncyber mission\ncyber modeling\ncyber national\n   signatures\ncyber national strategy\ncybernetwork\ncyber offensive and\n   defensive operations\ncyberoperation\ncyber operator\ncyber order of battle\ncyber organization\ncyber pact\ncyberpenetration\ncyber plan\ncyber platform\ncyber police\ncyber policy\ncyber position\ncyber posture\ncyber power\ncyberproduction\ncyber-proficient foreign\n   actors (etc)\ncyber program\ncyber realm\ncyber reconnaissance\ncyber-related data (etc)\ncyber requirement\ncyber research and\n   development\ncyber resources\ncyber role\ncybersabotage\ncyber safeguard\ncybersecurity\ncyber service\ncyber signature\ncyber situational\n   awareness\ncyber skills\ncyber solution\ncyberspace\ncyber staff\ncyberstrategy\ncyber support\ncybersystem\ncyber target\n\ncyber tactics,\n   techniques, and\n   procedures\ncyber team\ncybertechnique\ncyber technology\ncyber terminology\ncyberterrorism\ncyberthreat\ncybertool\ncyber toolkit\ncyber training\ncyber unit\ncybervisualization\ncybervulnerability\ncyberwar\ncyberwarfare\ncyberweapon\ncyber word\ncyber world\ncyber year\ncyclo (cf)\n   all one word\ncysto (cf)\n   all one word\ncyto (cf)\n   all one word\nczar\n\nD\ndairy farm\ndamping-off (n, um)\ndamsite\ndancehall\ndanger line\ndaredevil\ndaresay\ndark-eyed (um)\ndarkhorse (nonliteral)\ndata bank\ndatabase\ndata flow\ndatalink\ndata-mine (v)\ndata-mining (um)\ndata mining (n)\ndata point\ndata print\ndata-processing (um)\ndata set\ndateline\n\nUNC ASSIFI D\n172",
+  "before_proofread_text": "UNC ASSIFI D\n\nCHAPTER 7\n\ncyber command\ncybercommunication\ncyber community\ncyber components\ncyber concern\ncyberconflict\ncybercrime\ncybercriminals\ncyber customer\ncyberdata\ncyberdefense\ncyber deterrence\ncyber doctrine\ncyber domain\ncyberdominance\ncyber economy\ncybereffort\ncyber element\ncyber emir\ncyber enterprise\ncyberentity\ncyberenvironment\ncyberespionage\ncyberevevent\ncyber expert\ncyberexploitation\ncyberfirm\ncyberforce\ncyberfraud\ncyber fusion\ncyber geographics\ncyber geolocation\ncyber hardware\ncyberhostilities\ncyber implications\ncyberincident\ncyber indications and warning\ncyberinformation\n   (information in the cyber realm)\ncyber information\n   (information about the\n   cyber infrastructure)\ncyber information assurance\ncyber infrastructure\ncyber initiative\ncyberintelligence\ncyberintrusion\ncyber investment\ncyberism\ncyber issue\ncyberland\n\ncyber law\ncyber means\ncybermercenaries\ncyber mission\ncyber modeling\ncyber national\n   signatures\ncyber national strategy\ncybernetwork\ncyber offensive and\n   defensive operations\ncyberoperation\ncyber operator\ncyber order of battle\ncyber organization\ncyber pact\ncyberpenetration\ncyber plan\ncyber platform\ncyber police\ncyber policy\ncyber position\ncyber posture\ncyber power\ncyberproduction\ncyber-proficient foreign\n   actors (etc)\ncyber program\ncyber realm\ncyber reconnaissance\ncyber-related data (etc)\ncyber requirement\ncyber research and\n   development\ncyber resources\ncyber role\ncybersabotage\ncyber safeguard\ncybersecurity\ncyber service\ncyber signature\ncyber situational\n   awareness\ncyber skills\ncyber solution\ncyberspace\ncyber staff\ncyberstrategy\ncyber support\ncybersystem\ncyber target\n\ncyber tactics,\n   techniques, and\n   procedures\ncyber team\ncybertechnique\ncyber technology\ncyber terminology\ncyberterrorism\ncyberthreat\ncybertool\ncyber toolkit\ncyber training\ncyber unit\ncybervisualization\ncybervulnerability\ncyberwar\ncyberwarfare\ncyberweapon\ncyber word\ncyber world\ncyber year\ncyclo (cf)\n   all one word\ncysto (cf)\n   all one word\ncyto (cf)\n   all one word\nczar\n\nD\ndairy farm\ndamping-off (n, um)\ndamsite\ndancehall\ndanger line\ndaredevil\ndaresay\ndark-eyed (um)\ndarkhorse (nonliteral)\ndata bank\ndatabase\ndata flow\ndatalink\ndata-mine (v)\ndata-mining (um)\ndata mining (n)\ndata point\ndata print\ndata-processing (um)\ndata set\ndateline\n\nUNC ASSIFI D\n172",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "cyberevevent",
+        "new": "cyberevent",
+        "reason": "Image shows 'cyberevent'."
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 7954,
+      "completion_tokens": 212,
+      "total_tokens": 8166,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "neurons": 233.21237182617188
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

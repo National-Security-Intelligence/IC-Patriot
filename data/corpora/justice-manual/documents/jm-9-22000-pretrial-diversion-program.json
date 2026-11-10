@@ -1,0 +1,77 @@
+{
+  "id": "jm-9-22000-pretrial-diversion-program",
+  "title": "9-22.000 - Pretrial Diversion Program",
+  "source_url": "https://www.justice.gov/jm/jm-9-22000-pretrial-diversion-program",
+  "retrieved_at_utc": "2026-11-10T00:54:27.560915+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "05673ef69a99dafebc3e1e4a0064a47fa986918c553085e92b0fc8544adbc7fc",
+  "raw_file": "raw/jm-9-22000-pretrial-diversion-program.html",
+  "http_last_modified": "Sat, 07 Nov 2026 10:24:14 GMT",
+  "sections": [
+    {
+      "heading": "9-22.000 - Pretrial Diversion Program",
+      "section_id": "9-22.000",
+      "source_url": "https://www.justice.gov/jm/jm-9-22000-pretrial-diversion-program",
+      "blocks": [
+        "9-22.010\tIntroduction\n9-22.100\tSelection Criteria"
+      ],
+      "parent_section_heading": "9-22.000 - Pretrial Diversion Program",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-22.010 - Introduction",
+      "section_id": "9-22.010",
+      "source_url": "https://www.justice.gov/jm/jm-9-22000-pretrial-diversion-program",
+      "blocks": [
+        "Pretrial diversion (PTD) programs divert certain offenders from traditional criminal justice processing into alternative systems of supervision and services.  PTD programs provide prosecutors with another tool – in addition to the traditional criminal justice process – to ensure accountability for criminal conduct, protect the public by reducing rates of recidivism, conserve prosecutive and judicial resources, and provide opportunities for treatment, rehabilitation, and community correction.  PTD programs vary by district and may involve U.S. Probation and Pretrial Services, the district court, the federal public defender’s office, treatment or service providers, and other participant organizations.  Individuals who successfully complete a PTD program may qualify for a range of case outcomes, including the declination of charges, dismissal or reduction of charges, or a more favorable recommendation at sentencing.  Unsuccessful participants may be charged or, for participants who have already been charged, may be returned to or remain in the traditional criminal justice process.",
+        "The major objectives of pretrial diversion are:",
+        "- To prevent future criminal activity and promote rehabilitation among certain offenders by diverting them from traditional processing into community supervision and services, including, as appropriate, mental health and substance abuse treatment.\n- To conserve prosecutive and judicial resources.\n- To provide, where appropriate, a vehicle for restitution to affected communities and victims of crime.",
+        "Each U.S. Attorney’s Office shall develop and implement a policy on the use of pretrial diversion appropriate for the Office’s district.",
+        "[updated February 2023]"
+      ],
+      "parent_section_heading": "9-22.010 - Introduction",
+      "source_update_notes": [
+        "[updated February 2023]"
+      ]
+    },
+    {
+      "heading": "9-22.100 - Selection Criteria",
+      "section_id": "9-22.100",
+      "source_url": "https://www.justice.gov/jm/jm-9-22000-pretrial-diversion-program",
+      "blocks": [
+        "The U.S. Attorney, in his/her discretion and with delegation to supervisory prosecutors as may be warranted, may divert certain individuals against whom a prosecutable case exists.  In identifying individuals for diversion, the U.S. Attorney, in his/her discretion, may formally or informally prioritize young offenders, those with substance abuse or mental health challenges, veterans, and others.  In designing and implementing diversion programs, prosecutors shall be mindful of their obligations to victims under the Victims’ Rights and Restitution Act, 34 U.S.C. § 20141, the Crime Victims’ Rights Act, 18 U.S.C. § 3771, and other applicable statutes.  Prosecutors also must follow applicable Department policy such as the Attorney General’s Policies Regarding Charging, Pleas, and Sentencing and the Attorney General Guidelines for Victim and Witness Assistance.  Consistent with JM 9-8.110 , no investigation or prosecution against a juvenile offender may be resolved through diversion unless the certification in JM 9-8.110 is made.",
+        "Absent approval by the Office of the Deputy Attorney General, any pretrial diversion program created by a U.S. Attorney’s Office shall exclude any individual who is:",
+        "1. Accused of an offense related to child exploitation or child pornography, or an offense involving sexual abuse or sexual assault;\n2. Accused of an offense resulting in serious bodily injury or death;\n3. Accused of an offense involving brandishing or use of a firearm or other deadly weapon;\n4. A public official or former public official accused of an offense arising out of an alleged violation of a public trust;\n5. Accused of an offense related to national security, including terrorism offenses, or foreign affairs; or\n6. Accused of an offense in connection with which the individual held a significant managerial role in a large-scale criminal organization or in a violent gang.",
+        "In all events, prosecutors may not agree to divert an individual—including through a program created outside the U.S. Attorney’s Office—who falls within the above-listed criteria absent approval from the U.S. Attorney and consultation with the victim(s) of an offense.  Nor shall any prosecutor agree to divert an individual where doing so would, in the judgment of the U.S. Attorney’s Office, pose a danger to the community.",
+        "If the approval of, or consultation with, an Assistant Attorney General would be required to charge an offense, individuals may not be diverted without the corresponding approval of, or consultation with, the appropriate Assistant Attorney General.",
+        "The U.S. Attorney, in his/her discretion, may enter into a pretrial diversion program in which admissions decisions are made by the district court or a group in which the U.S. Attorney is represented.  However, if the U.S. Attorney has not pre-cleared an individual for admission to a pretrial diversion program, the U.S. Attorney must approve any dismissal or reduction of charges upon successful completion of the program.",
+        "Nothing in this provision should be read to supersede existing Department or office charging guidelines.  Prosecutors should not take cases solely for the purposes of diversion that, under existing Department guidelines, should be deferred to State, local, Tribal, and territorial jurisdictions for prosecution, or that, based on the sufficiency of the evidence, prosecutors would not further pursue criminally.",
+        "[updated February 2023]"
+      ],
+      "parent_section_heading": "9-22.100 - Selection Criteria",
+      "source_update_notes": [
+        "[updated February 2023]"
+      ]
+    }
+  ],
+  "outgoing_references": [
+    {
+      "text": "9-22.010",
+      "url": "https://www.justice.gov/jm/jm-9-22000-pretrial-diversion-program#9-22.010"
+    },
+    {
+      "text": "9-22.100",
+      "url": "https://www.justice.gov/jm/jm-9-22000-pretrial-diversion-program#9-22.100"
+    },
+    {
+      "text": "JM 9-8.110",
+      "url": "https://www.justice.gov/jm/jm-9-22000-pretrial-diversion-program#9-8.110"
+    },
+    {
+      "text": "JM 9-8.110",
+      "url": "https://www.justice.gov/jm/jm-9-22000-pretrial-diversion-program#9-8.110"
+    }
+  ],
+  "text": "9-22.000 - Pretrial Diversion Program\n\n9-22.010\tIntroduction\n9-22.100\tSelection Criteria\n\n9-22.010 - Introduction\n\nPretrial diversion (PTD) programs divert certain offenders from traditional criminal justice processing into alternative systems of supervision and services.  PTD programs provide prosecutors with another tool – in addition to the traditional criminal justice process – to ensure accountability for criminal conduct, protect the public by reducing rates of recidivism, conserve prosecutive and judicial resources, and provide opportunities for treatment, rehabilitation, and community correction.  PTD programs vary by district and may involve U.S. Probation and Pretrial Services, the district court, the federal public defender’s office, treatment or service providers, and other participant organizations.  Individuals who successfully complete a PTD program may qualify for a range of case outcomes, including the declination of charges, dismissal or reduction of charges, or a more favorable recommendation at sentencing.  Unsuccessful participants may be charged or, for participants who have already been charged, may be returned to or remain in the traditional criminal justice process.\n\nThe major objectives of pretrial diversion are:\n\n- To prevent future criminal activity and promote rehabilitation among certain offenders by diverting them from traditional processing into community supervision and services, including, as appropriate, mental health and substance abuse treatment.\n- To conserve prosecutive and judicial resources.\n- To provide, where appropriate, a vehicle for restitution to affected communities and victims of crime.\n\nEach U.S. Attorney’s Office shall develop and implement a policy on the use of pretrial diversion appropriate for the Office’s district.\n\n[updated February 2023]\n\n9-22.100 - Selection Criteria\n\nThe U.S. Attorney, in his/her discretion and with delegation to supervisory prosecutors as may be warranted, may divert certain individuals against whom a prosecutable case exists.  In identifying individuals for diversion, the U.S. Attorney, in his/her discretion, may formally or informally prioritize young offenders, those with substance abuse or mental health challenges, veterans, and others.  In designing and implementing diversion programs, prosecutors shall be mindful of their obligations to victims under the Victims’ Rights and Restitution Act, 34 U.S.C. § 20141, the Crime Victims’ Rights Act, 18 U.S.C. § 3771, and other applicable statutes.  Prosecutors also must follow applicable Department policy such as the Attorney General’s Policies Regarding Charging, Pleas, and Sentencing and the Attorney General Guidelines for Victim and Witness Assistance.  Consistent with JM 9-8.110 , no investigation or prosecution against a juvenile offender may be resolved through diversion unless the certification in JM 9-8.110 is made.\n\nAbsent approval by the Office of the Deputy Attorney General, any pretrial diversion program created by a U.S. Attorney’s Office shall exclude any individual who is:\n\n1. Accused of an offense related to child exploitation or child pornography, or an offense involving sexual abuse or sexual assault;\n2. Accused of an offense resulting in serious bodily injury or death;\n3. Accused of an offense involving brandishing or use of a firearm or other deadly weapon;\n4. A public official or former public official accused of an offense arising out of an alleged violation of a public trust;\n5. Accused of an offense related to national security, including terrorism offenses, or foreign affairs; or\n6. Accused of an offense in connection with which the individual held a significant managerial role in a large-scale criminal organization or in a violent gang.\n\nIn all events, prosecutors may not agree to divert an individual—including through a program created outside the U.S. Attorney’s Office—who falls within the above-listed criteria absent approval from the U.S. Attorney and consultation with the victim(s) of an offense.  Nor shall any prosecutor agree to divert an individual where doing so would, in the judgment of the U.S. Attorney’s Office, pose a danger to the community.\n\nIf the approval of, or consultation with, an Assistant Attorney General would be required to charge an offense, individuals may not be diverted without the corresponding approval of, or consultation with, the appropriate Assistant Attorney General.\n\nThe U.S. Attorney, in his/her discretion, may enter into a pretrial diversion program in which admissions decisions are made by the district court or a group in which the U.S. Attorney is represented.  However, if the U.S. Attorney has not pre-cleared an individual for admission to a pretrial diversion program, the U.S. Attorney must approve any dismissal or reduction of charges upon successful completion of the program.\n\nNothing in this provision should be read to supersede existing Department or office charging guidelines.  Prosecutors should not take cases solely for the purposes of diversion that, under existing Department guidelines, should be deferred to State, local, Tribal, and territorial jurisdictions for prosecution, or that, based on the sufficiency of the evidence, prosecutors would not further pursue criminally.\n\n[updated February 2023]"
+}

@@ -1,0 +1,103 @@
+{
+  "pdf_page": 139,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with header, footer, and page number; headings and bulleted lists.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 6\n\nBullets\nMarking Bulleted Items\nUse a bullet (•) or caret (>), depending on the product line, to set off each item of an indented list. Using subordinate levels below the bullet level is discouraged. If subbullets are necessary in publications and correspondence, mark each with an en-dash (–), which Word makes available for this type of bullet.\n• The first item in a bulleted list.\n• The second item in the bulleted list.\n  – A subbullet.\n  – A second subbullet.\n• The third item in the bulleted list.\n\nKeep indentation as formatted in DI's current product line templates for bulleted lists. However, for correspondence, such as info memos, action memos, and response memos, align bullets with the left margin. The left end of the en-dash that marks a subbullet should be aligned on the left with the start of the text for the primary bullets.\n\nPresenting Bulleted Items\nFor textual products (but not briefing slides), use an initial capital letter for the first word of the material in each bulleted item (or each subbulleted item), and end the material with a period (unless the context calls for different ending punctuation, such as a question mark). Use this form regardless of whether a bulleted item is a word, phrase, or full sentence. Of course, a bulleted item also could have multiple sentences, and these would be punctuated as normal sentences. Most of the formats DIA uses for both substantive products and correspondence call for blank lines before and after each bulleted item.\n\nFor briefing slides, DIA uses slightly different presentation. Each bulleted item begins with an initial capital letter, but the bulleted items have no end punctuation unless a bulleted element has multiple sentences; then only the final sentence has no end punctuation.\n\nColon\nUse a colon (:) for the following:\n• At the end of a sentence to point to material that summarizes or expands on the thought in the preceding portion of the sentence. Any grammatical unit can follow the colon: a word or phrase, a series of words or phrases, a dependent clause or clauses, or even a sentence or series of sentences.\n  The foreign delegation visited three cities in the United States: New York, Chicago, and Los Angeles.\n  The general is well qualified to serve as Army commander: he has served 5 years as the vice commander and previously held key leadership posts in each of the military districts.\n  If a single sentence follows a colon for this purpose, begin that sentence with a lowercase letter—essentially linking it to the previous sentence, as in the second sample above. However, if a series of sentences follows the colon, begin each of them with a capital letter.\n• To introduce a list set off from the rest of the text by indentation (as with the colon in the last example in the box below).\n• To introduce some direct quotations. A colon is the normal punctuation mark to introduce a direct quotation when a long quotation is indented as a block to separate it from a paper's body text or after a formal introduction such as \"as follows\" or \"the following.\"\n\nUNCLASSIFIED\n126",
+  "word_count": 520,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 527,
+      "token_recall": 0.9620493358633776,
+      "token_precision": 0.975,
+      "missing_tokens": {
+        "uncl": 1,
+        "assif": 1,
+        "if": 1,
+        "d": 1,
+        "morkini": 1,
+        "marl": 1,
+        "orfull": 1,
+        "prod": 1,
+        "ucts": 1,
+        "hnes": 1,
+        "puncwation": 1,
+        "preced": 1,
+        "ing": 1,
+        "yorit": 1,
+        "com": 1,
+        "mander": 1,
+        "followsm": 1,
+        "m": 1,
+        "unci": 1,
+        "assifif": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 523,
+      "token_recall": 0.9808795411089866,
+      "token_precision": 0.9865384615384616,
+      "missing_tokens": {
+        "unc": 1,
+        "assifif": 1,
+        "asecond": 1,
+        "dl": 1,
+        "prod": 1,
+        "ucts": 1,
+        "preced": 1,
+        "ing": 1,
+        "com": 1,
+        "mander": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSIF IF D\n\n      CHAPTER 6\n\n\n             Bullets\n              Morkini Bulleted Items\n               Use a bullet(•) or caret(>), depending on the product line, to set off each item of an indented list.\n                 Using subordinate levels below the bullet level is discouraged. If subbullets are necessary in publications\n                and correspondence, mark each with an en-dash(-), which Word makes available for this type of bullet.\n                    • The first item in a bulleted list.\n                       • The second item in the bulleted list.\n                           - A subbullet.\n                           - A second subbullet.\n                    • The third item in the bulleted list.\n\n               Keep indentation as formatted in Di's current product line templates for bulleted lists. However, for\n                correspondence. such as info memos. action memos. and response memos, align bullets with the left\n                 margin. The left end of the en-dash that marks a subbullet should be aligned on the left with the start\n                of the text for the primary bullets.\n\n                Presenting Bulleted Items\n                For textual products (but not briefing slides), use an initial capital letter for the first word of the material in\n                each bulleted item (or each subbulleted item), and end the material with a period (unless the context calls\n                  for different ending punctuation, such as a question marl<). Use this form regardless of whether a bulleted\n                 item is a word, phrase, orfull sentence. Of course, a bulleted item also could have multiple sentences, and\n                  these would be punctuated as normal sentences. Most of the formats DIA uses for both substantive prod-\n                   ucts and correspondence call for blank Hnes before and after each bulleted item.\n\n                For briefing slides. DIA uses slightly different presentation. Each bulleted item begins with an initial\n                    capital letter, but the bulleted items have no end puncwation unless a bulleted element has multiple\n                 sentences: then only the final sentence has no end punctuation.\n\n           Colon\n              Use a colon (:) for the following:\n                       • At the end of a sentence to point to material that summarizes or expands on the thought in the preced-\n                      ing portion of the sentence. Any grammatical unit can follow the colon: a word or phrase, a series of\n                 words or phrases, a dependent clause or clauses, or even a sentence or series of sentences.\n                  The foreign delegation visited three cities In the United States: New Yorit, Chicago, and Los Angeles.\n                 The general is well qualified to serve as Army commander: he has served 5 years as the vice com-\n                     mander and previously held key leadership posts in each of the military districts.\n\n                              If a single sentence follows a colon for this purpose, begin that sentence with a lowercase letter-\n                      essentially linking it to the previous sentence, as in the second sample above. However, if a series of\n                   sentences follows the colon, begin each of them with a capital letter.\n                       • To introduce a list set off from the rest of the text by indentation (as with the colon in the last example\n                        in the box below).\n                       • To introduce some direct quotations. A colon is the normal punctuation mark to introduce a direct\n                   quotation when a long quotation is indented as a block to separate it from a paper's body text or after\n                    a formal introduction such as \"as followsM or ~the following. M\n\n\n\n\n\nUNCI ASSIFIF  )                                         126",
+  "tesseract_ocr": "UNCLASSIFIED\n\nCHAPTER 6\n\nUNC ASSIFIF >\n\nBullets\n\nMarking Bulleted Items\n\nUse a bullet (°) or caret (>), depending on the product line, to set off each item of an indented list.\nUsing subordinate levels below the bullet level is discouraged. If subbullets are necessary in publications\nand correspondence, mark each with an en-dash (~), which Word makes available for this type of bullet.\n\n* The first item in a bulleted list.\n\n© The second item in the bulleted list.\n— A subbullet.\n— Asecond subbullet.\n\n* The third item in the bulleted list.\n\nKeep indentation as formatted in Dl's current product line templates for bulleted lists. However, for\ncorrespondence, such as info memos, action memos, and response memos, align bullets with the left\nmargin. The left end of the en-dash that marks a subbullet should be aligned on the left with the start\nof the text for the primary bullets.\n\nPresenting Bulleted Items\n\nFor textual products (but not briefing slides), use an initial capital letter for the first word of the material in\neach bulleted item (or each subbulleted item), and end the material with a period (unless the context calls\nfor different ending punctuation, such as a question mark). Use this form regardless of whether a bulleted\nitem is a word, phrase, or full sentence. Of course, a bulleted item also could have multiple sentences, and\nthese would be punctuated as normal sentences. Most of the formats DIA uses for both substantive prod-\nucts and correspondence call for blank lines before and after each bulleted item.\n\nFor briefing slides, DIA uses slightly different presentation. Each bulleted item begins with an initial\ncapital letter, but the bulleted items have no end punctuation unless a bulleted element has multiple\nsentences; then only the final sentence has no end punctuation.\n\nColon\nUse a colon (:) for the following:\n\n« At the end of a sentence to point to material that summarizes or expands on the thought in the preced-\ning portion of the sentence. Any grammatical unit can follow the colon: a word or phrase, a series of\nwords or phrases, a dependent clause or clauses, or even a sentence or series of sentences.\n\nThe foreign delegation visited three cities in the United States: New York, Chicago, and Los Angeles.\nThe general is well qualified to serve as Army commander: he has served 5 years as the vice com-\nmander and previously held key leadership posts in each of the military districts.\n\nIf a single sentence follows a colon for this purpose, begin that sentence with a lowercase letter—\nessentially linking it to the previous sentence, as in the second sample above. However, if a series of\nsentences follows the colon, begin each of them with a capital letter.\n\n* To introduce a list set off from the rest of the text by indentation (as with the colon in the last example\nin the box below).\n\n* To introduce some direct quotations. A colon is the normal punctuation mark to introduce a direct\nquotation when a long quotation is indented as a block to separate it from a paper’s body text or after\na formal introduction such as “as follows” or “the following.”\n\n126",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2200,
+    "total_tokens": 5527,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 325.604736328125
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 31.73,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    139,
+    140,
+    141
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "assifif": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 7871,
+      "completion_tokens": 149,
+      "total_tokens": 8020,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 225.78656005859375
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

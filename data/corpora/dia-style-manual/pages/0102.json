@@ -1,0 +1,88 @@
+{
+  "pdf_page": 102,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column body with sidebar tab on right; header top right; page number bottom center; footer bottom right.",
+  "text": "UNC ASSIF I D\n\nCHAPTER 5: Current Usage\nThis chapter provides guidance on troublesome words and phrases. Some are frequently confused or misused; some are overused and should be replaced with more vigorous expressions; some show preference for usage among related words or phrases. A thesaurus can be a valuable tool when you are stuck on a word or phrase, but pay attention to the differing shades of meaning among the choices, especially to connotations that may present nuances that make some word choices inappro-priate for the passage you are considering.\n\nWord Choices\na, an. The choice between a and an depends on the initial sound of the next word or abbreviation, not on whether its initial letter is a vowel or consonant.\n• With words.\n– Use a before a word beginning with a consonant sound or an aspirated h (such as \"hill,\" \"habitual,\" \"historic\").\n– Use an when the following word begins with a vowel sound or a silent h (such as \"honest,\" \"hour,\" \"honor\").\n• With numerical expressions. When the following expression begins with a numeral, choose between a and an on the basis of the pronunciation of the numerical term, applying the rules for words above: \"a 12-year-old ship\"; \"an 11-year-old airframe.\"\n• With abbreviations, including acronyms and letter/number groups. The initial sound test still applies.\n– For acronyms pronounced as words (such as \"BMEWS,\" \"HOT,\" \"IMINT,\" \"OCONUS\"), apply the rules for words above: \"a BMEWS installation,\" \"a HOT missile,\" \"an IMINT collector,\" \"an OCONUS military base.\"\n– For acronyms and other letter/number groups (such as \"SS-25\") for which you pronounce the letters and numbers themselves, apply the following rules:\nUse a when the group begins with b, c, d, g, j, k, p, q, t, u, v, w, y, or z: \"a DIA employee,\" \"a UN worker.\"\nUse an when the group begins with a, e, f, h, i, l, m, n, o, r, s, or x: \"an NSC directive,\" \"an SS-25 missile,\" \"an Su-34 aircraft.\"\n– When choosing between a and an with an abbreviation, consider the abbreviation itself, not the expansion of the abbreviation. For example, for discussion of a fuel-air explosive (FAE) device, because we would pronounce the letters of the abbreviation, we would write \"an FAE device,\" since an is appropriate before an abbreviation beginning with f, we would not choose \"a FAE device\" even though a would be appropriate before \"fuel.\"\nability, capability, capacity. Regarding people, ability is the power to do something; capacity, like aptitude, is the inherent facility to acquire an ability. A person can acquire ability but already must possess capacity. For people, capability refers to having the talent or potential for development. For things, ability, capacity, and capability are synonymous—all referring to having the potential to be used for a particular purpose. Although some people believe only a person (not a thing) can have an abil-ity, dictionaries do not support this distinction.\nabout, around. In the sense of approximately, use about rather than around. In a sentence such as \"The unit strength is estimated at about 2,500,\" the writer does not need both estimated and about. The sentence can be simplified to \"The unit strength is about 2,500\" or \"The unit strength is estimated at 2,500\"; the first choice usually is preferable because the second is in passive voice, but\n\nCurrent Usage\n\n89\nUNCI ASSIFIED",
+  "word_count": 567,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 566,
+      "token_recall": 0.9876325088339223,
+      "token_precision": 0.9858906525573192,
+      "missing_tokens": {
+        "i": 2,
+        "unc": 1,
+        "assif": 1,
+        "d": 1,
+        "chokes": 1,
+        "h": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 556,
+      "token_recall": 0.9838129496402878,
+      "token_precision": 0.9647266313932981,
+      "missing_tokens": {
+        "unc": 1,
+        "assif": 1,
+        "on": 1,
+        "2": 1,
+        "mint": 1,
+        "pq": 1,
+        "fh": 1,
+        "0": 1,
+        "5s": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIF D\n\n\nCHAPTER 5: Current Usage\nThis chapter provides guidance on troublesome words and phrases. Some are frequently confused\nor misused; some are overused and should be replaced with more vigorous expressions; some show\npreference for usage among related words or phrases. A thesaurus can be a valuable tool when\nyou are stuck on a word or phrase. but pay attention to the differing shades of meaning among the\nchokes, especially to connotations that may present nuances that make some word choices inappro-\npriate for the passage you are considering.\n\nWord Choices\na, an. The choice between a and an depends on the initial sound of the next word or abbreviation, not on\nwhether Its initial letter is a vowel or consonant\n• With words.\n  - Use a before a word beginning with a consonant sound or an aspirated h\n    (such as \"hill,\" \"habitual.\" \"historic\").\n  - Use an when the following word begins with a vowel sound or a silent h\n    (such as \"honest.\" \"hour,\" \"honor\").\n• With numerical expressions. When the following expression begins with a numeral. choose between\n  a and an on the basis of the pronunciation of the numerical term, applying the rules for words above:\n  \"a 12-year-old ship\"; \"an I I-year-old airframe.\"\n• With abbreviations, including acronyms and letter/number groups. The initial sound test still applies.\n  -  For acronyms pronounced as words (such as \"BMEWS. •\"HOT,\" \"IMINT,\" \"OCONUS\"), apply\n    the rules for words above: \"a BMEWS installation,\" \"a HOT missile,\" \"an IMINT collector,\" \"an\n  OCONUS military base.\"\n  -  For acronyms and other letter/number groups (such as \"SS-25\") for which you pronounce the\n     letters and numbers themselves, apply the following rules:\n   Use a when the group begins with b, c. d, g.j, k. p, q, t. u, v, w, y, or z: \"a DIA employee,\"\n    \"a UN worker.\"\n   Use an when the group begins with a, e, f. h, i, I, m, n, o, r. s. or x: \"an NSC directive.\"\n    \"an SS-25 missile,\" \"an Su-H aircraft.\"\n  - When choosing between a and an with an abbreviation, consider the abbreviation itself, not the\n    expansion of the abbreviation. For example, for discussion of a fuel-air explosive (FAE) device.\n    because we would pronounce the letters of the abbreviation, we would write \"an FAE device,\"\n    since an is appropriate before an abbreviation beginning with f. we would not choose \"a FAE\n    device\" even though a would be appropriate before \"fuel.\"\nability, capability, capacity. Regarding people, ability is the power to do something; capacity, like\naptitude, is the inherent facility to acquire an ability. A person can acquire ability but already must\npossess capacity. For people, capability refers to having the talent or potential for development. For\nthings, ability, capacity, and capability are synonymous-all referring to having the potential to be used\nfor a particular purpose. Although some people believe only a person (not a thing) can have an abil-\nity, dictionaries do not support this distinction.\nabout, around. In the sense of approximately, use about rather than around. In a sentence such\nas \"The unit strength is estimated at about 2,500,\" the writer does not need both estimated and\nabout The sentence can be simplified to \"The unit strength is about 2,500\" or \"The unit strength is\nestimated at 2,500\"; the first choice usually Is preferable because the second is in passive voice, but\n\n\n\n\n                                      89                              UNC ASSIF D",
+  "tesseract_ocr": "UNC ASSIF!\n\nCHAPTER 5: Current Usage\n\nThis chapter provides guidance on troublesome words and phrases. Some are frequently confused\nor misused; some are overused and should be replaced with more vigorous expressions; some show\npreference for usage among related words or phrases. A thesaurus can be a valuable tool when\n\nyou are stuck on a word or phrase, but pay attention to the differing shades of meaning among the\nchoices, especially to connotations that may present nuances that make some word choices inappro-\nPriate for the passage you are considering.\n\nWord Choices\n\na, an. The choice between a and an depends on the initial sound of the next word or abbreviation, not on\nwhether Its initial letter is a vowel or consonant.\n\n* With words.\n\n— Use a before a word beginning with a consonant sound or an aspirated h\n{such as “hill,” “habitual,” “historic”).\n\n— Use an when the following word begins with a vowel sound or a silent h\n(such as “honest,” “hour,” “honor”).\n\n* With numerical expressions. When the following expression begins with a numeral, choose between\na and an on the basis of the pronunciation of the numerical term, applying the rules for words above:\n“a (2-year-old ship”; “an | |-year-old airframe.”\n\n¢ With abbreviations, including acronyms and letter/number groups. The initial sound test still applies.\n\n— For acronyms pronounced as words (such as “BMEWS,” “HOT,” “IMINT,” “OCONUS”), apply\nthe rules for words above: “a BMEWS installation,” “a HOT missile,” “an [MINT collector,” “an\nOCONUS military base.”\n\n— For acronyms and other letter/number groups (such as “SS-25\") for which you pronounce the\nletters and numbers themselves, apply the following rules:\n\nUse a when the group begins with b, ¢, d, j,k pq & u,v, w, y, or z: “a DIA employee,”\n“a UN worker.”\n\nUse an when the group begins with a, e, fh, i, m,n, 0, 5s, or x: “an NSC directive,”\n“an §S-25 missile,” “an Su-34 aircraft.”\n\n— When choosing between a and an with an abbreviation, consider the abbreviation itself, not the\nexpansion of the abbreviation. For example, for discussion of a fuel-air explosive (FAE) device.\nbecause we would pronounce the letters of the abbreviation, we would write “an FAE device,”\nsince on is appropriate before an abbreviation beginning with f we would not choose “a FAE\ndevice” even though a would be appropriate before “fuel.”\n\nability, capability, capacity. Regarding people, ability is the power to do something; capacity, like\naptitude, is the inherent facility to acquire an ability, A person can acquire ability but already must\n\npossess capacity. For people, capability refers to having the talent or potential for development. For\nthings, ability, capacity, and capability are synonymous—all referring to having the potential to be used\nfor a particular purpose. Although some people believe only a person (not a thing) can have an abil-\nity, dictionaries do not support this distinction.\n\nabout, around. In the sense of approximately, use about rather than around. In a sentence such\n\nas “The unit strength is estimated at about 2,500,” the writer does not need both estimated and\nabout. The sentence can be simplified to “The unit strength is about 2,500” or “The unit strength is\nestimated at 2,500\"; the first choice usually is preferable because the second is in passive voice, but\n\n89 UNC ASSIF!! D",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1043,
+    "total_tokens": 4370,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 197.67601013183594
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 15.51,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    100,
+    101,
+    102
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "inappropriate": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 7154,
+      "completion_tokens": 57,
+      "total_tokens": 7211,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 196.19564819335938
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

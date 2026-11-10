@@ -1,0 +1,94 @@
+{
+  "pdf_page": 145,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single main column with a sidebar box on the right side of the upper-middle section. Header at top left, footer at bottom left and page number at bottom center.",
+  "text": "UNCLAS SIF IED\n\nCHAPTER 6\n\nHe worked for the company for 20 years. However, from 1952 to 1954 he took a leave of absence.\nHe worked for the company for 20 years; however, from 1952 to 1954 he took a leave of absence.\nHe worked for the company for 20 years;\n    from 1952 to 1954, however, he took\n    a leave of absence.\nHe worked for the company for 20 years;\n    from 1952 to 1954 he took a leave of\n    absence, however.\n• To separate coordinate adjectives (unless\nthey are joined by and).\n    It will become a neutral, nonaligned state.\nCoordinate adjectives independently modify\na noun or noun phrase. In the sample\nsentence above, both neutral and nonaligned\nmodify state independently. This is not the\ncase with cumulative adjectives. In “illegal\ndrug trafficking,” illegal modifies not just trafficking, but drug trafficking. Therefore, illegal and drug are not\ncoordinate, so no comma should go between them.\n\nCoordinate and Cumulative Adjectives\nBecause of the independence of coordinate\nadjectives, you can check for two characteristics\nthat help distinguish them.\n• Coordinate adjectives are reversible; cumula-\ntive adjectives are not. You could write non-\naligned, neutral state, but drug illegal trafficking\njust sounds peculiar.\n• And fits naturally between coordinate adjectives,\nbut not between cumulative adjectives. You\ncould write neutral and nonaligned state but not\nillegal and drug trafficking.\n\nOf course, modifier chains can include both coordinate and cumulative adjectives. Consider the modifiers in\nthe following sentence.\n    Several short, swift tributary streams crossed the clearing.\nShort and swift are coordinate adjectives; both modify tributary streams separately and are separated by\na comma. However, several modifies short, swift tributary streams, and the short, swift combination modi-\nfies tributary streams (not just streams), so no comma comes after several or after swift.\n• To introduce some direct quotations. A comma is the normal punctuation mark to introduce a short\ndirect quotation, separating it from the identification of the speaker.\n    The minister said, “We must avoid hostilities.”\n    “We must avoid hostilities,” the minister said.\nHowever, do not use the comma with a quotation that is only part of a sentence. A sentence that\nincludes a partial quotation requires only punctuation that would be normal for the sentence itself—\nwith nothing besides quotation marks to set off the quoted material.\n    The minister said his nation “must avoid hostilities.”\nIn addition, do not use a comma to set off an indirect quotation. An indirect quotation captures the thought\nfrom the original material through a summary or paraphrase but does not directly quote the original.\n    The minister said his nation needed to steer clear of fighting a war.\n(See also page 124 for use of a colon to introduce a long quotation indented as a block or a quotation\nthat follows a formal introduction.)\n• To indicate that a word or words have been omitted.\n    Profit in 2008 was $4 million; in 2010, $10 million.\n• To separate an individual’s title and an organization’s name when of and of the are not present.\n    John Smithson, director, Research Department, Stockton Company....\n\nUNCLAS SIF IED\n132",
+  "word_count": 509,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 515,
+      "token_recall": 0.9475728155339805,
+      "token_precision": 0.9587426326129665,
+      "missing_tokens": {
+        "4": 3,
+        "uncl": 2,
+        "195": 2,
+        "assi": 1,
+        "if": 1,
+        "tw0": 1,
+        "nor": 1,
+        "allgned": 1,
+        "natul": 1,
+        "lllly": 1,
+        "troff1eking": 1,
+        "troffrcking": 1,
+        "seven": 1,
+        "il": 1,
+        "severol": 1,
+        "incfirect": 1,
+        "ttv": 1,
+        "ough": 1,
+        "12": 1,
+        "ofand": 1,
+        "assif": 1,
+        "f": 1,
+        "d": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 506,
+      "token_recall": 0.9604743083003953,
+      "token_precision": 0.9548133595284872,
+      "missing_tokens": {
+        "unclass": 1,
+        "ifo": 1,
+        "unci": 1,
+        "assifie1d": 1,
+        "uniess": 1,
+        "sania": 1,
+        "es": 1,
+        "atin": 1,
+        "eves": 1,
+        "attte": 1,
+        "curnule": 1,
+        "th": 1,
+        "in": 1,
+        "fou": 1,
+        "ey": 1,
+        "ligned": 1,
+        "trafficki": 1,
+        "t": 1,
+        "egal": 1,
+        "ilegal": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSI  If [)\n\n      CHAPTER 6\n\n\n               He worked for the company for 20 years. However. from 1952 to 1954 he took a leave of absence.\n               He worked for the company for 20 years; however, from 1952 to 195'4 he took a leave of absence.\n                He worked for the company for 20 years;\n                       from 1952 to 1954, however, he took\n                        a leave of absence.                       Coordinate and Cumulative Adjectives\n                He worked for the company for 20 years;        Because of the independence of coordinate\n                       from 1952 to 195'4 he took a leave of        adjectives, you can check for tw0 characteristics\n                         absence, however.                            that help distinguish them.\n                                                                                 • Coordinate adjectives are reversible; cumula-                     • To separate coordinate adjectives (unless\n                                                                                     tive adjectives are not. You could write nor>-                   they are joined by and).\n                                                                                      allgned, neutral state, but drug illegal trafficking\n                               It will become a neutral, nonaligned state.           just sounds peculiar.\n                                                                                      • And fits natul'lllly between coordinate adjectives,                  Coordinate adjectives independently modify\n                                                                    but not between cumulative adjectives. You                  a noun or noun phrase. In the sample\n                                                                        could write neutral and nonaligned state but not                  sentence above, both neutral and nonaligned                                                                                                       Illegal and drug troff1eking.\n                  modify state independently. This is not the\n                   case with cumulative adjectives. In \"illegal\n                  drug trafficking,\" illegal modifies not just trafficking, but drug troffrcking. Therefore. illegal and drug are not\n                    coordinate, so no comma should go between them.\n             Of course, modifier chains can include both coordinate and cumulative adjectives. Consider the modifiers in\n                    the following sentence.\n                      Several short. swift tributary streams crossed the clearing.\n                      Short and swift are coordinate adjectives; both modify tributary streams separately and are separated by\n                  a comma. However, seven:il modifies short. swift tributary streams. and the short. swift combination modi-\n                         fies tributary streams (not just streams). so no comma comes after severol or after swift.\n                     • To introduce some direct quotations. A comma is the normal punctuation mark to introduce a short\n                     direct quotation, separating it from the identification of the speaker.\n                 The minister said, \"We must avoid hostilities.\"\n              \"We must avoid hostilities.\" the minister said.\n                 However, do not use the comma with a quotation that is only part of a sentence. A sentence that\n                    includes a partial quotation requires only punctuation that would be normal for the sentence itself--\n                   with nothing besides quotation marks to set off the quoted material.\n                 The minister said his nation \"must avoid hostilities.\"\n                       In addition, do not use a comma to set off an indirect quotation. An incfirect quotation captures the thought\n                  from the original material ttv-ough a summary or paraphrase but does not directly quote the original.\n                 The minister said his nation needed to steer clear of fighting a war.\n                   (See also page 12'4 for use of a colon to introduce a long quotation indented as a block or a quotation\n                     that follows a formal introduction.)\n\n                     • To indicate that a word or words have been omitted.\n                        Profit in 2008 was $4 million; in 2010, $10 million.\n                     • To separate an individual's title and an organization's name when ofand of the are not present.\n                   John Smithson, director, Research Department, Stockton Company....\n\n\n\n\n\nUNCl ASSIF\\f D                                         132",
+  "tesseract_ocr": "UNCLASS! IFO\n\nCHAPTER 6\n\nUNCI ASSIFIE1D\n\nHe worked for the company for 20 years. However, from 1952 to 1954 he took a leave of absence.\nHe worked for the company for 20 years; however, from 1952 to 1954 he took a leave of absence.\nHe worked for the company for 20 years;\n\nfrom 1952 to 1954, however, he took\n\na leave of absence. Coordinate and Cumulative Adjectives\nHe worked for the company for 20 years; Because of the independence of coordinate\nfrom 1952 to 1954 he took a leave of adjectives, you can check for two characteristics\nabsence, however. that help distinguish them.\n* To separate coordinate adjectives (uniess . sania Es atin eves attte; curnule-\nth in ‘ adjectives are fou could write non-\ney are joined by and). ligned, ! but drug illegal trafficki\n{t will become a neutral, nonaligned state. just sounds peculiar,\n\n° And fits naturally between coordinate adjectives,\nbut not between cumulative adjectives. You\ncould write neutral and nonaligned state but not\n\negal and drug trafficking.\n\nCoordinate adjectives independently modify\na noun or noun phrase. In the sample\n\nsentence above, both neutral and nonaligned\nmodify state independently. This is not the\ncase with cumulative adjectives. In “illegal\n\ndrug trafficking,” ilegal modifies not just trafficking, but drug trafficking. Therefore, illegal and drug are not\n\ncoordinate, so no comma should go between them.\n\nOf course, modifier chains can include both coordinate and cumulative adjectives. Consider the modifiers in\nthe following sentence.\n\nSeveral short, swift tributary streams crossed the clearing.\n\nShort and swift are coordinate adjectives; both modify tributary streams separately and are separated by\na comma. However, several modifies short, swift tributary streams, and the short, swift combination modi-\nfies tributary streams (not just streams), so no comma comes after several or after swift.\n\n* To introduce some direct quotations. A comma is the normal punctuation mark to introduce a short\ndirect quotation, separating it from the identification of the speaker.\n\nThe minister said, “We must avoid hostilities.”\n“We must avoid hostilities,” the minister said.\n\nHowever, do not use the comma with a quotation that is only part of a sentence. A sentence that\nincludes a partial quotation requires only punctuation that would be normal for the sentence itself—\nwith nothing besides quotation marks to set off the quoted material.\n\nThe minister said his nation “must avoid hostilities.”\n\nIn addition, do not use a comma to set off an indirect quotation. An indirect quotation captures the thought\nfrom the original material through a summary or paraphrase but does not directly quote the original.\n\nThe minister said his nation needed to steer clear of fighting a war.\n\n(See also page 124 for use of a colon to introduce a long quotation indented as a block or a quotation\nthat follows a formal introduction.)\n\n* To indicate that a word or words have been omitted.\nProfit in 2008 was $4 million; in 2010, $10 million.\n* To separate an individual's title and an organization's name when of and of the are not present.\n\nJohn Smithson, director, Research Department, Stockton Company...\n\n132",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2262,
+    "total_tokens": 5589,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 332.3683776855469
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 30.59,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    145,
+    146,
+    147
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

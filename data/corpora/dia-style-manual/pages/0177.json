@@ -1,0 +1,104 @@
+{
+  "pdf_page": 177,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header and footer; reading order: header, left column, middle column, right column, footer.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 7\n\nbacktrack\nbacktrail\nbackup (adj, n)\nback up (v)\nbackwall\nbackward\nbackwash\nbackwater\nbackyard\nbagful\nbaggage room\nbagpipe\nbag-shaped (um)\nBailey bridge\nbailout (adj, n)\nbail out (v)\nbalance-of-payments (adj)\nbaldfaced\nBalkanize\nBalkanization\nball bearing\nballistic missile (adj, n)\nballistic missile\n  early warning (um)\nball-like\nballpark\nballplayer\nballpoint (adj, n)\nballot box\nbandanna\nbandsaw\nbandstand\nbandwagon\nbandwidth\nbangup (adj, n)\nbanknote\nbankside (stream)\nbantamweight\nbareback\nbarebones\nbarefaced\nbarefoot\nbarehanded\nbargainer\nbark (ship)\nbarnstormer\nbarreled, -ing\nbarrel-roll (v)\nbarrel-shaped (um)\nbartender\nbaseball\n\nbaseball bat\nbase camp\nbaseline\n  base line (surveying)\nbaseplate\nbasi (cf)\n  all one word\nbasis, bases\nbasketball\nbas-relief\nbastille\nbathrobe\nbathroom\nbathtub\nbathyscaph\nbattalion\nbattalion-sized (um)\nbattleax\nbattlefront\nbattleground\nbattle group\nbattleline\nbattle management\nbattle-scarred (um)\nbattleship\nbattlespace\nbattle-tested (um)\nbattlewagon\nbattle-weary (um)\nbatwing\nbazaar\nbazaari\nbeachhead\nbeadroll\nbeamwidth\nbeanbag\nbeanpole\nbean-shaped (um)\nbedchamber\nbed check\nbedclothes\nbedcover\nbed-down (um)\nbedframe\nBedouin\nbedpan\nbedpost\nbed rest\nbedridden\nbedrock\nbedsheet\n\nbedside\nbedsores\nbeekeeper\nbeeswax\nbeetle-browed (um)\nbeforehand\nbefore-mentioned (um)\nbefore-named (um)\nbell-bottomed (um)\nbellringer\nbellwether\nbellyache\nbelow-grade (um)\nbelow-ground (um)\nbelow-market (um)\nbelt-driven (um)\nbelt-tightening\nbenchmark (nonliteral)\n  bench mark\n  (surveying)\nbenchwarmer\nbenefited, -ing\nbenzo (cf)\n  all one word\nbest man\nbestseller\nbeveled, -ing\nbeyond-visual-range (um)\nbi (pref)\n  bicentennial\n  bifocal\n  bi-iliac\n  rest one word\nbiased, -ing\nbig data\nbigmouthed\nbig-power (adj)\nbig shot\nbig-ticket (adj)\nbillfold\nbillhook\nbio (cf)\n  bio-osmosis\n  rest one word\nbird's-eye (adj)\nbirdshot\nbirdwatcher\nbirdwatching\nbirthday\nbirthmark\nbirthplace\n\nUNCLASSIFIED\n\n164",
+  "word_count": 264,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 273,
+      "token_recall": 0.9194139194139194,
+      "token_precision": 0.9507575757575758,
+      "missing_tokens": {
+        "uncl": 2,
+        "assll": 1,
+        "if": 1,
+        "bedsore": 1,
+        "al": 1,
+        "battle": 1,
+        "a": 1,
+        "oneword": 1,
+        "space": 1,
+        "band": 1,
+        "saw": 1,
+        "bead": 1,
+        "roll": 1,
+        "bare": 1,
+        "bones": 1,
+        "bed": 1,
+        "bill": 1,
+        "hook": 1,
+        "sheet": 1,
+        "assiflf": 1,
+        "d": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 266,
+      "token_recall": 0.9736842105263158,
+      "token_precision": 0.9810606060606061,
+      "missing_tokens": {
+        "uncl": 2,
+        "assihif": 1,
+        "assifif": 1,
+        "balipoint": 1,
+        "bedsore": 1,
+        "afl": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSll If  )\n\n      CHAPTER 7\n\n\n                 backtrack                         baseball bat                     bedside\n                backtrail                        base camp                     bedsore\n                backup (adj, n)                     baseline                      beekeeper\n                back up (v)                       base line (surveying)          beeswax\n                backwall                         baseplate                      beetle-browed (um)\n               backward                          basi (cf)                        beforehand\n               backwash                            al/one word                    before-mentioned (um)\n                backwater                            basis, bases                    before-named (um)\n                backyard                          basketball                      bell-bottomed (um)\n                   bagful                               bas-relief                          bellringer\n                baggage room                        bastille                          bellwether\n                 bagpipe                        bathrobe                         bellyache\n                bag-shaped (um)               bathroom                     below-grade (um)\n                   Bailey bridge                    bathtub                       below-ground (um)\n                   bailout (adj, n)                   bathyscaph                    below-market (um)\n                      bail out (v)                         battalion                          belt-driven (um)\n                 balance-of-payments (adj)          battalion-sized (um)                belt-tightening\n                  baldfaced                          battleax                     benchmark (nonliteral)\n                  Balkanize                          battlefront                      bench mark\n                  Balkanization                     battleground                        (surveying)\n                      ball bearing                        battle group                  benchwarmer\n                      ballistic missile (adj. n)              battleline                         benefited, -ing\n                       ballistic missile                     battle management             benzo (cf)\n                     early warning (um)               battle-scarred (um)              a#oneword\n                      ball-like                            battleship                       best man\n                  ballpark                             battle space                        bestseller\n                   ballplayer                          battle-tested (um)                beveled, -ing\n                   ballpoint (adj, n)                 battlewagon                      beyond-visual-range (um)\n                    ballot box                        battle-weary (um)                    bi (pref)\n               bandanna                       batwing                             bicentennial\n               band saw                       bazaar                                 bifocal\n                bandstand                        bazaari                                     bi-iliac\n              bandwagon                    beachhead                               rest one word\n                bandwidth                    bead roll                           biased, -ing\n               bangup (adj, n)                 beamwidth                         big data\n                banknote                      beanbag                      bigmouthed\n                 bankside (stream)               beanpole                      big-power (adj)\n                bantamweight                  bean-shaped (um)                  big shot\n                bareback                     bedchamber                        big-ticket (adj)\n                bare bones                   bed check                              billfold\n                 barefaced                       bedclothes                                  bill hook\n                 barefoot                      bedcover                         bio (cf)\n                barehanded                  bed-down (um)                   bio-osmosis\n                 bargainer                     bedframe                                rest one word\n                bark (ship)                     Bedouin                           bird's-eye (adj)\n                barnstormer                  bedpan                          birdshot\n                  barreled, ·ing                  bedpost                        birdwatcher\n                    barrel-roll (v)                 bed rest                         birdwatching\n                 barrel-shaped (um)              bedridden                        birthday\n                bartender                     bedrock                        birthmark\n                   baseball                      bed sheet                          birthplace\n\n\n\n\nUNCl ASSIFlf D                                         164",
+  "tesseract_ocr": "UNCL ASSIHIF >\n\nCHAPTER 7\n\nUNCL ASSIFIF\n\nbacktrack\nbacktrail\nbackup (adj, n)\nback up (v)\nbackwall\nbackward\nbackwash\nbackwater\nbackyard\nbagful\nbaggage room\nbagpipe\nbag-shaped (um)\nBailey bridge\nbailout (adj, n)\nbail out (v)\nbalance-of-payments (adj)\nbaldfaced\nBalkanize\nBalkanization\nball bearing\nballistic missile (adj, n)\nballistic missile\nearly warning (um)\nball-like\nballpark\nballplayer\nbalipoint (adj, n)\nballot box\nbandanna\nbandsaw\nbandstand\nbandwagon\nbandwidth\nbangup (adj, n)\nbanknote\nbankside (stream)\nbantamweight\nbareback\nbarebones\nbarefaced\nbarefoot\nbarehanded\nbargainer\nbark (ship)\nbarnstormer\nbarreled, -ing\nbarrel-roll (v)\nbarrel-shaped (um)\nbartender\nbaseball\n\nbaseball bat\nbase camp\nbaseline\n\nbase line (surveying)\nbaseplate\nbasi (cf)\n\nall one word\nbasis, bases\nbasketball\nbas-relief\nbastille\nbathrobe\nbathroom\nbathtub\nbathyscaph\nbattalion\nbattalion-sized (um)\nbattleax\nbattlefront\nbattleground\nbattle group\nbattleline\nbattle management\nbattle-scarred (um)\nbattleship\nbattlespace\nbattle-tested (um)\nbattlewagon\nbattle-weary (um)\nbatwing\nbazaar\nbazaari\nbeachhead\nbeadroll\nbeamwidth\nbeanbag\nbeanpole\nbean-shaped (um)\nbedchamber\nbed check\nbedclothes\nbedcover\nbed-down (um)\nbedframe\nBedouin\nbedpan\nbedpost\nbed rest\nbedridden\nbedrock\nbedsheet\n\n164\n\nbedside\nbedsore\nbeekeeper\nbeeswax\nbeetle-browed (um)\nbeforehand\nbefore-mentioned (um)\nbefore-named (um)\nbell-bottomed (um)\nbellringer\nbellwether\nbellyache\nbelow-grade (um)\nbelow-ground (um)\nbelow-market (um)\nbelt-driven (um)\nbelt-tightening\nbenchmark (nonliteral)\nbench mark\n(surveying)\nbenchwarmer\nbenefited, -ing\nbenzo (cf)\nafl one word\nbest man\nbestseller\nbeveled, -ing\nbeyond-visual-range (um)\nbi (pref)\nbicentennial\nbifocal\nbi-iliac\nrest one word\nbiased, -ing\nbig data\nbigmouthed\nbig-power (adj)\nbig shot\nbig-ticket (adj)\nbillfold\nbillhook\nbio (cf)\nbio-osmosis\nrest one word\nbird's-eye (adj)\nbirdshot\nbirdwatcher\nbirdwatching\nbirthday\nbirthmark\nbirthplace",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2377,
+    "total_tokens": 5704,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 344.913818359375
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 25.97,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    175,
+    176,
+    177
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNCLASSIFIED\n\nCHAPTER 7\n\nbacktrack\nbacktrail\nbackup (adj, n)\nback up (v)\nbackwall\nbackward\nbackwash\nbackwater\nbackyard\nbagful\nbaggage room\nbagpipe\nbag-shaped (um)\nBailey bridge\nbailout (adj, n)\nbail out (v)\nbalance-of-payments (adj)\nbaldfaced\nBalkanize\nBalkanization\nball bearing\nballistic missile (adj, n)\nballistic missile\n  early warning (um)\nball-like\nballpark\nballplayer\nballpoint (adj, n)\nballot box\nbandanna\nbandsaw\nbandstand\nbandwagon\nbandwidth\nbangup (adj, n)\nbanknote\nbankside (stream)\nbantamweight\nbareback\nbarebones\nbarefaced\nbarefoot\nbarehanded\nbargainer\nbark (ship)\nbarnstormer\nbarreled, -ing\nbarrel-roll (v)\nbarrel-shaped (um)\nbartender\nbaseball\n\nbaseball bat\nbase camp\nbaseline\n  base line (surveying)\nbaseplate\nbasi (cf)\n  all one word\nbasis, bases\nbasketball\nbas-relief\nbastille\nbathrobe\nbathroom\nbathtub\nbathyscaph\nbattalion\nbattalion-sized (um)\nbatteax\nbattlefront\nbattleground\nbattle group\nbattleline\nbattle management\nbattle-scarred (um)\nbattleship\nbattlespace\nbattle-tested (um)\nbattlewagon\nbattle-weary (um)\nbatwing\nbazaar\nbazaari\nbeachhead\nbeadroll\nbeamwidth\nbeanbag\nbeanpole\nbean-shaped (um)\nbedchamber\nbed check\nbedclothes\nbedcover\nbed-down (um)\nbedframe\nBedouin\nbedpan\nbedpost\nbed rest\nbedridden\nbedrock\nbedsheet\n\nbedside\nbedsores\nbeekeeper\nbeeswax\nbeetle-browed (um)\nbeforehand\nbefore-mentioned (um)\nbefore-named (um)\nbell-bottomed (um)\nbellringer\nbellwether\nbellyache\nbelow-grade (um)\nbelow-ground (um)\nbelow-market (um)\nbelt-driven (um)\nbelt-tightening\nbenchmark (nonliteral)\n  bench mark\n  (surveying)\nbenchwarmer\nbenefited, -ing\nbenzo (cf)\n  all one word\nbest man\nbestseller\nbeveled, -ing\nbeyond-visual-range (um)\nbi (pref)\n  bicentennial\n  bifocal\n  bi-iliac\n  rest one word\nbiased, -ing\nbig data\nbigmouthed\nbig-power (adj)\nbig shot\nbig-ticket (adj)\nbillfold\nbillhook\nbio (cf)\n  bio-osmosis\n  rest one word\nbird's-eye (adj)\nbirdshot\nbirdwatcher\nbirdwatching\nbirthday\nbirthmark\nbirthplace\n\nUNCLASSIFIED\n\n164",
+  "before_proofread_text": "UNCLASSIFIED\n\nCHAPTER 7\n\nbacktrack\nbacktrail\nbackup (adj, n)\nback up (v)\nbackwall\nbackward\nbackwash\nbackwater\nbackyard\nbagful\nbaggage room\nbagpipe\nbag-shaped (um)\nBailey bridge\nbailout (adj, n)\nbail out (v)\nbalance-of-payments (adj)\nbaldfaced\nBalkanize\nBalkanization\nball bearing\nballistic missile (adj, n)\nballistic missile\n  early warning (um)\nball-like\nballpark\nballplayer\nballpoint (adj, n)\nballot box\nbandanna\nbandsaw\nbandstand\nbandwagon\nbandwidth\nbangup (adj, n)\nbanknote\nbankside (stream)\nbantamweight\nbareback\nbarebones\nbarefaced\nbarefoot\nbarehanded\nbargainer\nbark (ship)\nbarnstormer\nbarreled, -ing\nbarrel-roll (v)\nbarrel-shaped (um)\nbartender\nbaseball\n\nbaseball bat\nbase camp\nbaseline\n  base line (surveying)\nbaseplate\nbasi (cf)\n  all one word\nbasis, bases\nbasketball\nbas-relief\nbastille\nbathrobe\nbathroom\nbathtub\nbathyscaph\nbattalion\nbattalion-sized (um)\nbatteax\nbattlefront\nbattleground\nbattle group\nbattleline\nbattle management\nbattle-scarred (um)\nbattleship\nbattlespace\nbattle-tested (um)\nbattlewagon\nbattle-weary (um)\nbatwing\nbazaar\nbazaari\nbeachhead\nbeadroll\nbeamwidth\nbeanbag\nbeanpole\nbean-shaped (um)\nbedchamber\nbed check\nbedclothes\nbedcover\nbed-down (um)\nbedframe\nBedouin\nbedpan\nbedpost\nbed rest\nbedridden\nbedrock\nbedsheet\n\nbedside\nbedsores\nbeekeeper\nbeeswax\nbeetle-browed (um)\nbeforehand\nbefore-mentioned (um)\nbefore-named (um)\nbell-bottomed (um)\nbellringer\nbellwether\nbellyache\nbelow-grade (um)\nbelow-ground (um)\nbelow-market (um)\nbelt-driven (um)\nbelt-tightening\nbenchmark (nonliteral)\n  bench mark\n  (surveying)\nbenchwarmer\nbenefited, -ing\nbenzo (cf)\n  all one word\nbest man\nbestseller\nbeveled, -ing\nbeyond-visual-range (um)\nbi (pref)\n  bicentennial\n  bifocal\n  bi-iliac\n  rest one word\nbiased, -ing\nbig data\nbigmouthed\nbig-power (adj)\nbig shot\nbig-ticket (adj)\nbillfold\nbillhook\nbio (cf)\n  bio-osmosis\n  rest one word\nbird's-eye (adj)\nbirdshot\nbirdwatcher\nbirdwatching\nbirthday\nbirthmark\nbirthplace\n\nUNCLASSIFIED\n\n164",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "batteax",
+        "new": "battleax",
+        "reason": "Image shows 'battleax'."
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 7756,
+      "completion_tokens": 162,
+      "total_tokens": 7918,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 224.06837463378906
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

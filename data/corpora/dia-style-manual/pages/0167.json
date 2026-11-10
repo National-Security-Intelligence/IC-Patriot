@@ -1,0 +1,64 @@
+{
+  "pdf_page": 167,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single main text column with lists and paired examples; header at top left and top center, footer at bottom left and bottom center.",
+  "text": "UNC ASSIFI D\nCHAPTER 7\n\nJoined\nSome unit modifiers are written solid rather than being hyphenated.\n\naboveground shelter\tindepth assessment\nairdrop mission\tlookdown angle\nblackout curtains\tmineclearing equipment\nbreakaway republics\tonboard computer\nbroadband radio\tsealane defense\ndeadweight tons\tsweptwing fighter\nfirsthand experience\tunderstrength division\n\nUnhyphenated\nEspecially when the compound is a well-established phrase, hyphens sometimes are omitted from a unit modifier, and the modifier is written as separate words.\n\nair defense artillery\tground support aviation\nair intercept regiment\thard currency loan\nballistic missile submarine\tlaw enforcement efforts\nbroad gauge railroad\tmine warfare task force\ndrug trafficking organization\tmissile support unit\nearly warning radar\tnuclear delivery system\nfree market system\topen pit mining\ngeneral purpose vehicle\tthrow weight equivalent\n\nNo hyphens are needed for most compounds that are linked by conjunctions.\n\ncommand and control echelons\tmiddle or late 1980s\nmedium and high altitudes\twarm but cloudy day\n\nHowever, improvised compounds that contain conjunctions do use hyphens.\n\nbread-and-butter issues\thard-and-fast rule\n\nPredicate Adjectives\nAs indicated in the introduction to unit modifiers, compound predicate adjectives usually have no hyphens.\n\nUnit Modifier\tPredicate Adjective\nThe attack took place on U.S.-owned property.\tThe property where the attack took place was U.S. owned.\nShe gave an indepth assessment.\tThe assessment she gave was in depth.\nWe are to get a 4-percent raise.\tThe raise is to be 4 percent.\n\nThe word list in this chapter contains some hyphenated compound adjectives (adj); they retain their hyphens when they are predicate adjectives.\n\nThe study used all-source intelligence.\tThe intelligence in the study was all-source.\nWe watched a combined-arms exercise.\tThe exercise we watched was combined-arms.\n\nComparatives and Superlatives\nHyphens usually are omitted from two-word modifiers when the first word is a comparative or superlative.\n\nlittle-developed country\tlow-priced model\nless developed country\tlower priced model\nleast developed country\tlowest priced model\n\nUNC ASSIFI D\n154",
+  "word_count": 322,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 323,
+      "token_recall": 0.9721362229102167,
+      "token_precision": 0.9751552795031055,
+      "missing_tokens": {
+        "l": 1,
+        "ncl": 1,
+        "assif": 1,
+        "if": 1,
+        "waming": 1,
+        "exerc": 1,
+        "ise": 1,
+        "unct": 1,
+        "assiflf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 320,
+      "token_recall": 0.9875,
+      "token_precision": 0.9813664596273292,
+      "missing_tokens": {
+        "uncl": 1,
+        "assifif": 1,
+        "unclassifif": 1,
+        "2": 1
+      }
+    }
+  },
+  "embedded_ocr": "l)NCl ASSIF IF  )\n\n      CHAPTER 7\n\n\n                joined\n             Some unit modifiers are written solid rather than being hyphenated.\n\n                   aboveground shelter                         indepth assessment\n                      airdrop mission                         lookdown angle\n                     blackout curtains                             mineclearing equipment\n                   breakaway republics                      onboard computer\n                   broadband radio                             sealane defense\n                    deadweight tons                          sweptwing fighter\n                        firsthand experience                         understrength division\n              Unhyphenated\n                   Especially when the compound is a well-established phrase, hyphens sometimes are omitted from a\n                   unit modifier, and the modifier is written as separate words.\n\n                           air defense artillery                       ground support aviation\n                          air intercept regiment                       hard currency loan\n                            ballistic missile submarine                   law enforcement efforts\n                   broad gauge railroad                      mine warfare task force\n                    drug trafficking organization                    missile support unit\n                       early waming radar                          nuclear delivery system\n                       free market system                      open pit mining\n                      general purpose vehicle                   throw weight equivalent\n\n           No hyphens are needed for most compounds that are linked by conjunctions.\n\n                command and control echelons              middle or late 1980s\n                 medium and high altitudes              warm but cloudy day\n\n               However, improvised compounds that contain conjunctions do use hyphens.\n\n                     bread-and-butter issues                       hard-and-fast rule\n                 Predicate Adjectives\n              As indicated in the introduction to unit modifiers, compound predicate adjectives usually have no hyphens.\n                   Unit Modifier                          Predicate Adjective\n                 The attack took place on                 The property where the attack took\n                   U.S.-owned property.                         place was U.S. owned.\n\n                   She gave an indepth assessment.           The assessment she gave was in depth.\n\n            We are to get a \"4-percent raise.           The raise is to be \"4 percent.\n\n              The word list in this chapter contains some hyphenated compound adjectives (adj); they retain their\n                hyphens when they are predicate adjectives.\n\n                 The study used all-source intelligence.       The intelligence in the study was all-source.\n            We watched a combined-arms exerc,ise.     The exercise we watched was combined-arms.\n\n               Comparatives and Superlatives\n                Hyphens usually are omitted from two-word modifiers when the first word is a comparative or superlative.\n\n                       little-developed country                     low-priced model\n                          less developed country                    lower priced model\n                         least developed country                    lowest priced model\n\n\n\nUNCt ASSIFlf  )                                            154",
+  "tesseract_ocr": "UNCL ASSIFIF >\n\nCHAPTER 7\n\nJoined\n\nSome unit modifiers are written solid rather than being hyphenated.\naboveground shelter indepth assessment\nairdrop mission lookdown angle\nblackout curtains mineclearing equipment\nbreakaway republics onboard computer\nbroadband radio sealane defense\ndeadweight tons sweptwing fighter\nfirsthand experience understrength division\n\nUnhyphenated\n\nEspecially when the compound is a well-established phrase, hyphens sometimes are omitted from a\nunit modifier, and the modifier is written as separate words.\n\nair defense artillery ground support aviation\nair intercept regiment hard currency loan\nballistic missile submarine law enforcement efforts\nbroad gauge railroad mine warfare task force\ndrug trafficking organization missile support unit\nearly warning radar nuclear delivery system\nfree market system open pit mining\ngeneral purpose vehicle throw weight equivalent\nNo hyphens are needed for most compounds that are linked by conjunctions.\ncommand and control echelons middle or late 1980s\nmedium and high altitudes warm but cloudy day\n\nHowever, improvised compounds that contain conjunctions do use hyphens.\n\nbread-and-butter issues hard-and-fast rule\nPredicate Adjectives\nAs indicated in the introduction to unit modifiers, compound predicate adjectives usually have no hyphens.\nUnit Modifier Predicate Adjective\nThe attack took place on The property where the attack took\nU.S.-owned property. place was U.S. owned.\nShe gave an indepth assessment. The assessment she gave was in depth.\nWe are to get a 4-percent raise. The raise is to be 4 percent.\n\nThe word list in this chapter contains some hyphenated compound adjectives (adj); they retain their\nhyphens when they are predicate adjectives.\n\nThe study used all-source intelligence. The intelligence in the study was all-source.\nWe watched a combined-arms exercise. The exercise we watched was combined-arms.\n\nComparatives and Superlatives\nHyphens usually are omitted from two-word modifiers when the first word is a comparative or superlative.\n\nlittle-developed country low-priced model\nless developed country lower priced model\nleast developed country lowest priced model\n\nUNCLASSIFIF 2 154",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1752,
+    "total_tokens": 5079,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 276.7320251464844
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 17.44,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    166,
+    167,
+    168
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

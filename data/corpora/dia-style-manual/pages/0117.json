@@ -1,0 +1,81 @@
+{
+  "pdf_page": 117,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single-column reference page with a header, a main body of alphabetically ordered usage entries, and a footer.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 5\n\nlast, latest, past. Last indicates finality, especially in referring to things that come at the end of a chronology or sequence: \"This report is the last he prepared before retiring.\" Past refers to things gone by or in recent time; it is preferable in a passage such as \"violence during the past 3 years\" because this deals with an occurrence in time recently gone by rather than the end of a grand chronology or sequence. Latest can mean only \"most recent\": \"This report is the latest on the subject.\"\n\nlatter. See former, latter.\n\nlay, lie. Lie is an intransitive verb (the kind that does not take an object) meaning to recline (its most common usage) as well as to occupy a position or to remain in a given condition: \"He wants to lie on the beach for a week\"; \"The paper lies on the desk\"; \"The facility lies 15 kilometers south of Baghdad.\" Lay is a transitive verb (it requires an object) meaning to place something: \"Lay the report on the desk after you read it\"; the past tense is laid: \"She laid her timesheet in the inbox.\" Most confusion between the two verbs results because lay also is the past tense of lie: \"He lay on the beach for a week\"; \"The paper lay on the desk.\"\n\nleaders, leadership. [See tone box.]\n\nless, less than. See fewer, fewer than, less, less than.\n\nliable. See apt, liable.\n\nlikely. Preferred usage for likely as an adverb is with a modifier such as most or quite: \"He most likely will decide tomorrow.\" As an adjective, however, it does not require modification: \"He is likely to decide tomorrow.\"\n\nlike, such as. Like introduces a comparison: \"Hills in this part of the country are low and rounded like those near the coast.\" Such as introduces an example from a group: \"hills in the Midwest such as those along the Ohio River.\" For like as a conjunction introducing a clause, see as if, as though, like. See also along with.\n\nlocated. An overused term in intelligence writing, located often can be omitted: \"The factory is located 60 kilometers west of Karachi\" can become \"The factory is 60 kilometers west of Karachi.\"\n\nlogistic, logistics, logistical. Logistics is the noun form. For the adjective, either logistic or logistics is acceptable, though logistic is preferred. Either is preferable to logistical.\n\nlong term, short term. Use these terms only when the context gives the reader an idea of the timeframe. Otherwise, be more specific, such as \"within 5 years.\" See also near term.\n\nloose, lose. Loose means not attached, restrained, or confined. Lose means mislaying something, not having it anymore, being unable to control something, or failing to win.\n\nmajority. Meaning \"the greater part of something\" or \"more than half of a total,\" majority by itself is not synonymous with most, which in this sense means \"the greatest part.\" When modifiers such as great and vast are used with majority, the combined sense corresponds with that of most, and most is an effective substitute. When majority refers to a vote total, the term is singular: \"The prime minister's majority in parliament for health care was only three votes.\" However, when it refers to a group of people or things, majority is a collective noun that can take either a singular or a plural verb. If the sense is oneness, use a singular verb: \"The majority of parliament supports the legislation.\" If members of the majority are acting as individuals, use a plural verb: \"The majority of the members of parliament represent working class districts.\"\n\nmaterial, materiel. Material is any substance from which something is made. Materiel refers to arms, ammunition, and equipment.\n\nmay. See could, may, might and qualifiers.\n\nmeantime, meanwhile. Meantime is usually a noun: \"In the meantime, she waited.\" Meanwhile is usually an adverb: \"Meanwhile, she waited.\"\n\nUNCLASSIFIED\n\n104",
+  "word_count": 646,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 654,
+      "token_recall": 0.9648318042813455,
+      "token_precision": 0.9767801857585139,
+      "missing_tokens": {
+        "uncl": 2,
+        "s": 2,
+        "ass": 1,
+        "ii": 1,
+        "is": 1,
+        "post": 1,
+        "lotter": 1,
+        "ue": 1,
+        "confu": 1,
+        "sion": 1,
+        "conji": 1,
+        "lction": 1,
+        "locared": 1,
+        "loglstlcal": 1,
+        "o": 1,
+        "therwise": 1,
+        "wjst": 1,
+        "cl": 1,
+        "mearr": 1,
+        "yhile": 1,
+        "assifif": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 650,
+      "token_recall": 0.9846153846153847,
+      "token_precision": 0.9907120743034056,
+      "missing_tokens": {
+        "uncl": 2,
+        "ass": 1,
+        "5": 1,
+        "assififo": 1,
+        "confu": 1,
+        "sion": 1,
+        "ay": 1,
+        "fogistic": 1,
+        "hf": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASS!   II  )\n\n     CHAPTER 5\n\n\n                   last, latest, past. Last indicates finality, especially in referring to things that come at the end of a\n                 chronology or sequence: \"This report is the last he prepared before retiring.\" Post refers to things gone by\n                or in recent time; it is preferable in a passage such as \"violence during the past 3 years\" because this deals\n                 with an occurrence in time recently gone by rather than the end of a grand chronology or sequence. Latest\n                 can mean only \"most recent\": \"This report is the latest on the subject.\"\n                  latter. See former. lotter.\n                   lay, lie. Ue is an intransitive verb (the kind that does not take an object) meaning to recline (its most\n            common usage) as well as to occupy a position or to remain in a given condition: \"He wants to lie\n              on the beach for a week\"; \"The paper lies on the desk\"; \"The facility lies IS kilometers south of\n                 Baghdad.\" lay is a transitive verb (it requires an object) meaning to place something: \"Lay the report\n              on the desk after you read it\"; the past tense is laid: \"She laid her timesheet in the inbox.\" Most confu-\n                  sion between the two verbs results because lay also is the past tense of lie: \"He lay on the beach for a\n                week\"; \"The paper lay on the desk.\"\n                leaders, leadership. [See tone box.)\n                  less, less than. See fewer, fewer than, less, less than.\n                   liable. See apt. liable.\n                    likely. Preferred usage for likely as an adverb is with a modifier such as most or quite: \"He most likely will\n                 decide tomorrow.\" As an adjective, however, it does not require modification: \"He is likely to\n                 decide tomorrow.\"\n                    like, such as. Like introduces a comparison: \"Hills in this part of the country are low and rounded like those\n                 near the coast.\" Such as introduces an example from a group: \"hills in the Midwest such as those along the\n               Ohio River.\" For like as a conji..lction introducing a clause. see as if. as though, like. See also along with.\n                located. An overused term in intelligence writing, locared often can be omitted: \"The factory is\n                  located 60 kilometers west of Karachi\" can become \"The factory is 60 kilometers west of Karachi.\"\n                   logistic, logistics, loglstlcal. Logistics is the noun form. For the adjective, either logistic or logistics is\n                  acceptable, though logistic is preferred. Either is preferable to logistical.\n               long term, short term. Use these terms only when the context gives the reader an idea of the\n                 timeframe. O therwise. be more specific. such as \"within S years.\" See also near term.\n                 loose, lose. Loose means not attached. restrained, or confined. Lose means mislaying something. not\n                  having it anymore, being unable to control something, or failing to win.\n                majority. Meaning \"the greater part of something\" or \"more than half of a total,\" majority by itself\n                          is not synonymous with most, which in this sense means \"the greatest part.\" When modifiers such as\n                    great and WJSt are used with majority, the combined sense corresponds with that of most, and most is an\n                   effective substitute. When majority refers to a vote total, the term is singular: \"The prime minister's\n                  majority in parliament for health care was only three votes.\" However, when it refers to a group\n                 of people or things, majority is a collective noun that can take either a singular or a plural verb. If\n                 the sense is oneness. use a singular verb: \"The majority of parliament supports the legislation.\" If\n              members of the majority are acting as individuals, use a plural verb: \"The majority of the members\n                of parliament represent working cl~s districts.\"\n                material, materiel. Material is any substance from which something is made. Materiel refers to\n                 arms, ammunition, and equipment.\n              may. See could, may. might and qualifiers.\n             meantime, meanwhile. Meantime is usually a noun: \"In the meantime, she waited.\" Mearr.Yhile is\n                   usually an adverb: \"Meanwhile. she waited.\"\n\n\n\nUNCl ASSIFIF [)                                         104",
+  "tesseract_ocr": "UNCL ASS! If >\n\nCHAPTER 5\n\nUNCL ASSIFIFO\n\nlast, latest, past. Last indicates finality, especially in referring to things that come at the end of a\n\nchronology or sequence: “This report is the last he prepared before retiring.” Past refers to things gone by\nor in recent time; it is preferable in a passage such as “violence during the past 3 years” because this deals\nwith an occurrence in time recently gone by rather than the end of a grand chronology or sequence. Latest\ncan mean only “most recent”: “This report is the latest on the subject.”\n\nlatter. See former, latter.\n\nlay, lie. Lie is an intransitive verb (the kind that does not take an object) meaning to recline (its most\ncommon usage) as well as to occupy a position or to remain in a given condition: “He wants to lie\n\non the beach for a week”; “The paper lies on the desk”; “The facility lies 5 kilometers south of\nBaghdad.” Lay is a transitive verb (it requires an object) meaning to place something: “Lay the report\non the desk after you read it\"; the past tense is laid: “She laid her timesheet in the inbox.” Most confu-\nsion between the two verbs results because /ay also is the past tense of lie: “He lay on the beach for a\nweek\"; “The paper lay on the desk.”\n\nleaders, leadership. (See tone box.]\n\nless, less than. See fewer, fewer than, less, less than.\nliable. See apt, liable.\n\nlikely. Preferred usage for likely as an adverb is with a modifier such as most or quite: “He most likely will\ndecide tomorrow.” As an adjective, however, it does not require modification: “He is likely to\ndecide tomorrow.”\n\nlike, such as. Like introduces a comparison: “Hills in this part of the country are low and rounded like those\nnear the coast.” Such as introduces an example from a group: “hills in the Midwest such as those along the\nOhio River.” For like as a conjunction introducing a clause, see as if, as though, like. See also along with.\n\nlocated. An overused term in intelligence writing, located often can be omitted: “The factory is\nlocated 60 kilometers west of Karachi” can become “The factory is 60 kilometers west of Karachi.”\n\nlogistic, logistics, logistical. Logistics is the noun form. For the adjective, either fogistic or logistics is\nacceptable, though logistic is preferred. Either is preferable to logistical.\n\nlong term, short term. Use these terms only when the context gives the reader an idea of the\ntimeframe. Otherwise, be more specific, such as “within 5 years.” See also near term.\n\nloose, lose. Loose means not attached, restrained, or confined. Lose means mislaying something, not\nhaving it anymore, being unable to control something, or failing to win.\n\nmajority. Meaning “the greater part of something” or “more than half of a total,” majority by itself\nis not synonymous with most, which in this sense means “the greatest part.” When modifiers such as\ngreat and vast are used with majority, the combined sense corresponds with that of most, and most is an\neffective substitute. When majority refers to a vote total, the term is singular: “The prime minister's\nmajority in parliament for health care was only three votes.” However, when it refers to a group\n\nof people or things, majority is a collective noun that can take either a singular or a plural verb. Hf\n\nthe sense is oneness, use a singular verb: “The majority of parliament supports the legislation.” If\nmembers of the majority are acting as individuals, use a plural verb: “The majority of the members\nof parliament represent working class districts.”\n\nmaterial, materiel. Material is any substance from which something is made. Materiel refers to\narms, ammunition, and equipment.\n\nmay. See could, may, might and qualifiers.\n\nmeantime, meanwhile. Meantime is usually a noun: “In the meantime, she waited.” Meanwhile is\nusually an adverb: “Meanwhile, she waited.”\n\n104",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2558,
+    "total_tokens": 5885,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 362.94873046875
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 27.0,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    115,
+    116,
+    117
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

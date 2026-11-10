@@ -1,0 +1,492 @@
+{
+  "id": "jm-9-113000-forfeiture-settlements",
+  "title": "9-113.000 - Forfeiture Settlements",
+  "source_url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements",
+  "retrieved_at_utc": "2026-11-10T00:54:20.385366+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "f176e7950a6dee76c8714ec4a55e40c872038ab7a5cc3201f4d6c057b8909a5a",
+  "raw_file": "raw/jm-9-113000-forfeiture-settlements.html",
+  "http_last_modified": "Mon, 09 Nov 2026 01:53:53 GMT",
+  "sections": [
+    {
+      "heading": "9-113.000 - Forfeiture Settlements",
+      "section_id": "9-113.000",
+      "source_url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements",
+      "blocks": [
+        "9-113.100\tForfeiture by Settlement and Plea Bargaining in Civil and Criminal Actions\n9-113.101\tStatutory Basis Requirement for Forfeiture by Settlement and Plea Bargaining in Civil and Criminal Actions\n9-113.102\tRecovery of Investigative Costs\n9-113.103\tConsultation with the Seizing Agency Requirement for Forfeiture by Settlement and Plea Bargaining in Civil and Criminal Actions\n9-113.104\tDispute Resolution in Consultations with the Seizing Agency Before Settlement or Plea Bargaining in Civil and Criminal Actions\n9-113.105\tCoordination of Forfeiture Settlements by United States Attorneys\n9-113.106\tSettlement of Forfeiture in Conjunction with Plea Bargaining\n9-113.107\tForfeiture Settlements Involving Installment Payments\n9-113.108\tReacquisition of Forfeited Property\n9-113.109\tTax Obligations, Fines, Penalties, and Other Monetary Obligations in Forfeiture Settlements\n9-113.200\tMonetary Amounts of Forfeiture Settlement Authority\n9-113.300\tEffecting Settlement Agreements Through Administrative Forfeiture\n9-113.310\tUse of Administrative Forfeiture in Settlement of Civil Judicial Forfeitures Stemming From Administrative Actions\n9-113.320\tUse of Administrative Forfeiture in Settlement of Civil Judicial Forfeitures not Stemming from Prior Administrative Actions\n9-113.330\tUse of Administrative Forfeiture in Settlement of Criminal Forfeitures.\n9-113.400\tJudicial Forfeiture Settlements and Petitions for Remission or Mitigation\n9-113.410\tCivil Judicial Forfeiture Settlement Procedures\n9-113.420\tCriminal Forfeiture Settlement Procedures\n9-113.500\tAcceptance of a Monetary Amount in Lieu of Forfeiture\n9-113.600\tAgreements to Exempt Attorneys' Fees from Forfeiture\n9-113.700\tSettlement with Fugitives in Civil Forfeiture Cases\n9-113.800\tExpedited Payment of Lienholders in Forfeiture Cases"
+      ],
+      "parent_section_heading": "9-113.000 - Forfeiture Settlements",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-113.100 - Forfeiture by Settlement and Plea Bargaining in Civil and Criminal Actions",
+      "section_id": "9-113.100",
+      "source_url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements",
+      "blocks": [
+        "Settlements to forfeit property are encouraged to conserve the resources of both the United States and claimants in situations where justice will be served. See Chapter 11 of the Asset Forfeiture Policy Manual. The following principles must be observed when negotiating and structuring settlements. The critical principle that must be applied to all settlements is that civil forfeiture, either judicial or administrative, should not be used to gain an advantage in a criminal case. Furthermore, all settlements must be in compliance with Attorney General Order No. 92-1598, Appendix to Subpart Y, Part 0, Title 28, Code of Federal Regulations (C.F.R.) establishing the settlement and compromise authority redelegated to the United States Attorneys from the Assistant Attorney General, Criminal Division, in accordance with the requirements of 28 C.F.R. § 0.168(d). Other general requirements applicable to all settlements are set out in JM 9-113.101 through 9-113.800 .",
+        "For purposes of this chapter, the term settlement includes a plea agreement with the defendant in a criminal case in which there is an agreement regarding the forfeiture of property; the resolution of a third party claim in the ancillary proceeding in a criminal case; and the resolution of a claim filed by any claimant in a civil forfeiture case, either before or after the judicial complaint is filed.",
+        "[updated May 2010]"
+      ],
+      "parent_section_heading": "9-113.100 - Forfeiture by Settlement and Plea Bargaining in Civil and Criminal Actions",
+      "source_update_notes": [
+        "[updated May 2010]"
+      ]
+    },
+    {
+      "heading": "9-113.101 - Statutory Basis Requirement for Forfeiture by Settlement and Plea Bargaining in Civil and Criminal Actions",
+      "section_id": "9-113.101",
+      "source_url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements",
+      "blocks": [
+        "There must be a statutory basis for the forfeiture of the property and sufficient facts stated in the settlement documents to satisfy the elements of the statute."
+      ],
+      "parent_section_heading": "9-113.101 - Statutory Basis Requirement for Forfeiture by Settlement and Plea Bargaining in Civil and Criminal Actions",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-113.102 - Recovery of Investigative Costs",
+      "section_id": "9-113.102",
+      "source_url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements",
+      "blocks": [
+        "In general, the Government should not attempt to use a settlement to recover the costs of its investigation. It may be appropriate in unusual circumstances, however, to recover extraordinary expenditures, such as funds needed to clean up environmental damage to the forfeited property.",
+        "[new May 2010]"
+      ],
+      "parent_section_heading": "9-113.102 - Recovery of Investigative Costs",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-113.103 - Consultation with the Seizing Agency Requirement for Forfeiture by Settlement and Plea Bargaining in Civil and Criminal Actions",
+      "section_id": "9-113.103",
+      "source_url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements",
+      "blocks": [
+        "All settlements must be negotiated in consultation with the seizing agency and the U.S. Marshals Service. See Chapter 11 of the Asset Forfeiture Policy Manual.",
+        "It is the obligation of both the Assistant United States Attorney (AUSA) and the investigating agent before any type of settlement is discussed to determine what property, if any, is presently being processed for administrative forfeiture. Moreover, AUSAs may not reach agreements with defendants or their counsel about the return of property that is the subject of an administrative forfeiture proceeding without first consulting the seizing agency. Property that has been administratively forfeited belongs to the Government and, therefore, cannot be returned to a defendant or be used to pay restitution as part of a plea agreement, except through the restoration process outlined in Chapter 14 of the Asset Forfeiture Policy Manual.",
+        "Input from the USMS should be sought to determine current and prospective expenses to ensure that the settlement is fiscally sound from the Government's perspective.",
+        "[updated May 2010] [cited in JM 9-2.400 ; 9-119.010 ]"
+      ],
+      "parent_section_heading": "9-113.103 - Consultation with the Seizing Agency Requirement for Forfeiture by Settlement and Plea Bargaining in Civil and Criminal Actions",
+      "source_update_notes": [
+        "[updated May 2010]"
+      ]
+    },
+    {
+      "heading": "9-113.104 - Dispute Resolution in Consultations with the Seizing Agency Before Settlement or Plea Bargaining in Civil and Criminal Actions",
+      "section_id": "9-113.104",
+      "source_url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements",
+      "blocks": [
+        "When the seizing agency disagrees with the United States Attorney's recommended settlement proposal, it must follow the procedures that are set forth in Attorney General Order 1598-92."
+      ],
+      "parent_section_heading": "9-113.104 - Dispute Resolution in Consultations with the Seizing Agency Before Settlement or Plea Bargaining in Civil and Criminal Actions",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-113.105 - Coordination of Forfeiture Settlements by United States Attorneys",
+      "section_id": "9-113.105",
+      "source_url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements",
+      "blocks": [
+        "A United States Attorney has the authority to settle those judicial forfeiture actions involving property located in his or her judicial district. In addition to complying with Department rules and regulations governing the settlement of cases, to settle forfeiture actions involving property located in another judicial district, the United States Attorney handling the forfeiture must notify and coordinate with the United States Attorney in the district where the property is located. It is the responsibility of the United States Attorney in the district that forfeits real property located in another district to comply with the requirements for forfeiture in the district where the property is located. Failure to comply with such requirements may result in a cloud on the government's title; coordination will minimize this possibility.",
+        "[updated May 2010]"
+      ],
+      "parent_section_heading": "9-113.105 - Coordination of Forfeiture Settlements by United States Attorneys",
+      "source_update_notes": [
+        "[updated May 2010]"
+      ]
+    },
+    {
+      "heading": "9-113.106 - Settlement of Forfeiture in Conjunction with Plea Bargaining",
+      "section_id": "9-113.106",
+      "source_url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements",
+      "blocks": [
+        "The government may conclude a civil forfeiture action in conjunction with the criminal charges against the defendant which provided the cause of action against the property. The government must not agree, however, to release property subject to forfeiture (civil or criminal) in order to coerce a guilty plea on the substantive charges, nor may the government agree to dismiss criminal charges in order to coerce a forfeiture settlement. If a plea agreement is not to conclude the civil forfeiture case, language to that effect should also be stated in the plea agreement. Failure to specify in this manner could be fatal to the concurrent civil forfeiture action. Further specific principles governing \"global\" settlements are as follows:",
+        "In all cases, agreements must be based upon facts which support forfeiture. The Department does not release property which is otherwise subject to forfeiture to encourage guilty pleas; nor does it permit defendants to submit property which is otherwise not subject to forfeiture in order to lighten the potential incarceration component of the punishment.",
+        "To the maximum extent possible, the criminal plea and forfeiture should conclude the defendant's business with the government. Delaying forfeiture considerations until after the conclusion of the criminal case unnecessarily extends the government's involvement with the defendant and diminishes its effectiveness.",
+        "Where the claimant/defendant has negotiated a plea agreement and concurrently wishes to forfeit the property subject to a civil forfeiture action, the plea agreement should state that the defendant has waived any and all rights--constitutional, statutory, or otherwise. Any civil settlement should be documented independently of the plea agreement and should include the following information:",
+        "- the claimant/defendant's interest in the property;\n- an admission of the facts supporting forfeiture;\n- the claimant/defendant gives up all rights to the property;\n- he/she gives up any right to contest the forfeiture; and\n- settlement should be supported by written agreement.",
+        "Furthermore, the defendant, in the plea agreement, must admit to facts sufficient to support the forfeiture. The government, however, should not waive its right to reopen a civil forfeiture action where it is later determined that the settlement was based on false information or where the defendant violates his plea agreement.",
+        "[updated May 2010]"
+      ],
+      "parent_section_heading": "9-113.106 - Settlement of Forfeiture in Conjunction with Plea Bargaining",
+      "source_update_notes": [
+        "[updated May 2010]"
+      ]
+    },
+    {
+      "heading": "9-113.107 - Forfeiture Settlements Involving Installment Payments",
+      "section_id": "9-113.107",
+      "source_url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements",
+      "blocks": [
+        "Settlements shall not provide for installment payments over time, except upon the advice and approval of the Money Laundering, Narcotics and Forfeiture Section (MNF), Criminal Division, in consultation with the U.S. Marshals Service, Headquarters Seized Assets Division. In Department of the Treasury and Homeland Security cases also, the advice and approval of MNF, Criminal Division, should be sought.",
+        "[updated January 2026] [cited in JM 9-2.400 ; 9-113.420 ; 9-119.010 ]"
+      ],
+      "parent_section_heading": "9-113.107 - Forfeiture Settlements Involving Installment Payments",
+      "source_update_notes": [
+        "[updated January 2026]"
+      ]
+    },
+    {
+      "heading": "9-113.108 - Reacquisition of Forfeited Property",
+      "section_id": "9-113.108",
+      "source_url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements",
+      "blocks": [
+        "The settlement should state that the claimant/defendant may not reacquire the forfeited property directly or indirectly through family members or others acting in concert with him or her. Family members who already own a partial interest in the forfeited property may, however, purchase the forfeited interest. See Chapter 11.B.8 of the Asset Forfeiture Policy Manual (\"Reacquiring the property\").",
+        "[updated May 2010]"
+      ],
+      "parent_section_heading": "9-113.108 - Reacquisition of Forfeited Property",
+      "source_update_notes": [
+        "[updated May 2010]"
+      ]
+    },
+    {
+      "heading": "9-113.109 - Tax Obligations, Fines, Penalties, and Other Monetary Obligations in Forfeiture Settlements",
+      "section_id": "9-113.109",
+      "source_url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements",
+      "blocks": [
+        "The terms of the settlement, unless specified, do not affect the tax obligations, fines, penalties, or any other monetary obligations of the claimant/defendant owed to the government. The civil settlement documents should state this clearly. See Chapter 11.B.9 of the Asset Forfeiture Policy Manual (\"Effect on taxes and other obligations\").",
+        "[updated May 2010]"
+      ],
+      "parent_section_heading": "9-113.109 - Tax Obligations, Fines, Penalties, and Other Monetary Obligations in Forfeiture Settlements",
+      "source_update_notes": [
+        "[updated May 2010]"
+      ]
+    },
+    {
+      "heading": "9-113.200 - Monetary Amounts of Forfeiture Settlement Authority",
+      "section_id": "9-113.200",
+      "source_url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements",
+      "blocks": [
+        "United States Attorneys have authority to settle civil and criminal forfeiture cases as follows:",
+        "- any case in which the amount involved does not exceed $1,000,000, regardless of the portion of the property that would be released as a result of the settlement; and\n- any case in which the amount involved exceeds $1,000,000 but does not exceed $5 million, if the amount to be released does not exceed 15 percent of the amount involved.",
+        "In all other cases, the United States Attorney must obtain approval of the settlement by theMoney Laundering, Narcotics and Forfeiture Section (MNF). The chief of MNF has the authority to approve any settlement required to be submitted for approval, unless the amount to be released exceeds 15 percent of the amount involved and is more than $2 million; in such cases, the settlement must be approved by the Deputy Attorney General. See 28 C.F.R. §§ 0.160, 0.161; Attorney General Order No. 1598-92. See Chapter 11 of the Asset Forfeiture Policy Manual (\"Settlement Approval Authorities\").",
+        "[updated January 2026] [cited in JM 9-2.400 ; 9-119.010 ]"
+      ],
+      "parent_section_heading": "9-113.200 - Monetary Amounts of Forfeiture Settlement Authority",
+      "source_update_notes": [
+        "[updated January 2026]"
+      ]
+    },
+    {
+      "heading": "9-113.300 - Effecting Settlement Agreements Through Administrative Forfeiture",
+      "section_id": "9-113.300",
+      "source_url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements",
+      "blocks": [
+        "The following procedures apply to settlement agreements in civil judicial forfeiture cases and to criminal forfeiture plea agreements where an administrative forfeiture is necessary to effectuate the agreement. In such cases, the headquarters of the seizing agency involved must be consulted by the United States Attorney's Office prior to finalizing an agreement in order to ensure the agency can accommodate the terms of the agreement. The Department's policy is to pursue an agreed upon administrative forfeiture where it is possible and economically efficient to do so. See Chapter 11 of the Asset Forfeiture Policy Manual (\"Using Administrative Forfeiture to Achieve a Settlement\").",
+        "[updated May 2010]"
+      ],
+      "parent_section_heading": "9-113.300 - Effecting Settlement Agreements Through Administrative Forfeiture",
+      "source_update_notes": [
+        "[updated May 2010]"
+      ]
+    },
+    {
+      "heading": "9-113.310 - Use of Administrative Forfeiture in Settlement of Civil Judicial Forfeitures Stemming From Administrative Actions",
+      "section_id": "9-113.310",
+      "source_url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements",
+      "blocks": [
+        "The following requirements must be met where a claim has been filed and the case has been referred to the United States Attorney but a settlement is reached before a civil judicial complaint has been filed.",
+        "The terms of the settlement should be reduced to writing by the United States Attorney and include:",
+        "- A provision whereby the claimant/defendant identifies his or her ownership interest in the property to be forfeited;\n- A provision whereby the claimant/defendant gives up all right, title, and interest in the property;\n- A provision whereby the claimant/defendant agrees not to contest the government's administrative forfeiture action and waives all deadlines under 18 U.S.C. § 983(a);\n- A provision whereby the claimant/defendant agrees and states that the property to be forfeited administratively was connected to the illegal activity as proscribed by the applicable civil forfeiture statute (e.g., money to be forfeited is in fact proceeds from illegal drug trafficking);\n- Specific reference to the withdrawal of the claim; and\n- A \"hold harmless\" provision and a general waiver of Federal Tort Claims Act rights and Bivens actions, as well as a waiver of all constitutional and statutory defenses and claims.",
+        "The case should be referred promptly back to the seizing agency to reinstitute the administrative process. The seizing agency shall reinstitute the administrative forfeiture process to effectuate the agreement upon receipt of a referral in compliance with this policy, consistent with its lawful authority.",
+        "Where the agreement provides for the claimant to withdraw the claim to all property subject to forfeiture, the entire case will be referred back to the agency for administrative forfeiture.",
+        "Where the agreement provides for the claimant to withdraw only a part of a claim, the case will be referred back to the agency for administrative forfeiture of that portion of the forfeitable property named in the agreement, and the agency may release the remainder to the claimant consistent with the settlement.",
+        "Re-publication of the notice or of the administrative forfeiture action is not necessary, provided publication covering the property to be forfeited occurred prior to the filing of the claim. See Chapter 11 of the Asset Forfeiture Policy Manual (\"Settlement of Forfeiture as an Administrative Forfeiture After a Claim is Filed in an Administrative Forfeiture Proceeding, But Before a Judicial Complaint is Filed\") and JM 9-113.400 .",
+        "[updated May 2010] [cited in JM 9-113.330 ; 9-113.400 ]"
+      ],
+      "parent_section_heading": "9-113.310 - Use of Administrative Forfeiture in Settlement of Civil Judicial Forfeitures Stemming From Administrative Actions",
+      "source_update_notes": [
+        "[updated May 2010]"
+      ]
+    },
+    {
+      "heading": "9-113.320 - Use of Administrative Forfeiture in Settlement of Civil Judicial Forfeitures not Stemming from Prior Administrative Actions",
+      "section_id": "9-113.320",
+      "source_url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements",
+      "blocks": [
+        "In cases where the judicial action was commenced without a prior administrative forfeiture action having begun and a settlement agreement has been reached involving a proposed administrative forfeiture of seized property:",
+        "- the headquarters of the seizing agency must concur in that part of the settlement that would obligate the agency to commence administrative forfeiture proceedings;\n- the complaint must be dismissed; and\n- the jurisdiction of the district court must be relinquished before referral may be made to a seizing agency under this policy.",
+        "The seizing agency shall initiate the administrative forfeiture process to effectuate such an agreement upon receipt of a referral in compliance with this policy, consistent with its lawful authority. See Chapter 11 of the Asset Forfeiture Policy Manual (\"Using administrative forfeiture proceeding to settle civil forfeiture case where no prior administrative forfeiture proceeding has commenced\").",
+        "[updated May 2010]"
+      ],
+      "parent_section_heading": "9-113.320 - Use of Administrative Forfeiture in Settlement of Civil Judicial Forfeitures not Stemming from Prior Administrative Actions",
+      "source_update_notes": [
+        "[updated May 2010]"
+      ]
+    },
+    {
+      "heading": "9-113.330 - Use of Administrative Forfeiture in Settlement of Criminal Forfeitures.",
+      "section_id": "9-113.330",
+      "source_url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements",
+      "blocks": [
+        "In those cases where property has been seized or restrained for forfeiture under criminal statutes and an agreement reached between the United States Attorney and the claimant/defendant prior to an order of forfeiture relating to a proposed administrative forfeiture of the property:",
+        "- the headquarters of the seizing agency must concur in that part of the settlement that would obligate the agency to commence administrative forfeiture proceedings;\n- the seizure or restraining orders must be dismissed; and\n- the jurisdiction of the district court over the property must be relinquished. The provisions of JM 9-113.310 must be met before referral may be made to a seizing agency under this policy. The seizing agency shall initiate the administrative forfeiture process to effectuate such an agreement upon receipt of a referral in compliance with this policy, consistent with its lawful authority.",
+        "See Chapter 11 of the Asset Forfeiture Policy Manual (\"Using Administrative Forfeiture To Settle a Criminal Forfeiture Action\").",
+        "[updated May 2010]"
+      ],
+      "parent_section_heading": "9-113.330 - Use of Administrative Forfeiture in Settlement of Criminal Forfeitures.",
+      "source_update_notes": [
+        "[updated May 2010]"
+      ]
+    },
+    {
+      "heading": "9-113.400 - Judicial Forfeiture Settlements and Petitions for Remission or Mitigation",
+      "section_id": "9-113.400",
+      "source_url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements",
+      "blocks": [
+        "No agreement, whether a settlement in civil judicial action or a plea agreement resolving both criminal charges and the forfeiture of assets, may contain any provision binding the Department and the agencies to a particular decision on a petition for remission or mitigation, or otherwise contain terms whose effectiveness is contingent upon such a decision. The remission and mitigation process, like the pardon process in criminal cases, is completely independent of the litigation and case settlement process.",
+        "MNF, however, in appropriate cases upon request, will adjudicate a properly filed petition for remission or mitigation prior to the negotiation of a forfeiture settlement or entry of a final order of forfeiture. It is proper to include in a settlement agreement a provision that expressly leaves open or expressly forecloses the right of any party to file a petition for remission or mitigation. The settlement document must comply with the provisions of JM 9-113.310 . See Chapter 11 of the Asset Forfeiture Policy Manual (\"References to the Remission or Restoration in Settlements\").",
+        "[updated January 2026] [cited in JM 9-113.310 ]"
+      ],
+      "parent_section_heading": "9-113.400 - Judicial Forfeiture Settlements and Petitions for Remission or Mitigation",
+      "source_update_notes": [
+        "[updated January 2026]"
+      ]
+    },
+    {
+      "heading": "9-113.410 - Civil Judicial Forfeiture Settlement Procedures",
+      "section_id": "9-113.410",
+      "source_url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements",
+      "blocks": [
+        "Any settlement that purports to \"forfeit\" property binds only the parties to it and forfeits only that interest in the property that the claimant possesses. The following procedures must be followed to ensure that a valid and complete civil judicial forfeiture by settlement occurs:",
+        "- A civil verified complaint for forfeiture of the property must be filed in the U.S. District Court to establish the court's jurisdiction. Filing an action as a \"Miscellaneous Docket\" and other attempts to short-cut the process will not be recognized as a valid forfeiture.\n- All known parties in interest must be given written notice, and notice by publication must be made.\n- If no timely claim has been filed pursuant to the Supplemental Rules for Admiralty or Maritime Claims and Asset Forfeiture Actions, a default judgment must be sought, pursuant to Federal Rule of Civil Procedure 55, against known interested parties and unknown parties who were notified by publication.\n- Proposed orders of forfeiture must be filed with the settlement agreement and include the terms of the settlement agreement. See Chapter 11 of the Asset Forfeiture Policy Manual (\"Settlements in Civil Judicial Forfeiture Cases\").",
+        "[updated May 2010]"
+      ],
+      "parent_section_heading": "9-113.410 - Civil Judicial Forfeiture Settlement Procedures",
+      "source_update_notes": [
+        "[updated May 2010]"
+      ]
+    },
+    {
+      "heading": "9-113.420 - Criminal Forfeiture Settlement Procedures",
+      "section_id": "9-113.420",
+      "source_url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements",
+      "blocks": [
+        "In any plea agreement, a defendant may only consent to the forfeiture of his or her interest in the property. Forfeiture of the defendant's interest in property held by nominees can proceed criminally, but the potential for an ancillary claim by the nominee must be anticipated. A settlement that purports to forfeit the property may only bind the parties to it and transfers only that interest which the claimant/defendant possesses.",
+        "The following procedures must be followed to ensure that a valid forfeiture results from a plea settlement:",
+        "- There must be a forfeiture count or allegation in the indictment or information, otherwise forfeiture is legally impossible. To the extent property is known to be subject to forfeiture, it should be listed in the indictment, information, or in a subsequent Bill of Particulars. The United States Attorney's Office must ensure that its criminal pleadings are in compliance with Rule 32.2 of the Federal Rules of Criminal Procedure.\n- The United States Attorney must comply with the requirements applicable to third party interests (e.g., 21 U.S.C. § 853(n)(1)-(7)), including notice of the forfeiture and the right of third parties to obtain an adjudication of their interests in the property.\n- The settlement to forfeit property must be in writing, and the defendant must concede facts supporting the forfeiture.\n- The court must issue a Final Order of Forfeiture that incorporates the settlement and must include the forfeiture order in the judgment at sentencing.\n- Wherever possible, in order to avoid protracted litigation of ownership issues in the context of ancillary hearings, the United States should agree to accept unencumbered property only, with the exception of valid financial institution liens, or at the very least, the plea agreement should require the defendant to convey clear title to the government. See JM 9-113.107 (Forfeiture Settlements Involving Partial Payments). See also Chapter 11 of the Asset Forfeiture Policy Manual (\"Plea Agreements Incorporating Criminal Forfeiture\").",
+        "[updated May 2010]"
+      ],
+      "parent_section_heading": "9-113.420 - Criminal Forfeiture Settlement Procedures",
+      "source_update_notes": [
+        "[updated May 2010]"
+      ]
+    },
+    {
+      "heading": "9-113.500 - Acceptance of a Monetary Amount in Lieu of Forfeiture",
+      "section_id": "9-113.500",
+      "source_url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements",
+      "blocks": [
+        "When it is in the interests of justice, and subject to the limitations set forth below, which have been imposed as a matter of policy rather than statutory requirement, the Government may accept and forfeit an agreed amount of money in lieu of seized forfeitable property. In a judicial forfeiture case, with court approval, the Government may also accept and forfeit an agreed amount of money in lieu of forfeitable property, including real estate, that has not been seized.",
+        "The following procedures must be followed when the Government accepts and forfeits money in lieu of other property:",
+        "Administrative forfeitures . 19 U.S.C. § 1613(c), as incorporated by, e.g. , 18 U.S.C. § 981(d), 21 U.S.C. §§ 853(j), 881(d), permits federal seizing agencies, as a form of relief from administrative forfeiture, to accept and forfeit a sum of money in lieu of forfeitable seized property. See also 19 U.S.C. § 1614. As a matter of policy and discretion, however, DEA and FBI limit their use of this authority to cases where such substitution is determined to be in the interests of justice and a timely claim for the forfeitable property has been filed pursuant to 18 U.S.C. § 983(a)(2) and referred by the seizing agency to the U.S. Attorney's Office for initiation of judicial forfeiture proceedings. After consultation with the seizing agency, the U.S. Attorney's Office may accept a monetary amount in lieu of forfeiture of the seized property and refer the matter back to the seizing agency to effect the settlement.",
+        "Judicial forfeitures . After commencing a judicial forfeiture case, with court approval, and pursuant to an appropriate order of forfeiture, the Government may accept and forfeit an agreed sum of money in lieu of forfeitable property.",
+        "- The Government must transfer money received in lieu of forfeiture to the U.S. Marshal's Service district office or the appropriate Treasury agency in place of the asset being released.\n- Pursuant to the order of forfeiture, the U.S. Marshal's Service or the appropriate Treasury agency must deposit the forfeited money (and share it when appropriate) in the same manner as applies to other forfeited property.\n- In cases where the Postal Inspection Service or the National Marine Fisheries Service is the primary federal investigative agency, the U.S. Marshals Service must deposit the money, deduct expenses (if any) incurred with respect to the property being returned, deduct the approved equitable shares attributable to other federal agencies participating in the Department of Justice Assets Forfeiture Fund, and transfer the balance by refund to the above services, as appropriate. Each service will be responsible for sharing with participating state and local agencies in these cases.",
+        "For additional information on this topic see Chapter 11 of the Asset Forfeiture Policy Manual (\"Cash in Lieu of Forfeiture of Other Property\").",
+        "[updated May 2010]"
+      ],
+      "parent_section_heading": "9-113.500 - Acceptance of a Monetary Amount in Lieu of Forfeiture",
+      "source_update_notes": [
+        "[updated May 2010]"
+      ]
+    },
+    {
+      "heading": "9-113.600 - Agreements to Exempt Attorneys' Fees from Forfeiture",
+      "section_id": "9-113.600",
+      "source_url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements",
+      "blocks": [
+        "Any agreement to exempt an asset from forfeiture so that it can be transferred to an attorney as fees must be approved by the Assistant Attorney General for the Criminal Division. See JM 9-119.010 and JM Chapter 9-120.000 . See also Chapter 11 of the Asset Forfeiture Policy Manual (\"Agreements to Exempt Attorneys' Fees from Forfeiture and Payment of Equal Access to Justice Act (EAJA) Fees\").",
+        "[updated May 2010]"
+      ],
+      "parent_section_heading": "9-113.600 - Agreements to Exempt Attorneys' Fees from Forfeiture",
+      "source_update_notes": [
+        "[updated May 2010]"
+      ]
+    },
+    {
+      "heading": "9-113.700 - Settlement with Fugitives in Civil Forfeiture Cases",
+      "section_id": "9-113.700",
+      "source_url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements",
+      "blocks": [
+        "Prosecutors should first consult with the MNF, Criminal Division, before engaging in settlement negotiations in civil forfeiture cases where the claimants are fugitives in United States criminal proceedings."
+      ],
+      "parent_section_heading": "9-113.700 - Settlement with Fugitives in Civil Forfeiture Cases",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-113.800 - Expedited Payment of Lienholders in Forfeiture Cases",
+      "section_id": "9-113.800",
+      "source_url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements",
+      "blocks": [
+        "The former Executive Office for Asset Forfeiture interpreted 28 U.S.C. § 524(c) as authorizing pre-forfeiture payment of liens and mortgages. Use of this authority must be approved in writing by MNF prior to entering into any agreement to pay a lienholder. It is intended that this authority be used sparingly and only in those situations where pre-forfeiture payment of liens and mortgages is necessary to avoid extreme hardship to natural persons. All other viable options, including interlocutory sales, must be pursued prior to seeking this authority.",
+        "[cited in JM 9-2.400 ; 9-119.010 ]"
+      ],
+      "parent_section_heading": "9-113.800 - Expedited Payment of Lienholders in Forfeiture Cases",
+      "source_update_notes": []
+    }
+  ],
+  "outgoing_references": [
+    {
+      "text": "9-113.100",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.100"
+    },
+    {
+      "text": "9-113.101",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.101"
+    },
+    {
+      "text": "9-113.102",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.102"
+    },
+    {
+      "text": "9-113.103",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.103"
+    },
+    {
+      "text": "9-113.104",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.104"
+    },
+    {
+      "text": "9-113.105",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.105"
+    },
+    {
+      "text": "9-113.106",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.106"
+    },
+    {
+      "text": "9-113.107",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.107"
+    },
+    {
+      "text": "9-113.108",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.108"
+    },
+    {
+      "text": "9-113.109",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.109"
+    },
+    {
+      "text": "9-113.200",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.200"
+    },
+    {
+      "text": "9-113.300",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.300"
+    },
+    {
+      "text": "9-113.310",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.310"
+    },
+    {
+      "text": "9-113.320",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.320"
+    },
+    {
+      "text": "9-113.330",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.330"
+    },
+    {
+      "text": "9-113.400",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.400"
+    },
+    {
+      "text": "9-113.410",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.410"
+    },
+    {
+      "text": "9-113.420",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.420"
+    },
+    {
+      "text": "9-113.500",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.500"
+    },
+    {
+      "text": "9-113.600",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.600"
+    },
+    {
+      "text": "9-113.700",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.700"
+    },
+    {
+      "text": "9-113.800",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.800"
+    },
+    {
+      "text": "JM 9-113.101 through 9-113.800",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.101#9-113.101"
+    },
+    {
+      "text": "JM 9-2.400",
+      "url": "https://www.justice.gov/jm/jm-9-2000-authority-us-attorney-criminal-division-mattersprior-approvals#9-2.400#9-2.400"
+    },
+    {
+      "text": "9-119.010",
+      "url": "https://www.justice.gov/jm/jm-9-119000-asset-forfeiture-approval-consultation-and-notification-requirements#9-119.010#9-119.010"
+    },
+    {
+      "text": "JM 9-2.400",
+      "url": "https://www.justice.gov/jm/jm-9-2000-authority-us-attorney-criminal-division-mattersprior-approvals#9-2.400#9-2.400"
+    },
+    {
+      "text": "9-113.420",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.420#9-113.420"
+    },
+    {
+      "text": "9-119.010",
+      "url": "https://www.justice.gov/jm/jm-9-119000-asset-forfeiture-approval-consultation-and-notification-requirements#9-119.010#9-119.010"
+    },
+    {
+      "text": "JM 9-2.400",
+      "url": "https://www.justice.gov/jm/jm-9-2000-authority-us-attorney-criminal-division-mattersprior-approvals#9-2.400#9-2.400"
+    },
+    {
+      "text": "9-119.010",
+      "url": "https://www.justice.gov/jm/jm-9-119000-asset-forfeiture-approval-consultation-and-notification-requirements#9-119.010#9-119.010"
+    },
+    {
+      "text": "JM 9-113.400",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.400#9-113.400"
+    },
+    {
+      "text": "JM 9-113.330",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.330#9-113.330"
+    },
+    {
+      "text": "9-113.400",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.400#9-113.400"
+    },
+    {
+      "text": "JM 9-113.310",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.310#9-113.310"
+    },
+    {
+      "text": "JM 9-113.310",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.310#9-113.310"
+    },
+    {
+      "text": "JM 9-113.310",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.310#9-113.310"
+    },
+    {
+      "text": "JM 9-113.107",
+      "url": "https://www.justice.gov/jm/jm-9-113000-forfeiture-settlements#9-113.107#9-113.107"
+    },
+    {
+      "text": "JM 9-119.010",
+      "url": "https://www.justice.gov/jm/jm-9-119000-asset-forfeiture-approval-consultation-and-notification-requirements#9-119.010#9-119.010"
+    },
+    {
+      "text": "JM Chapter 9-120.000",
+      "url": "https://www.justice.gov/jm/jm-9-120000-attorney-fee-forfeiture-guidelines"
+    },
+    {
+      "text": "JM 9-2.400",
+      "url": "https://www.justice.gov/jm/jm-9-2000-authority-us-attorney-criminal-division-mattersprior-approvals#9-2.400#9-2.400"
+    },
+    {
+      "text": "9-119.010",
+      "url": "https://www.justice.gov/jm/jm-9-119000-asset-forfeiture-approval-consultation-and-notification-requirements#9-119.010#9-119.010"
+    }
+  ],
+  "text": "9-113.000 - Forfeiture Settlements\n\n9-113.100\tForfeiture by Settlement and Plea Bargaining in Civil and Criminal Actions\n9-113.101\tStatutory Basis Requirement for Forfeiture by Settlement and Plea Bargaining in Civil and Criminal Actions\n9-113.102\tRecovery of Investigative Costs\n9-113.103\tConsultation with the Seizing Agency Requirement for Forfeiture by Settlement and Plea Bargaining in Civil and Criminal Actions\n9-113.104\tDispute Resolution in Consultations with the Seizing Agency Before Settlement or Plea Bargaining in Civil and Criminal Actions\n9-113.105\tCoordination of Forfeiture Settlements by United States Attorneys\n9-113.106\tSettlement of Forfeiture in Conjunction with Plea Bargaining\n9-113.107\tForfeiture Settlements Involving Installment Payments\n9-113.108\tReacquisition of Forfeited Property\n9-113.109\tTax Obligations, Fines, Penalties, and Other Monetary Obligations in Forfeiture Settlements\n9-113.200\tMonetary Amounts of Forfeiture Settlement Authority\n9-113.300\tEffecting Settlement Agreements Through Administrative Forfeiture\n9-113.310\tUse of Administrative Forfeiture in Settlement of Civil Judicial Forfeitures Stemming From Administrative Actions\n9-113.320\tUse of Administrative Forfeiture in Settlement of Civil Judicial Forfeitures not Stemming from Prior Administrative Actions\n9-113.330\tUse of Administrative Forfeiture in Settlement of Criminal Forfeitures.\n9-113.400\tJudicial Forfeiture Settlements and Petitions for Remission or Mitigation\n9-113.410\tCivil Judicial Forfeiture Settlement Procedures\n9-113.420\tCriminal Forfeiture Settlement Procedures\n9-113.500\tAcceptance of a Monetary Amount in Lieu of Forfeiture\n9-113.600\tAgreements to Exempt Attorneys' Fees from Forfeiture\n9-113.700\tSettlement with Fugitives in Civil Forfeiture Cases\n9-113.800\tExpedited Payment of Lienholders in Forfeiture Cases\n\n9-113.100 - Forfeiture by Settlement and Plea Bargaining in Civil and Criminal Actions\n\nSettlements to forfeit property are encouraged to conserve the resources of both the United States and claimants in situations where justice will be served. See Chapter 11 of the Asset Forfeiture Policy Manual. The following principles must be observed when negotiating and structuring settlements. The critical principle that must be applied to all settlements is that civil forfeiture, either judicial or administrative, should not be used to gain an advantage in a criminal case. Furthermore, all settlements must be in compliance with Attorney General Order No. 92-1598, Appendix to Subpart Y, Part 0, Title 28, Code of Federal Regulations (C.F.R.) establishing the settlement and compromise authority redelegated to the United States Attorneys from the Assistant Attorney General, Criminal Division, in accordance with the requirements of 28 C.F.R. § 0.168(d). Other general requirements applicable to all settlements are set out in JM 9-113.101 through 9-113.800 .\n\nFor purposes of this chapter, the term settlement includes a plea agreement with the defendant in a criminal case in which there is an agreement regarding the forfeiture of property; the resolution of a third party claim in the ancillary proceeding in a criminal case; and the resolution of a claim filed by any claimant in a civil forfeiture case, either before or after the judicial complaint is filed.\n\n[updated May 2010]\n\n9-113.101 - Statutory Basis Requirement for Forfeiture by Settlement and Plea Bargaining in Civil and Criminal Actions\n\nThere must be a statutory basis for the forfeiture of the property and sufficient facts stated in the settlement documents to satisfy the elements of the statute.\n\n9-113.102 - Recovery of Investigative Costs\n\nIn general, the Government should not attempt to use a settlement to recover the costs of its investigation. It may be appropriate in unusual circumstances, however, to recover extraordinary expenditures, such as funds needed to clean up environmental damage to the forfeited property.\n\n[new May 2010]\n\n9-113.103 - Consultation with the Seizing Agency Requirement for Forfeiture by Settlement and Plea Bargaining in Civil and Criminal Actions\n\nAll settlements must be negotiated in consultation with the seizing agency and the U.S. Marshals Service. See Chapter 11 of the Asset Forfeiture Policy Manual.\n\nIt is the obligation of both the Assistant United States Attorney (AUSA) and the investigating agent before any type of settlement is discussed to determine what property, if any, is presently being processed for administrative forfeiture. Moreover, AUSAs may not reach agreements with defendants or their counsel about the return of property that is the subject of an administrative forfeiture proceeding without first consulting the seizing agency. Property that has been administratively forfeited belongs to the Government and, therefore, cannot be returned to a defendant or be used to pay restitution as part of a plea agreement, except through the restoration process outlined in Chapter 14 of the Asset Forfeiture Policy Manual.\n\nInput from the USMS should be sought to determine current and prospective expenses to ensure that the settlement is fiscally sound from the Government's perspective.\n\n[updated May 2010] [cited in JM 9-2.400 ; 9-119.010 ]\n\n9-113.104 - Dispute Resolution in Consultations with the Seizing Agency Before Settlement or Plea Bargaining in Civil and Criminal Actions\n\nWhen the seizing agency disagrees with the United States Attorney's recommended settlement proposal, it must follow the procedures that are set forth in Attorney General Order 1598-92.\n\n9-113.105 - Coordination of Forfeiture Settlements by United States Attorneys\n\nA United States Attorney has the authority to settle those judicial forfeiture actions involving property located in his or her judicial district. In addition to complying with Department rules and regulations governing the settlement of cases, to settle forfeiture actions involving property located in another judicial district, the United States Attorney handling the forfeiture must notify and coordinate with the United States Attorney in the district where the property is located. It is the responsibility of the United States Attorney in the district that forfeits real property located in another district to comply with the requirements for forfeiture in the district where the property is located. Failure to comply with such requirements may result in a cloud on the government's title; coordination will minimize this possibility.\n\n[updated May 2010]\n\n9-113.106 - Settlement of Forfeiture in Conjunction with Plea Bargaining\n\nThe government may conclude a civil forfeiture action in conjunction with the criminal charges against the defendant which provided the cause of action against the property. The government must not agree, however, to release property subject to forfeiture (civil or criminal) in order to coerce a guilty plea on the substantive charges, nor may the government agree to dismiss criminal charges in order to coerce a forfeiture settlement. If a plea agreement is not to conclude the civil forfeiture case, language to that effect should also be stated in the plea agreement. Failure to specify in this manner could be fatal to the concurrent civil forfeiture action. Further specific principles governing \"global\" settlements are as follows:\n\nIn all cases, agreements must be based upon facts which support forfeiture. The Department does not release property which is otherwise subject to forfeiture to encourage guilty pleas; nor does it permit defendants to submit property which is otherwise not subject to forfeiture in order to lighten the potential incarceration component of the punishment.\n\nTo the maximum extent possible, the criminal plea and forfeiture should conclude the defendant's business with the government. Delaying forfeiture considerations until after the conclusion of the criminal case unnecessarily extends the government's involvement with the defendant and diminishes its effectiveness.\n\nWhere the claimant/defendant has negotiated a plea agreement and concurrently wishes to forfeit the property subject to a civil forfeiture action, the plea agreement should state that the defendant has waived any and all rights--constitutional, statutory, or otherwise. Any civil settlement should be documented independently of the plea agreement and should include the following information:\n\n- the claimant/defendant's interest in the property;\n- an admission of the facts supporting forfeiture;\n- the claimant/defendant gives up all rights to the property;\n- he/she gives up any right to contest the forfeiture; and\n- settlement should be supported by written agreement.\n\nFurthermore, the defendant, in the plea agreement, must admit to facts sufficient to support the forfeiture. The government, however, should not waive its right to reopen a civil forfeiture action where it is later determined that the settlement was based on false information or where the defendant violates his plea agreement.\n\n[updated May 2010]\n\n9-113.107 - Forfeiture Settlements Involving Installment Payments\n\nSettlements shall not provide for installment payments over time, except upon the advice and approval of the Money Laundering, Narcotics and Forfeiture Section (MNF), Criminal Division, in consultation with the U.S. Marshals Service, Headquarters Seized Assets Division. In Department of the Treasury and Homeland Security cases also, the advice and approval of MNF, Criminal Division, should be sought.\n\n[updated January 2026] [cited in JM 9-2.400 ; 9-113.420 ; 9-119.010 ]\n\n9-113.108 - Reacquisition of Forfeited Property\n\nThe settlement should state that the claimant/defendant may not reacquire the forfeited property directly or indirectly through family members or others acting in concert with him or her. Family members who already own a partial interest in the forfeited property may, however, purchase the forfeited interest. See Chapter 11.B.8 of the Asset Forfeiture Policy Manual (\"Reacquiring the property\").\n\n[updated May 2010]\n\n9-113.109 - Tax Obligations, Fines, Penalties, and Other Monetary Obligations in Forfeiture Settlements\n\nThe terms of the settlement, unless specified, do not affect the tax obligations, fines, penalties, or any other monetary obligations of the claimant/defendant owed to the government. The civil settlement documents should state this clearly. See Chapter 11.B.9 of the Asset Forfeiture Policy Manual (\"Effect on taxes and other obligations\").\n\n[updated May 2010]\n\n9-113.200 - Monetary Amounts of Forfeiture Settlement Authority\n\nUnited States Attorneys have authority to settle civil and criminal forfeiture cases as follows:\n\n- any case in which the amount involved does not exceed $1,000,000, regardless of the portion of the property that would be released as a result of the settlement; and\n- any case in which the amount involved exceeds $1,000,000 but does not exceed $5 million, if the amount to be released does not exceed 15 percent of the amount involved.\n\nIn all other cases, the United States Attorney must obtain approval of the settlement by theMoney Laundering, Narcotics and Forfeiture Section (MNF). The chief of MNF has the authority to approve any settlement required to be submitted for approval, unless the amount to be released exceeds 15 percent of the amount involved and is more than $2 million; in such cases, the settlement must be approved by the Deputy Attorney General. See 28 C.F.R. §§ 0.160, 0.161; Attorney General Order No. 1598-92. See Chapter 11 of the Asset Forfeiture Policy Manual (\"Settlement Approval Authorities\").\n\n[updated January 2026] [cited in JM 9-2.400 ; 9-119.010 ]\n\n9-113.300 - Effecting Settlement Agreements Through Administrative Forfeiture\n\nThe following procedures apply to settlement agreements in civil judicial forfeiture cases and to criminal forfeiture plea agreements where an administrative forfeiture is necessary to effectuate the agreement. In such cases, the headquarters of the seizing agency involved must be consulted by the United States Attorney's Office prior to finalizing an agreement in order to ensure the agency can accommodate the terms of the agreement. The Department's policy is to pursue an agreed upon administrative forfeiture where it is possible and economically efficient to do so. See Chapter 11 of the Asset Forfeiture Policy Manual (\"Using Administrative Forfeiture to Achieve a Settlement\").\n\n[updated May 2010]\n\n9-113.310 - Use of Administrative Forfeiture in Settlement of Civil Judicial Forfeitures Stemming From Administrative Actions\n\nThe following requirements must be met where a claim has been filed and the case has been referred to the United States Attorney but a settlement is reached before a civil judicial complaint has been filed.\n\nThe terms of the settlement should be reduced to writing by the United States Attorney and include:\n\n- A provision whereby the claimant/defendant identifies his or her ownership interest in the property to be forfeited;\n- A provision whereby the claimant/defendant gives up all right, title, and interest in the property;\n- A provision whereby the claimant/defendant agrees not to contest the government's administrative forfeiture action and waives all deadlines under 18 U.S.C. § 983(a);\n- A provision whereby the claimant/defendant agrees and states that the property to be forfeited administratively was connected to the illegal activity as proscribed by the applicable civil forfeiture statute (e.g., money to be forfeited is in fact proceeds from illegal drug trafficking);\n- Specific reference to the withdrawal of the claim; and\n- A \"hold harmless\" provision and a general waiver of Federal Tort Claims Act rights and Bivens actions, as well as a waiver of all constitutional and statutory defenses and claims.\n\nThe case should be referred promptly back to the seizing agency to reinstitute the administrative process. The seizing agency shall reinstitute the administrative forfeiture process to effectuate the agreement upon receipt of a referral in compliance with this policy, consistent with its lawful authority.\n\nWhere the agreement provides for the claimant to withdraw the claim to all property subject to forfeiture, the entire case will be referred back to the agency for administrative forfeiture.\n\nWhere the agreement provides for the claimant to withdraw only a part of a claim, the case will be referred back to the agency for administrative forfeiture of that portion of the forfeitable property named in the agreement, and the agency may release the remainder to the claimant consistent with the settlement.\n\nRe-publication of the notice or of the administrative forfeiture action is not necessary, provided publication covering the property to be forfeited occurred prior to the filing of the claim. See Chapter 11 of the Asset Forfeiture Policy Manual (\"Settlement of Forfeiture as an Administrative Forfeiture After a Claim is Filed in an Administrative Forfeiture Proceeding, But Before a Judicial Complaint is Filed\") and JM 9-113.400 .\n\n[updated May 2010] [cited in JM 9-113.330 ; 9-113.400 ]\n\n9-113.320 - Use of Administrative Forfeiture in Settlement of Civil Judicial Forfeitures not Stemming from Prior Administrative Actions\n\nIn cases where the judicial action was commenced without a prior administrative forfeiture action having begun and a settlement agreement has been reached involving a proposed administrative forfeiture of seized property:\n\n- the headquarters of the seizing agency must concur in that part of the settlement that would obligate the agency to commence administrative forfeiture proceedings;\n- the complaint must be dismissed; and\n- the jurisdiction of the district court must be relinquished before referral may be made to a seizing agency under this policy.\n\nThe seizing agency shall initiate the administrative forfeiture process to effectuate such an agreement upon receipt of a referral in compliance with this policy, consistent with its lawful authority. See Chapter 11 of the Asset Forfeiture Policy Manual (\"Using administrative forfeiture proceeding to settle civil forfeiture case where no prior administrative forfeiture proceeding has commenced\").\n\n[updated May 2010]\n\n9-113.330 - Use of Administrative Forfeiture in Settlement of Criminal Forfeitures.\n\nIn those cases where property has been seized or restrained for forfeiture under criminal statutes and an agreement reached between the United States Attorney and the claimant/defendant prior to an order of forfeiture relating to a proposed administrative forfeiture of the property:\n\n- the headquarters of the seizing agency must concur in that part of the settlement that would obligate the agency to commence administrative forfeiture proceedings;\n- the seizure or restraining orders must be dismissed; and\n- the jurisdiction of the district court over the property must be relinquished. The provisions of JM 9-113.310 must be met before referral may be made to a seizing agency under this policy. The seizing agency shall initiate the administrative forfeiture process to effectuate such an agreement upon receipt of a referral in compliance with this policy, consistent with its lawful authority.\n\nSee Chapter 11 of the Asset Forfeiture Policy Manual (\"Using Administrative Forfeiture To Settle a Criminal Forfeiture Action\").\n\n[updated May 2010]\n\n9-113.400 - Judicial Forfeiture Settlements and Petitions for Remission or Mitigation\n\nNo agreement, whether a settlement in civil judicial action or a plea agreement resolving both criminal charges and the forfeiture of assets, may contain any provision binding the Department and the agencies to a particular decision on a petition for remission or mitigation, or otherwise contain terms whose effectiveness is contingent upon such a decision. The remission and mitigation process, like the pardon process in criminal cases, is completely independent of the litigation and case settlement process.\n\nMNF, however, in appropriate cases upon request, will adjudicate a properly filed petition for remission or mitigation prior to the negotiation of a forfeiture settlement or entry of a final order of forfeiture. It is proper to include in a settlement agreement a provision that expressly leaves open or expressly forecloses the right of any party to file a petition for remission or mitigation. The settlement document must comply with the provisions of JM 9-113.310 . See Chapter 11 of the Asset Forfeiture Policy Manual (\"References to the Remission or Restoration in Settlements\").\n\n[updated January 2026] [cited in JM 9-113.310 ]\n\n9-113.410 - Civil Judicial Forfeiture Settlement Procedures\n\nAny settlement that purports to \"forfeit\" property binds only the parties to it and forfeits only that interest in the property that the claimant possesses. The following procedures must be followed to ensure that a valid and complete civil judicial forfeiture by settlement occurs:\n\n- A civil verified complaint for forfeiture of the property must be filed in the U.S. District Court to establish the court's jurisdiction. Filing an action as a \"Miscellaneous Docket\" and other attempts to short-cut the process will not be recognized as a valid forfeiture.\n- All known parties in interest must be given written notice, and notice by publication must be made.\n- If no timely claim has been filed pursuant to the Supplemental Rules for Admiralty or Maritime Claims and Asset Forfeiture Actions, a default judgment must be sought, pursuant to Federal Rule of Civil Procedure 55, against known interested parties and unknown parties who were notified by publication.\n- Proposed orders of forfeiture must be filed with the settlement agreement and include the terms of the settlement agreement. See Chapter 11 of the Asset Forfeiture Policy Manual (\"Settlements in Civil Judicial Forfeiture Cases\").\n\n[updated May 2010]\n\n9-113.420 - Criminal Forfeiture Settlement Procedures\n\nIn any plea agreement, a defendant may only consent to the forfeiture of his or her interest in the property. Forfeiture of the defendant's interest in property held by nominees can proceed criminally, but the potential for an ancillary claim by the nominee must be anticipated. A settlement that purports to forfeit the property may only bind the parties to it and transfers only that interest which the claimant/defendant possesses.\n\nThe following procedures must be followed to ensure that a valid forfeiture results from a plea settlement:\n\n- There must be a forfeiture count or allegation in the indictment or information, otherwise forfeiture is legally impossible. To the extent property is known to be subject to forfeiture, it should be listed in the indictment, information, or in a subsequent Bill of Particulars. The United States Attorney's Office must ensure that its criminal pleadings are in compliance with Rule 32.2 of the Federal Rules of Criminal Procedure.\n- The United States Attorney must comply with the requirements applicable to third party interests (e.g., 21 U.S.C. § 853(n)(1)-(7)), including notice of the forfeiture and the right of third parties to obtain an adjudication of their interests in the property.\n- The settlement to forfeit property must be in writing, and the defendant must concede facts supporting the forfeiture.\n- The court must issue a Final Order of Forfeiture that incorporates the settlement and must include the forfeiture order in the judgment at sentencing.\n- Wherever possible, in order to avoid protracted litigation of ownership issues in the context of ancillary hearings, the United States should agree to accept unencumbered property only, with the exception of valid financial institution liens, or at the very least, the plea agreement should require the defendant to convey clear title to the government. See JM 9-113.107 (Forfeiture Settlements Involving Partial Payments). See also Chapter 11 of the Asset Forfeiture Policy Manual (\"Plea Agreements Incorporating Criminal Forfeiture\").\n\n[updated May 2010]\n\n9-113.500 - Acceptance of a Monetary Amount in Lieu of Forfeiture\n\nWhen it is in the interests of justice, and subject to the limitations set forth below, which have been imposed as a matter of policy rather than statutory requirement, the Government may accept and forfeit an agreed amount of money in lieu of seized forfeitable property. In a judicial forfeiture case, with court approval, the Government may also accept and forfeit an agreed amount of money in lieu of forfeitable property, including real estate, that has not been seized.\n\nThe following procedures must be followed when the Government accepts and forfeits money in lieu of other property:\n\nAdministrative forfeitures . 19 U.S.C. § 1613(c), as incorporated by, e.g. , 18 U.S.C. § 981(d), 21 U.S.C. §§ 853(j), 881(d), permits federal seizing agencies, as a form of relief from administrative forfeiture, to accept and forfeit a sum of money in lieu of forfeitable seized property. See also 19 U.S.C. § 1614. As a matter of policy and discretion, however, DEA and FBI limit their use of this authority to cases where such substitution is determined to be in the interests of justice and a timely claim for the forfeitable property has been filed pursuant to 18 U.S.C. § 983(a)(2) and referred by the seizing agency to the U.S. Attorney's Office for initiation of judicial forfeiture proceedings. After consultation with the seizing agency, the U.S. Attorney's Office may accept a monetary amount in lieu of forfeiture of the seized property and refer the matter back to the seizing agency to effect the settlement.\n\nJudicial forfeitures . After commencing a judicial forfeiture case, with court approval, and pursuant to an appropriate order of forfeiture, the Government may accept and forfeit an agreed sum of money in lieu of forfeitable property.\n\n- The Government must transfer money received in lieu of forfeiture to the U.S. Marshal's Service district office or the appropriate Treasury agency in place of the asset being released.\n- Pursuant to the order of forfeiture, the U.S. Marshal's Service or the appropriate Treasury agency must deposit the forfeited money (and share it when appropriate) in the same manner as applies to other forfeited property.\n- In cases where the Postal Inspection Service or the National Marine Fisheries Service is the primary federal investigative agency, the U.S. Marshals Service must deposit the money, deduct expenses (if any) incurred with respect to the property being returned, deduct the approved equitable shares attributable to other federal agencies participating in the Department of Justice Assets Forfeiture Fund, and transfer the balance by refund to the above services, as appropriate. Each service will be responsible for sharing with participating state and local agencies in these cases.\n\nFor additional information on this topic see Chapter 11 of the Asset Forfeiture Policy Manual (\"Cash in Lieu of Forfeiture of Other Property\").\n\n[updated May 2010]\n\n9-113.600 - Agreements to Exempt Attorneys' Fees from Forfeiture\n\nAny agreement to exempt an asset from forfeiture so that it can be transferred to an attorney as fees must be approved by the Assistant Attorney General for the Criminal Division. See JM 9-119.010 and JM Chapter 9-120.000 . See also Chapter 11 of the Asset Forfeiture Policy Manual (\"Agreements to Exempt Attorneys' Fees from Forfeiture and Payment of Equal Access to Justice Act (EAJA) Fees\").\n\n[updated May 2010]\n\n9-113.700 - Settlement with Fugitives in Civil Forfeiture Cases\n\nProsecutors should first consult with the MNF, Criminal Division, before engaging in settlement negotiations in civil forfeiture cases where the claimants are fugitives in United States criminal proceedings.\n\n9-113.800 - Expedited Payment of Lienholders in Forfeiture Cases\n\nThe former Executive Office for Asset Forfeiture interpreted 28 U.S.C. § 524(c) as authorizing pre-forfeiture payment of liens and mortgages. Use of this authority must be approved in writing by MNF prior to entering into any agreement to pay a lienholder. It is intended that this authority be used sparingly and only in those situations where pre-forfeiture payment of liens and mortgages is necessary to avoid extreme hardship to natural persons. All other viable options, including interlocutory sales, must be pursued prior to seeking this authority.\n\n[cited in JM 9-2.400 ; 9-119.010 ]"
+}

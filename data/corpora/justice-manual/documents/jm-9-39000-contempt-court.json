@@ -1,0 +1,28 @@
+{
+  "id": "jm-9-39000-contempt-court",
+  "title": "9-39.000 - Contempt Of Court",
+  "source_url": "https://www.justice.gov/jm/jm-9-39000-contempt-court",
+  "retrieved_at_utc": "2026-11-10T00:54:29.645703+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "88ecd6fc6cb36ea2b0f43064d590d2dc03eb6ebe8ae3a41ac5f2bcbbfe05c8e8",
+  "raw_file": "raw/jm-9-39000-contempt-court.html",
+  "http_last_modified": "Mon, 09 Nov 2026 01:52:09 GMT",
+  "sections": [
+    {
+      "heading": "9-39.000 - Contempt Of Court",
+      "section_id": "9-39.000",
+      "source_url": "https://www.justice.gov/jm/jm-9-39000-contempt-court",
+      "blocks": [
+        "Contempt of court is an act of disobedience or disrespect towards the judicial branch of the government, or an interference with its orderly process. It is an offense against a court of justice or a person to whom the judicial functions of the sovereignty have been delegated.",
+        "[updated January 2020]"
+      ],
+      "parent_section_heading": "9-39.000 - Contempt Of Court",
+      "source_update_notes": [
+        "[updated January 2020]"
+      ]
+    }
+  ],
+  "outgoing_references": [],
+  "text": "9-39.000 - Contempt Of Court\n\nContempt of court is an act of disobedience or disrespect towards the judicial branch of the government, or an interference with its orderly process. It is an offense against a court of justice or a person to whom the judicial functions of the sovereignty have been delegated.\n\n[updated January 2020]"
+}

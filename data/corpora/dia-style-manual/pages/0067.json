@@ -1,0 +1,80 @@
+{
+  "pdf_page": 67,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation list with chapter heading and page header/footer; left column runs USA* through USTRANSCOM, right column runs USV through VTR with a centered V section heading.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 2\n\nUSA*\tUnited States of America\n[United States or U.S. preferred];\nUnited States Army\nUSAF*\tUnited States Air Force\nUSAFRICOM*\tUnited States Africa Command\nUSAID\tUnited States Agency for\nInternational Development\nUSCENTCOM*\tUnited States\nCentral Command\nUSCG*\tUnited States Coast Guard\nUSDA\tUnited States Department\nof Agriculture [or\nAgriculture Department]\nUSDAO*\tUnited States Defense\nAttaché Office\nUSD(I)\tUnder Secretary of Defense\nfor Intelligence\nUSEUCOM*\tUnited States\nEuropean Command\nUSF-I\tUnited States Forces–Iraq\n[formerly MNF-I]\nUSFK\tUnited States Forces, Korea\nUSGS\tUnited States\nGeological Survey\nUSJFCOM\tUnited States Joint\nForces Command\nUSMC*\tUnited States Marine Corps\nUSN*\tUnited States Navy\nUSNORTHCOM*\tUnited States\nNorthern Command\nUSPACOM*\tUnited States\nPacific Command\nUSPER*\tU.S. person\nUSSOCOM\tUnited States Special\nOperations Command\nUSSOUTHCOM*\tUnited States\nSouthern Command\nUSSTRATCOM\tUnited States\nStrategic Command\nUSTRANSCOM\tUnited States\nTransportation Command\n\nUSV\tunmanned surface vehicle\nUSW\tundersea warfare\nUTC\tCoordinated Universal Time\n[also known as Greenwich Mean\nTime and as Zulu]\nUUV\tunmanned underwater\nvehicle\nUW\tunconventional warfare\nUWB\tultrawideband\n\nV\n\nV*\tvolt(s)\nVBIED\tvehicle-borne improvised\nexplosive device\nVDS\tvariable-depth sonar\nVDT\tvideo display terminal\nVDV\tRussian Airborne Troops\nVFR\tvisual flight rules\nVGW\tvariable-geometry wing\nVHF*\tvery-high frequency\nVIP*\tvery important person\nVISINT\tvisual intelligence\nVISOB\tvisual observer\nVLCC\tvery large crude carrier\nVLF*\tvery-low frequency\nVN\tvulnerability number\nVOIED\tvictim-operated improvised\nexplosive device\nVOIP\tVoice Over\nInternet Protocol\nVOR*\tvery-high-frequency\nomnidirectional range\nVORTAC*\tcolocated VOR and TACAN\nVSAT\tvery-small-aperture terminal\nV/STOL\tvertical/short takeoff\nand landing\nVTOL\tvertical takeoff and landing\nVTR\ttracked recovery vehicle\n\nUNCLASSIFIED\n54",
+  "word_count": 271,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 277,
+      "token_recall": 0.927797833935018,
+      "token_precision": 0.948339483394834,
+      "missing_tokens": {
+        "1": 2,
+        "unct": 1,
+        "ass": 1,
+        "ii": 1,
+        "mica": 1,
+        "ljw": 1,
+        "ultra": 1,
+        "wideband": 1,
+        "usoao": 1,
+        "attache": 1,
+        "uso": 1,
+        "vos": 1,
+        "vt": 1,
+        "11": 1,
+        "vlp": 1,
+        "unci": 1,
+        "assffl": 1,
+        "l": 1,
+        "d": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 269,
+      "token_recall": 0.9628252788104089,
+      "token_precision": 0.955719557195572,
+      "missing_tokens": {
+        "unclass": 1,
+        "if": 1,
+        "for": 1,
+        "agricuture": 1,
+        "1": 1,
+        "unci": 1,
+        "assififid": 1,
+        "usww": 1,
+        "vy": 1,
+        "vot": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCt ASS    II  )\n\n      CHAPTER 2\n\n              USA*            United States of America        usv           unmanned surface vehicle\n                                       (United States or U.S. preferred];     usw           undersea warfare\n                                 United States Army\n                                              UTC            Coordinated Universal Time\n              USAF*           United States Air Force                                                                                                                   [also known as Greenwich Mean\n            USAFRICOM*   United States Mica Command                        Time and as Zulu]\n             USAID          United States Agency for       uuv          unmanned underwater\n                                      International Development                             vehicle\n           USCENTCOM*  United States                lJW             unconventional warfare\n                                  Central Command                                      UWB              ultra wideband\n                                 United States Coast Guard\n           USDA           United States Department\n                                of Agriculture [or                        v\n                                          Agriculture Department]             v•                  volt(s)\n           USOAO*        United States Defense                                                       VBIED           vehicle-borne improvised\n                                 Attache Office                                                                                         explosive device\n                USO(I)         Under Secretary of Defense                                                  VOS              variable-depth sonar\n                                     for Intelligence\n                                               VDT             video display terminal\n            USEUCOM•     United States\n                                                                                            VT:/11             Russian Airborne Troops                                European Command\n                                                       VFR                visual flight rules               USF-1           United States Forces- Iraq\n                                        [formerly MNF-1)           VGW            variable-geometry wing\n             USFK            United States Forces, Korea       VHF*             very-high frequency\n            USGS           United States                    VIP*             very important person\n                                     Geological Survey                                                             VISINT             visual intelligence\n            USJFCOM       United States Joint              VISOB             visual observer\n                                  Forces Command\n                                                 VLCC           very large crude carrier\n            USMC*          United States Marine Corps\n                                              VLP            very-low frequency\n            USN*           United States Navy\n                                           VN                vulnerability number\n           USNORTHCOM• United States\n                                                   VOIED           victim-operated improvised                               Northern Command\n                                                                                         explosive device\n            USPACOM*     United States\n                                                      VOiP            Voice Over                                          Pacific Command\n                                                                                            Internet Protocol\n              USPER*           U.S. person\n                                                  VOR•            very-high-frequency\n           USSOCOM      United States Special                                  omnidirectional range\n                                Operations Command\n                                                  VORTAC*       colocated VOR and TACAN\n            USSOUTHCOM• United States\n                                                    VSAT            very-small-aperture terminal                                Southern Command\n                                                     V/STOL          vertical/short takeoff            USSTRATCOM  United States\n                                                                                and landing                                       Strategic Command\n                                               VTOL             vertical takeoff and landing           USTRANSCOM  United States\n                                   Transportation Command       VTR             tracked recovery vehicle\n\n\n\n\nUNCI ASSffl l D                                        54",
+  "tesseract_ocr": "UNCLASS) If >\n\nCHAPTER 2\nUSA* United States of America\n[United States or U.S. preferred];\nUnited States Army\nUSAF* United States Air Force\nUSAFRICOM?* — United States Africa Command\nUSAID United States Agency for\nInternational Development\nUSCENTCOM® United States\nCentral Command\nUSCG\" United States Coast Guard\nUSDA United States Department\nof Agriculture for\nAgricuture Department]\nUSDAO* United States Defense\nAttaché Office\nUSD(!) Under Secretary of Defense\nfor Intelligence\nUSEUCOM* United States\nEuropean Command\nUSF-I United States Forces—iraq\n[formerly MNF-1]\nUSFK United States Forces, Korea\nUSGS United States\nGeological Survey\nUSJFCOM United States Joint\nForces Command\nUSMC* United States Marine Corps\nUSN* United States Navy\nUSNORTHCOM? United States\nNorthern Command\nUSPACOM* United States\nPacific Command\nUSPER* U.S, person\nUSSOCOM United States Special\nOperations Command\n\nUNCI ASSIFIFID\n\nUSSOUTHCOM* United States\nSouthern Command\n\nUSSTRATCOM = United States\nStrategic Command\n\nUSTRANSCOM United States\nTransportation Command\n\n54\n\nUSV\nUSWw\nUTC\n\nUuv\n\nUWB\n\nvy\nVBIED\n\nvDS\nVOT\n\nVFR\nVGW\nVHF*\nviP*\nVISINT\nVISOB\nVLCC\nVLF*\nVN\nVOIED\n\nVOIP\n\nVOR®\n\nVORTAC*\nVSAT\nV/STOL\n\nVTOL\nVTR\n\nunmanned surface vehicle\nundersea warfare\n\nCoordinated Universal Time\n[also known as Greenwich Mean\nTime and as Zulu}\n\nunmanned underwater\nvehicle\n\nunconventional warfare\n\nultrawideband\n\nvolt(s)\n\nvehicle-borne improvised\nexplosive device\n\nvariable-depth sonar\nvideo display terminal\nRussian Airborne Troops\nvisual flight rules\nvariable-geometry wing\nvery-high frequency\nvery important person\nvisual intelligence\n\nvisual observer\n\nvery large crude carrier\nvery-low frequency\nvulnerability number\n\nvictim-operated improvised\nexplosive device\n\nVoice Over\nInternet Protocol\n\nvery-high-frequency\nomnidirectional range\ncolocated VOR and TACAN\nvery-small-aperture terminal\n\nvertical/short takeoff\nand landing\n\nvertical takeoff and landing\n\ntracked recovery vehicle",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1018,
+    "total_tokens": 4345,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 194.94873046875
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 13.74,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    67,
+    68,
+    69
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

@@ -1,0 +1,145 @@
+{
+  "pdf_page": 105,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with header and footer; body text in paragraphs with bold headwords; sidebar on right margin.",
+  "text": "UNCI ASSIFI D\n\nCHAPTER 5\n\n(governor) is singular and the prepositional phrase along with members of his staff has no impact on whether the subject and verb are singular or plural. If, however, a writer were to state that same idea like this—\"The governor, and members of his staff, are traveling to the coast\"—the verb must be plural (are) because the subject is plural (the governor and members of his staff); the presence of commas around and members of his staff does not keep the subject from being compound and therefore plural. (Moreover, the commas should be removed.)\n\na lot, alot. Use a lot, as alot is not a word.\n\nalternate, alternately, alternative, alternatively. Alternate and alternately usually refer to occurring successively or by turns. Alternative and alternatively refer to one from a set of possible courses of action or choices. Although traditionalists would limit alternatives to only two possibilities, use in connection with multiple choices is acceptable.\n\nalthough, though, even though, while. Although, though, and even though are often interchangeable for the sense of \"in spite of the fact that.\" Although is more formal than though as a conjunction, but though can also serve as an adverb, as in \"They raised objections, though.\" Even though emphasizes the sense of \"in spite of\" or \"regardless.\" While has become a common substitute for although in informal usage; however, in this sense while means \"at the same time that,\" and in writing it should be reserved for sentences requiring a sense of time.\n\naltitude, elevation. Use altitude in relation to something in the air—for example, \"The missile was ineffective at altitudes below 5,000 meters.\" Elevation is in relation to the ground or sea level—for example, \"The facility is at an elevation of 75 meters.\"\n\namid, amidst, among, amongst. Amid and among are preferred.\n\namong, between. [See tone box.]\n\namount, number. Use amount with things involving weight, bulk, or sums—things measured with a total; use number with things that must be counted individually: \"the amount of water in the mixture,\" \"the amount of the gross national product,\" \"the number of gantry cranes in the port.\"\n\nample, enough. Although these commonly are interchanged, ample carries a second meaning of \"abundant, more than enough.\" Therefore, phrases such as \"more than ample,\" \"barely ample,\" or \"scarcely ample\" are nonsensical.\n\nan. See a, an.\n\nand/or. This combination with the slash refers to one or the other or both. Avoid its use, especially with more than two alternatives.\n\nany. See all, any, half (and other fractions), more, most, none, part, percent, percentage, some.\n\nAmong and Between\nBetween is appropriate when just two entities are involved—for example, \"an agreement between France and the United Kingdom.\" Numerous writers have insisted that among always should be used when more than two entities are involved, but current English usage and modern dictionaries do not support this position. When more than two entities are being considered, choosing between among and between depends on whether the writer is discussing separate entities acting independently or entities considered collectively.\n• In \"conflicts between the four nations,\" each nation is considered to be acting independently of the others, with conflict one on one.\n• \"Conflicts among the four nations\" allows for coalitions, including the possibility of the coalitions changing over time.\n• In \"rockets struck between the entrance to the compound, portal 1, and portal 3,\" the rockets are considered to have impacted literally between the named points without hitting any of them.\n• In \"rockets struck among the entrance to the compound, portal 1, and portal 3,\" the rockets are considered to have impacted in the general area of the named entities and may or may not have struck them.\n• If named points or entities define the extent of an area, use between, as in \"the rockets impacted in the area between the entrance to the compound and portals 1 and 3.\"\n\nUNCI ASSIFI D\n\n92",
+  "word_count": 654,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 656,
+      "token_recall": 0.9527439024390244,
+      "token_precision": 0.9556574923547401,
+      "missing_tokens": {
+        "i": 3,
+        "membets": 2,
+        "conflic": 2,
+        "uncl": 1,
+        "assll": 1,
+        "ii": 1,
+        "chapters": 1,
+        "ore": 1,
+        "altematives": 1,
+        "an": 1,
+        "jevotion": 1,
+        "modem": 1,
+        "entitles": 1,
+        "couectively": 1,
+        "u": 1,
+        "invomng": 1,
+        "ts": 1,
+        "couited": 1,
+        "coali": 1,
+        "prod": 1,
+        "tions": 1,
+        "uct": 1,
+        "nxlcets": 1,
+        "poml": 1,
+        "literaly": 1,
+        "oof": 1,
+        "assifll": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 627,
+      "token_recall": 0.9186602870813397,
+      "token_precision": 0.8807339449541285,
+      "missing_tokens": {
+        "a": 2,
+        "entitles": 2,
+        "unclassified": 1,
+        "assified": 1,
+        "staffhas": 1,
+        "eared": 1,
+        "iiiediragiah": 1,
+        "canine": 1,
+        "ae": 1,
+        "petal": 1,
+        "ov": 1,
+        "a8": 1,
+        "y": 1,
+        "s": 1,
+        "te": 1,
+        "afcan": 1,
+        "twira": 1,
+        "saitities": 1,
+        "ane": 1,
+        "avowed": 1,
+        "dictionari": 1,
+        "peers": 1,
+        "coali": 1,
+        "tions": 1,
+        "prod": 1,
+        "uct": 1,
+        "iy": 1,
+        "he": 1,
+        "thie": 1,
+        "fy": 1,
+        "toca": 1,
+        "parece": 1,
+        "ervanig": 1,
+        "ss": 1,
+        "moprence": 1,
+        "se": 1,
+        "le": 1,
+        "pa": 1,
+        "i": 1,
+        "andor": 1,
+        "rate": 1,
+        "cieabid": 1,
+        "en": 1,
+        "areal": 1,
+        "awed": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSll  II  )\n\n     CHAPTERS\n\n                     (governor) is singular and the prepositional phrase along with membets of his staff has no impact on\n               whether the subject and verb are singular or plural. If, however. a writer were to state that same Idea\n                       like this- \"The governor, and members of his staff, are traveling to the coast\" -the verb must be\n                    plural (ore) because the subject is plural (the governor and membetS of his staff); the presence of commas\n                around and members of his staff does not keep the subject from being compound and therefore plural.\n                 (Moreover, the commas should be removed.)\n                a lot, alot. Use a lot, as alot Is not a word.\n                alternate, alternately, alternative, alternatively. Alternate and alternately usually refer to\n                  occurring successively or by turns. Alternative and alternatively refer to one from a set of possible courses\n                 of action or choices. Although traditionalists would limit altematives to only two possibilities, use in\n                 connection with multiple choices is acceptable.\n               although, though, even though, while. Although, though. and even though are often interchangeable\n                   for the sense of \"in spite of the fact that.\" Although is more formal than though as a conjunction, but though\n                 can also serve as an adverb, as In \"They raised objections, though.\" Even though emphasizes the sense of \"in\n                    spite of\" or \"regardless.\" While has become a common substitute for although in informal usage; however,\n                       in this sense while means \"at the same time that,\"\n                and in writing it should be reserved for sentences\n                    requiring a sense of time.                   Among and Between\n          ~ is appropriate when just two entities are                 altitude, elevation. Use altitude in relation\n                                                                   involved-for example, •an agreement between                 to something in the air-for example, \"The\n                                                                      France and the United Kingdom.· Numerous                     missile was ineffective at altitudes below 5,000                                                                            writers have insisted that among always should be\n                  meters.\" £Jevotion is in relation to the ground                                                                   used when more than two entities are involved,\n                or sea level-  for example, \"The facility is at an                                                                     but current English usage and modem dictionaries\n                   elevation of 75 meters.\"                         do not support this position. When more than\n                                                          two entities are being considered, choosing              amid, amidst, among, amongst. Amid and\n                                                              between among and between depends on whether               among are preferred.\n                                                                        the writer is discussing separate entities acting\n             among. between. [See tone box.]                    independently or entitles considered coUectively.\n              amount, number. Use amount with things             • In •conflic:u between the four nations.\" each\n                                                                            nation is considered to be acting independently                invoMng weight, bulk. or sums-things measured\n                                                                      of the others. with conflict one on one.                  with a total; use number with things that must be\n                                                                                   • \"Conflic:tS among the four nations\" allows for                 couited Individually: \"the amount of water in the                                                                                        coalitions. including the possibility of the coali-\n                    mixture,\" \"the amount of the gross national prod-                                                                                 tions changing over time.\n                     uct.\" \"the number of gantry cranes in the port.\"                                                                                   • In \"nxlcets struck between the entrance to the\n              ample, enough. Although these commonly           compound, poml I, and portal 3.\" the rockets are\n                   are interchanged. ample carries a second meaning         considered to have impacted literaly between the\n                                                             named points without hitting any of them.                 of \"abundant. more than enough.\" Therefore,\n                                                                                   • In \"rockets struck among the entrance to the                  phrases such as \"more than ample,\" \"barely                                                                compound, portal I, and portal 3,\" the rockets\n                  ample,\" or \"scarcely ample\" are nonsensical.                                                                           are considered to have impacted in the general\n                an. See a, an.                                        area of the named entities and may or may not\n                                                                    have struck them.                 and/or. This combination with the slash refers to                                                                                   • If named points or entities define the extent\n                one or the other or both. Avoid its use. especially                                                                      of an area, use between, as in \"the rockets\n                  with more than two alternatives.                       impacted In the area between the entrance to\n                 any. See an. OOf. half (and other fractions). more,          the compound and portals I and 3.\"\n                   most. none, part, percent, percentage. some.\n\n\n\n\n UNCI ASSIFll D                                        92",
+  "tesseract_ocr": "UNCLASSIFIED\n\nCHAPTER 5\n\nUNCI ASSIFIED\n\n(governor) is singular and the prepositional phrase along with members of his staffhas no impact on\nwhether the subject and verb are singular or plural. If, however, a writer were to state that same idea\nlike this—“The governor, and members of his staff, are traveling to the coast\" —the verb must be\nplural (are) because the subject is plural (the governor and members of his staff); the presence of commas\naround and members of his staff does not keep the subject from being compound and therefore plural.\n(Moreover, the commas should be removed.)\n\na lot, alot. Use a lot, as alot is not a word.\n\nalternate, alternately, alternative, alternatively. Alternate and alternately usually refer to\noccurring successively or by turns. Alternative and alternatively refer to one from a set of possible courses\nof action or choices. Although traditionalists would limit alternatives to only two possibilities, use in\nconnection with multiple choices is acceptable.\n\nalthough, though, even though, while. Although, though, and even though are often interchangeable\nfor the sense of “in spite of the fact that.” Although is more formal than though as a conjunction, but though\ncan also serve as an adverb, as in “They raised objections, though.” Even though emphasizes the sense of “in\nspite of” or “regardless.” While has become a common substitute for although in informal usage; however,\nin this sense while means “at the same time that,”\n\nand in writing it should be reserved for sentences\n\nrequiring a sense of time. Among and Between\n\naltitude, elevation. Use altitude in relation eared iiiediragiah canine — ae\nto something in the air—for example, “The petal ov in a8 a ~y\nmissile was ineffective at altitudes below 5,000 s\n\nwriters have insisted that among always should be\nmeters.” Elevation is in relation to the ground a te Afcan twira saitities ane avowed\n\nor sea level—for example, “The facility is at an but current English usage and modern dictionari\nelevation of 75 meters.” do not support this position. When more than\n\namid, amidst, among, amongst. Amid and two entitles are being considered, choosing\nbetween among and between depends on whether\n\namong d.\n\npeers the writer is discussing separate entities acting\namong, between. [See tone box.] independently or entitles considered collectively.\namount, number. Use amount with things * In “conflicts between the four nations,” each\ninvolving weight, bulk, or sums—things measured nation is considered to be acting independently\nwith a total; use number with things that must be of the others, with conflict one on one.\n\n* “Conflicts among the four nations” allows for\ncoalitions, including the possibility of the coali-\ntions changing over time.\n\ncounted individually: “the amount of water in the\nmixture,” “the amount of the gross national prod-\n\nuct,” “the number of gantry cranes in the port.” = iy \"rockets struck he thie\nample, enough. Although these commonly compound, portal |, and portal 3,” the rockets are\nare interchanged, ample carries a second meaning considered to have impacted literally between the\nof “abundant, more than enough.” Therefore, named points without hitting any of them.\n\nphrases such as “more than ample,” “barely fy Toca parece ervanig Ss Moprence Se the\nle,” or “scarcely ample” are pa compound, portal |, and portal 3,” the rockets\n° i are considered to have impacted in the general\nan. See a, an. area of the named entities and may or may not\n\nandor. This combination with the slash refers to rate cieabid\n\n« If named points or entities define the extent\none or the other or both. Avoid its use, especially of'en areal awed asin “the rockers\n\nwith more than two alternatives. , linden’ ieiicchoses\nany. See all, any, half (and other fractions), more, the compound and portals | and 3.”\nmost, none, part, percent, percentage, some.\n\n92",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2883,
+    "total_tokens": 6210,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 400.11383056640625
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 25.92,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    103,
+    104,
+    105
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "entitles": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8807,
+      "completion_tokens": 373,
+      "total_tokens": 9180,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 275.7502136230469
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

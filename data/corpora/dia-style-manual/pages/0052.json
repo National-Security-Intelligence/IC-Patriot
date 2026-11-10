@@ -1,0 +1,76 @@
+{
+  "pdf_page": 52,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation list with a right-side vertical tab labeled 'Abbreviations'. Header at top right, footer with page number at bottom center and header text at bottom right.",
+  "text": "UNC ASSESS\n\nAbbreviations\n\nJSTARS\tJoint Surveillance Target-Attack Radar System\nJTF\tjoint task force\nJTF-GNO\tJoint Task Force–Global Network Operations\nJTIDS\tJoint Tactical Information Distribution System\nJUD\tJamaat-ud-Dawa\nJUIAF\tJoint-Use Intelligence Analysis Facility\nJUSMAG\tJoint U.S. Military Advisory Group\nJWAC\tJoint Warfare Analysis Center\nJWICS*\tJoint Worldwide Intelligence Communications System\n\nK\nK°\tdegrees Kelvin [Note: used without degree symbol (°) or word degree]\nKDP\tKurdistan Democratic Party [Iraq]\nKFOR\tKosovo Force\nkg*\tkilogram(s)\nKGK\tKongra-Gel [also called Kurdistan People's Congress; formerly Kurdistan Workers' Party (PKK)]\nKH\tKataib Hizballah\nkHz*\tkilohertz\nKIA*\tkilled in action\nKKV\tkinetic-kill vehicle\nkm*\tkilometer(s)\nkm2*\tsquare kilometer(s)\nkm3*\tcubic kilometer(s)\nkm/h*\tkilometer(s) per hour [see also kph]\nkn*\tknot(s)\n\nkN\tkilonewton(s)\nKPA\t[North] Korean People's Army\nkph\tkilometer(s) per hour [see also km/h]\nKRG\tKurdistan Regional Government [Iraq]\nksi\tkips per square inch\nkt\tkiloton(s)\nkV*\tkilovolt(s)\nkW*\tkilowatt(s)\nkWh*\tkilowatt-hour(s)\n\nL\nL*\tliter(s)\nlab*\tlaboratory\nLAC\tLine of Actual Control [de facto boundary between India and China]\nLACM*\tland-attack cruise missile\nLAF\tLebanese Armed Forces\nLAN\tlocal area network\nLANDSAT*\tLand Satellite (commercial multispectral)\nLANTIRN\tLow-Altitude Navigation and Targeting Infrared for Night\nLAR\tlight artillery rocket\nlaser†\tlight amplification by simulated emission of radiation\nLASINT\tlaser intelligence\nLAW\tlight antitank weapon\nlb*\tpound(s)\nLCA\tassault landing craft\nLCAC\tair-cushion landing craft\nLCC\tamphibious command ship\nLCF\tlaunch control facility\n\n39\nUNC ASSESS",
+  "word_count": 257,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 259,
+      "token_recall": 0.9536679536679536,
+      "token_precision": 0.9610894941634242,
+      "missing_tokens": {
+        "assll": 1,
+        "1": 1,
+        "0": 1,
+        "landsap": 1,
+        "kunfistan": 1,
+        "fonner1y": 1,
+        "worlcers": 1,
+        "lasert": 1,
+        "simu": 1,
+        "lated": 1,
+        "kmj": 1,
+        "as51fi": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 254,
+      "token_recall": 0.9488188976377953,
+      "token_precision": 0.9377431906614786,
+      "missing_tokens": {
+        "tf": 1,
+        "jnds": 1,
+        "jub": 1,
+        "ke": 1,
+        "kop": 1,
+        "tasert": 1,
+        "ib": 1,
+        "tcc": 1,
+        "simu": 1,
+        "lated": 1,
+        "assift": 1,
+        "assifi": 1,
+        "2": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSll 1  )\n\n\n\n\nJSTARS           Joint Surveillance Target-        kN               kilonewton(s)\n                 Attack Radar System                                       KPA              [North] Korean People's\nJTF                 joint task force                             Army\nJTF-GNO         joint Task Force-Global           kph                kilometer(s) per hour\n              Network Operations                                     [see also km/h)\nJTIDS             Joint Tactical Information        KRG              Kurdistan Regional\n                   Distribution System                            Government [Iraq]\nJUD            jamaat-ud-Dawa                       ksi                kips per square inch\nJUIAF            Joint-Use Intelligence                kt                 kiloton(s)\n                   Analysis Facility                   kV•                 kilovolt(s)\nJUSMAG          joint U.S. Military             kW•              kilowatt(s)\n                 Advisory Group\n                                      kWh'             kilowatt-hour(s)\nJWAC             joint Warfare\n                   Analysis Center\nJWICS•           joint Worldwide Intelligence                       L\n                Communications System\n                                                                      L'                     liter(s)\n                                                           lab*              laboratory\nK                                  LAC             Line of Actual Control\nK•               degrees Kelvin [Note; used                                 [de facto boundary between\n                                                                                            India and China)                   without degree symbol (0 )\n                   or word degree]               LACM-           land-attack cruise missile\nKDP              Kurdistan Democratic           LAF            Lebanese Armed Forces\n                  Party [Iraq)                LAN               local area network\nKFOR          Kosovo Force              LANDSAP     Land Satellite (commercial\nkg*               kilogram(s)                                              multispectral)\nKGK            Kongra-Gel [also              LANTIRN       Low-Altitude Navigation and\n                        called Kunfistan People's                                 Targeting Infrared for Night\n                    Congress: fonner1y Kurdistan        LAR                 light artillery rocket\n                     Worlcers' Party (PKK))\n                                                           lasert               light amplification by simu-\nKH               Kataib Hizballah                                         lated emission of radiation\n kHz•              kilohertz                    LASINT           laser intelligence\n KIA\"                killed in action            LAW               light antitank weapon\nKKV                 kinetic-kill vehicle                     lb*              pound(s)\n km•              kilometer(s)                 LCA              assault landing craft\n km2•            square kilometer(s)            LCAC            air-cushion landing craft\n kmJ•             cubic kilometer(s)             LCC            amphibious command ship\n                                           LCF              launch control facility\n km/h•            kilometer(s) per hour\n                      [see also kph]\n kn•               knot(s)\n\n\n\n\n                                        39                              UNC AS51FI   )",
+  "tesseract_ocr": "JSTARS\n\n\\TF\nJTF-GNO\n\nJnDs\n\nJub\nJUIAF\n\nJUSMAG\nJWAC\n\nJwics*\n\nK\n\nKe\n\nKOP\n\nKFOR\nkg*\nKGK\n\nKH\nkHz*\nKIA*\nKKV\nkm*\nkm2*\nkm3*\n\nkm/h*\n\nkn*\n\nJoint Surveillance Target-\nAttack Radar System\n\njoint task force\n\nJoint Task Force—Global\nNetwork Operations\nJoint Tactical Information\nDistribution System\nJamaat-ud-Dawa\n\nJoint-Use Intelligence\nAnalysis Facility\n\nJoint U.S. Military\nAdvisory Group\n\nJoint Warfare\nAnalysis Center\n\nJoint Worldwide Intelligence\nCommunications System\n\ndegrees Kelvin [Note: used\nwithout degree symbol (°)\nor word degree]\n\nKurdistan Democratic\n\nParty [Iraq]\n\nKosovo Force\nkilogram(s)\n\nKongra-Gel [also\n\ncalled Kurdistan People's\nCongress; formerly Kurdistan\nWorkers’ Party (PKK)]\n\nKataib Hizballah\nkilohertz\n\nkilled in action\nkinetic-kill vehicle\nkilometer(s)\nsquare kilometer(s)\ncubic kilometer(s)\n\nkilometer(s) per hour\n[see also kph]\nknot(s)\n\n39\n\nkN\nKPA\n\nKRG\n\nksi\n\nkt\nkv*\nkw\nkWh*\n\n[*\nlab*\nLAC\n\nLACM*\nLAF\n\nLAN\nLANDSAT*\n\nLANTIRN\n\ntasert\n\nLASINT\nLAW\nIb*\n\nLCA\nLCAC\ntcc\nLCF\n\nkilonewton(s)\n[North] Korean People’s\nArmy\n\nkilometer(s) per hour\n[see also km/h]\n\nKurdistan Regional\nGovernment [Iraq]\n\nkips per square inch\nkiloton(s)\nkilovolt(s)\nkilowatt(s)\nkilowatt-hour(s)\n\nliter(s)\nlaboratory\n\nLine of Actual Control\n[de facto boundary between\nIndia and China)\n\nland-attack cruise missile\nLebanese Armed Forces\nlocal area network\n\nLand Satellite (commercial\nmultispectral)\n\nLow-Altitude Navigation and\nTargeting Infrared for Night\n\nlight artillery rocket\n\nlight amplification by simu-\nlated emission of radiation\n\nlaser intelligence\n\nlight antitank weapon\npound(s)\n\nassault landing craft\nair-cushion landing craft\namphibious command ship\n\nlaunch control facility\n\nUNC ASSIFt >\n\nUNC ASSIFI 2",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1786,
+    "total_tokens": 5113,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 280.44110107421875
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 17.57,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    52,
+    53,
+    54
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

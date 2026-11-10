@@ -1,0 +1,60 @@
+{
+  "pdf_page": 13,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "1. Top-left header line (faint, partially legible).\n2. Bottom-left footer line (faint, partially legible).",
+  "text": "[ILLEGIBLE]\n\n[ILLEGIBLE]",
+  "word_count": 2,
+  "review_required": true,
+  "review_flags": [
+    "illegible_text"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 5,
+      "token_recall": 0.0,
+      "token_precision": 0.0,
+      "missing_tokens": {
+        "l": 1,
+        "j": 1,
+        "cl": 1,
+        "a": 1,
+        "ii": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 1,
+      "token_recall": 0.0,
+      "token_precision": 0.0,
+      "missing_tokens": {
+        "ried": 1
+      }
+    }
+  },
+  "embedded_ocr": "l J ~ Cl A\\',    II  )",
+  "tesseract_ocr": "RIED",
+  "layout_usage": {
+    "prompt_tokens": 1103,
+    "completion_tokens": 29,
+    "total_tokens": 1132,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "neurons": 33.24545669555664
+  },
+  "transcription_usage": {
+    "prompt_tokens": 1275,
+    "completion_tokens": 11,
+    "total_tokens": 1286,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 30.841093063354492
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 9.25,
+  "ocr_consensus_missing_tokens": {}
+}

@@ -1,0 +1,75 @@
+{
+  "pdf_page": 66,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation list with a right-side vertical tab labeled 'Abbreviations'; header and footer text.",
+  "text": "UNC ASSIFI [ILLEGIBLE]\n\nUNAMID\tAfrican Union–United Nations Hybrid Operation in Darfur\nUNASUR\tUnion of South American Nations\nUNC\tUnited Nations Command\nUNDOF\tUnited Nations Disengagement Observer Force\nUNDP\tUnited Nations Development Program\nUNEP\tUnited Nations Environment Program\nUNESCO\tUnited Nations Educational, Scientific, and Cultural Organization\nUNFICYP\tUnited Nations Peacekeeping Force in Cyprus\nUNFPA\tUnited Nations Population Fund\nUNHCR\tUnited Nations High Commissioner for Refugees\nUNICEF\tUnited Nations Children's Fund\nUNIDO\tUnited Nations Industrial Development Organization\nUNIFIL\tUnited Nations Interim Force in Lebanon\nUNIOSIL\tUnited Nations Integrated Office in Sierra Leone\nUNIPSIL\tUnited Nations Integrated Peacebuilding Office in Sierra Leone\nunk*\tunknown\nUNMIK\tUnited Nations Interim Administration Mission in Kosovo\nUNMIL\tUnited Nations Mission in Liberia\nUNMIN\tUnited Nations Mission in Nepal\nUNMISS\tUnited Nations Mission in South Sudan\n\nUNMIT\tUnited Nations Integrated Mission in Timor-Leste\nUNMOGIP\tUnited Nations Military Observer Group in India and Pakistan\nUNOCI\tUnited Nations Operation in Cote d'Ivoire\nUNODC\tUnited Nations Office on Drugs and Crime\nUNOGBIS\tUnited Nations Peacebuilding Support Office in Guinea-Bissau\nUNOMIG\tUnited Nations Observer Mission in Georgia\nUNOPS\tUnited Nations Office for Project Services\nUNOWA\tUnited Nations Office for West Africa\nUNPOS\tUnited Nations Political Office for Somalia\nUNRCCA\tUnited Nations Regional Centre for Preventive Diplomacy in Central Africa\nUNRWA\tUnited Nations Relief and Works Agency for Palestinian Refugees in the Near East\nUNSC\tUnited Nations Security Council\nUNSCO\tOffice of the United Nations Special Coordinator for the Middle East Peace Process\nUNSCOL\tOffice of the United Nations Special Coordinator for Lebanon\nUNSCR\tUnited Nations Security Council resolution\nUNTSO\tUnited Nations Truce Supervision Organization\nURL†\tuniform resource locator\nU.S.*\tUnited States\n\nAbbreviations\n\n53\nUNC ASSIFI [ILLEGIBLE]",
+  "word_count": 280,
+  "review_required": true,
+  "review_flags": [
+    "illegible_text"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 277,
+      "token_recall": 0.9386281588447654,
+      "token_precision": 0.9285714285714286,
+      "missing_tokens": {
+        "un": 2,
+        "asslfl": 1,
+        "ivoireundof": 1,
+        "unooc": 1,
+        "bissauunep": 1,
+        "georgiaunesco": 1,
+        "uno": 1,
+        "ps": 1,
+        "rc": 1,
+        "ca": 1,
+        "africaunicef": 1,
+        "forunido": 1,
+        "urlt": 1,
+        "miss": 1,
+        "assl": 1,
+        "i": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 282,
+      "token_recall": 0.9716312056737588,
+      "token_precision": 0.9785714285714285,
+      "missing_tokens": {
+        "s": 2,
+        "9": 2,
+        "unoc": 1,
+        "assife": 1,
+        "c": 1,
+        "ry": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSlfl   )\n\n\n\n\nUNAMID        African Union- United         UNMIT         United Nations Integrated\n                 Nations Hybrid Operation                            Mission in Timor-Leste\n                     in Darfur                                 UNMOGIP      United Nations Military\nUNASUR       Union of South                                 Observer Group in India\n                American Nations                               and Pakistan\nUNC            United Nations Command      UNOCI         United Nations Operation\n                                                                                        in Cote d'IvoireUNDOF         United Nations\n                Disengagement           UNOOC        United Nations Office\n               Observer Force                               on Drugs and Crime\nUNDP          United Nations              UNOGBIS       United Nations\n               Development Program                                Peacebuilding Support\n                                                                        Office in Guinea-BissauUNEP           United Nations\n                Environment Program         UNOMIG       United Nations Observer\n                                                                     Mission in GeorgiaUNESCO       United Nations\n                   Educational, Scientific. and     UNO PS         United Nations Office\n                   Cultural Organization                                  for Project Services\nUNFICYP       United Nations Peacekeeping    UNOWA        United Nations Office\n                Force in Cyprus                                       for West Africa\nUNFPA         United Nations             UNPOS         United Nations Political\n                  Population Fund                                      Office for Somalia\nUNHCR        United Nations High         UN RC CA       United Nations Regional\n               Commissioner for Refugees                        Centre for Preventive\n                                                              Diplomacy in Central AfricaUNICEF         United Nations\n                  Children's Fund           UNRWA        United Nations Relief\n                                                              and Works Agency forUNIDO         United Nations Industrial\n                                                                               Palestinian Refugees in               Development Organization\n                                                                    the Near East\nUNIFIL          United Nations Interim\n                                 UNSC          United Nations                Force in Lebanon\n                                                                         Security Council\nUNIOSIL        United Nations Integrated\n                                UNSCO         Office of the United Nations                  Office in Sierra Leone\n                                                                            Special Coordinator for the\nUNIPSIL         United Nations Integrated                          Middle East Peace Process\n                  Peacebuilding Office in\n                                 UNSCOL        Office of the United                   Sierra Leone\n                                                                   Nations Special Coordinator\nunk•          unknown                                                                         for Lebanon\nUNMIK         United Nations Interim         UNSCR         United Nations Security\n                  Administration Mission                                                                    Council resolution\n                     in Kosovo\n                                UNTSO         United Nations Truce\nUNMIL          United Nations Mission                               Supervision Organization\n                      in Liberia\n                                          URLt            uniform resource locator\nUNMIN         United Nations\n                                                      U.S.\"            United States                  Mission in Nepal\nUN MISS         United Nations\n                  Mission in South Sudan\n\n\n\n                                        53                              UNC ASSl~I   )",
+  "tesseract_ocr": "UNAMID\n\nUNASUR\n\nUNC\nUNDOF\n\nUNDP\n\nUNEP\n\nUNESCO\n\nUNFICYP\n\nUNFPA\n\nUNHCR\n\nUNICEF\n\nUNIDO\n\nUNIFIL\n\nUNIOSIL\n\nUNIPSIL\n\nunk*\nUNMIK\n\nUNMIL\n\nUNMIN\n\nUNMISS\n\nAfrican Union-United\nNations Hybrid Operation\nin Darfur\n\nUnion of South\nAmerican Nations\n\nUnited Nations Command\n\nUnited Nations\nDisengagement\nObserver Force\n\nUnited Nations\nDevelopment Program\n\nUnited Nations\nEnvironment Program\n\nUnited Nations\nEducational, Scientific, and\nCultural Organization\n\nUnited Nations Peacekeeping\nForce in Cyprus\n\nUnited Nations\nPopulation Fund\n\nUnited Nations High\nCommissioner for Refugees\n\nUnited Nations\nChildren’s Fund\n\nUnited Nations Industrial\nDevelopment Organization\n\nUnited Nations interim\nForce in Lebanon\n\nUnited Nations Integrated\nOffice in Sierra Leone\n\nUnited Nations Integrated\nPeacebuilding Office in\nSierra Leone\n\nunknown\n\nUnited Nations Interim\nAdministration Mission\nin Kosovo\n\nUnited Nations Mission\nin Liberia\n\nUnited Nations\nMission in Nepal\n\nUnited Nations\nMission in South Sudan\n\n53\n\nUNMIT\n\nUNMOGIP\n\nUNOC!\n\nUNODC\n\nUNOGBIS\n\nUNOMIG\n\nUNOPS\n\nUNOWA\n\nUNPOS\n\nUNRCCA\n\nUNRWA\n\nUNSC\n\nUNSCO\n\nUNSCOL\n\nUNSCR\n\nUNTSO\n\nU.S\"\n\nUnited Nations Integrated\nMission in Timor-Leste\n\nUnited Nations Military\nObserver Group in India\nand Pakistan\n\nUnited Nations Operation\nin Cote d'Ivoire\n\nUnited Nations Office\non Drugs and Crime\n\nUnited Nations\nPeacebuilding Support\nOffice in Guinea-Bissau\n\nUnited Nations Observer\nMission in Georgia\nUnited Nations Office\nfor Project Services\n\nUnited Nations Office\nfor West Africa\n\nUnited Nations Political\nOffice for Somalia\n\nUnited Nations Regional\nCentre for Preventive\nDiplomacy in Central Africa\n\nUnited Nations Relief\nand Works Agency for\nPalestinian Refugees in\nthe Near East\n\nUnited Nations\nSecurity Council\n\nOffice of the United Nations\nSpecial Coordinator for the\nMiddle East Peace Process\n\nOffice of the United\nNations Special Coordinator\nfor Lebanon\n\nUnited Nations Security\nCouncil resolution\n\nUnited Nations Truce\nSupervision Organization\n\nuniform resource locator\nUnited States\n\nUNC ASSIFE 9\n\nUNC ASSIFI >\n\n>\nc\n>\nS\n9\ns\nry",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1658,
+    "total_tokens": 4985,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 264.7669372558594
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 20.45,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    64,
+    65,
+    66
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

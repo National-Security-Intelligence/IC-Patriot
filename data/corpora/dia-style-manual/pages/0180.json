@@ -1,0 +1,114 @@
+{
+  "pdf_page": 180,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Header; left column top to bottom; middle column top to bottom; right column top to bottom; side tab and footer.",
+  "text": "UNC ASSIFI[O]\n\nbuy-out (adj, n)\nbuzzword\nby (cf)\n  by-and-by\n  byelection\n  bylaw\n  bypass\n  byproduct\n  by-the-way (n, um)\n  by-your-leave (n, um)\n  rest one word\n\nC\ncabana\ncabdriver\ncabfare\ncable-laid (um)\ncab owner\n\ncabstand\ncaco (cf)\n  all one word\ncactus, cactuses\ncafe\ncaffeine\ncaique\ncalci (cf)\n  all one word\ncaldron\ncaliber\ncaliper\ncaliph\ncaliphate\ncalk\ncallback (adj, n)\ncall back (v)\ncall-in (adj, n)\ncall-off (adj, n)\ncallous\ncallout (adj, n)\ncall-over (adj, n)\ncall sign\ncallup (adj, n)\ncall up (v)\ncamelback\ncamel's-hair (um)\ncampfire\ncampground\ncamshaft\ncanalside\ncanape\n\ncanceled, -ing\ncancellation\ncandlelit\ncandlestick\ncandlewick\ncan-do (um)\ncandor\ncane-backed (um)\ncanebrake\ncanister\ncannonball\ncannot\ncanvas (cloth)\n  canvass (solicit)\ncanvas-covered (um)\ncapful\ncapital (city)\n  capitol (building)\ncapital-intensive (um)\ncapscrew\ncarabao (singular and plural)\ncarat (gem weight)\n  caret (omission mark)\ncarbarn\ncar-bomb (adj)\ncar bomb (n)\ncar-bomb, -ing (v)\ncarbureted, -ing\ncarburetor\ncarcino (cf)\n  all one word\ncardboard\ncardio (cf)\n  cardio-aortic\n  rest one word\ncardplayer\ncardsharp\ncardstock\ncarefree\ncaretaker\ncareworn\ncarfare\ncar ferry\ncarjack\ncarload\ncargo(es)\ncargo-handling (um)\ncarhop\ncaroled, -ing\ncarotene\ncarpetbagger\ncarpet-covered (um)\n\ncarpetweaver\ncarpet-weaving (um)\ncarpool\ncarport\ncarrier-based (um)\ncarrierborne\ncarryall (adj, n)\ncarryback (adj, n)\ncarry-in (adj, n)\ncarry-on (adj, n)\ncarryout (adj, n)\ncarryover (adj, n)\ncarry over (v)\ncarsick\ncarte blanche\ncartwheel\ncarwash\ncase-by-case (um)\ncaseworker\ncash-and-carry (adj)\ncash-flow (adj)\ncashier's check\ncastaway (n, um)\ncaster (roller)\n  castor (oil)\ncast-by (um)\ncastout (n, um)\nCastroite views (etc)\ncasual (unimportant)\n  causal (cause)\ncatalog, -ed, -ing\ncatchall\ncatchphrase\ncatchup (adj, n)\ncatch up (v)\ncatchword\ncatercorner\ncaterwauling\ncatgut\ncation\ncat-o'nine-tails\ncat's-eye (nonliteral)\ncat's-paw (nonliteral)\ncattle breeder\ncattle-raising (um)\ncattle ranch\ncatwalk\ncaudillo\ncause celebre,\n  causes celebres\ncauseway\ncavedweller\n\nSpelling and\nCompounding\n\n167\nUNC ASSIFI[O]",
+  "word_count": 318,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 316,
+      "token_recall": 0.9620253164556962,
+      "token_precision": 0.9559748427672956,
+      "missing_tokens": {
+        "a": 1,
+        "lone": 1,
+        "carbam": 1,
+        "ollone": 1,
+        "back": 1,
+        "card": 1,
+        "stock": 1,
+        "camel": 1,
+        "canal": 1,
+        "side": 1,
+        "ca": 1,
+        "nape": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 313,
+      "token_recall": 0.9936102236421726,
+      "token_precision": 0.9779874213836478,
+      "missing_tokens": {
+        "catde": 1,
+        "assifif": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFI   )\n\n\n\n\nbuy-out (adj. n)                    canceled, -ing                   carpetweaver\nbuzzword                          cancellation                      carpet-weaving (um)\nby (cf)                               candlelit                        carpool\n  by-and-by                        candlestick                      carport\n  byelection                     candlewick                       carrier-based (um)\n  bylaw                        can-do (um)                     carrierborne\n  bypass                       candor                              carryall (adj. n)\n  byproduct                    cane-backed (um)                carryback (adj. n)\n  by-the-way (n, um)             canebrake                         carry-in (adj, n)\n  by-your-leave (n, um)            canister                         carry-on (adj, n)\n  rest one word                    cannonball                      carryout (adj, n)\n                               cannot                          carryover (adj. n)\n                                canvas (cloth)                     carry over (v)c                                canvass (solicit)                  carsick\ncabana                          canvas-covered (um)              carte blanche\ncabdriver                           capful                          cartwheel\ncabfare                              capital (city)                    carwash\ncable-laid (um)                       capitol (building)                case-by-case (um)\ncab owner                          capital-intensive (um)            caseworker\n                              capscrew                        cash-and-carry (adj)\ncabstand                       carabao (singular and plural)       cash-flow (adj)\ncaco (cf)                          carat (gem weight)                  cashier's check\n  a/lone word                       caret (omission mark)          castaway (n. um)\ncactus. cactuses               carbam                           caster (roller)\ncafe                         car-bomb (adj)                     castor (oil)\ncaffeine                          car bomb (n)                      cast-by (um)\ncaique                         car-bomb, -ing (v)                castout (n, um)\ncalci (cf)                          carbureted. -ing                  Castroite views (etc)\n   all one word                     carburetor                        casual (unimportant)\ncaldron                           carcino (cf)                          causal (cause)\ncaliber                               ollone word                        catalog. -ed, -ing\ncaliper                         cardboard                           catchall\ncaliph                            cardio (cf)                       catchphrase\ncaliphate                             cardio-aortic                  catchup (adj, n)\ncalk                                       rest one word                    catch up (v)\ncallback (adj, n)                   cardplayer                     catchword\ncall back (v)                      cardsharp                       catercorner\ncall-in (adj, n)                     card stock                        caterwauling\ncall-off (adj, n)                    carefree                          catgut\ncallous                           caretaker                         cation\ncallout (adj. n)                  careworn                            cat-o'nine-tails\ncall-over (adj, n)                   carfare                             cat's-eye (nonliteral)\ncall sign                           car ferry                          cat's-paw (nonliteral)\ncallup (adj, n)                      carjack                              cattle breeder\ncall up (v)                         carload                              cattle-raising (um)\ncamel back                       cargo(es)                            cattle ranch\ncamel's-hair (um)                  cargo-handling (um)              catwalk\ncampfire                       carhop                             caudillo\ncampground                       caroled, -ing                    cause celebre,\ncamshaft                        carotene                          causes celebres\ncanal side                        carpetbagger                   causeway\nca nape                          carpet-covered (um)              cavedweller\n\n\n\n                                        167                              UNC ASSIFI   )",
+  "tesseract_ocr": "167\n\nbuy-out (adj, n) canceled, -ing carpetweaver\nbuzzword cancellation carpet-weaving (um)\nby (cf) candlelit carpool\nby-and-by candlestick carport\nbyelection candlewick carrier-based (um)\nbylaw can-do (um) carrierborne\nbypass candor carryall (adj, n)\nbyproduct cane-backed (um) carryback (adj, n)\nby-the-way (n, um) canebrake carry-in (adj, n)\nby-your-leave (n, um) canister carry-on (adj, n)\nrest one word cannonball carryout (adj, n)\ncannot carryover (adj, n)\ncanvas (cloth) carry over (v)\nC canvass (solicit) carsick\ncabana canvas-covered (um) carte blanche\ncabdriver capful cartwheel\ncabfare capital (city) carwash\ncable-laid (um) capitol (building) case-by-case (um)\ncab owner capital-intensive (um) caseworker\ncapscrew cash-and-carry (adj)\ncabstand carabao (singular and plural) cash-flow (adj)\ncaco (cf) carat (gem weight) cashier's check\nall one word caret (omission mark) castaway (n, um)\ncactus, cactuses carbarn caster (roller)\ncafe car-bomb (adj) castor (oil)\ncaffeine car bomb (n) cast-by (um)\ncaique car-bomb, -ing (v) castout (n, um)\ncalci (cf) carbureted, -ing Castroite views (etc)\nall one word carburetor casual (unimportant)\ncaldron carcino (cf) causal (cause)\ncaliber all one word catalog, -ed, -ing\ncaliper cardboard catchall\ncaliph cardio (cf) catchphrase\ncaliphate cardio-aortic catchup (adj, n)\ncalk rest one word catch up (v)\ncallback (adj, n) cardplayer catchword\ncall back (v) cardsharp catercorner\ncall-in (adj, n) cardstock caterwauling\ncall-off (adj, n) carefree catgut\ncallous caretaker cation\ncallout (adj, n) careworn cat-o'nine-tails\ncall-over (adj, n) carfare cat’s-eye (nonliteral)\ncall sign car ferry cat's-paw (nonliteral)\ncallup (adj, n) carjack cattle breeder\ncall up (v) carload cattle-raising (um)\ncamelback cargo(es) catde ranch\ncamel’s-hair (um) cargo-handling (um) catwalk\ncampfire carhop caudillo\ncampground caroled, -ing cause celebre,\ncamshaft carotene causes celebres\ncanalside carpetbagger causeway\ncanape carpet-covered (um) cavedweller\n\nUNC ASSIFI >\n\nUNC ASSIFIF >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2485,
+    "total_tokens": 5812,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 356.6956481933594
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.23,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    178,
+    179,
+    180
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNC ASSIFI[O]\n\nbuy-out (adj, n)\tbuzzword\tcarpetweaver\nby (cf)\tcancellation\tcarpet-weaving (um)\n   by-and-by\tcandlelit\tcarpool\n   byelection\tcandlestick\tcarport\n   bylaw\tcandlewick\tcarrier-based (um)\n   bypass\tcan-do (um)\tcarrierborne\n   byproduct\tcandor\tcarryall (adj, n)\n   by-the-way (n, um)\tcane-backed (um)\tcarryback (adj, n)\n   by-your-leave (n, um)\tcanebrake\tcarry-in (adj, n)\n   rest one word\tcanister\tcarry-on (adj, n)\n\tcannonball\tcarryout (adj, n)\nC\tcannot\tcarryover (adj, n)\ncabana\tcanvas (cloth)\tcarry over (v)\ncabdriver\t   canvas (solicit)\tcarsick\ncabfare\tcanvas-covered (um)\tcarte blanche\ncable-laid (um)\tcapful\tcartwheel\ncab owner\tcapital (city)\tcarwash\n\t   capitol (building)\tcase-by-case (um)\ncabstand\tcapital-intensive (um)\tcaseworker\ncaco (cf)\tcapscrew\tcash-and-carry (adj)\n   all one word\tcarabao (singular and plural)\tcash-flow (adj)\ncactus, cactuses\tcarat (gem weight)\tcashier's check\ncafe\t   caret (omission mark)\tcastaway (n, um)\ncaffeine\tcarbarn\tcaster (roller)\ncaique\tcar-bomb (adj)\t   castor (oil)\ncalci (cf)\tcar bomb (n)\tcast-by (um)\n   all one word\tcar-bomb, -ing (v)\tcastout (n, um)\ncaldron\tcarbureted, -ing\tCastroite views (etc)\ncaliber\tcarburetor\tcasual (unimportant)\ncaliper\tcarcino (cf)\t   causal (cause)\ncaliph\t   all one word\tcatalog, -ed, -ing\ncaliphate\tcardboard\tcatchall\ncalk\tcardio (cf)\tcatchphrase\ncallback (adj, n)\t   cardio-aortic\tcatchup (adj, n)\ncall back (v)\t   rest one word\tcatch up (v)\ncall-in (adj, n)\tcardplayer\tcatchword\ncall-off (adj, n)\tcardsharp\tcatercorner\ncallous\tcardstock\tcaterwauling\ncallout (adj, n)\tcarefree\tcatgut\ncall-over (adj, n)\tcaretaker\tcation\ncall sign\tcareworn\tcat-o'nine-tails\ncallup (adj, n)\tcarfare\tcat's-eye (nonliteral)\ncall up (v)\tcar ferry\tcat's-paw (nonliteral)\ncamelback\tcarjack\tcattle breeder\ncamel's-hair (um)\tcarload\tcattle-raising (um)\ncampfire\tcargo(es)\tcattle ranch\ncampground\tcargo-handling (um)\tcatwalk\ncamshaft\tcarhop\tcaudillo\ncanalside\tcaroled, -ing\tcause celebre,\ncanape\tcarotene\t   causes celebres\n\tcarpetbagger\tcauseway\n\tcarpet-covered (um)\tcavedweller\n\nSpelling and\nCompounding\n\n167\nUNC ASSIFI[O]",
+  "before_column_repair_text": "UNC ASSIFI[O]\n\nbuy-out (adj, n)\tbuzzword\tcarpetweaver\nby (cf)\tcancellation\tcarpet-weaving (um)\n   by-and-by\tcandlelit\tcarpool\n   byelection\tcandlestick\tcarport\n   bylaw\tcandlewick\tcarrier-based (um)\n   bypass\tcan-do (um)\tcarrierborne\n   byproduct\tcandor\tcarryall (adj, n)\n   by-the-way (n, um)\tcane-backed (um)\tcarryback (adj, n)\n   by-your-leave (n, um)\tcanebrake\tcarry-in (adj, n)\n   rest one word\tcanister\tcarry-on (adj, n)\n\tcannonball\tcarryout (adj, n)\nC\tcannot\tcarryover (adj, n)\ncabana\tcanvas (cloth)\tcarry over (v)\ncabdriver\t   canvas (solicit)\tcarsick\ncabfare\tcanvas-covered (um)\tcarte blanche\ncable-laid (um)\tcapful\tcartwheel\ncab owner\tcapital (city)\tcarwash\n\t   capitol (building)\tcase-by-case (um)\ncabstand\tcapital-intensive (um)\tcaseworker\ncaco (cf)\tcapscrew\tcash-and-carry (adj)\n   all one word\tcarabao (singular and plural)\tcash-flow (adj)\ncactus, cactuses\tcarat (gem weight)\tcashier's check\ncafe\t   caret (omission mark)\tcastaway (n, um)\ncaffeine\tcarbarn\tcaster (roller)\ncaique\tcar-bomb (adj)\t   castor (oil)\ncalci (cf)\tcar bomb (n)\tcast-by (um)\n   all one word\tcar-bomb, -ing (v)\tcastout (n, um)\ncaldron\tcarbureted, -ing\tCastroite views (etc)\ncaliber\tcarburetor\tcasual (unimportant)\ncaliper\tcarcino (cf)\t   causal (cause)\ncaliph\t   all one word\tcatalog, -ed, -ing\ncaliphate\tcardboard\tcatchall\ncalk\tcardio (cf)\tcatchphrase\ncallback (adj, n)\t   cardio-aortic\tcatchup (adj, n)\ncall back (v)\t   rest one word\tcatch up (v)\ncall-in (adj, n)\tcardplayer\tcatchword\ncall-off (adj, n)\tcardsharp\tcatercorner\ncallous\tcardstock\tcaterwauling\ncallout (adj, n)\tcarefree\tcatgut\ncall-over (adj, n)\tcaretaker\tcation\ncall sign\tcareworn\tcat-o'nine-tails\ncallup (adj, n)\tcarfare\tcat's-eye (nonliteral)\ncall up (v)\tcar ferry\tcat's-paw (nonliteral)\ncamelback\tcarjack\tcattle breeder\ncamel's-hair (um)\tcarload\tcattle-raising (um)\ncampfire\tcargo(es)\tcattle ranch\ncampground\tcargo-handling (um)\tcatwalk\ncamshaft\tcarhop\tcaudillo\ncanalside\tcaroled, -ing\tcause celebre,\ncanape\tcarotene\t   causes celebres\n\tcarpetbagger\tcauseway\n\tcarpet-covered (um)\tcavedweller\n\nSpelling and\nCompounding\n\n167\nUNC ASSIFI[O]",
+  "column_repair": {
+    "method": "three_independent_image_crops",
+    "columns": [
+      {
+        "column": 1,
+        "text": "buy-out (adj, n)\nbuzzword\nby (cf)\n  by-and-by\n  byelection\n  bylaw\n  bypass\n  byproduct\n  by-the-way (n, um)\n  by-your-leave (n, um)\n  rest one word\n\nC\ncabana\ncabdriver\ncabfare\ncable-laid (um)\ncab owner\n\ncabstand\ncaco (cf)\n  all one word\ncactus, cactuses\ncafe\ncaffeine\ncaique\ncalci (cf)\n  all one word\ncaldron\ncaliber\ncaliper\ncaliph\ncaliphate\ncalk\ncallback (adj, n)\ncall back (v)\ncall-in (adj, n)\ncall-off (adj, n)\ncallous\ncallout (adj, n)\ncall-over (adj, n)\ncall sign\ncallup (adj, n)\ncall up (v)\ncamelback\ncamel's-hair (um)\ncampfire\ncampground\ncamshaft\ncanalside\ncanape"
+      },
+      {
+        "column": 2,
+        "text": "canceled, -ing\ncancellation\ncandlelit\ncandlestick\ncandlewick\ncan-do (um)\ncandor\ncane-backed (um)\ncanebrake\ncanister\ncannonball\ncannot\ncanvas (cloth)\n  canvass (solicit)\ncanvas-covered (um)\ncapful\ncapital (city)\n  capitol (building)\ncapital-intensive (um)\ncapscrew\ncarabao (singular and plural)\ncarat (gem weight)\n  caret (omission mark)\ncarbarn\ncar-bomb (adj)\ncar bomb (n)\ncar-bomb, -ing (v)\ncarbureted, -ing\ncarburetor\ncarcino (cf)\n  all one word\ncardboard\ncardio (cf)\n  cardio-aortic\n  rest one word\ncardplayer\ncardsharp\ncardstock\ncarefree\ncaretaker\ncareworn\ncarfare\ncar ferry\ncarjack\ncarload\ncargo(es)\ncargo-handling (um)\ncarhop\ncaroled, -ing\ncarotene\ncarpetbagger\ncarpet-covered (um)"
+      },
+      {
+        "column": 3,
+        "text": "carpetweaver\ncarpet-weaving (um)\ncarpool\ncarport\ncarrier-based (um)\ncarrierborne\ncarryall (adj, n)\ncarryback (adj, n)\ncarry-in (adj, n)\ncarry-on (adj, n)\ncarryout (adj, n)\ncarryover (adj, n)\ncarry over (v)\ncarsick\ncarte blanche\ncartwheel\ncarwash\ncase-by-case (um)\ncaseworker\ncash-and-carry (adj)\ncash-flow (adj)\ncashier's check\ncastaway (n, um)\ncaster (roller)\n  castor (oil)\ncast-by (um)\ncastout (n, um)\nCastroite views (etc)\ncasual (unimportant)\n  causal (cause)\ncatalog, -ed, -ing\ncatchall\ncatchphrase\ncatchup (adj, n)\ncatch up (v)\ncatchword\ncatercorner\ncaterwauling\ncatgut\ncation\ncat-o'nine-tails\ncat's-eye (nonliteral)\ncat's-paw (nonliteral)\ncattle breeder\ncattle-raising (um)\ncattle ranch\ncatwalk\ncaudillo\ncause celebre,\n  causes celebres\ncauseway\ncavedweller"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2809,
+      "completion_tokens": 829,
+      "total_tokens": 3638,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "neurons": 167.0454559326172
+    },
+    "finish_reason": "stop",
+    "crop_boxes": [
+      [
+        108,
+        85,
+        248,
+        700
+      ],
+      [
+        248,
+        85,
+        378,
+        700
+      ],
+      [
+        378,
+        85,
+        562,
+        700
+      ]
+    ]
+  }
+}

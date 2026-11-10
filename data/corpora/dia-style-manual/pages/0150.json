@@ -1,0 +1,92 @@
+{
+  "pdf_page": 150,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column term list with a right-margin vertical sidebar tab; header and footer marks.",
+  "text": "UNC ASSIFIED\n\ncoup d’etat, coups d’etat\tin absentia\ncoupe(s)\tin extenso\ncritique(s)\tin extremis\ncum laude\tin loco parentis\ndebacle(s)\tin medias res\ndebris\tin situ\ndebut(s)\tinter alia\nde facto\tinter alios\nde jure\tinter nos\ndenouement(s)\tin toto\ndepot(s)\tin vitro\ndevotee(s)\tin vivo\neclat(s)\tipso facto\nelan\tipso jure\nelite(s)\tjihad(s)\nemir(s)\tkolkhoz(es)\nennui\tkosher\nen rapport\tlaissez faire\nen route\tmachismo [noun]\nentree(s)\tmacho [adjective]\nesprit de corps\tmadrassa(s)\nex cathedra\tmelee(s)\nexemplar(s)\tmetier(s)\nexemplum, exempla\tmodus operandi, modi operandi\nex hypothesi\tmodus vivendi, modi vivendi\nex libris [singular and plural]\tmuezzin(s)\nex nihilo\tmujahid, mujahideen [If a variation of\n ex officio\t    mujahideen appears in a group’s name,\nex parte\t    use the source’s spelling.]\nex post facto\tmullah(s)\nfacade(s)\tnaive\nfait accompli, faits accomplis\tnaivete\nfatwa(s)\tnee\nfaux pas [singular and plural]\tnoblesse oblige\nfedayee [singular rarely used], fedayeen\tnom de guerre, noms de guerre\nfelucca(s)\tnom de plume, noms de plume\nfete(s)\tnouveau riche, nouveaux riches\nforte(s)\tobkom(s)\nhabeas corpus\toblast(s)\nhabitue(s)\tombudsman, ombudsmen\nhadith(s)\tpar excellence\nhajj, hajjes\tper capita\nhajji(s)\tper diem\nhalal\tper se\nhawala(s)\tpersona non grata\nimam(s)\tpiece de resistance\n\tpremiere(s)\n\nPunctuation\n\n137\nUNC ASSIFIED",
+  "word_count": 231,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 228,
+      "token_recall": 0.9473684210526315,
+      "token_precision": 0.935064935064935,
+      "missing_tokens": {
+        "assifi": 1,
+        "d": 1,
+        "interalia": 1,
+        "mujohideen": 1,
+        "falt": 1,
+        "falts": 1,
+        "accomplls": 1,
+        "capitahall": 1,
+        "halles": 1,
+        "perse": 1,
+        "lmam": 1,
+        "assifie": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 230,
+      "token_recall": 0.9869565217391304,
+      "token_precision": 0.9826839826839827,
+      "missing_tokens": {
+        "haijes": 1,
+        "haji": 1,
+        "assifi": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFI  )\n\n\n\n\ncoup d'etat, coups d'etat                                  in absentia\ncoupe(s)                                                    in extenso\ncritique(s)                                                   in extremis\ncum laude                                                   in loco parentis\ndebacle(s)                                                     in medias res\ndebris                                                          in situ\ndebut(s)                                                interalia\nde facto                                                inter alios\nde jure                                                  inter nos\ndenouement(s)                                              in toto\ndepot(s)                                                     in vitro\ndevotee(s)                                                  in vivo\neclat(s)                                             ipso facto\nelan                                                Ipso Jure\nelite(s)                                                    jihad(s)\nemir(s)                                             kolkhoz(es)\nennui                                           kosher\nen rapport                                                laissez faire\nen route                                    machismo [noun]\nentree(s)                                  macho (adjective]\nesprit de corps                                    madrassa(s)\nex cathedra                                       melee(s)\nexemplar(s)                                          metier(s)\nexemplum, exempla                         modus operandi, modi operandi\nex hypothesi                              modus vivendi. modi vivendi\nex libris [singular and plural]                           muezzin(s)\nex nihilo                                            mujahid, mujahideen [If a variation of\nex officio                                                    mujohideen appears in a group's name,\nex parte                                                  use the source's spelling.]\nex post facto                                        mullah(s)\nfacade(s)                                            naive\nfalt accompli. falts accomplls                         naivete\nfatwa(s)                                      nee\nfaux pas [singular and plural)                          noblesse oblige\nfedayee [singular rarely used). fedayeen            nom de guerre. noms de guerre\nfelucca(s)                              nom de plume, noms de plume\nfete(s)                                        nouveau riche, nouveaux riches\nforte(s)                                      obkom(s)\nhabeas corpus                                         oblast(s)\nhabitue(s)                                  ombudsman. ombudsmen\nhadith(s)                                         par excellence\n                                               per capitahall. halles\nhajji(s)                                        per diem\nhalal                                         perse\nhawala(s)                                       persona non grata\nlmam(s)                                             piece de resistance\n                                                   premiere(s)\n\n\n\n                                 137                              UNC ASSIFIE D",
+  "tesseract_ocr": "coup d'etat, coups d’etat\ncoupe(s)\n\ncritique(s)\n\ncum laude\n\ndebacle(s)\n\ndebris\n\ndebut(s)\n\nde facto\n\nde jure\n\ndenouement(s)\n\ndepot(s)\n\ndevotee(s)\n\neclat(s)\n\nelan\n\nelite(s)\n\nemir(s)\n\nennui\n\nen rapport\n\nen route\n\nentree(s)\n\nesprit de corps\n\nex cathedra\n\nexemplar(s)\n\nexemplum, exempla\n\nex hypothesi\n\nex libris [singular and plural]\nex nihilo\n\nex officio\n\nex parte\n\nex post facto\n\nfacade(s)\n\nfait accompli, faits accomplis\nfatwa(s)\n\nfaux pas [singular and plural]\nfedayee (singular rarely used], fedayeen\nfelucca(s)\n\nfete(s)\n\nforte(s)\n\nhabeas corpus\n\nhabitue(s)\n\nhadith(s)\n\nhajj, haijes\n\nhaji(s)\n\nhalal\n\nhawala(s)\n\nimam(s)\n\n137\n\nin absentia\n\nin extenso\n\nin extremis\n\nin loco parentis\n\nin medias res\n\nin situ\n\ninter alia\n\ninter alios\n\ninter nos\n\nin toto\n\nin vitro\n\nin vivo\n\nipso facto\n\nipso jure\n\nJihad(s)\n\nkolkhoz(es)\n\nkosher\n\nlaissez faire\n\nmachismo [noun]\n\nmacho [adjective]\n\nmadrassa(s)\n\nmelee(s)\n\nmetier(s)\n\nmodus operandi, modi operandi\n\nmodus vivendi, modi vivendi\n\nmuezzin(s)\n\nmujahid, mujahideen [If a variation of\nmujahideen appears in a group’s name,\nuse the source's spelling.]\n\nmullah(s)\n\nnaive\n\nnaivete\n\nnee\n\nnoblesse oblige\n\nnom de guerre, noms de guerre\n\nnom de plume, noms de plume\n\nnouveau riche, nouveaux riches\n\nobkom(s)\n\noblast(s)\n\nombudsman, ombudsmen\n\npar excellence\n\nper capita\n\nper diem\n\nper se\n\npersona non grata\n\npiece de resistance\n\npremiere(s)\n\nUNC ASSIFI >\n\nUNC. ASSIFIED",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1807,
+    "total_tokens": 5134,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 282.7320251464844
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 17.81,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    148,
+    149,
+    150
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNC ASSIFIED\n\ncoup d’etat, coups d’etat\tin absentia\ncoupe(s)\tin extenso\ncritique(s)\tin extremis\ncum laude\tin loco parentis\ndebacle(s)\tin medias res\ndebris\tin situ\ndebut(s)\tinter alia\nde facto\tinter alios\nde jure\tinter nos\ndenouement(s)\tin toto\ndepot(s)\tin vitro\ndevotee(s)\tin vivo\neclat(s)\tipso facto\nelan\tipso jure\nelite(s)\tjihad(s)\nemir(s)\tkolkhoz(es)\nennui\tkosher\nen rapport\tlaissez faire\nen route\tmachismo [noun]\nentree(s)\tmacho [adjective]\nesprit de corps\tmadrassa(s)\nex cathedra\tmelee(s)\nexemplar(s)\tmetier(s)\nexemplum, exempla\tmodus operandi, modi operandi\nex hypothesi\tmodus vivendi, modi vivendi\nex libris [singular and plural]\tmuezzin(s)\nex nihilo\tmujahid, mujahideen [If a variation of\n ex officio\t    mujahideen appears in a group’s name,\nex parte\t    use the source’s spelling.]\nex post facto\tmullah(s)\nfacade(s)\tnaive\nfait accompli, faits accomplis\tnaivete\nfatwa(s)\tnee\nfaux pas [singular and plural]\tnoblesse oblige\nfedayee [singular rarely used], fedayeen\tnom de guerre, noms de guerre\nfelucca(s)\tnom de plume, noms de plume\nfete(s)\tnouveau riche, nouveaux riches\nforte(s)\tobkom(s)\nhabeas corpus\toblast(s)\nhabitude(s)\tombudsman, ombudsmen\nhadith(s)\tpar excellence\nhajj, hajjes\tper capita\nhajji(s)\tper diem\nhalal\tper se\nhawala(s)\tpersona non grata\nimam(s)\tpiece de resistance\n\tpremiere(s)\n\nPunctuation\n\n137\nUNC ASSIFIED",
+  "before_proofread_text": "UNC ASSIFIED\n\ncoup d’etat, coups d’etat\tin absentia\ncoupe(s)\tin extenso\ncritique(s)\tin extremis\ncum laude\tin loco parentis\ndebacle(s)\tin medias res\ndebris\tin situ\ndebut(s)\tinter alia\nde facto\tinter alios\nde jure\tinter nos\ndenouement(s)\tin toto\ndepot(s)\tin vitro\ndevotee(s)\tin vivo\neclat(s)\tipso facto\nelan\tipso jure\nelite(s)\tjihad(s)\nemir(s)\tkolkhoz(es)\nennui\tkosher\nen rapport\tlaissez faire\nen route\tmachismo [noun]\nentree(s)\tmacho [adjective]\nesprit de corps\tmadrassa(s)\nex cathedra\tmelee(s)\nexemplar(s)\tmetier(s)\nexemplum, exempla\tmodus operandi, modi operandi\nex hypothesi\tmodus vivendi, modi vivendi\nex libris [singular and plural]\tmuezzin(s)\nex nihilo\tmujahid, mujahideen [If a variation of\n ex officio\t    mujahideen appears in a group’s name,\nex parte\t    use the source’s spelling.]\nex post facto\tmullah(s)\nfacade(s)\tnaive\nfait accompli, faits accomplis\tnaivete\nfatwa(s)\tnee\nfaux pas [singular and plural]\tnoblesse oblige\nfedayee [singular rarely used], fedayeen\tnom de guerre, noms de guerre\nfelucca(s)\tnom de plume, noms de plume\nfete(s)\tnouveau riche, nouveaux riches\nforte(s)\tobkom(s)\nhabeas corpus\toblast(s)\nhabitude(s)\tombudsman, ombudsmen\nhadith(s)\tpar excellence\nhajj, hajjes\tper capita\nhajji(s)\tper diem\nhalal\tper se\nhawala(s)\tpersona non grata\nimam(s)\tpiece de resistance\n\tpremiere(s)\n\nPunctuation\n\n137\nUNC ASSIFIED",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "habitude(s)\tombudsman, ombudsmen",
+        "new": "habitue(s)\tombudsman, ombudsmen",
+        "reason": "Image shows 'habitue(s)'"
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 6859,
+      "completion_tokens": 191,
+      "total_tokens": 7050,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "neurons": 201.05783081054688
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

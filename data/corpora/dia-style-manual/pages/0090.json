@@ -1,0 +1,117 @@
+{
+  "pdf_page": 90,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with a right-side vertical sidebar tab labeled 'Numbers'. Header at top right, footer at bottom with page number 77 and header text. Main content includes bulleted list, paragraphs, a table with footnotes, and headings.",
+  "text": "UNC ASSIFI\n\n• Ordinal numbers should appear with the nd, rd, st, or th portion on the line, rather than in superscript form (“22nd” rather than “22nd”).\n\nMilitary Unit Designators. Except for the exceptions below, present the designators for foreign military units using arabic numerals (rather than roman numerals or words) and in ordinal form (for example, “the 115th Infantry Division” rather than “the 115 Infantry Division”). Use these presentation forms no matter how the foreign military itself presents the designators. Abbreviating the word portion of unit designators is acceptable in tables and graphics when space is a limitation, but write out the words in text.\n323rd Fighter Wing\n451st Motorized Rifle Division\n• Exception 1: Use roman numerals for U.S. Army corps (but not for foreign corps).\nXII Corps\nXVIII Airborne Corps\n• Exception 2: In text, use words for China’s Second Artillery Corps.\n\nNumbers in Tables\nExcept within footnotes to a table, all numbers within a table will be numerals, even if the table contains textual remarks. If a remarks or comments column contains sentences or sentence fragments, those can begin with numerals (see the final portion of the second remarks entry in the following sample). Within footnotes to a table, however, follow the basic rules for numerals in text, and do not begin sentences with numerals.\n\nWharf Reference\tMonths\tCargo-Handling Equipment\tRemarks\nSouth Pier\tBreakbulk 2G\t2 mobile jib cranes; 1 portal jib crane\tDischarge 680 t/d breakbulk.\nNorth Pier\tContainer 36-C\t2 straddle cranes\tDischarge 10,000 t/d container. 30-meter RO/RO ramp planned.1\n\n1 Currently the port has no RO/RO capability. Construction of one ramp here and two at nearby Port Manatil will open the country’s Pacific coast to RO/RO shipping.\n\nNumbers at Beginnings of Sentences\nIf you cannot avoid beginning a sentence with a number, spell it out. That spelled-out number, however, will have no effect on the form (numeral or word) of other numbers in the same sentence; they will continue to follow the basic rules as if the opening number did not exist.\nFifty kilometers away, rising to 3,500 meters, is Mount Finch.\nFifty kilometers away, along a 7-km ridge line, were three guerrilla bases.\n\nMetric Units\nIn response to U.S. public law, DIA has used metric units for most measurements since 1976. The International System of Units (SI), which we commonly call the metric system, is the standard for scientific disciplines, is used commonly among the Military Services, and is the standard of allies with whom we collaboratively produce products and to whom we release intelligence.\n\nPreferences exist for which units are to be used with which quantities. In addition, some nonmetric units still are appropriate.\n\n77\nUNC ASSIFI\n\nNumbers",
+  "word_count": 461,
+  "review_required": true,
+  "review_flags": [
+    "proofread_uncertainty"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 469,
+      "token_recall": 0.9552238805970149,
+      "token_precision": 0.9718004338394793,
+      "missing_tokens": {
+        "c": 2,
+        "con": 2,
+        "assiflf": 1,
+        "st": 1,
+        "mili": 1,
+        "tary": 1,
+        "11": 1,
+        "sth": 1,
+        "now": 1,
+        "desig": 1,
+        "nators": 1,
+        "451": 1,
+        "i": 1,
+        "tains": 1,
+        "tainer": 1,
+        "dfic": 1,
+        "sepminfs": 1,
+        "ever": 1,
+        "pub": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 462,
+      "token_recall": 0.961038961038961,
+      "token_precision": 0.9631236442516269,
+      "missing_tokens": {
+        "con": 2,
+        "assifie": 1,
+        "22": 1,
+        "mili": 1,
+        "tary": 1,
+        "15th": 1,
+        "how": 1,
+        "desig": 1,
+        "nators": 1,
+        "45": 1,
+        "1st": 1,
+        "s": 1,
+        "tains": 1,
+        "eavipreend": 1,
+        "tainer": 1,
+        "ever": 1,
+        "assifii": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFlf  )\n\n\n\n• Ordinal numbers should appear with the nd, rd, st, or th portion on the line, rather than in superscript\n  form c·22nd\" rather than ·22nd·).\nMilitary Unit Designators. Except for the exceptions below, present the designators for foreign mili-\ntary units using arabic numerals (rather than roman numerals or words) and in ordinal form (for example,\n\"the 11 Sth Infantry Division\" rather than •the 115 Infantry Division\"). Use these presentation forms no\nmatter now the foreign military itself presents the designators. Abbreviating the word portion of unit desig-\nnators is acceptable in tables and graphics when space is a limitation, but write out the words in text.\n   323rd Fighter Wing\n   451 st Motorized Rifle Division\n• Exception I: Use roman numerals for U.S. Army corps {but not for foreign corps).\n    XII Corps\n    XVIII Airborne Corps\n• Exception 2: In text. use words for China's Second Artillery Corps.\n\nNumbers in Tables\nExcept within footnotes to a table, all numbers within a table will be numerals. even  If the table con-\ntains textual remarks. If a remarks or comments column contains sentences or sentence fragments,\nthose can begin with numerals (see the final portion of the second remarks entry in the following\nsample). Within footnotes to a table, however, follow the basic rules for numerals in text, and do not\nbegin sentences with numerals.\n                                  Cargo-Handling Wharf Reference      Months                          Remarks                                  Equipment\n South Pier               Breakbulk 2G       2 mobile jib cranes: 1     Discharge 680 t/d breakbulk.\n                                                   portal jib crane\n North Pier              Container 36-C     2 straddle cranes        Discharge 10,000 t/d con-\n                                                                                       tainer. 30-meter RO/RO\n                                                           ramp planned. 1\n  1 Currently the port has no RO/RO capability. Construction of one ramp here and two at nearby Port Manatil will\n open the country's ~dfic coast to RO/RO shipping.\n\nNumbers at Sepminfs of Sentences\nIf you cannot avoid beginning a sentence with a number, spell it out. That spelled-out number, how-\never, will have no effect on the form (numeral or word) of other numbers in the same sentence: they\nwill continue to follow the basic rules as if the opening number did not exist.\n     Fifty kilometers away. rising to 3,500 meters, is Mount Finch.\n     Fifty kilometers away, along a 7-km ridge line, were three guerrilla bases.\n\nMetric Units\nIn response to U.S. pub~c law, DIA has used metric units for most measurements since 1976. The\nInternational System of Units (SI), which we commonly call the metric system, is the standard for scientific\ndisciplines, is used commonly among the Military Services, and is the standard of allies with whom we\ncollaboratively produce products and to whom we release intelligence.\nPreferences exist for which units are to be used with which quantities. In addition, some nonmetric\nunits still are appropriate.\n\n\n\n\n\n                                      77                              UNC ASSIFI   )",
+  "tesseract_ocr": "UNC ASSIFIE >\n\n* Ordinal numbers should appear with the nd, rd, st, or th portion on the line, rather than in superscript\nform (\"22nd rather than “22™\"),\n\nMilitary Unit Designators. Except for the exceptions below, present the designators for foreign mili-\ntary units using arabic numerals (rather than roman numerals or words) and in ordinal form (for example,\n\n“the | 15th Infantry Division” rather than “the 115 Infantry Division”). Use these presentation forms no\nmatter how the foreign military itself presents the designators. Abbreviating the word portion of unit desig-\nnators is acceptable in tables and graphics when space is a limitation, but write out the words in text.\n\n323rd Fighter Wing\n\n45 1st Motorized Rifle Division\n\n* Exception |; Use roman numerals for U.S. Army corps (but not for foreign corps).\n\nXII Corps\nXVIII Airborne Corps\n\n* Exception 2: In text, use words for China's Second Artillery Corps.\n\nNumbers in Tables\n\nExcept within footnotes to a table, all numbers within a table will be numerals, even if the table con-\ntains textual remarks. if a remarks or comments column contains sentences or sentence fragments,\nthose can begin with numerals (see the final portion of the second remarks entry in the following\nsample). Within footnotes to a table, however, follow the basic rules for numerals in text, and do not\nbegin sentences with numerals.\n\nCargo-Handling\n\nWharf Reference Months Eavipreend Remarks\nSouth Pier Breakbulk 2G 2 mobile jib cranes;! Discharge 680 t/d breakbulk.\nportal jib crane\nNorth Pier Container 36-C 2 straddle cranes Discharge 10,000 t/d con-\ntainer. 30-meter RO/RO\nramp planned.’\n\n' Currently the port has no RO/RO capability. Construction of one ramp here and two at nearby Port Manatil will\nopen the country's Pacific coast to RO/RO shipping.\n\nNumbers at Beginnings of Sentences\n\nIf you cannot avoid beginning a sentence with a number, spell it out. That spelled-out number, how-\never, will have no effect on the form (numeral or word) of other numbers in the same sentence; they\nwill continue to follow the basic rules as if the opening number did not exist.\n\nFifty kilometers away, rising to 3,500 meters, is Mount Finch.\nFifty kilometers away, along a 7-km ridge line, were three guerrilla bases.\n\nMetric Units\n\nIn response to U.S. public law, DIA has used metric units for most measurements since 1976. The\nInternational System of Units (S!), which we commonly call the metric system, is the standard for scientific\ndisciplines, is used commonly among the Military Services, and Is the standard of allies with whom we\ncollaboratively produce products and to whom we release intelligence.\n\nPreferences exist for which units are to be used with which quantities. In addition, some nonmetric\nunits still are appropriate.\n\n77 UNC ASSIFII >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2467,
+    "total_tokens": 5794,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 354.73199462890625
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 26.81,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    88,
+    89,
+    90
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNC ASSIFI\n\n• Ordinal numbers should appear with the nd, rd, st, or th portion on the line, rather than in superscript form (“22nd” rather than “22nd”).\n\nMilitary Unit Designators. Except for the exceptions below, present the designators for foreign military units using arabic numerals (rather than roman numerals or words) and in ordinal form (for example, “the 115th Infantry Division” rather than “the 115 Infantry Division”). Use these presentation forms no matter how the foreign military itself presents the designators. Abbreviating the word portion of unit designators is acceptable in tables and graphics when space is a limitation, but write out the words in text.\n323rd Fighter Wing\n451st Motorized Rifle Division\n• Exception 1: Use roman numerals for U.S. Army corps (but not for foreign corps).\nXII Corps\nXVIII Airborne Corps\n• Exception 2: In text, use words for China’s Second Artillery Corps.\n\nNumbers in Tables\nExcept within footnotes to a table, all numbers within a table will be numerals, even if the table contains textual remarks. If a remarks or comments column contains sentences or sentence fragments, those can begin with numerals (see the final portion of the second remarks entry in the following sample). Within footnotes to a table, however, follow the basic rules for numerals in text, and do not begin sentences with numerals.\n\nWharf Reference\tMonths\tCargo-Handling Equipment\tRemarks\nSouth Pier\tBreakbulk 2G\t2 mobile jib cranes; 1 portal jib crane\tDischarge 680 t/d breakbulk.\nNorth Pier\tContainer 36-C\t2 straddle cranes\tDischarge 10,000 t/d container. 30-meter RO/RO ramp planned.1\n\n1 Currently the port has no RO/RO capability. Construction of one ramp here and two at nearby Port Manati will open the country’s Pacific coast to RO/RO shipping.\n\nNumbers at Beginnings of Sentences\nIf you cannot avoid beginning a sentence with a number, spell it out. That spelled-out number, however, will have no effect on the form (numeral or word) of other numbers in the same sentence; they will continue to follow the basic rules as if the opening number did not exist.\nFifty kilometers away, rising to 3,500 meters, is Mount Finch.\nFifty kilometers away, along a 7-km ridge line, were three guerrilla bases.\n\nMetric Units\nIn response to U.S. public law, DIA has used metric units for most measurements since 1976. The International System of Units (SI), which we commonly call the metric system, is the standard for scientific disciplines, is used commonly among the Military Services, and is the standard of allies with whom we collaboratively produce products and to whom we release intelligence.\n\nPreferences exist for which units are to be used with which quantities. In addition, some nonmetric units still are appropriate.\n\n77\nUNC ASSIFI\n\nNumbers",
+  "before_proofread_text": "UNC ASSIFI\n\n• Ordinal numbers should appear with the nd, rd, st, or th portion on the line, rather than in superscript form (“22nd” rather than “22nd”).\n\nMilitary Unit Designators. Except for the exceptions below, present the designators for foreign military units using arabic numerals (rather than roman numerals or words) and in ordinal form (for example, “the 115th Infantry Division” rather than “the 115 Infantry Division”). Use these presentation forms no matter how the foreign military itself presents the designators. Abbreviating the word portion of unit designators is acceptable in tables and graphics when space is a limitation, but write out the words in text.\n323rd Fighter Wing\n451st Motorized Rifle Division\n• Exception 1: Use roman numerals for U.S. Army corps (but not for foreign corps).\nXII Corps\nXVIII Airborne Corps\n• Exception 2: In text, use words for China’s Second Artillery Corps.\n\nNumbers in Tables\nExcept within footnotes to a table, all numbers within a table will be numerals, even if the table contains textual remarks. If a remarks or comments column contains sentences or sentence fragments, those can begin with numerals (see the final portion of the second remarks entry in the following sample). Within footnotes to a table, however, follow the basic rules for numerals in text, and do not begin sentences with numerals.\n\nWharf Reference\tMonths\tCargo-Handling Equipment\tRemarks\nSouth Pier\tBreakbulk 2G\t2 mobile jib cranes; 1 portal jib crane\tDischarge 680 t/d breakbulk.\nNorth Pier\tContainer 36-C\t2 straddle cranes\tDischarge 10,000 t/d container. 30-meter RO/RO ramp planned.1\n\n1 Currently the port has no RO/RO capability. Construction of one ramp here and two at nearby Port Manati will open the country’s Pacific coast to RO/RO shipping.\n\nNumbers at Beginnings of Sentences\nIf you cannot avoid beginning a sentence with a number, spell it out. That spelled-out number, however, will have no effect on the form (numeral or word) of other numbers in the same sentence; they will continue to follow the basic rules as if the opening number did not exist.\nFifty kilometers away, rising to 3,500 meters, is Mount Finch.\nFifty kilometers away, along a 7-km ridge line, were three guerrilla bases.\n\nMetric Units\nIn response to U.S. public law, DIA has used metric units for most measurements since 1976. The International System of Units (SI), which we commonly call the metric system, is the standard for scientific disciplines, is used commonly among the Military Services, and is the standard of allies with whom we collaboratively produce products and to whom we release intelligence.\n\nPreferences exist for which units are to be used with which quantities. In addition, some nonmetric units still are appropriate.\n\n77\nUNC ASSIFI\n\nNumbers",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "Port Manati will",
+        "new": "Port Manatil will",
+        "reason": "Image shows 'Manatil'."
+      }
+    ],
+    "rejected": [],
+    "unresolved": [
+      "Footnote superscript markers and exact spacing in table cells are uncertain."
+    ],
+    "usage": {
+      "prompt_tokens": 6340,
+      "completion_tokens": 288,
+      "total_tokens": 6628,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 199.19564819335938
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

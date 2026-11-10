@@ -1,0 +1,68 @@
+{
+  "pdf_page": 136,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with header, title, body text, indented example lists, and a vertical sidebar on the right.",
+  "text": "UNC ASSIF D\n\nCHAPTER 6: Punctuation\nPunctuation is intended to promote readability. It helps clarify the structure of written material and provides clues for how to read material aloud. Sometimes punctuation is critical for readers' understanding of what an author intended to say.\n\nApostrophe\nFor Possessives\nThe Basic Rule. Form the possessive case of singular nouns, indefinite pronouns, and abbreviations by adding an apostrophe and a lowercase s. For most plural nouns add only an apostrophe; however, for irregular plurals (ones that do not end in s), add an apostrophe and a lowercase s.\n\nboy: the boy's book\tboys: those boys' books\nwoman: the woman's briefcase\twomen: the women's briefcases\nJones: the elder Jones's papers\tJoneses: the Joneses' home\nThai: that Thai's passport\tThai: those Thai's passports\nCO: the CO's orders\tCOs: those COs' orders\nShiite: the Shiite's factory\tShia: those Shia's neighborhood\neach other: each other's territory\n\nThe basic rule applies to proper names and abbreviations ending in sibilants (the hissing sound of an s, x, or z). However, leave off the s after the apostrophe if the extra sibilant is not normally pronounced.\n\nGibbons: General Gibbons's tactics\tMarx: Marx's manifesto\nJuarez: Juarez's troops\tBerlioz: Berlioz's music\nCBS: CBS's broadcasting\tDamascus: Damascus's intentions\nHAMAS: HAMAS's activities\tbut the Netherlands' policy\n\tthe Philippines' interest\n\nSome Complexities. One exception is for common nouns ending in s or ce when followed by a word beginning with s: in these cases the possessive of the common noun is formed with only an apostrophe.\n\nfor goodness' sake\tfor convenience' sake\n\nFor corps (both singular and plural and whether as a common or proper noun), add only an apostrophe.\n\nthe corps' barracks\tthe two corps' mission\n11th Corps' field hospital\tthe Second Artillery Corps' strategic missiles\n\nFor compound titles, make the last word—the word closer to the thing possessed—possessive.\n\nthe secretary general's speech\tthe secretaries general's speeches\nthe commander in chief's decision\tthe commanders in chief's decisions\nthe assistant chief of staff's policies\tthe assistant chiefs of staff's policies\n\nTo show joint possession for two or more nouns, make only the last one possessive.\n\nPhil and Dick's collaboration on the Sudan report was a success.\n\nHowever, to show individual possession, make each noun possessive.\n\nPhil's and Dick's draft reports on Sudan did not agree on two key points.\n\nFollow the form of the original for geographic names; names of firms, organizations, and institutions;\n\n123\nUNC ASSIF D\n\nPunctuation",
+  "word_count": 431,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 432,
+      "token_recall": 0.9768518518518519,
+      "token_precision": 0.9791183294663574,
+      "missing_tokens": {
+        "under": 1,
+        "standing": 1,
+        "possessn": 1,
+        "ins": 1,
+        "lowercases": 1,
+        "pro": 1,
+        "nounced": 1,
+        "i": 1,
+        "ith": 1,
+        "assll": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 431,
+      "token_recall": 0.9837587006960556,
+      "token_precision": 0.9837587006960556,
+      "missing_tokens": {
+        "under": 1,
+        "standing": 1,
+        "ans": 1,
+        "pro": 1,
+        "nounced": 1,
+        "ith": 1,
+        "fleld": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIF D\n\n\n\nCHAPTER 6: Punctuation\nPunctuation is intended to promote readability. It helps clarify the structure of written material and\nprovides clues for how to read material aloud. Sometimes punctuation is critical for readers' under-\nstanding of what an author intended to say.\n\nApostrophe\nFor PossessN!s\nThe Basic Rule. Form the possessive case of singular nouns, indefinite pronouns, and abbreviations\nby adding an apostrophe and a lowercase s. For most plural nouns add only an apostrophe: however, for\nirregular plurals (ones that do not end ins), add an apostrophe and a lowercases.\n    boy: the boy's book                         boys: those boys' books\n   woman: the woman's briefcase           women: the women's briefcases\n    Jones: the elder Jones's papers                Joneses: the Joneses' home\n    Thai: that Thai's passport                     Thai: those Thai's passports\n   CO: the CO's orders                   COs: those COs' orders\n     Shiite: the Shiite's factory                       Shia: those Shia's neighborhood\n   each other: each other's territory\nThe basic rule applies to proper names and abbreviations ending in sibilants {the hissing sound of\nan s. x, or z). However, leave off the s after the apostrophe if the extra sibilant is not normally pro-\nnounced.\n    Gibbons: General Gibbons's tactics          Marx: Marx's manifesto\n    Juarez: Juarez's troops                           Berlioz: Berlioz's music\n   CBS: CBS's broadcasting                   Damascus: Damascus's intentions\n   HAMAS: HAMAS's activities                  but   the Netherlands' policy\n                                                     the Philippines' interest\nSome Complexities. One exception is for common nouns ending in s or ce when followed by a word\nbeginning with s: in these cases the possessive of the common noun is formed with only an apostrophe.\n    for goodness' sake                            for convenience' sake\nFor corps (both singular and plural and whether as a common or proper noun), add only an apostrophe.\n    the corps' barracks                         the two corps' mission\n      I Ith Corps' field hospital                    the Second Artillery Corps' strategic missiles\nFor compound titles, make the last word-the word closer to the thing possessed-  possessive.\n    the secretary general's speech                the secretaries general's speeches\n    the commander In chief's decision           the commanders in chief's decisions\n    the assistant chief of staff's policies          the assistant chiefs of staff's policies\nTo show joint possession for two or more nouns, make only the last one possessive.\n     Phil and Dick's collaboration on the Sudan report was a success.\nHowever, to show individual possession, make each noun possessive.\n     Phil's and Dick's draft reports on Sudan did not agree on two key points.\nFollow the form of the original for geographic names; names of firms, organizations. and institutions:\n\n\n\n\n\n                                          123                              UNC ASSll' D",
+  "tesseract_ocr": "CHAPTER 6: Punctuation\n\nPunctuation is intended to promote readability. It helps clarify the structure of written material and\nprovides clues for how to read material aloud. Sometimes punctuation is critical for readers’ under-\nstanding of what an author intended to say.\n\nApostrophe\nFor Possessives\n\nThe Basic Rule. Form the possessive case of singular nouns, indefinite pronouns, and abbreviations\nby adding an apostrophe and a lowercase s. For most plural nouns add only an apostrophe; however, for\nirregular plurals (ones that do not end in s), add an apostrophe and a lowercase s.\n\nboy: the boy's book boys: those boys’ books\nwoman: the woman’s briefcase women: the women's briefcases\nJones: the elder Jones's papers Joneses: the Joneses’ home\nThai: that Thai's passport Thai: those Thai's passports\nCO: the CO's orders COs: those COs’ orders\n\nShiite: the Shiite’s factory Shia: those Shia’s neighborhood\neach other: each other's territory\n\nThe basic rule applies to proper names and abbreviations ending in sibilants (the hissing sound of\nans, x, or z). However, leave off the s after the apostrophe if the extra sibilant is not normally pro-\nnounced.\n\nGibbons: General Gibbons's tactics Marx: Marx's manifesto\n\nJuarez: Juarez’s troops Berlioz: Berlioz’s music\n\nCBS: CBS's broadcasting Damascus: Damascus's intentions\nHAMAS: HAMAS's activities but the Netherlands’ policy\n\nthe Philippines’ interest\nSome Complexities. One exception is for common nouns ending in s or ce when followed by a word\nbeginning with s: in these cases the possessive of the common noun is formed with only an apostrophe.\nfor goodness’ sake for convenience’ sake\n\nFor corps (both singular and plural and whether as a common or proper noun), add only an apostrophe.\n\nthe corps’ barracks the two corps’ mission\n\n| Ith Corps’ fleld hospital the Second Artillery Corps’ strategic missiles\nFor compound titles, make the last word—the word closer to the thing possessed—- possessive.\n\nthe secretary general's speech the secretaries general's speeches\n\nthe commander in chief's decision the commanders in chief’s decisions\n\nthe assistant chief of staff's policies the assistant chiefs of staff's policies\n\nTo show joint possession for two or more nouns, make only the last one possessive.\nPhil and Dick's collaboration on the Sudan report was a success.\nHowever, to show individual possession, make each noun possessive.\n\nPhil’s and Dick's draft reports on Sudan did not agree on two key points.\n\nFollow the form of the original for geographic names; names of firms, organizations, and institutions:\n\n123\n\nUNC ASSIF! D\n\nUNC ASSIF) D",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2035,
+    "total_tokens": 5362,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 305.8941955566406
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 17.93,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    136,
+    137,
+    138
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

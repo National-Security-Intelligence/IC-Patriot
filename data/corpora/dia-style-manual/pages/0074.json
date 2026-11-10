@@ -1,0 +1,77 @@
+{
+  "pdf_page": 74,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with three-column word lists, paragraphs, indented examples, a right-margin vertical sidebar, and footer with page number.",
+  "text": "UNCI ASSII )\n\nbowie knife\tmach\troman candle\nbraille\tmadras cloth\troman numerals\ndegaussing\tmanila envelope\troman type\ndiesel engine\tmason jar\tsanforize\nfuller’s earth\tmecca [as place of interest, not city]\tutopia\ngargantuan\tmolotov cocktail\tvaseline\ngauss\tneon light\tventuri tube\ngerman silver\tnewton\tvulcanize\ngothic type\tpasteurize\twatt\nherculean task\tphilistine\twebsite\nholland cloth\tpitman arm\tzeppelin\n\nCapitalize trade names that have not been forced into the generic language. However, unless you know a particular item is the genuine trade article, you’ll do better to substitute the generic term.\n\nair-cushion vehicle or hover craft [unless it is a real Hovercraft]\nfiberglass [unless it is Owens-Corning Fiberglas]\na copy or photocopy [unless it is a Xerox copy]\na vacuum container [unless it is a real Thermos]\nclear thermoplastic sheet [unless it really is Plexiglas]\n\nUse lowercase for international and national currencies, even though a number of them may appear to be based on proper names, such as the euro, the bolivar, and the balboa.\n\nafghani\tdollar\tpeso\nbalboa\teuro\tpound\nbolivar\tfranc\truble\ndeutsche mark\tlira\trupee\n\nParticles With Proper Names\nCapitalize the or its equivalent in a foreign language when it is part of an official name. When the name is used as an adjective, an uncapitalized the may precede it—despite the redundancy for a non-English name.\n\nThe Hague; the Second Hague Conference\nEl Salvador; the El Salvador situation\nThe Bahamas; the Bahamas Tourist Office\nThe Gambia; the Gambia mapping project\n\nFor many place names, convention calls for a lowercase the, especially with names of regions, island groups, rivers, and mountain ranges; place names that are in plural form; and place names that are adjective-noun compounds.\n\nthe North Caucasus\tthe Ural Mountains\nthe Midwest\tthe Netherlands\nthe Spratly Islands\tthe United States\nthe Tigris River\tthe United Kingdom\n\nDo not capitalize the when it begins the name of a newspaper or other periodical; the name of a vessel, aircraft, or train; or the name of a firm. This rule applies even though The may appear as part of a newspaper’s name on its masthead, as part of a vessel’s name, or as part of a business’s name.\n\nCapitalization\n\n61\tUNC ASSIFI )",
+  "word_count": 372,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 377,
+      "token_recall": 0.9655172413793104,
+      "token_precision": 0.978494623655914,
+      "missing_tokens": {
+        "i": 2,
+        "n": 2,
+        "nc": 1,
+        "assll": 1,
+        "j": 1,
+        "ma": 1,
+        "ch": 1,
+        "coming": 1,
+        "ible": 1,
+        "ipee": 1,
+        "assl": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 373,
+      "token_recall": 0.9785522788203753,
+      "token_precision": 0.9811827956989247,
+      "missing_tokens": {
+        "9": 2,
+        "uniess": 1,
+        "fiderglas": 1,
+        "untess": 1,
+        "6": 1,
+        "nc": 1,
+        "assih": 1
+      }
+    }
+  },
+  "embedded_ocr": "I NC ASSll'  J\n\n\n\n    bowie knife                 ma ch                       roman candle\n     braille                         madras cloth                 roman numerals\n    degaussing                         manila envelope               roman type\n     diesel engine                  mason jar                         sanforize\n     fuller's earth                   mecca [as place of interest. not city]   utopia\n    gargantuan                     molotov cocktail                   vaseline\n    gauss                         neon light                         venturi tube\n   german silver                  newton                           vulcanize\n    gothic type                         pasteurize                      watt\n    herculean task                         philistine                        website\n    holland cloth                     pitman arm                       zeppelin\nCapitalize trade names that have not been forced into the generic language. However, unless you\nknow a particular item is the genuine trade article, you'll do better to substitute the generic term.\n    air-cushion vehicle or hover craft [unless it is a real Hovercraft]\n    fiberglass [unless it is Owens-Coming Fiberglas]\n    a copy or photocopy [unless it is a Xerox copy]\n   a vacuum container [unless It Is a real Thermos]\n    clear thermoplastic sheet [unless it really is Plexiglas]\nUse lowercase for international and national currencies, even though a number of them may appear\nto be based on proper names, such as the euro, the bolivar, and the balboa.\n    afghani                              dollar                        peso\n    balboa                         euro                        pound\n    bolivar                              franc                                    n.ible\n    deutsche mark                             lira                                  n.ipee\n\nParticles With Proper Names\nCapitalize the or its equivalent in a foreign language when it is part of an official name. When the\nname is used as an adjective, an uncapitalized the may precede it-despite the redundancy for a\nnon-English name.\n   The Hague; the Second Hague Conference\n     El Salvador: the El Salvador situation\n   The Bahamas; the Bahamas Tourist Office\n   The Gambia; the Gambia mapping project\nFor many place names, convention calls for a lowercase the, especially with names of regions. island\ngroups, rivers, and mountain ranges; place names that are in plural form; and place names that are\nadjective-noun compounds.\n    the North Caucasus                         the Ural Mountains\n    the Midwest                               the Netherlands\n    the Spratly Islands                           the United States\n    the Tigris River                             the United Kingdom\nDo not capitalize the when it begins the name of a newspaper or other periodical; the name of a\nvessel, aircraft, or train; or the name of a firm. This rule applies even though The may appear as part\nof a newspaper's name on its masthead, as part of a vessel's name, or as part of a business's name.\n\n\n\n\n\n                                             61                               UNC ASSl~I   )",
+  "tesseract_ocr": "bowie knife mach roman candle\nbraille madras cloth roman numerals\ndegaussing manila envelope roman type\ndiesel engine mason jar sanforize\nfuller's earth mecca [as place of interest, not city] utopia\ngargantuan molotov cocktail vaseline\ngauss neon light venturi tube\ngerman silver newton vulcanize\ngothic type pasteurize watt\nherculean task Philistine website\nholland cloth pitman arm zeppelin\n\nCapitalize trade names that have not been forced into the generic language. However, unless you\nknow a particular item is the genuine trade article, you'll do better to substitute the generic term.\n\nair-cushion vehicle or hover craft [uniess it is a real Hovercraft]\nfiberglass [unless it is Owens-Corning Fiderglas]\n\na copy or photocopy [unless it is a Xerox copy]\n\na vacuum container [unless it is a real Thermos]\n\nclear thermoplastic sheet [untess it really is Plexiglas]\n\nUse lowercase for international and national currencies, even though a number of them may appear\nto be based on proper names, such as the euro, the bolivar, and the balboa.\n\nafghani dollar peso\nbalboa euro pound\nbolivar franc ruble\ndeutsche mark lira rupee\n\nParticles With Proper Names\n\nCapitalize the or its equivalent in a foreign language when it is part of an official name. When the\nname is used as an adjective, an uncapitalized the may precede it—despite the redundancy for a\nnon-English name.\n\nThe Hague; the Second Hague Conference\nEl Salvador; the El Salvador situation\n\nThe Bahamas; the Bahamas Tourist Office\nThe Gambia; the Gambia mapping project\n\nFor many place names, convention calls for a lowercase the, especially with names of regions, island\ngroups, rivers, and mountain ranges; place names that are in plural form; and place names that are\nadjective-noun compounds.\n\nthe North Caucasus the Ural Mountains\nthe Midwest the Netherlands\nthe Spratly Islands the United States\nthe Tigris River the United Kingdom\n\nDo not capitalize the when it begins the name of a newspaper or other periodical; the name of a\nvessel, aircraft, or train; or the name of a firm. This rule applies even though The may appear as part\nof a newspaper's name on its masthead, as part of a vessel's name, or as part of a business's name.\n\n6!\n\n' NC ASSIH! 9\n\nUNC ASSIFI 9",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2266,
+    "total_tokens": 5593,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 331.0942077636719
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.43,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    73,
+    74,
+    75
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNCI ASSII )\n\nbowie knife\tmach\troman candle\nbraille\tmadras cloth\troman numerals\ndegaussing\tmanila envelope\troman type\ndiesel engine\tmason jar\tsanforize\nfuller’s earth\tmecca [as place of interest, not city]\tutopia\ngargantuan\tmolotov cocktail\tvaseline\ngauss\tneon light\tventuri tube\ngerman silver\tnewton\tvulcanize\ngothic type\tpasteurize\twatt\nherculean task\tphilistine\twebsite\nholland cloth\tpitman arm\tzeppelin\n\nCapitalize trade names that have not been forced into the generic language. However, unless you know a particular item is the genuine trade article, you’ll do better to substitute the generic term.\n\nair-cushion vehicle or hover craft [unless it is a real Hovercraft]\nfiberglass [unless it is Owens-Corning Fiberglas]\na copy or photocopy [unless it is a Xerox copy]\na vacuum container [unless it is a real Thermos]\nclear thermoplastic sheet [unless it really is Plexiglas]\n\nUse lowercase for international and national currencies, even though a number of them may appear to be based on proper names, such as the euro, the bolivar, and the balboa.\n\nafghani\tdollar\tpeso\nbalboa\teuro\tpound\nbolivar\tfranc\ruble\ndeutsche mark\tlira\trupee\n\nParticles With Proper Names\nCapitalize the or its equivalent in a foreign language when it is part of an official name. When the name is used as an adjective, an uncapitalized the may precede it—despite the redundancy for a non-English name.\n\nThe Hague; the Second Hague Conference\nEl Salvador; the El Salvador situation\nThe Bahamas; the Bahamas Tourist Office\nThe Gambia; the Gambia mapping project\n\nFor many place names, convention calls for a lowercase the, especially with names of regions, island groups, rivers, and mountain ranges; place names that are in plural form; and place names that are adjective-noun compounds.\n\nthe North Caucasus\tthe Ural Mountains\nthe Midwest\tthe Netherlands\nthe Spratly Islands\tthe United States\nthe Tigris River\tthe United Kingdom\n\nDo not capitalize the when it begins the name of a newspaper or other periodical; the name of a vessel, aircraft, or train; or the name of a firm. This rule applies even though The may appear as part of a newspaper’s name on its masthead, as part of a vessel’s name, or as part of a business’s name.\n\nCapitalization\n\n61\tUNC ASSIFI )",
+  "visual_corrections": [
+    {
+      "before": "franc\ruble",
+      "after": "franc\truble",
+      "basis": "Direct inspection of source PDF page 74 at 144 DPI during repository integrity validation; repaired a malformed JSON escape between currency entries."
+    }
+  ]
+}

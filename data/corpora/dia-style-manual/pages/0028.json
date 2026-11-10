@@ -1,0 +1,100 @@
+{
+  "pdf_page": 28,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column body text with a right-margin vertical sidebar tab labeled 'Abbreviations'; a boxed sidebar 'A or An?' sits to the right of the lower body text; header and footer at top and bottom right.",
+  "text": "UNC ASSIFI\n\nHyphenation When Introducing Abbreviations\nWhen you need to form a multiple-word compound at the same time you are introducing an abbreviation, hyphenate after the parentheses enclosing the abbreviation.\n\tinterference with Global Positioning System (GPS)-related technology\nIf possible, avoid a construction such as this by restructuring the passage: in this case, for example, with “interference with technology related to the Global Positioning System (GPS).”\n\nArticles Accompanying Abbreviations\nDepending on how you use an abbreviation in a sentence, a definite article (the) or an indefinite one (a or an) may need to precede the abbreviation. If you would use the in front of the term the abbreviation stands for, you usually will need the in front of the abbreviation.\n\tThe surface-to-air missile was fired....\n\tThe SAM was fired....\n\tThe ground-controlled intercept operator chooses....\n\tThe GCI operator chooses....\n\tTask Force Marte reported....\n\tTFM reported....\nUse of the with abbreviations is not a hard-and-fast rule, but be aware of common practice. Particularly for organization names, the is used with abbreviations pronounced as individual letters (initialisms) more often than with abbreviations pronounced as words (acronyms), especially multisyllable words. For instance, the is generally used with the CMC and the FARC but not with AMISOM, NATO, and ISAF.\nFor abbreviations representing Intelligence Community and Defense Intelligence Enterprise agencies and organizations (DIA, NSA, CIA, NGIC, etc.) and the combatant commands (USCENTCOM, etc.), delete the from in front of the abbreviation for general intelligence writing, including most correspondence.\n\tDIA estimates....\n\t... coordination with CIA, NSA, and USSTRATCOM.\nDeleting the from in front of an abbreviation also is appropriate for the abbreviation representing the organization of which the writer is a part. For example, an author who is a member of DIA’s Directorate for Analysis (DI) could write something like the following:\n\tWhen dealing with Defense Intelligence\n\tEnterprise organizations, DI will....\nUsing a or an with abbreviations is trickier. For an abbreviation, including an acronym or letter/number group, pronounced as a word (such as “HOT” and “IMINT”), use a if the abbreviation begins with a consonant sound or an aspirated h (“a HOT missile”) and an if the abbreviation begins with a vowel sound (“an IMINT collector”). For abbreviations for which you pronounce the letters and numbers themselves:\n• Use a when the group begins with b, c, d, g, j, k, p, q, t, u, v, w, y, or z: “a DIA employee,” “a UN worker.”\n• Use an when the group begins with a, e, f, h, i, l, m, n, o, r, s, or x: “an NSC directive,” “an SS-25 missile,” “an Su-24 aircraft.”\n\nA or An?\nWhen choosing between using a or an with an abbreviation, consider the abbreviation itself, not an expansion of the abbreviation. For example, for discussion of a frequency-hopping (FH) radar, because we would pronounce the letters of the abbreviation, we would write “an FH radar,” as an is appropriate before an abbreviation beginning with f; we would not choose “a FH radar” even though a would be appropriate before “frequency.”\n\nAbbreviations\n\n15\nUNC ASSIFI",
+  "word_count": 515,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 521,
+      "token_recall": 0.9481765834932822,
+      "token_precision": 0.9592233009708738,
+      "missing_tokens": {
+        "mint": 2,
+        "l": 1,
+        "n": 1,
+        "s": 1,
+        "il": 1,
+        "i": 1,
+        "abbre": 1,
+        "viation": 1,
+        "as": 1,
+        "abbrevi": 1,
+        "ation": 1,
+        "is": 1,
+        "am": 1,
+        "som": 1,
+        "saf": 1,
+        "usllg": 1,
+        "anusing": 1,
+        "notan": 1,
+        "oo": 1,
+        "ra": 1,
+        "abbrevia": 1,
+        "tion": 1,
+        "pro": 1,
+        "nounce": 1,
+        "lc": 1,
+        "lh": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 509,
+      "token_recall": 0.9528487229862476,
+      "token_precision": 0.941747572815534,
+      "missing_tokens": {
+        "abbre": 1,
+        "viation": 1,
+        "abbrevi": 1,
+        "ation": 1,
+        "particularty": 1,
+        "aor": 1,
+        "nae": 1,
+        "ed": 1,
+        "rae": 1,
+        "om": 1,
+        "bake": 1,
+        "ae": 1,
+        "9": 1,
+        "abbrevia": 1,
+        "tion": 1,
+        "f": 1,
+        "pro": 1,
+        "nounce": 1,
+        "kp": 1,
+        "4": 1,
+        "0": 1,
+        "assif": 1,
+        "assii": 1,
+        "suoneaaiqgy": 1
+      }
+    }
+  },
+  "embedded_ocr": "l,N(   .A.S<;il  I      )\n\n\n\nHyphenation When Introducing Abbreviations\nWhen you need to form a multiple-word compound at the same time you are introducing an abbre-\nviation, hyphenate after the parentheses enclosing the abbreviation.\n\n    interference with Global Positioning System (GPS)-related technology\n\nIf possible, avoid a construction such as this by restructuring the passage: in this case, for example.\nwith \"interference with technology related to the Global Positioning System (GPS).\"\n\nArticles Accompanying Abbreviations\nDepending on how you use an abbreviation In a sentence, a definite article (the) or an indefinite one\n(a or an) may need to precede the abbreviation. If you would use the in front of the term the abbrevi-\nation stands for, you usually will need the in front of the abbreviation.\n\n   The surface-to-air missile was fired ....\n   The SAM was fired ....\n\n   The ground-controlled intercept operator chooses ....\n   The GCI operator chooses .. ..\n\n   Task Force Marte reported .. . .\n  TFM reported .. ..\n\nUse of the with abbreviations is not a hard-and-fast rule, but be aware of common practice. Particularly for\norganization names, the is used with abbreviations pronounced as individual letters (initialisms) more often\nthan with abbreviations pronounced as words (acronyms). especially multisyllable words. For instance, the is\ngenerally used with the CMC and the FARC but not with AM/SOM, NATO, and /SAF.\n\nFor abbreviations representing Intelligence Community and Defense Intelligence Enterprise agencies and\norganizations (DIA, NSA. CIA, NGIC, etc.) and the combatant commands (USCENTCOM, etc.), delete\nthe from in front of the abbreviation for general intelligence writing. including most correspondence.\n\n   DIA estimates ....\n     ... coordination with CIA, NSA. and USSTRATCOM.\n\nDeleting the from in front of an abbreviation also is appropriate for the abbreviation representing\nthe organization of which the writer is a part. For example. an author who is a member of DIA's\nDirectorate for Analysis (DI) could write something like the following:\n\n  When dealing with Defense Intelligence\n    Enterprise organizations, DI will.. ..        A or An?\n                                    When choosing between usllg a or an with anUsing a or an with abbreviations is trickier. For\n                                                            abbreviation, consider the abbreviation itself. notan abbreviation. including an acronym or letter/\n                                                   an expansion of the abbreviation. For example.number group, pronounced as a word (such as                                                          for discussion of a frequency-hopping (FH) radar.\n\"HOT\" and \"!MINT'), use a if the abbreviation                                                   because we would pronounce the letters of the\nbegins with a consonant sound or an aspirated          abbreviation, we would write -an FH radar,\" as oo\nh ra HOT missile\") and an if the abbrevia-                  is appropriate before an abbreviation beginning\ntion begins with a vowel sound (\"an !MINT            with f. we would not choose \"a FH radar\" even\ncollector\"). For abbreviations for which you pro-       though a would be appropriate before \"frequency.\"\nnounce the letters and numbers themselves:\n• Use a when the group begins with b, c, d, g. j. k, p, q, t. u, v, w, y, or z: \"a DIA employee,\" \"a UN worker.\"\n• Use an when the group begins with a, e, (. h, i, /, m, n, o, r, s, or x: \"an NSC directive,\" \"an SS-25 missile.\"\n  \"an Su-24 aircraft.\"\n\n\n\n\n                                            IS                                                                                 l. \"lC AS':>lh   )",
+  "tesseract_ocr": "UNC\n\nHyphenation When Introducing Abbreviations\n\nWhen you need to form a multiple-word compound at the same time you are introducing an abbre-\nviation, hyphenate after the parentheses enclosing the abbreviation.\n\ninterference with Global Positioning System (GPS)-related technology\n\nIf possible, avoid a construction such as this by restructuring the passage: in this case, for example.\nwith “interference with technology related to the Global Positioning System (GPS).”\n\nArticles Accompanying Abbreviations\nDepending on how you use an abbreviation in a sentence, a definite article (the) or an indefinite one\n\n(a or an) may need to precede the abbreviation. if you would use the in front of the term the abbrevi-\nation stands for, you usually will need the in front of the abbreviation.\n\nThe surface-to-air missile was fired....\nThe SAM was fired....\n\nThe ground-controlled intercept operator chooses. ...\nThe GCI operator chooses....\n\nTask Force Marte reported....\nTFM reported....\n\nUse of the with abbreviations is not a hard-and-fast rule, but be aware of common practice. Particularty for\norganization names, the is used with abbreviations pronounced as individual letters (initialisms) more often\nthan with abbreviations pronounced as words (acronyms), especially multisyllable words. For instance, the is\ngenerally used with the CMC and the FARC but not with AMISOM, NATO, and ISAF.\n\nFor abbreviations representing Intelligence Community and Defense Intelligence Enterprise agencies and\norganizations (DIA, NSA, CIA, NGIC, etc.) and the combatant commands (USCENTCOM, etc.), delete\nthe from in front of the abbreviation for general intelligence writing, including most correspondence.\n\nDIA estimates. ...\n... Coordination with CIA, NSA, and USSTRATCOM.\n\nDeleting the from in front of an abbreviation also is appropriate for the abbreviation representing\nthe organization of which the writer is a part. For example, an author who is a member of DIA's\nDirectorate for Analysis (DI) could write something like the following:\n\nWhen dealing with Defense Intelligence\n\nEnterprise organizations, DI will... Aor An?\nUsing @ or an with abbreviations is trickier. For When choosing between using o or an with an\nan abbreviation, including an acronym or letter/ abbreviation, nae ed Rae = om\nnumber group, pronounced as a word (such as bake a ‘ ae\n\n- a 9 for discussion of a frequency-hopping (FH) radar,\nHOT” and “IMINT”), use a if the abbreviation because we would pronounce the letters of the\nbegins with a consonant sound or an aspirated abbreviation, we would write “an FH radar,” as an\nh (“a HOT missile”) and an if the abbrevia- is appropriate before an abbreviation beginning\ntion begins with a vowel sound (“an IMINT with f we would not choose “a FH radar” even\n\ncollector\"). For abbreviations for which you pro- though a would be appropriate before “frequency.”\n\nnounce the letters and numbers themselves:\n\n* Use a when the group begins with b, c, d, g, j, kp. 4, & u, ¥, w, y, or z: “a DIA employee,” “a UN worker.”\n\n* Use an when the group begins with a, ¢, f, h, i, m,n, 0, f, s, or x: “an NSC directive,” “an SS-25 missile.”\n“an Su-24 aircraft.”\n\n15 UNC ASSIF\n\nASSII!\n\nsuoneAaiqgy",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 2336,
+    "completion_tokens": 1472,
+    "total_tokens": 3808,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 219.15927124023438
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 19.12,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    28,
+    30
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

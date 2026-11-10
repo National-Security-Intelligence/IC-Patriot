@@ -1,0 +1,96 @@
+{
+  "pdf_page": 204,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header, footer, and a vertical sidebar on the right.",
+  "text": "UNC ASSIFIED\n\nmetalworks\nmeter-amperes\nmeter-kilogram\nmeter-kilogram-second\nmetier\nmetro (cf)\n    all one word\nMetro Manila (etc)\nMetropolitan Moscow (etc)\n    but Moscow\n    metropolitan area (etc)\nmicro (cf)\n    microblog\n    microorganism\n    all one word\nmid (cf)\n    midair\n    mid-American (etc)\n    mid-April (etc)\n    midday\n    mid-decade\n    mid-18th century (n) (etc)\n    mid-18th-century (adj) (etc)\n    mid-1980 (etc)\n    mid-1980s (etc)\n    mid-1980s-style (adj)\n    mid-ice\n    midinfrared\n    midlevel\n    midmorning\n    mid-Pacific (etc)\n    midrange\n    midstage\n    midterm\n    mid-to-late 1980 (etc)\n    midyear\n    rest one word\nmiddle age\nmiddle-aged (um)\nmiddle-class (um)\nMiddle East (adj, n)\n    Middle Eastern (adj)\nmiddle ground\nmiddle-income (um)\nmiddleman\nmiddlemost\nmiddle-of-the-roader\nmiddle-sized (um)\nmiddleweight\nmidi (pref)\n    all one word\n\nmild-mannered (um)\nmileage\nmile-long (adj)\nmilepost\nmile-wide (adj)\nMilitary Departments (U.S.)\nmilitary-political (um)\nMilitary Services (U.S.)\nmilitiaman\nmilitia member\nmillennium, millennia\nmilli (cf)\n    milligram-hour\n    rest one word\nmillimeter wave\nmillpond\nmillpost\nmillrace\nmillstream\nmill wright\nminable\nmincemeat\nmindreader\nmindreading\nmindset\nmineclearing\nminefield\nminehunter\nminehunting\nminelayer\nminelaying\nmineship\nminesweeper\nminesweeping\nminethrower\nmine warfare (adj, n)\nmineworks\nmini (pref)\n    miniempire\n    mini-state\n    rest one word\nminimum, minimums\nminimum-security (adj)\nminister-counselor\nminor-leaguer\nminutia (rarely used),\n    minutiae (plural)\nMIRVed\nmis (pref)\n    all one word\nmischiefmaking\n\nmissile defense (adj, n)\nmissile-equipped (um)\nmissile support (adj, n)\nmissile suspension (adj, n)\nmission-critical (um)\nmist-covered (um)\nmiter\nmiter box\nmiter-lock (v)\nmixup (n)\nmixing room\nmizzenmast\nmobile erector-launcher\nmobile missile (adj, n)\nmockup (adj, n)\nmodeled, -ing\nmodeler\nmodus operandi,\n    modi operandi\nmodus vivendi,\n    modi vivendi\nmold\nmolehill\nmolotov cocktail\nmollusk\nmolt\nmoneybag\nmoneychanger\nmoney-laundering (um)\nmoneylender\nmoneymaking\nmoneysaving\nmono (cf)\n    mono-ideistic\n    mono-ion\n    rest one word\nmonogrammed, -ming\nmonsieur, messieurs\nmonthend\nmonthlong (adj)\nmonth-old (adj)\nmoonbeam\nmoonglow\nmoonlight\nmoonrise\nmoonset\nmoonshine\nmoonstruck\nmopping-up (um)\nmopup (adj, n)\nmop up (v)\n\nSpelling and\nCompounding\n\n191\nUNC ASSIFIED",
+  "word_count": 320,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 320,
+      "token_recall": 0.9625,
+      "token_precision": 0.9625,
+      "missing_tokens": {
+        "assifi": 1,
+        "0": 1,
+        "micro": 1,
+        "blog": 1,
+        "mid": 1,
+        "mill": 1,
+        "post": 1,
+        "stage": 1,
+        "orone": 1,
+        "a": 1,
+        "lone": 1,
+        "assjfie": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 318,
+      "token_recall": 0.9716981132075472,
+      "token_precision": 0.965625,
+      "missing_tokens": {
+        "8th": 2,
+        "ail": 2,
+        "afl": 1,
+        "middiemost": 1,
+        "assif": 1,
+        "d": 1,
+        "assifie": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFI 0\n\n\n\n\nmetalworks                    mild-mannered (um)                missile defense (adj, n)\nmeter-amperes                  mileage                          missile-equipped (um)\nmeter-kilogram                   mile-long (adj)                      missile support (adj, n)\nmeter-kilogram-second           milepost                            missile suspension (adj, n)\nmetier                          mile-wide (adj)                      mission-critical (um)\nmetro (cf)                          Military Departments (U.S.)       mist-covered (um)\n   all one word                          military-political (um)             miter\nMetro Manila (etc)                  Military Services (U.S.)           miter box\nMetropolitan Moscow (etc)        militiaman                        miter-lock (v)\n  but Moscow                         militia member                mixup (n)\n     metropolitan area (etc)       millennium, millennia             mixing room\nmicro (cf)                                milli (cf)                       mizzenmast\n  micro blog                        milligram-hour                mobile erector-launcher\n  microorganism                        rest one word                   mobile missile (adj, n)\n   all one word                       millimeter wave              mockup (adj, n)\nmid (cf)                          millpond                       modeled, -ing\n  midair                                mill post                      modeler                     .\n  mid-American (etc)               millrace                    modus operandi,\n  mid-April (etc)                  millstream                     modi operandi\n  midday                              mill wright                  modus vivendi,\n  mid-decade                    minable                       modi vivendi\n  mid-18th century (n) (etc)       mincemeat                   mold\n  mid-18th-century (adj) (etc)     mindreader                        molehill\n  mid-1980 (etc)                 mindreading                   molotov cocktail\n  mid-1980s (etc)                mindset                         mollusk\n  mid-1980s-style (adj)            mineclearing                   molt\n  mid-ice                          minefield                    moneybag\n  midinfrared                   minehunter                   moneychanger\n  midlevel                       minehunting                    money-laundering (um)\n  midmorning                    minelayer                     moneylender\n  mid-Pacific (etc)                 minelaying                   moneymaking\n  midrange                      mineship                      moneysaving\n mid stage                    minesweeper               mono (cf)\n  midterm                     minesweeping                     mono-ideistic\n  mid-to-late 1980 (etc)          minethrower                   mono-ion\n  midyear                     mine warfare (adj, n)                    rest one word\n  rest one word                 mineworks                  monogrammed, -ming\nmiddle age                       mini (pref)                       monsieur, messieurs\nmiddle-aged (um)                  miniempire                 monthend\nmiddle-class (um)                    mini-state                   monthlong (adj)\nMiddle East (adj, n)                     rest one word                  month-old (adj)\n  Middle Eastern (adj)           minimum, minimums          moonbeam\nmiddle ground                   minimum-security (adj)         moonglow\nmiddle-income (um)               minister-counselor              moonlight\nmiddleman                      minor-leaguer                 moonrise\nmiddlemost                      minutia (rarely used),           moonset\nmiddle-of-the-roader               minutiae (plural)              moonshine\nmiddle-sized (um)             MIRVed                      moonstruck\nmiddleweight                    mis (pref)                     mopping-up (um)\nmidi (pref)                       oRone word                mopup (adj, n)\n  a/lone word                      mischiefmaking             mop up (v)\n\n\n\n\n                                            191                              UNC ASSJFIE )",
+  "tesseract_ocr": "metalworks\nmeter-amperes\nmeter-kilogram\nmeter-kilogram-second\nmetier\nmetro (cf)\nall one word\nMetro Manila (etc)\nMetropolitan Moscow (etc)\nbut Moscow\nmetropolitan area (etc)\nmicro (cf)\nmicroblog\nmicroorganism\nafl one word\nmid (cf)\nmidair\nmid-American (etc)\nmid-April (etc)\nmidday\nmid-decade\nmid-|8th century (n) (etc)\nmid-|8th-century (adj) (etc)\nmid-1980 (etc)\nmid-1980s (etc)\nmid-1980s-style (adj)\nmid-ice\nmidinfrared\nmidlevel\nmidmorning\nmid-Pacific (etc)\nmidrange\nmidstage\nmidterm\nmid-to-late 1980 (etc)\nmidyear\nrest one word\nmiddle age\nmiddle-aged (um)\nmiddle-class (um)\nMiddle East {adj, n)\nMiddle Eastern (adj)\nmiddle ground\nmiddle-income (um)\nmiddleman\nmiddiemost\nmiddle-of-the-roader\nmiddle-sized (um)\nmiddleweight\nmidi (pref)\nail one word\n\nmild-mannered (um)\nmileage\nmile-long (adj)\nmilepost\nmile-wide (adj)\nMilitary Departments (U.S.)\nmilitary-political (um)\nMilitary Services (U.S.)\nmilitiaman\nmilitia member\nmillennium, millennia\nmilli (cf)\nmilligram-hour\nrest one word\nmillimeter wave\nmillpond\nmillpost\nmillrace\nmillstream\nmill wright\nminable\nmincemeat\nmindreader\nmindreading\nmindset\nmineclearing\nminefield\nminehunter\nminehunting\nminelayer\nminelaying\nmineship\nminesweeper\nminesweeping\nminethrower\nmine warfare (adj, n)\nmineworks\nmini (pref)\nminiempire\nmini-state\nrest one word\nminimum, minimums\nminimum-security (adj)\nminister-counselor\nminor-leaguer\nminutia (rarely used),\nminutiae (plural)\nMIRVed\nmis (pref)\nail one word\nmischiefmaking\n\n191\n\nmissile defense (adj, n)\nmissile-equipped (um)\nmissile support (adj, n)\nmissile suspension (adj, n)\nmission-critical (um)\nmist-covered (um)\nmiter\nmiter box\nmiter-lock (v)\nmixup (n)\nmixing room\nmizzenmast\nmobile erector-launcher\nmobile missile (adj, n)\nmockup (adj, n)\nmodeled, -ing\nmodeler\nmodus operandi,\nmodi operandi\nmodus vivendi,\nmodi vivendi\nmold\nmolehill\nmolotov cocktail\nmollusk\nmolt\nmoneybag\nmoneychanger\nmoney-laundering (um)\nmoneylender\nmoneymaking\nmoneysaving\nmono (cf)\nmono-ideistic\nmono-ion\nrest one word\nmonogrammed, -ming\nmonsieur, messieurs\nmonthend\nmonthlong (adj)\nmonth-old (adj)\nmoonbeam\nmoonglow\nmoonlight\nmoonrise\nmoonset\nmoonshine\nmoonstruck\nmopping-up (um)\nmopup (adj, n)\nmop up {v)\n\nUNC ASSIF! D\n\nUNC ASSIFIE >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2547,
+    "total_tokens": 5874,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 363.45928955078125
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 20.75,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    202,
+    203,
+    204
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNC ASSIFIED\n\nmetalworks\nmeter-amperes\nmeter-kilogram\nmeter-kilogram-second\nmetier\nmetro (cf)\n    all one word\nMetro Manila (etc)\nMetropolitan Moscow (etc)\n    but Moscow\n    metropolitan area (etc)\nmicro (cf)\n    microblog\n    microorganism\n    all one word\nmid (cf)\n    midair\n    mid-American (etc)\n    mid-April (etc)\n    midday\n    mid-decade\n    mid-18th century (n) (etc)\n    mid-18th-century (adj) (etc)\n    mid-1980 (etc)\n    mid-1980s (etc)\n    mid-1980s-style (adj)\n    mid-ice\n    midinfrared\n    midlevel\n    midmorning\n    mid-Pacific (etc)\n    midrange\n    midstage\n    midterm\n    mid-to-late 1980 (etc)\n    midyear\n    rest one word\nmiddle age\nmiddle-aged (um)\nmiddle-class (um)\nMiddle East (adj, n)\n    Middle Eastern (adj)\nmiddle ground\nmiddle-income (um)\nmiddleman\nmiddlemost\nmiddle-of-the-roader\nmiddle-sized (um)\nmiddleweight\nmidi (pref)\n    all one word\n\nmild-mannered (um)\nmileage\nmile-long (adj)\nmilepost\nmile-wide (adj)\nMilitary Departments (U.S.)\nmilitary-political (um)\nMilitary Services (U.S.)\nmilitiaman\nmilitia member\nmillennium, millennia\nmilli (cf)\n    milligram-hour\n    rest one word\nmillimeter wave\nmillpond\nmillpost\nmillrace\nmillstream\nmill wright\nminable\nmincemeat\nmindreader\nmindreading\nmindset\nmineclearing\nminefield\nminehunter\nminehunting\nminelayer\nminelaying\nmineship\nminesweeper\nminesweeping\nminethrower\nmine warfare (adj, n)\nmineworks\nmini (pref)\n    miniempre\n    mini-state\n    rest one word\nminimum, minimums\nminimum-security (adj)\nminister-counselor\nminor-leaguer\nminutia (rarely used),\n    minutiae (plural)\nMIRVed\nmis (pref)\n    all one word\nmischiefmaking\n\nmissile defense (adj, n)\nmissile-equipped (um)\nmissile support (adj, n)\nmissile suspension (adj, n)\nmission-critical (um)\nmist-covered (um)\nmiter\nmiter box\nmiter-lock (v)\nmixup (n)\nmixing room\nmizzenmast\nmobile erector-launcher\nmobile missile (adj, n)\nmockup (adj, n)\nmodeled, -ing\nmodeler\nmodus operandi,\n    modi operandi\nmodus vivendi,\n    modi vivendi\nmold\nmolehill\nmolotov cocktail\nmollusk\nmolt\nmoneybag\nmoneychanger\nmoney-laundering (um)\nmoneylender\nmoneymaking\nmoneysaving\nmono (cf)\n    mono-ideistic\n    mono-ion\n    rest one word\nmonogrammed, -ming\nmonsieur, messieurs\nmonthend\nmonthlong (adj)\nmonth-old (adj)\nmoonbeam\nmoonglow\nmoonlight\nmoonrise\nmoonset\nmoonshine\nmoonstruck\nmopping-up (um)\nmopup (adj, n)\nmop up (v)\n\nSpelling and\nCompounding\n\n191\nUNC ASSIFIED",
+  "before_proofread_text": "UNC ASSIFIED\n\nmetalworks\nmeter-amperes\nmeter-kilogram\nmeter-kilogram-second\nmetier\nmetro (cf)\n    all one word\nMetro Manila (etc)\nMetropolitan Moscow (etc)\n    but Moscow\n    metropolitan area (etc)\nmicro (cf)\n    microblog\n    microorganism\n    all one word\nmid (cf)\n    midair\n    mid-American (etc)\n    mid-April (etc)\n    midday\n    mid-decade\n    mid-18th century (n) (etc)\n    mid-18th-century (adj) (etc)\n    mid-1980 (etc)\n    mid-1980s (etc)\n    mid-1980s-style (adj)\n    mid-ice\n    midinfrared\n    midlevel\n    midmorning\n    mid-Pacific (etc)\n    midrange\n    midstage\n    midterm\n    mid-to-late 1980 (etc)\n    midyear\n    rest one word\nmiddle age\nmiddle-aged (um)\nmiddle-class (um)\nMiddle East (adj, n)\n    Middle Eastern (adj)\nmiddle ground\nmiddle-income (um)\nmiddleman\nmiddlemost\nmiddle-of-the-roader\nmiddle-sized (um)\nmiddleweight\nmidi (pref)\n    all one word\n\nmild-mannered (um)\nmileage\nmile-long (adj)\nmilepost\nmile-wide (adj)\nMilitary Departments (U.S.)\nmilitary-political (um)\nMilitary Services (U.S.)\nmilitiaman\nmilitia member\nmillennium, millennia\nmilli (cf)\n    milligram-hour\n    rest one word\nmillimeter wave\nmillpond\nmillpost\nmillrace\nmillstream\nmill wright\nminable\nmincemeat\nmindreader\nmindreading\nmindset\nmineclearing\nminefield\nminehunter\nminehunting\nminelayer\nminelaying\nmineship\nminesweeper\nminesweeping\nminethrower\nmine warfare (adj, n)\nmineworks\nmini (pref)\n    miniempre\n    mini-state\n    rest one word\nminimum, minimums\nminimum-security (adj)\nminister-counselor\nminor-leaguer\nminutia (rarely used),\n    minutiae (plural)\nMIRVed\nmis (pref)\n    all one word\nmischiefmaking\n\nmissile defense (adj, n)\nmissile-equipped (um)\nmissile support (adj, n)\nmissile suspension (adj, n)\nmission-critical (um)\nmist-covered (um)\nmiter\nmiter box\nmiter-lock (v)\nmixup (n)\nmixing room\nmizzenmast\nmobile erector-launcher\nmobile missile (adj, n)\nmockup (adj, n)\nmodeled, -ing\nmodeler\nmodus operandi,\n    modi operandi\nmodus vivendi,\n    modi vivendi\nmold\nmolehill\nmolotov cocktail\nmollusk\nmolt\nmoneybag\nmoneychanger\nmoney-laundering (um)\nmoneylender\nmoneymaking\nmoneysaving\nmono (cf)\n    mono-ideistic\n    mono-ion\n    rest one word\nmonogrammed, -ming\nmonsieur, messieurs\nmonthend\nmonthlong (adj)\nmonth-old (adj)\nmoonbeam\nmoonglow\nmoonlight\nmoonrise\nmoonset\nmoonshine\nmoonstruck\nmopping-up (um)\nmopup (adj, n)\nmop up (v)\n\nSpelling and\nCompounding\n\n191\nUNC ASSIFIED",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "miniempre",
+        "new": "miniempire",
+        "reason": "Image shows 'miniempire'"
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8044,
+      "completion_tokens": 196,
+      "total_tokens": 8240,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "neurons": 233.9214630126953
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "pdf_page": 92,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with a vertical sidebar on the right side. Header at top right, footer at bottom center and bottom right.",
+  "text": "UNCLASSIFIED\n\n• Other nonmetric units still in wide use—such as standard atmosphere, millibar, and roentgen—should be used in contexts for which departure from traditional units would impair communication.\n\nOnline Conversion Tools. Such tools are available for many measurement conversions. On the DIA homepage on JWICS, select “Resources,” and from there select “Tools” and then “Misc Calculators” and “Metric Converter.”\n\nIn addition, the appendix provides conversion factors for units of measure commonly used in intelligence products.\n\nMeasurements\nUse numerals for any number expressing a measurement unless you are stating an indefinite quantity. As a general rule, write out the units of measure in text when presenting nouns, but abbreviate the units of measure in the adjective form: for example, “a section of road that stretched 5 kilometers,” but “a 5-km section of road.” In tables, abbreviations are appropriate for all units of measure because of space limitations. Never abbreviate the units with an indefinite quantity. Avoid abbreviating units when the result is a single-letter abbreviation (“a 3-meter stream” rather than “a 3-m stream”).\n\nThe missile exploded 500 kilometers downrange.\nThe vehicle has an estimated 500-km range without refueling.\nEach aperture is protected by a 2-meter shield.\nThe platoon advanced several hundred kilometers. [not “several 100 kilometers,” and not “several hundred km”]\n\nAge\nUse numerals for ages. In many instances, using the terms age or aged is unnecessary (as in the first three samples below) because context usually will make clear that the numeral is for an individual’s age.\n\nThe general is 60. [or “60 years old,” not “60 years of age”]\nThe general is in his 60s.\nThe general, 60, is retiring soon. [not “aged 60”]\nThe draft now applies to 17-year-olds.\n\nDates\nUse numerals for days and years. In intelligence products, give dates in military format (day-month-year order); in official correspondence, use traditional format (month-day-year order). Only the day and month are necessary if the year is obvious from context. Ordinal numbers may be used after the month is clearly established. Do not abbreviate the month or year in text, though abbreviating for tables may be appropriate because of space limitations.\n\nIndia’s independence was declared on 15 August 1947. [not “15 Aug 47”]\nAll signers had left by the 22nd.\nA class of pilots graduated in June 1989. [not “June, 1989”]\n\nFor a date in a classified product’s classification authority/declassification block, Information Security Oversight Office and Department of Defense guidance requires the date to be all in numerals and in YYYYMMDD form.\n\nDeclassify on: 20351117\n\nNumbers\n\n79\nUNCLASSIFIED",
+  "word_count": 435,
+  "review_required": true,
+  "review_flags": [
+    "proofread_uncertainty",
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 441,
+      "token_recall": 0.9591836734693877,
+      "token_precision": 0.9724137931034482,
+      "missing_tokens": {
+        "i": 4,
+        "unc": 2,
+        "assih": 1,
+        "are": 1,
+        "5": 1,
+        "is": 1,
+        "00": 1,
+        "age1": 1,
+        "601": 1,
+        "17": 1,
+        "oates": 1,
+        "471": 1,
+        "2035": 1,
+        "assifi": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 437,
+      "token_recall": 0.9816933638443935,
+      "token_precision": 0.9862068965517241,
+      "missing_tokens": {
+        "unc": 2,
+        "assifil": 1,
+        "for": 1,
+        "toois": 1,
+        "s": 1,
+        "7": 1,
+        "assifi": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIH   )\n\n\n\n\n• Other nonmetric units still in wide use-such as standard atmosphere, millibar, and roentgen-should\n  be used in contexts for which departure from traditional units would impair communication.\nOnline Conversion Tools. Such tools are available for many measurement conversions. On\nthe DIA homepage on JWICS, select \"Resources,\" and from there select \"Tools\" and then \"Misc\nCalculators\" and \"Metric Converter.\"\n\nIn addition, the appendix provides conversion factors for units of measure commonly used in\nintelligence products.\n\nMeasurements\nUse numerals for any number expressing a measurement unless you are stating an Indefinite quantity.\nAs a general rule, write out the units of measure in text when presenting nouns, but abbreviate the\nunits of measure in the adjective form: for example, \"a section of road that stretched 5 kilometers,\"\nbut \"a 5-km section of road.\" In tables, abbreviations are appropriate for all units of measure because\nof space limitations. Never abbreviate the units with an indefinite quantity. Avoid abbreviating units\nwhen the result is a single-letter abbreviation (\"a 3-meter stream\" rather than \"a 3-m stream·').\n\n   The missile exploded 500 kilometers downrange.\n   The vehicle has an estimated 500-km range without refueling.\n   Each aperture is protected by a 2-meter shield.\n   The platoon advanced several hundred kilometers. [not \"several I 00 kilometers,· and not\n          \"several hundred km\")\nAre\nUse numerals for ages. In many instances, using the terms age or aged is unnecessary (as in the first three\nsamples below) because context usually will make clear that the numeral is for an individual's age.\n   The general Is 60. [or \"60 years old,\" not \"60 years of age1\n   The general is in his 60s.\n   The general, 60, is retiring soon. [not \"aged 601\n   The draft now applies to 17-year-olds.\n\nOates\nUse numerals for days and years. In intelligence products, give dates in military format (day-month-\nyear order); in official correspondence, use traditional format (month-day-year order). Only the day\nand month are necessary if the year is obvious from context. Ordinal numbers may be used after the\nmonth is clearly established. Do not abbreviate the month or year in text, though abbreviating for\ntables may be appropriate because of space limitations.\n     India's independence was declared on  I 5 August 1947. [not \" IS Aug '471\n     All signers had left by the 22nd.\n   A class of pilots graduated in June 1989. [not \"June, 1989\"]\nFor a date in a classified product's classification authority/declassification block, Information Security Oversight\nOffice and Department of Defense guidance requires the date to be all In numerals and in YYYYMMDD form.\n\n    Declassify on: 2035 I I 17\n\n\n\n\n\n                                      79                              UNC ASSIFI   )",
+  "tesseract_ocr": "UNC ASSIFIL >\n\n* Other nonmetric units still in wide use—such as standard atmosphere, millibar, and roentgen—should\nbe used in contexts for which departure from traditional units would impair communication.\n\nOnline Conversion Toois. Such tools are available for many measurement conversions. On\nthe DIA homepage on JWICS, select “Resources,” and from there select “Tools” and then “Misc\nCalculators” and “Metric Converter.”\n\nIn addition, the appendix provides conversion factors for units of measure commonly used in\nintelligence products.\n\nMeasurements\n\nUse numerals for any number expressing a measurement unless you are stating an indefinite quantity.\nAs a general rule, write out the units of measure in text when presenting nouns, but abbreviate the\nunits of measure in the adjective form: for example, “a section of road that stretched 5 kilometers,”\nbut “a S-km section of road.” In tables, abbreviations are appropriate for all units of measure because\nof space limitations. Never abbreviate the units with an indefinite quantity. Avoid abbreviating units\nwhen the result is a single-letter abbreviation (“a 3-meter stream” rather than “a 3-m stream”).\n\nThe missile exploded 500 kilometers downrange.\nThe vehicle has an estimated 500-km range without refueling.\nEach aperture is protected by a 2-meter shield.\n\nThe platoon advanced several hundred kilometers. [not “several 100 kilometers,” and not\n“several hundred km*}\n\nAge\n\nUse numerals for ages. In many instances, using the terms age or aged is unnecessary (as in the first three\nsamples below) because context usually will make clear that the numeral is for an individual’s age.\n\nThe general is 60. for \"60 years old,” not “60 years of age\"]\nThe general is in his 60s.\n\nThe general, 60, is retiring soon. [not “aged 60°]\n\nThe draft now applies to |7-year-olds.\n\nDates\n\nUse numerals for days and years. In intelligence products, give dates in military format (day-month-\nyear order); in official correspondence, use traditional format (month-day-year order). Only the day\nand month are necessary if the year is obvious from context. Ordinal numbers may be used after the\nmonth is clearly established. Do not abbreviate the month or year in text, though abbreviating for\ntables may be appropriate because of space limitations.\n\nIndia's independence was declared on 15 August 1947. [not “15 Aug 47\")\nAll signers had left by the 22nd.\nA class of pilots graduated in June 1989. [not “june, 1989\")\n\nFor a date in a classified product's classification authority/declassification block, Information Security Oversight\nOffice and Department of Defense guidance requires the date to be all in numerals and in YYYYMMDD form.\nDeclassify on: 20351117\n\n79 UNC ASSIFI 5",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2196,
+    "total_tokens": 5523,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 325.16839599609375
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 19.05,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    91,
+    92,
+    93
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "monthyear": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [
+      "Header/footer classification marking is partially illegible; not reconstructed."
+    ],
+    "usage": {
+      "prompt_tokens": 7470,
+      "completion_tokens": 99,
+      "total_tokens": 7569,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 209.39564514160156
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

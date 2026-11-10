@@ -1,0 +1,102 @@
+{
+  "pdf_page": 48,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation-definition list with a vertical sidebar tab on the right edge; header at top right, footer with page number at bottom center and header text at bottom right.",
+  "text": "UNC ASSIFI ( )\n\nH\n\nh*\thour(s)\nha\thectare(s)\nHAB\thardened aircraft bunker\nHADR\thumanitarian assistance and disaster relief\nHALO\thigh altitude, low opening\nHAMAS†\tIslamic Resistance Movement [Note: Because the abbreviation is better known and more commonly used than either the Arabic name on which it is based or its English equivalent, shown here, HAMAS generally is used without establishing the abbreviation; showing the English equivalent is acceptable for information but is not necessary.]\nHARM\thigh-speed antiradiation missile\nHAS\thardened aircraft shelter\nHAWK†\tHoming-All-the-Way Killer\nHAZMAT*\thazardous materials\nHCS\tHUMINT Control System\nHDBT\thardened and deeply buried target\nHDTV*\thigh-definition television\nHE\thigh explosive\nHEAT\thigh-explosive antitank\nHEI\thigh-explosive incendiary\nHEL\thigh-energy laser\nhelo\thelicopter\nHEMP\thigh-altitude electromagnetic pulse\nHEO\thighly elliptical orbit\nHET\theavy equipment transporter\nHEU\thighly enriched uranium\nHF*\thigh frequency\nHF/DF\thigh-frequency direction finding\n\nHGV\thypersonic glide vehicle\nHHW\thigher high water\nHIG\tHezb-e-Islami Gulbuddin\nHIMARS\tHigh-Mobility Artillery Rocket System\nHIV*\thuman immunodeficiency virus\nHLA\thelicopter landing area\nHLA/DZ\thelicopter landing area/drop zone\nHLW\thigher low water\nHLZ\thelicopter landing zone\nHME\thomemade explosive\nHMG\theavy machinegun\nHMMWV\thigh-mobility multipurpose wheeled vehicle [preferred: Humvee, not spelled out]\nHOB\theight of burst\nhow\thowitzer\nhp*\thorsepower\nHPM\thigh-power microwave\nHPP\thydroelectric powerplant\nHQ*\theadquarters\nHQN\tHaqqani Network\nHSC\tHomeland Security Council\nHSS\thigh-speed sealift [vessel]\nHSV\thigh-speed vessel\nHUD\thead-up display\nHUJI\tHarakat-ul-Jihad-i-Islami\nHUJI-B\tHarakat ul-Jihad-i-Islami Bangladesh\nHUMINT*\thuman intelligence\nHVAC\theating, ventilation, and air conditioning\nHVE\thomegrown violent extremist\nHVI\thigh-value individual\nHVT\thigh-value target\nhwy*\thighway\nHz*\thertz\n\nAbbreviations\n\n35\nUNC ASSIFI ( )",
+  "word_count": 289,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 292,
+      "token_recall": 0.934931506849315,
+      "token_precision": 0.9446366782006921,
+      "missing_tokens": {
+        "lslami": 3,
+        "ssif": 1,
+        "1": 1,
+        "hamast": 1,
+        "hm1as": 1,
+        "infor": 1,
+        "mation": 1,
+        "of": 1,
+        "hawki": 1,
+        "hazmap": 1,
+        "vesse": 1,
+        "hujl": 1,
+        "8": 1,
+        "hum": 1,
+        "inp": 1,
+        "extrem": 1,
+        "ist": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 286,
+      "token_recall": 0.958041958041958,
+      "token_precision": 0.9480968858131488,
+      "missing_tokens": {
+        "hotv": 1,
+        "hel": 1,
+        "of": 1,
+        "s": 1,
+        "infor": 1,
+        "mation": 1,
+        "hui": 1,
+        "i": 1,
+        "lslami": 1,
+        "extrem": 1,
+        "ist": 1,
+        "assif": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC  .~SSIF 1,  )\n\n\nH                               HGV            hypersonic glide vehicle\n                           HHW            higher high water\nh·                hour(s)\n                                        HIG             Hezb-e-lslami Gulbuddin\nha                hectare(s)\n                                      HIMARS         High-Mobility Artillery\nHAB            hardened aircraft bunker                                                                Rocket System\nHADR           humanitarian assistance and                                            HIV•           human immunodeficiency virus\n                   disaster relief\n                                  HLA             helicopter landing area\nHALO            high altitude. low opening\n                                   HLA/DZ         helicopter landing\nHAMASt          Islamic Resistance                                                               area/drop zone\n              Movement [Note: Because the\n                               HLW             higher low water                     abbreviation is better known and\n                more commonly used than either     HLZ              helicopter landing zone\n                    the Arabic name on which it is       HME          homemade explosive\n                   based or its English equivalent,\n                              HMG           heavy machinegun                shown here, HM1AS generally\n                              Is used without establishing the     HMMWV        high-mobility multipurpose\n                      abbreviation; showing the English                      wheeled vehicle [preferred:\n                     equivalent is acceptable for infor-                        Humvee, not spelled out]\n                   mation but is not necessary.]       HOB             height of burst\nHARM           high-speed                  how             howitzer\n                    antiradiation missile                                                 hp*            horsepower\nHAS            hardened aircraft shelter                                 HPM            high-power microwave\nHAWKI         Homing-All-the-Way Killer                                      HPP              hydroelectric powerplant\nHAZMAP       hazardous materials                                   HQ•             headquarters\nHCS         HUMINT Control System                             HQN           Haqqani Network\nHDBT          hardened and deeply                                    HSC           Homeland Security Council\n                  buried target\n                                        HSS             high-speed sealift [vesse~\nHDTV•            high-definition television\n                                     HSV             high-speed vessel\nHE               high explosive\n                              HUD           head-up display\nHEAT            high-explosive antitank\n                                               HUJI              Harakat-ul-Jihad-i-lslami\nHEI               high-explosive incendiary\n                                              HUJl-8          Harakat ul-Jihad-i-lslami\nHEL              high-energy laser                                                                   Bangladesh\nhelo              helicopter                              HUM INP      human intelligence\nHEMP            high-altitude                                   HVAC             heating, ventilation.\n                 electromagnetic pulse                                                             and air conditioning\nHEO              highly elliptical orbit                                    HVE          homegrown violent extrem-\nHET            heavy equipment transporter                                  ist\nHEU              highly enriched uranium           HVI               high-value individual\nHF•               high frequency              HVT              high-value target\nHF/OF           high-frequency                 hwy•            highway\n                   direction finding                                             Hz•              hertz\n\n\n\n\n                                         35                               UNC ASSIFI   )",
+  "tesseract_ocr": "h*\n\nha\nHAB\nHADR\n\nHALO\nHAMAS\n\nHARM\n\nHAS\nHAWK!\nHAZMAT*\nHCS\nHDBT\n\nHOTV*\nHE\nHEAT\nHEl\nHEL\nhelo\nHEMP\n\nHEO\nHET\nHEU\nHF*\nHF/OF\n\nhour(s)\nhectare(s)\nhardened aircraft bunker\n\nhumanitarian assistance and\ndisaster relief\n\nhigh altitude, low opening\nIslamic Resistance\nMovement [Note: Because the\nabbreviation is better known and\nmore commonly used than either\nthe Arabic name on which it is\nbased or its English equivalent,\nshown here, HAMAS generally\n\n\\s used without establishing the\nabbreviation; showing the English\nequivalent is acceptable for infor-\nmation but is not necessary.]\n\nhigh-speed\nantiradiation missile\n\nhardened aircraft shelter\nHoming-All-the-Way Killer\nhazardous materials\nHUMINT Control System\n\nhardened and deeply\nburied target\n\nhigh-definition television\nhigh explosive\nhigh-explosive antitank\nhigh-explosive incendiary\nhigh-energy laser\nhelicopter\n\nhigh-altitude\nelectromagnetic pulse\n\nhighly elliptical orbit\n\nheavy equipment transporter\nhighly enriched uranium\n\nhigh frequency\n\nhigh-frequency\ndirection finding\n\nHGV\nHHW\nHIG\nHIMARS\n\nHiv*\nHLA\nHLA/DZ\n\nHLW\nHLZ\nHME\nHMG\nHMMWV\n\nHOB\nhow\nhp*\nHPM\nHPP\nHQ*\nHQN\nHSC\nHSS\nHSV\nHUD\nHUI!\nHUJI-B\n\nHUMINT*\nHVAC\n\nHVE\n\nHvI\nHVT\n\nhwy\"\nHz*\n\nhypersonic glide vehicle\nhigher high water\nHezb-e-Islami Gulbuddin\n\nHigh-Mobility Artillery\nRocket System\n\nhelicopter landing area\n\nhelicopter landing\narea/drop zone\n\nhigher low water\nhelicopter landing zone\nhomemade explosive\nheavy machinegun\n\nhigh-mobility multipurpose\nwheeled vehicle (preferred:\nHumvee, not spelled out)\n\nheight of burst\n\nhowitzer\n\nhorsepower\n\nhigh-power microwave\nhydroelectric powerplant\nheadquarters\n\nHaqqani Network\nHomeland Security Council\nhigh-speed sealift [vessel]\nhigh-speed vessel\nhead-up display\nHarakat-ul-Jihad-i-lslami\n\nHarakat ul-Jihad-i-Islami\nBangladesh\n\nhuman intelligence\n\nheating, ventilation,\nand air conditioning\n\nhomegrown violent extrem-\nist\n\nhigh-value individual\nhigh-value target\n\nhighway\n\nhertz\n\nUNC ASSIF I: >\n\nUNC ASSIFI\n\n»)",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1788,
+    "total_tokens": 5115,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 280.6593017578125
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.06,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    46,
+    47,
+    48
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "lslami": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 6644,
+      "completion_tokens": 179,
+      "total_tokens": 6823,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 195.59564208984375
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

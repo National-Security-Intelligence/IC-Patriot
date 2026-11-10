@@ -1,0 +1,120 @@
+{
+  "pdf_page": 124,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single main text column with a right-margin vertical sidebar; header and footer at top and bottom right.",
+  "text": "UNC ASSIFI D\n\nstationary, stationery. Something stationary is still, not capable of moving, or unchanging. Stationery refers to paper for writing, or more generally paper and envelopes or office supplies.\n\nsuch as. See like, such as.\n\nsuppose, supposed. Suppose is the present tense of a verb that means to assume, to believe, or to consider something to be likely. Supposed is the past tense and past participle of the same verb. As the past participle, supposed is an adjective that means presumed, intended, expected, or permitted: \"The missile was supposed to fly at least 250 kilometers, but it failed shortly after launch.\"\n\ntable. As a verb, table can mean \"to introduce something for consideration\" or \"to set an issue aside.\" If you use table as a verb, be sure the context is unmistakable, or use a different verb.\n\nTaiwan, Taiwanese. See China, Chinese, Taiwan, Taiwanese.\n\nteam. See collective nouns.\n\ntelecommunication, telecommunications. See communication, communications, telecommunication, telecommunications.\n\nthat, which, who. Use that to introduce a restrictive (defining) clause—one with information that is necessary for full identification of the person or thing the clause modifies. \"The platoon that was pinned down held its position\" implies that although two or more platoons were involved, only one of them was pinned down, so \"platoon that was pinned down\" clearly defines which platoon is being discussed. Use which with a nonrestrictive (nondefining) clause—one with information that is not essential to fully identify the thing the clause modifies. \"The platoon, which was pinned down, held its position\" indicates only one platoon is being identified; it cannot be confused with any other platoons, so \"which was pinned down\" is not required to fully identify the platoon under discussion. Notice that a set of commas accompanies the nonrestrictive clause to set it off from the main part of the sentence; these commas are required in standard English usage. Use who only when people are involved; who can be used with either restrictive or nonrestrictive modifying clauses, so commas are essential to set off the nonrestrictive uses. Do not use who to introduce clauses modifying organizations; an organization is a thing, even though it represents a group of people. In some sentences with restrictive clauses, that and who may be omitted to tighten wording, although their sense will still be present. See also tone box: \"Omitting That.\"\n\nthere are. See it is, there are (and similar expressions).\n\nthird. See first, second, third, and so on.\n\nthough. See although, though, even though, while.\n\nties. Use ties to rather than ties with. Relations with often works as an alternative.\n\ntogether with. See along with.\n\nto include. To include has become a bureaucratic way of saying including. The infinitive is appropriate in a sentence such as \"The Army will expand training to include live-fire exercises.\" Otherwise, including is preferred: \"The regime has supplied militias with military equipment, including [not to include] rockets.\"\n\ntoward, towards. Use toward.\n\nundoubtedly. See qualifiers.\n\nuninterested. See disinterested, uninterested.\n\nunknown, uncertain, unclear, undetermined. As an adjective, unknown can mean both \"not known to anyone\" and \"not part of the writer's/speaker's knowledge.\" The usage problem for intelligence writing occurs when someone obviously must know whatever is being discussed but the context suggests that no one knows. One solution to this problem is to substitute uncertain, unclear, or undetermined, though those terms\n\nCurrent Usage\n\n111\nUNC ASSIFI D",
+  "word_count": 564,
+  "review_required": true,
+  "review_flags": [
+    "unapplied_proofread_suggestions",
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 564,
+      "token_recall": 0.9485815602836879,
+      "token_precision": 0.9485815602836879,
+      "missing_tokens": {
+        "mthe": 2,
+        "fuly": 2,
+        "assifll": 1,
+        "stotionary": 1,
+        "tar": 1,
+        "wm": 1,
+        "t": 1,
+        "nese": 1,
+        "telecommunica": 1,
+        "tion": 1,
+        "telecjjmmunications": 1,
+        "dause": 1,
+        "nec": 1,
+        "essary": 1,
+        "pimed": 1,
+        "clearfy": 1,
+        "defiles": 1,
+        "infonnation": 1,
+        "erclish": 1,
+        "dauses": 1,
+        "wil": 1,
+        "stih": 1,
+        "here": 1,
+        "rst": 1,
+        "tomjrrj": 1,
+        "ururtain": 1,
+        "assifie": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 562,
+      "token_recall": 0.9768683274021353,
+      "token_precision": 0.973404255319149,
+      "missing_tokens": {
+        "dause": 2,
+        "assifie": 2,
+        "chino": 1,
+        "telecommunica": 1,
+        "tion": 1,
+        "nec": 1,
+        "essary": 1,
+        "dauses": 1,
+        "tes": 1,
+        "toword": 1,
+        "tt": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFll  )\n\n\n\n\nstationary, stationery. Something stotionary is still, not capable of moving, or unchanging. Stationery\nrefers to paper for writing. or more generally paper and envelopes or office supplies.\nsuch as. See like, such as.\nsuppose, supposed. Suppose is the present tense of a verb that means to assume, to believe, or to\nconsider something to be likely. Supposed Is the past tense and past participle of the same verb. As\nthe past participle, supposed is an adjective that means presumed, intended, expected, or permitted:\nMThe missile was supposed to fly at least 250 kilometers, but it failed shortly after launch:\ntable. As a verb, table can mean \"to introduce something for consideration\" or \"to set an issue aside.\" If\nyou use table as a verb, be sure the context Is unmistakable, or use a different verb.\nTaiwan, Taiwanese. See China, Chinese, Tar.wm, T~nese.\nteam. See collective nouns.\ntelecommunication, telecommunications. See communication, communications, telecommunica-\ntion, telecJJmmunications.\nthat, which, who. Use that to introduce a restrictive (defining) dause--one with information that Is nec-\nessary for full identification of the person or thing the clause modifies. \"The platoon that was pinned down\nheld its position\" implies that although two or more platoons were involved, only one of them was pinned\ndown. so \"platoon that was pimed down\" clearfy defiles which platoon is being discussed. Use which with\na nonrestrictive (nondefining) clause-one with infonnation that is not essential to fUly identify the thing the\nclause modifies. \"The platoon, which was pinned down, held its position\" indicates only one platoon is being\nidentified: it cannot be confused with any other platoons, so \"which was pinned down\" is not required to fuly\nidentify the platoon under discussion. Notice that a set of commas accompanies the nonrestrictive clause to\nset It off from the main part of the sentence; these commas are required In standard Erclish usage. Use who\nonly when people are involved; who can be used with either restrictive or nonrestrictive modifying dauses.\nso commas are essential to set off the nonrestrictive uses. Do not use who to introduce clauses modifying\norganizations; an organization is a thing. even though it represents a group of people. In some sentences with\nrestrictive clauses, that and who may be omitted to tighten wording, although their sense wil stiH be present\nSee also tone box \"Omitting That.\"\nthere are. See it is, !here are (and similar expressions).\nthird. See ~rst, second. third, and so on.\nthough. See although, though. even though. while.\nties. Use ties to rather than ties with. Relations with often works as an alternative.\ntogether with. See along with.\nto Include. To include has become a bureaucratic way of saying including. The infinitive is appropriate\nin a sentence such as MThe Army will expand training to include live-fire exercises.\" Otherwise, including\nis preferred: ·The regime has supplied militias with military equipment, including [not to include] rockets.\"\ntoward, towards. Use toMJrrJ.\nundoubtedly. See qualifiers.\nuninterested. See disinterested, uninterested.\nunknown, uncertain, unclear, undetermined. As an adjective, unknown can mean both \"not known\nto anyone\" and \"not part of the writer's/speaker's knowledge.\" The usage problem for intelligence writing\noccurs when someone obviously must know whatever is being discussed but the context suggests that no one\nknows. One solution to this problem is to substitute ururtain, unclear, or undetermined, though those terms\n\n\n\n\n                                            111                              UNC ASSIFIE )",
+  "tesseract_ocr": "stationary, stationery. Something stationary is still, not capable of moving, or unchanging, Stationery\nrefers to paper for writing, or more generally paper and envelopes or office supplies.\n\nsuch as. See like, such as.\n\nsuppose, supposed. Suppose is the present tense of a verb that means to assume, to believe, or to\nconsider something to be likely. Supposed is the past tense and past participle of the same verb. As\nthe past participle, supposed is an adjective that means presumed, intended, expected, or permitted:\n“The missile was supposed to fly at least 250 kilometers, but it failed shortly after launch.”\n\ntable. As a verb, table can mean “to introduce something for consideration” or “to set an issue aside.” If\nyou use table as a verb, be sure the context is unmistakable, or use a different verb.\n\nTaiwan, Taiwanese. See Chino, Chinese, Taiwan, Taiwanese.\nteam. See collective nouns.\n\ntelecommunication, telecommunications. See communication, communications, telecommunica-\ntion, telecommunications.\n\nthat, which, who. Use that to introduce a restrictive (defining) dause—one with information that is nec-\nessary for full identification of the person or thing the clause modifies. “The platoon that was pinned down\nheld its position” implies that although two or more platoons were involved, only one of them was pinned\ndown, so “platoon that was pinned down” clearly defines which platoon is being discussed. Use which with\n\na nonrestrictive (nondefining) clause—one with information that is not essential to fully identify the thing the\ndause modifies. “The platoon, which was pinned down, held its position” indicates only one platoon is being\nidentified; it cannot be confused with any other platoons, so “which was pinned down” is not required to fully\nidentify the platoon under discussion. Notice that a set of commas accompanies the nonrestrictive clause to\nset It off from the main part of the sentence; these commas are required in standard English usage. Use who\nonly when people are involved; who can be used with either restrictive or nonrestrictive modifying clauses,\nso commas are essential to set off the nonrestrictive uses. Do not use who to introduce dauses modifying\norganizations; an organization is a thing, even though it represents a group of people. In some sentences with\nrestrictive clauses, that and who may be omitted to tighten wording, although their sense will still be present.\nSee also tone box “Omitting That.”\n\nthere are. See it is, there are (and similar expressions).\n\nthird. See first, second, third, and so on.\n\nthough. See although, though, even though, while.\n\nties. Use ties to rather than tes with. Relations with often works as an alternative.\ntogether with. See along with.\n\nto include. To include has become a bureaucratic way of saying including. The infinitive is appropriate\nin a sentence such as “The Army will expand training to include live-fire exercises.” Otherwise, including\nis preferred: “The regime has supplied militias with military equipment, including [not to include] rockets.”\n\ntoward, towards. Use toword.\nundoubtedly. See qualifiers.\nuninterested. See disinterested, uninterested.\n\nunknown, uncertain, unclear, undetermined. As an adjective, unknown can mean both “not known\nto anyone” and “not part of the writer's/speaker's knowledge.” The usage problem for intelligence writing\noccurs when someone obviously must know whatever is being discussed but the context suggests that no one\nknows. One solution to this problem is to substitute uncertain, unclear, or undetermined, though those terms\n\ntt\n\nUNC ASSIFIE >\n\nUNC ASSIFIE >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2176,
+    "total_tokens": 5503,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 321.2760314941406
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 23.02,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    124,
+    125,
+    126
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "dause": 1,
+    "dauses": 1,
+    "assifie": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [
+      {
+        "old": "UNC ASSIFI D",
+        "new": "UNC ASSIFI D",
+        "reason": "Footer matches image."
+      }
+    ],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 7579,
+      "completion_tokens": 272,
+      "total_tokens": 7851,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 231.24110412597656
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

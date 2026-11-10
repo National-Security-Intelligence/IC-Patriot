@@ -1,0 +1,88 @@
+{
+  "pdf_page": 49,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation-definition list. Header at top left, page number at bottom center, footer at bottom left. Left column runs from I through IEA; right column runs from IEC through indef.",
+  "text": "UNC ASSIFI D\n\nCHAPTER 2\n\nI\nIA\tinformation assurance\nIADS\tintegrated air defense system\nIAEA\tInternational Atomic Energy Agency\nIAW*\tin accordance with\nIBERLANT\tIberian-Atlantic [region]; Iberian-Atlantic [Command, NATO; now SOUTHLANT]\nIBP\tIraqi Baath Party\nIC*\tIntelligence Community\nICAO\tInternational Civil Aviation Organization\nICBM*\tintercontinental ballistic missile\nICC\tInternational Criminal Court\nICD\tIntelligence Community directive; imitative communication deception\nICE\tImmigration and Customs Enforcement\nICG\tInternational Contact Group\nICJ\tInternational Court of Justice [commonly called World Court]\nICOD\tinformation cutoff date; intelligence cutoff date\nICR\tintelligence collection requirement\nICRC\tInternational Committee of the Red Cross\nICTY\tInternational Criminal Tribunal for the former Yugoslavia\nICV\tinfantry combat vehicle\nIDA\tInternational Development Association\nIDF\tIsrael Defense Forces\nIDP\tinternally displaced person\nIEA\tInternational Energy Agency\n\nIEC\tIndependent Election Commission [Afghanistan]\nIED*\timprovised explosive device\nIFCNR\tImplementation and Followup Committee for National Reconciliation [Iraq]\nIFF*\tidentification, friend or foe\nIFR\tinstrument flight rules\nIFV\tinfantry fighting vehicle\nIG\tinspector general; Islamic Group\nI-HAWK†\tImproved Homing-All-the-Way Killer\nIHEC\tIndependent High Electoral Commission [Iraq]\nIICT\tInteragency Intelligence Committee on Terrorism\nIIR\tintelligence information report; imaging infrared\nIJU\tIslamic Jihad Union\nILS\tinstrument landing system\nIM\tinfo memo\nIMET\tInternational Military Education and Training\nIMF\tInternational Monetary Fund\nIMINT*\timagery intelligence\nIMO\tInternational Maritime Organization\nIMSAT\timagery satellite\nIMU\tIslamic Movement of Uzbekistan; inertial measurement unit\nin*\tinch(es)\nin2*\tsquare inch(es)\nin3*\tcubic inch(es)\nIN\tinformation need\nINA\tIraqi National Alliance\nIND\timprovised nuclear device\nindef\tindefinite\n\nUNC ASSIFI D\n36",
+  "word_count": 253,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 255,
+      "token_recall": 0.9411764705882353,
+      "token_precision": 0.9486166007905138,
+      "missing_tokens": {
+        "u": 1,
+        "cl": 1,
+        "assi": 1,
+        "ii": 1,
+        "1c": 1,
+        "1": 1,
+        "hawkt": 1,
+        "llct": 1,
+        "lnteragency": 1,
+        "llr": 1,
+        "worid": 1,
+        "1n3": 1,
+        "unci": 1,
+        "assl": 1,
+        "ll": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 251,
+      "token_recall": 0.9043824701195219,
+      "token_precision": 0.8972332015810277,
+      "missing_tokens": {
+        "1": 2,
+        "urclass": 1,
+        "it": 1,
+        "z": 1,
+        "1a": 1,
+        "1aea": 1,
+        "aw": 1,
+        "1bp": 1,
+        "ce": 1,
+        "icood": 1,
+        "dop": 1,
+        "a": 1,
+        "assifien": 1,
+        "adantic": 1,
+        "1ec": 1,
+        "fcnr": 1,
+        "ff": 1,
+        "fr": 1,
+        "fv": 1,
+        "ct": 1,
+        "hr": 1,
+        "yu": 1,
+        "met": 1
+      }
+    }
+  },
+  "embedded_ocr": "U~ Cl ASSI  II  )\n\n      CHAPTER 2\n\n\n                                                                                 Independent Election               I                                             IEC                                                                           Commission [Afghanistan]\n                IA               information assurance                                                                            IED*'            improvised explosive device\n              IADS             integrated air defense system                                                    IFCNR          Implementation and\n              IAEA              International Atomic                               Followup Committee for\n                                 Energy Agency                                      National Reconciliation [Iraq]\n             IAW•               in accordance with                  IFF•                identification, friend or foe\n             IBERLANT        Iberian-Atlantic [region];            IFR              instrument flight rules\n                                       Iberian-Atlantic (Command,                                                                 IFV                infantry fighting vehicle\n                            NATO; now SOUTHLANT]\n                                                            IG               inspector general;\n                IBP                 Iraqi Baath Party                                                                                                  Islamic Group\n                 1c•                Intelligence Community          1-HAWKt       Improved Homing-All-the-\n            ICAO             International Civil                        Way Killer\n                                    Aviation Organization                                                       IHEC           Independent High Electoral\n              ICBM*            intercontinental ballistic                          Commission (Iraq]\n                                        missile                                                                   llCT             lnteragency Intelligence\n              ICC               International Criminal Court                     Committee on Terrorism\n             ICD               Intelligence Community               llR                 intelligence information\n                                         directive; imitative                                      report: imaging infrared\n                                 communication deception                                                                       IJU                Islamic Jihad Union\n               ICE              Immigration and                                                                       ILS              instrument landing system\n                              Customs Enforcement\n                                                           IM                 info memo\n             ICG               International Contact Group\n                                                        IMET              International Military\n                    ICJ                International Court of Justice                        Education and Training\n                                  [commonly called Worid Court)\n                                                         IMF               International Monetary Fund\n            ICOD            information cutoff date;\n                                                          IMINT•          imagery intelligence                                         intelligence cutoff date\n                                                IMO              International Maritime              ICR                intelligence collection\n                                                                                       Organization\n                                 requirement\n                                                       IMSAT          imagery satellite             ICRC             International Committee\n                                  of the Red Cross\n\n              ICTY             International Criminal          IMU               Islamic Movement\n                                     Tribunal for the                                   of Uzbekistan; inertial\n                                former Yugoslavia                               measurement unit\n              ICV               infantry combat vehicle               in•                inch(es)\n              IDA               International Development          in2•             square inch(es)\n                                    Association                         1n3•              cubic inch( es)\n                IDF                 Israel Defense Forces            IN               information need\n               IDP                internally displaced person       INA                Iraqi National Alliance\n               IEA               International Energy Agency      IND             improvised nuclear device\n                                                                        indef              indefinite\n\n\n\n UNCI ASSl~ll I)                                        36",
+  "tesseract_ocr": "URCLASS!I It >\n\nCHAPTER 2\n\nz\n\n1A\nIADS\n1AEA\n\nAw\"\n\nIBERLANT\n\n1BP\nIce\nICAO\n\nICBM*\nicc\nIcD\n(cE\n\nICG\nIc)\n\nIcOoD\nIcR\n\nICRC\n\nICTY\nicv\nIDA\n\nIDF\n!DOP\n1€A\n\nUNC ASSIFIEN)\n\ninformation assurance\nintegrated air defense system\n\nInternational Atomic\nEnergy Agency\nin accordance with\n\nIberian-Adantic [region]:\nIberian-Atlantic [Command,\nNATO; now SOUTHLANT]\n\nIraqi Baath Party\nIntelligence Community\n\nInternational Civil\nAviation Organization\nintercontinental ballistic\nmissile\n\nInternational Criminal Court\n\nIntelligence Community\ndirective; imitative\ncommunication deception\nImmigration and\n\nCustoms Enforcement\nInternational Contact Group\n\nInternational Court of justice\n(commonly called World Court]\n\ninformation cutoff date;\nintelligence cutoff date\n\nintelligence collection\nrequirement\n\nInternational Committee\nof the Red Cross\n\nInternational Criminal\nTribunal for the\nformer Yugoslavia\n\ninfantry combat vehicle\n\nInternational Development\nAssociation\n\nIsrael Defense Forces\ninternally displaced person\nInternational Energy Agency\n\n36\n\n1EC\n\nIED*\n(FCNR\n\n\\FF*\nFR\nFV\n\n1-HAWK?\n\nIHEC\n\nCT\n\nHR\n\nyu\nILS\nIM\n(MET\n\nIMF\niMINT*\nIMO\n\nIMSAT\n\nIMU\n\nin2*\nin3*\nIN\nINA\nIND\nindef\n\nIndependent Election\nCommission [Afghanistan]\n\nimprovised explosive device\n\nImplementation and\nFollowup Committee for\nNational Reconciliation [Iraq]\n\nidentification, friend or foe\ninstrument flight rules\ninfantry fighting vehicle\n\ninspector general;\nIslamic Group\n\nImproved Homing-All-the-\nWay Killer\n\nIndependent High Electoral\nCommission [Iraq]\n\nInteragency Intelligence\nCommittee on Terrorism\n\nintelligence information\nreport; imaging infrared\n\nIslamic Jihad Union\ninstrument landing system\ninfo memo\n\nInternational Military\nEducation and Training\n\nInternational Monetary Fund\nimagery intelligence\n\nInternational Maritime\n\nOrganization\nimagery satellite\n\nIslamic Movement\nof Uzbekistan; inertial\nmeasurement unit\n\ninch(es)\n\nsquare inch(es)\n\ncubic inch(es)\n\ninformation need\n\nIraqi National Alliance\nimprovised nuclear device\n\nindefinite",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 2336,
+    "completion_tokens": 1099,
+    "total_tokens": 3435,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 178.46836853027344
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 20.15,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    49,
+    50
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

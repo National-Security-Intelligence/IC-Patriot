@@ -1,0 +1,96 @@
+{
+  "pdf_page": 37,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation-definition list. Header at top left, page number at bottom center, footer at bottom left. Left column runs AFS through ALRAAM; right column runs AM* through APEC.",
+  "text": "UNCI ASSIFI D\n\nCHAPTER 2\n\nAFS\tcombat stores ship\nAFSATCOM\tAir Force Satellite Communications System\nAFTAC\tAir Force Technical Applications Center\nAFV\tarmored fighting vehicle\nAG\tAustralia Group; auxiliary general [ship]\nAGB\ticebreaker\nAGE\texperimental auxiliary [ship]\nAGI\tintelligence collection ship\nAGOR\toceanographic research ship\nAGOS\tocean surveillance ship\nAGS\tsurveying ship\nAGZ\tactual ground zero\nAH\thospital ship\nAI\tavian influenza; airborne intercept; air interdiction\nAIAI\tal-Ittihad al-Islamiya\nAICV\tarmored infantry combat vehicle\nAIDS*\tacquired immunodeficiency syndrome\nAIFV\tarmored infantry fighting vehicle\nAIG\taddressee indicator group\nAIM\tair-intercept missile\nAIP\tair-independent propulsion/power; air-independent-powered\nAIS\tautomated information system; Automatic Identification System\nAIT\tAmerican Institute in Taiwan\nAK\tcargo ship\naka*\talso known as\nALCM*\tair-launched cruise missile\nALOC\tair line of communication\nALRAAM\tair-launched long-range air-to-air missile\n\nAM*\tante meridian (before noon); amplitude modulation\nAMB\tambassador\nAMC\tAir Mobility Command [USAF]\nAMEMB\tAmerican Embassy [U.S. Embassy preferred]\nAMISOM\tAfrican Union Mission in Somalia\nAMR\tantimateriel rifle\nAMRAAM\tadvanced medium-range air-to-air missile\nANA\tAfghan National Army\nANC\tAfrican National Congress; active noise control\nANCOP\tAfghan National Civil Order Police\nANDS\tAfghanistan national development strategy\nANP\tAfghan National Police\nANDSF\tAfghan national defense and security forces [formerly ANSF—Afghan national security forces]\nANZUS\tAustralia-New Zealand-United States [Treaty]\nAO\tarea of operations; oiler\nAOB\tair order of battle\nAOC\tair operations center\nAOE\tfast combat support ship\nAOG\tgasoline tanker\nAOI\tarea of interest\nAOR\tarea of responsibility; replenishment oiler\nAOS\tspecial liquids tanker\nAOT\ttransport oiler\nAP\tarmor-piercing; ammonium perchlorate; access point; transport [ship]\nAPC*\tarmored personnel carrier\nAPEC\tAsia-Pacific Economic Cooperation\n\nUNCI ASSIFI D\t24",
+  "word_count": 284,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 286,
+      "token_recall": 0.951048951048951,
+      "token_precision": 0.9577464788732394,
+      "missing_tokens": {
+        "ass": 1,
+        "ii": 1,
+        "an": 1,
+        "cop": 1,
+        "al": 1,
+        "airbome": 1,
+        "lttihad": 1,
+        "lslamiya": 1,
+        "sea": 1,
+        "ity": 1,
+        "sys": 1,
+        "tem": 1,
+        "alcw": 1,
+        "assihf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 280,
+      "token_recall": 0.9678571428571429,
+      "token_precision": 0.954225352112676,
+      "missing_tokens": {
+        "unclass": 1,
+        "ii": 1,
+        "al": 1,
+        "aia": 1,
+        "als": 1,
+        "uncl": 1,
+        "assifif": 1,
+        "sys": 1,
+        "tem": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCI ASS!  II  )\n\n      CHAPTER 2\n\n\n              AFS            combat stores ship            AM•             ante meridian (before noon);\n            AFSATCOM     Air Force Satellite                                  amplitude modulation\n                               Communications System       AMB           ambassador\n            AFTAC          Air Force Technical          AMC             Air Mobility Command [USAF]\n                                    Applications Center                                            AMEMB        American Embassy\n            AFV           armored fighting vehicle                                     [U.S. Embassy preferred]\n           AG                Australia Group;             AMISOM         African Union Mission\n                                         auxiliary general (ship]                                         in Somalia\n           AGB             icebreaker               AMR              antimateriel rifle\n            AGE             experimental auxiliary (ship)      AMRAAM       advanced medium-range\n                                                                                                       air-to-air missile              AGI                intelligence collection ship\n                                         ANA           Afghan National Army          AGOR          oceanographic research ship\n                                         ANC             African National Congress;           AGOS          ocean surveillance ship\n                                                                                              active noise control\n            AGS              surveying ship\n                                        AN COP        Afghan National\n           AGZ              actual ground zero                                                                                                        Civil Order Police\n          AH                hospital ship                                             ANDS           Afghanistan national\n                Al                avian influenza: airbome                          development strategy\n                                       intercept: air Interdiction                                            ANP            Afghan National Police\n                AIAI                al-lttihad al-lslamiya                                               ANDSF         Afghan national defense and\n             AICV          armored infantry                                       security forces [formerly\n                             combat vehicle                                  ANSF-Afghan national sea.ity\n                                                                                                              forces]               AIDS*            acquired immunodeficiency\n                              syndrome                 ANZUS         Australia-New Zealand-\n                                                                                  United States [Treaty]               AIFV           armored infantry\n                                         fighting vehicle            AO              area of operations; oiler\n             AIG             addressee indicator group       AOB                air order of battle\n             AIM               air-intercept missile          AOC               air operations center\n               AIP              air-independent propulsion/     AOE               fast combat support ship\n                                power: air-independent-                                         AOG             gasoline tanker\n                             powered\n                                                      AOI             area of interest\n                AIS             automated information sys-\n                                           AOR            area of responsibility:                                tem; Automatic Identification\n                                                                                     replenishment oiler                               System\n                                               AOS               special liquids tanker              AIT            American Institute in Taiwan\n                                           AOT             transport oiler           AK              cargo ship\n                                                  AP               armor-piercing; ammonium                 aka*               also known as\n                                                                                            perchlorate; access point;\n          ALCW           air-launched cruise missile                            transport (ship)\n           ALOC              air line of communication        APC*          armored personnel carrier\n           ALRAAM         air-launched long-range air-       APEC             Asia-Pacific Economic\n                                       to-air missile                                    Cooperation\n\n\n\n\nUNCI ASSIHf  )                                         24",
+  "tesseract_ocr": "UNCLASS! II >\n\nCHAPTER 2\n\nAFS\nAFSATCOM\n\nAFTAC\n\nAFV\nAG\n\nAGB\nAGE\nAGI\nAGOR\nAGOS\nAGS\n\nAH\nAl\n\nAIA\nAICV\n\nAIDS*\n\nAIFV\n\nAIG\nAIM\nAIP\n\nAls\n\nAIT\n\nAK\n\naka*\nALCM*\nALOC\nALRAAM\n\nUNCL ASSIFIF >\n\ncombat stores ship\n\nAir Force Satellite\nCommunications System\n\nAir Force Technical\nApplications Center\n\narmored fighting vehicle\n\nAustralia Group;\nauxiliary general (ship]\n\nicebreaker\n\nexperimental auxiliary [ship]\nintelligence collection ship\noceanographic research ship\nocean surveillance ship\nsurveying ship\n\nactual ground zero\n\nhospital ship\n\navian influenza; airborne\nintercept; air interdiction\n\nal-Ittihad al-Islamiya\n\narmored infantry\ncombat vehicle\n\nacquired immunodeficiency\nsyndrome\n\narmored infantry\nfighting vehicle\n\naddressee indicator group\nair-intercept missile\n\nair-independent propulsion/\npower; air-independent-\npowered\n\nautomated information sys-\ntem; Automatic Identification\nSystem\n\nAmerican Institute in Taiwan\ncargo ship\n\nalso known as\n\nair-launched cruise missile\nair line of communication\n\nair-launched long-range air-\nto-air missile\n\n24\n\nAM*\n\nAMB\nAMC\nAMEMB\n\nAMISOM\n\nAMR\nAMRAAM\n\nANA\nANC\n\nANCOP\n\nANDS\n\nANP\nANDSF\n\nANZUS\n\nAOB\nAOC\nAOE\nAOG\nAO!\n\nAOR\n\nAOS\nAOT\nAP\n\nAPEC\n\nante meridian (before noon);\namplitude modulation\n\nambassador\n\nAir Mobility Command [USAF]\nAmerican Embassy\n\n[U:S. Embassy preferred]\nAfrican Union Mission\n\nin Somalia\n\nantimateriel rifle\n\nadvanced medium-range\nair-to-air missile\n\nAfghan National Army\n\nAfrican National Congress;\nactive noise control\n\nAfghan National\nCivil Order Police\n\nAfghanistan national\ndevelopment strategy\n\nAfghan National Police\n\nAfghan national defense and\nsecurity forces [formerly\nANSF—Afghan national security\nforces]\n\nAustralia-New Zealand-\nUnited States [Treaty]\n\narea of operations; oiler\nair order of battle\n\nair operations center\nfast combat support ship\ngasoline tanker\n\narea of interest\n\narea of responsibility;\nreplenishment oiler\n\nspecial liquids tanker\ntransport oiler\narmor-piercing; ammonium\nperchlorate; access point;\ntransport [ship]\n\narmored personnel carrier\n\nAsia-Pacific Economic\nCooperation",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1808,
+    "total_tokens": 5135,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 282.8410949707031
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 25.17,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    37,
+    38,
+    39
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "zealandunited": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 7364,
+      "completion_tokens": 57,
+      "total_tokens": 7421,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 201.9229278564453
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 288,
+    "human_verified": false
+  }
+}

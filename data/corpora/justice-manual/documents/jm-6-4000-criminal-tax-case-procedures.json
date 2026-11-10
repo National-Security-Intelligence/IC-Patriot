@@ -1,0 +1,993 @@
+{
+  "id": "jm-6-4000-criminal-tax-case-procedures",
+  "title": "6-4.000 - Criminal Tax Case Procedures",
+  "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+  "retrieved_at_utc": "2026-11-10T00:54:15.548249+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "a4223f09a53bc6eef86bd86f5202d33f5ee424ede493a1c4779cd5957ede1f89",
+  "raw_file": "raw/jm-6-4000-criminal-tax-case-procedures.html",
+  "http_last_modified": "Sun, 08 Nov 2026 22:24:02 GMT",
+  "sections": [
+    {
+      "heading": "6-4.000 - Criminal Tax Case Procedures",
+      "section_id": "6-4.000",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "6-4.010\tFederal Criminal Tax Enforcement\n6-4.011\tCriminal Tax Manual and Other Tax Division Publications\n6-4.110\tIRS Administrative Investigations\n6-4.120\tGrand Jury Investigations—Generally\n6-4.121\tIRS Requests to Authorize Grand Jury Investigations\n6-4.122\tUnited States Attorney's Grand Jury Investigations and Prosecutions\n6-4.123\tJoint United States Attorney—IRS Request to Expand Tax Grand Jury Investigation\n6-4.125\tIRS Transmittal of United States Attorney's Recommendation, Special Agent's and Criminal Tax Counsel's Reports, and Exhibits from Grand Jury Investigation\n6-4.126\tRestriction on Disclosure of Grand Jury Matters to IRS for Civil Use\n6-4.130\tSearch Warrants\n6-4.200\tTax Division Jurisdiction and Procedures\n6-4.209\tStolen Identity Refund Fraud Charges\n6-4.210\tTax-Related Mail, Wire, or Bank Fraud, RICO, or Money Laundering Charges\n6-4.211\tStandards of Review\n6-4.212\tCategories of Matters Reviewed\n6-4.213\tReview of Direct Referrals\n6-4.214\tConferences\n6-4.218\tTax Division Authorizations and Declinations\n6-4.219\tAssistance of Criminal Enforcement Section Personnel\n6-4.240\tUnited States Attorneys' Offices' Responsibilities\n6-4.242\tRecommendation Following a Grand Jury Investigation\n6-4.243\tReview of Direct Referral Matters\n6-4.244\tReview of Non-complex Matters\n6-4.245\tRequest to Decline Prosecution\n6-4.246\tRequest to Dismiss Prosecution\n6-4.247\tUnited States Attorney's Office's Protest of Declination\n6-4.248\tStatus Reports\n6-4.249\tReturn of Reports and Exhibits\n6-4.270\tCriminal Division Responsibility\n6-4.310\tMajor Count Policy in Plea Agreements\n6-4.320\tNolo Contendere Pleas\n6-4.330\tAlford Pleas\n6-4.340\tSentencing\n6-4.350\tCosts of Prosecution\n6-4.360\tCompromise of Criminal Liability/Civil Settlement\n6-4.370\tRestitution\n6-4.400\tParallel Proceedings"
+      ],
+      "parent_section_heading": "6-4.000 - Criminal Tax Case Procedures",
+      "source_update_notes": []
+    },
+    {
+      "heading": "6-4.010 - Federal Criminal Tax Enforcement",
+      "section_id": "6-4.010",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "The Government helps to preserve the integrity of this Nation's self-assessment tax system through vigorous and uniform criminal enforcement of the internal revenue laws. Criminal prosecutions punish tax law violators and deter other persons who would violate those laws. To achieve maximum deterrence, the Government must pursue broad, balanced, and uniform criminal tax enforcement. Uniformity in tax cases is necessary because tax enforcement potentially affects more individuals than any other area of criminal enforcement. Broad and balanced enforcement is essential to effectively deter persons of varying economic and vocational status, violators in different geographic areas, and different types of tax law violations.",
+        "To achieve uniform, broad, and balanced criminal tax enforcement, the Attorney General has authorized the Tax Division to oversee all federal criminal tax enforcement and to authorize or decline investigations and prosecutions in tax matters. See JM 6-4.200 . For a map reflecting the geographical assignments of the Tax Division Criminal Enforcement Sections, see here . For contact information, including mailing addresses and telephone and fax numbers, see Criminal Tax Manual 1.13 .",
+        "[updated June 2020] [cited in JM 6-4.211 ]"
+      ],
+      "parent_section_heading": "6-4.010 - Federal Criminal Tax Enforcement",
+      "source_update_notes": [
+        "[updated June 2020]"
+      ]
+    },
+    {
+      "heading": "6-4.011 - Criminal Tax Manual and Other Tax Division Publications",
+      "section_id": "6-4.011",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "The Tax Division's Criminal Tax Manual (2012) contains comprehensive discussions of statutes, methods of proof, various specialized areas, and policies and procedures pertaining to criminal tax prosecutions. The Manual also contains indictment and information forms and jury instructions. All prosecutors involved in federal criminal tax cases should consult the Manual for guidance on handling criminal tax cases. The Criminal Tax Manual may be accessed from the Tax Division's FOIA Library web page . The Tax Division also compiles other resources useful in criminal tax prosecutions. Should those resources conflict with this Title of the JM, this Title controls.",
+        "[updated June 2020]"
+      ],
+      "parent_section_heading": "6-4.011 - Criminal Tax Manual and Other Tax Division Publications",
+      "source_update_notes": [
+        "[updated June 2020]"
+      ]
+    },
+    {
+      "heading": "6-4.110 - IRS Administrative Investigations",
+      "section_id": "6-4.110",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "The special agents of IRS Criminal Investigation (CI) conduct the administrative investigations into allegations of criminal violations arising under the internal revenue laws and related provisions of Title 18, U.S.C. (e.g.,18 U.S.C. §§ 286, 287, 371, 1341).   CI generally initiates investigations as a result of one of the following:",
+        "- Fraud referrals from other divisions within the IRS;\n- Information provided by other government entities;\n- Information provided by private parties; or/and\n- Matters or projects developed within CI.",
+        "CI approves for investigation matters that it finds to have criminal fraud prosecution potential or that it deems to warrant further inquiry.  Special agents pursue those matters to the extent available resources permit.",
+        "Special agents conduct joint investigations in cooperation with representatives of IRS operating divisions.  Special agents usually investigate matters jointly with revenue agents when taxpayers have filed false returns or have willfully failed to file tax returns.  Joint investigations with revenue officers usually evolve from a willful failure to pay tax.",
+        "After an administrative investigation is completed, the special agent must prepare a special agent's report (SAR), together with exhibits, in order to recommend that the Government prosecute the matter. The SAR contains a detailed account of the investigation and the special agent's recommendations, and is reviewed by both the special agent's supervisors and the Chief Counsel, Criminal Tax Division (CT Counsel). CT Counsel then prepares a Criminal Enforcement Memorandum (CEM) that discusses the nature of the crime(s) for which the agent recommends prosecution, the evidence relied upon to prove the crime(s), technical or legal issues, anticipated difficulties in prosecution, and the special agent's specific recommendation. Thereafter, if CI concludes that the Government should prosecute the matter, the CI Special Agent-in-Charge (SAC) refers the matter to the Tax Division or, in some cases, the United States Attorney’s Office. See JM 6-4.243 . When the IRS directly refers a matter to the United States Attorney’s Office, it simultaneously forwards a copy of the transmittal letter to the Tax Division.",
+        "During an administrative investigation of a criminal tax case, the IRS may refer the case directly and simultaneously to both the United States Attorney’s Office and the Tax Division for an expedited guilty plea, if only legal-source income is involved (i.e., neither narcotics nor organized crime), and the taxpayer's counsel states that the taxpayer wishes to enter such a guilty plea. The plea must be consistent with the Tax Division's major count policy. See JM 6-4.310 .",
+        "When the IRS refers a criminal matter to the Department of Justice, it may share returns or return information with the Department of Justice ( see 26 U.S.C. § 6103(h)(2)). Once a criminal referral is made, the IRS, including CI, may not issue or commence an action to enforce an administrative summons with respect to the taxpayer for the same tax and the same taxable period. See 26 U.S.C. § 7602(d).",
+        "When the Tax Division declines a matter that the IRS referred to it for prosecution, the IRS can take whatever administrative action it thinks is appropriate under the circumstances, including further investigation by CI.  Should CI choose to investigate the declined matter further, its agents can use IRS summonses when conducting that investigation.  26 U.S.C. § 7602(d).  The IRS may resubmit the matter to the Tax Division as a new referral.",
+        "[updated June 2020]"
+      ],
+      "parent_section_heading": "6-4.110 - IRS Administrative Investigations",
+      "source_update_notes": [
+        "[updated June 2020]"
+      ]
+    },
+    {
+      "heading": "6-4.120 - Grand Jury Investigations—Generally",
+      "section_id": "6-4.120",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "Although a federal grand jury is empowered to investigate both tax and non-tax violations of federal criminal laws, the Tax Division must first approve and authorize the United States Attorney's Office’s use of a grand jury to investigate criminal tax violations ( see 28 C.F.R. § 0.70). The Tax Division has delegated to the United States Attorneys’ Offices, however, the authority to approve grand jury investigations of certain false and fictitious claims for tax refunds in violation of 18 U.S.C. § 286 and 18 U.S.C. § 287 (other than those investigations involving a professional tax return preparer).",
+        "[updated June 2020] [cited in JM 6-2.000 ]"
+      ],
+      "parent_section_heading": "6-4.120 - Grand Jury Investigations—Generally",
+      "source_update_notes": [
+        "[updated June 2020]"
+      ]
+    },
+    {
+      "heading": "6-4.121 - IRS Requests to Authorize Grand Jury Investigations",
+      "section_id": "6-4.121",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "In addition to using administrative process to secure evidence in an investigation, CI also may request that the Tax Division authorize a grand jury investigation when CI either cannot complete its investigation or otherwise determines that it cannot feasibly gather evidence through the administrative process. The IRS's request to authorize a grand jury investigation constitutes a referral of the matter to the Department of Justice. Once a criminal referral is made, the IRS, including CI, may not issue or commence an action to enforce an administrative summons with respect to the taxpayer for the same tax and the same taxable period. See 26 U.S.C. § 7602(d).",
+        "[updated February 2018]"
+      ],
+      "parent_section_heading": "6-4.121 - IRS Requests to Authorize Grand Jury Investigations",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    },
+    {
+      "heading": "6-4.122 - United States Attorney's Grand Jury Investigations and Prosecutions",
+      "section_id": "6-4.122",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "1. Tax Division Referrals for Prosecution. The Tax Division authorizes the United States Attorneys’ Offices to conduct grand jury investigations into matters arising under the internal revenue laws to the extent necessary to perfect those tax charges that the Tax Division refers for possible prosecution.\n2. Tax Division Referrals for Grand Jury Investigation. The Tax Division authorizes the United States Attorneys’ Offices to conduct grand jury investigations into matters arising under the internal revenue laws to the extent necessary to 1) perfect the tax charges for which the Tax Division authorizes an investigation or 2) determine whether the Tax Division should authorize prosecution. See JM 6-4.242 .\n3. Expansion of Non-tax Grand Jury Investigation to Possible Federal Criminal Tax Violations. The Assistant Attorney General, Tax Division, has delegated limited authority to the United States Attorneys’ Offices to expand non-tax investigations in order to inquire into possible federal criminal tax violations, designate targets (subjects), determine the scope of the expanded investigation, and terminate such proceedings. Before a United States Attorney’s Office may file an information or seek the return of an indictment on matters arising under the internal revenue laws in an expanded investigation, however, the Tax Division must first authorize the specific tax charges. See Tax Division Directive No. 86-59 (October 1, 1986), available in Criminal Tax Manual, Chapter 3 .\n4. IRS Direct Referrals for Prosecution. In limited categories of cases, the Tax Division authorizes the IRS to refer certain matters arising under the internal revenue laws directly to the United States Attorney’s Office for prosecution. See JM 6-4.243 . In turn, the Tax Division authorizes the United States Attorney’s Office to conduct grand jury investigations into these matters, to the extent necessary to perfect the charges that the IRS has directly referred.",
+        "[updated June 2020] [cited in JM 6-4.212 ]"
+      ],
+      "parent_section_heading": "6-4.122 - United States Attorney's Grand Jury Investigations and Prosecutions",
+      "source_update_notes": [
+        "[updated June 2020]"
+      ]
+    },
+    {
+      "heading": "6-4.123 - Joint United States Attorney—IRS Request to Expand Tax Grand Jury Investigation",
+      "section_id": "6-4.123",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "The United States Attorney’s Office may not, without Tax Division approval, expand grand jury investigations into matters arising under the internal revenue laws to include targets that the Tax Division did not previously authorize. The United States Attorney’s Office, together with the IRS, must submit a written request to obtain Tax Division approval. The request must establish the basis for the Tax Division to authorize expansion of the investigation. See JM 6-4.211(B) .",
+        "[updated June 2020] [cited in JM 6-2.000 ; 6-4.212 ]"
+      ],
+      "parent_section_heading": "6-4.123 - Joint United States Attorney—IRS Request to Expand Tax Grand Jury Investigation",
+      "source_update_notes": [
+        "[updated June 2020]"
+      ]
+    },
+    {
+      "heading": "6-4.125 - IRS Transmittal of United States Attorney's Recommendation, Special Agent's and Criminal Tax Counsel's Reports, and Exhibits from Grand Jury Investigation",
+      "section_id": "6-4.125",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "When a grand jury investigation is complete and the United States Attorney’s Office concludes that the Government has gathered sufficient evidence to proceed with prosecution, the United States Attorney’s Office should request that the special agent assigned to the matter prepare a SAR. After the SAR is completed, the special agent should request that CT Counsel review the SAR and prepare a CEM. Then, the SAC must forward the SAR, with copies of the relevant exhibits, and the CEM to the Tax Division for review and authorization. At the same time, the United States Attorney’s Office or the SAC must forward to the Tax Division the United States Attorney's Office’s written recommendation regarding prosecution of a target(s) for tax violations. See JM 6-4.200 . Whenever possible, the Tax Division will complete its review of the prosecution recommendation within thirty (30) days of receiving the transmittal letter, reports, and exhibits. See JM 6-4.242 .",
+        "The IRS also must transmit a recommendation against prosecution resulting from a grand jury investigation to the Tax Division for evaluation. Alternatively, the IRS must advise the Tax Division that it has no recommendation. See IRM 9.5.14.12.2(3) ; see also JM 6-4.242 . The Tax Division will complete its evaluation of the matter and authorize declination or other actions within thirty (30) days of receiving the recommendation.",
+        "[updated June 2020] [cited in JM 6-4.242 ]"
+      ],
+      "parent_section_heading": "6-4.125 - IRS Transmittal of United States Attorney's Recommendation, Special Agent's and Criminal Tax Counsel's Reports, and Exhibits from Grand Jury Investigation",
+      "source_update_notes": [
+        "[updated June 2020]"
+      ]
+    },
+    {
+      "heading": "6-4.126 - Restriction on Disclosure of Grand Jury Matters to IRS for Civil Use",
+      "section_id": "6-4.126",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "Federal Rule of Criminal Procedure 6(e)(3)(C)(i) prohibits the United States Attorney’s Office from disclosing \"matters occurring before the grand jury\" to the IRS for use in civil tax audit or administrative collection proceedings. See United States v. Baggot, 463 U.S. 476 (1983). The court may grant the Government's motion for disclosure of grand jury matters for use in certain civil proceedings, if the United States Attorney’s Office satisfies the exception requirements set forth in Rule 6(e)(3)(C)(i)(I), which require the Government to show that it will make the disclosure \"preliminarily to or in connection with a judicial proceeding....\" and that it has a \"particularized need\" for the requested materials. See United States v. John Doe, Inc. I , 481 U.S. 102, 108 (1987). Information that is not deemed to be \"matters occurring before the grand jury\" may be disclosed consistent with the requirements of 26 U.S.C. § 6103.",
+        "The United States Attorney’s Office must name all IRS personnel to whom grand jury material has been disclosed in a list provided to the district court that empaneled the grand jury whose material has been so disclosed. See Fed. R. Crim. P. 6(e)(3)(B).  Grand jury material is disclosed to IRS personnel under the following conditions:",
+        "- Grand jury material remains under the aegis of the United States Attorney’s Office or Tax Division;\n- Disclosure of grand jury material may be made only to IRS personnel assisting the government attorney in the criminal investigation and only for the purpose of enforcing federal law;\n- All grand jury material, and any copies made thereof, must be returned to the United States Attorney’s Office or Tax Division at the conclusion of the grand jury investigation.",
+        "[updated June 2020]"
+      ],
+      "parent_section_heading": "6-4.126 - Restriction on Disclosure of Grand Jury Matters to IRS for Civil Use",
+      "source_update_notes": [
+        "[updated June 2020]"
+      ]
+    },
+    {
+      "heading": "6-4.130 - Search Warrants",
+      "section_id": "6-4.130",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "The Assistant Attorney General, Tax Division, has delegated to the United States Attorney and other specified supervisory officials in United States Attorneys’ Offices the authority to approve search warrants in many matters arising under the internal revenue laws: a warrant directed at an office, structure, or premises of a target or subject of an investigation; a warrant directed to a provider of electronic communication services or remote computing services and relating to a subject or target of a criminal investigation; and a warrant directed to a disinterested third party owning a storage space business or similar business and relating to a subject or target of a criminal investigation. See Tax Division Directive No. 52 (2008), available at Criminal Tax Manual, Chapter 3 . The United States Attorney’s Office must, however, submit a written request and obtain the approval of the Tax Division for any search warrant where the target or subject is reasonably believed to be",
+        "- an accountant,\n- a lawyer,\n- a physician,\n- a public official/political candidate,\n- a member of the clergy,\n- a news media representative,\n- a labor union official, or\n- an official of an organization exempt from tax under 26 U.S.C. § 501(c)(3)",
+        "Except as provided above, the United States Attorney’s Office must also submit a written request and obtain the approval of the Tax Division for any search warrant directed at an office, structure, or premises of a third party, i.e., a person who is not a target or subject of the investigation.",
+        "Aside from questions of strict legality, search warrants in tax investigations involve potential problems and issues intrinsic to tax cases.  The concept of seizing personal or business books and records as the evidence or instrumentality of a crime is not as direct or simple as the seizure of a contraband.  These documents usually contain much personal and confidential information and these very same documents, which, by their own nature, are not unusual, illegal, or dangerous, will be the evidence of or the instrumentality of the crime to be charged.  In addition to the controversial nature of such a seizure of documents, the requirement that the items to be seized must be named with specificity is more difficult to meet.  In addition to specifying the items to be seized and the place searched, the warrant must also specify a time frame.",
+        "[updated June 2020]"
+      ],
+      "parent_section_heading": "6-4.130 - Search Warrants",
+      "source_update_notes": [
+        "[updated June 2020]"
+      ]
+    },
+    {
+      "heading": "6-4.200 - Tax Division Jurisdiction and Procedures",
+      "section_id": "6-4.200",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "The Assistant Attorney General, Tax Division, has responsibility for all criminal proceedings arising under the internal revenue laws, with the exception of proceedings that pertain to: misconduct of IRS personnel; taxes on liquor, narcotics, firearms, coin-operated gambling and amusement machines, and wagering; forcible rescue of seized property (26 U.S.C. § 7212(b)); corrupt or forcible interference with an officer or employee acting under the internal revenue laws (26 U.S.C. § 7212(a) (but not the \"omnibus clause\")); unauthorized disclosure of information (26 U.S.C. § 7213); and counterfeiting, mutilation, removal, or reuse of stamps (26 U.S.C. § 7208). See 28 C.F.R. § 0.70. The Tax Division must approve any and all criminal charges that a United States Attorney’s Office intends to bring against a defendant for conduct arising under the internal revenue laws, regardless of which criminal statute(s) the United States Attorney’s Office proposes to use in charging the defendant. See 28 C.F.R. § 0.70.",
+        "[updated February 2018]",
+        "[cited in JM 6-1.110 ; 6-2.000 ; 6-4.010 ; 6-4.125 ; 6-4.210 ]"
+      ],
+      "parent_section_heading": "6-4.200 - Tax Division Jurisdiction and Procedures",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    },
+    {
+      "heading": "6-4.209 - Stolen Identity Refund Charges",
+      "section_id": "6-4.209",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "In Stolen Identity Refund Fraud (\"SIRF\") cases, the Assistant Attorney General, Tax Division, has delegated to the United States Attorney’s Office the authority to (1) open tax-related grand jury investigations; (2) charge by criminal complaint persons engaged in SIRF crimes; and (3) seek and obtain seizure warrants for forfeiture of criminally derived proceeds arising from SIRF crimes, without prior approval from the Tax Division.  The IRS-CI may or may not participate in the SIRF investigation. All subsequent charging decisions by way of indictment, information, or superseding indictment/information must be authorized in advance by the Tax Division. Expedited review procedures between the United States Attorneys' Offices and the Tax Division are available for proposed indictments/informations arising from SIRF investigations. See Tax Division Directive No. 144 and Memorandum dated September 18, 2012 , from AAG Kathryn Keneally to All United States Attorneys re: Expedited and Parallel Review of Proposed Indictments Arising from Stolen Identity Refund Fraud, available at Criminal Tax Manual, Chapter 3 .",
+        "SIRF cases involve a fraudulent claim (or attempted claim) for a tax refund wherein the fraudulent claim for refund (i.e. tax return) is in the name of a person whose personal identification information appears to have been stolen or unlawfully used to make the claim, and the claim is intended to benefit someone other than the person to whom the personal identification information belongs. SIRF cases also include the negotiation (or attempted negotiation), possession, or transfer of refund proceeds resulting from the above-defined scheme.",
+        "For purposes of illustration, SIRF crimes generally implicate the following criminal statutes: 18 U.S.C. § 286 (conspiracy as to false claims), 18 U.S.C. § 287 (false claims), 18 U.S.C. § 510 (Treasury check forgery), 18 U.S.C. § 641 (theft of public money), 18 U.S.C. § 1028 (identity theft), 18 U.S.C. § 1028A (aggravated identity theft), 18 U.S.C. § 1029 (access device fraud), 18 U.S.C. § 1341 (mail fraud), 18 U.S.C. § 1343 (wire fraud), 18 U.S.C. § 1708 (theft or receipt of stolen mail) and/or 18 U.S.C. § 1709 (mail theft by postal employee).",
+        "[updated June 2020]"
+      ],
+      "parent_section_heading": "6-4.209 - Stolen Identity Refund Charges",
+      "source_update_notes": [
+        "[updated June 2020]"
+      ]
+    },
+    {
+      "heading": "6-4.210 - Tax-Related Mail, Wire, or Bank Fraud, RICO, or Money Laundering Charges",
+      "section_id": "6-4.210",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "A United States Attorney’s Office must obtain Tax Division approval before bringing mail, wire or bank fraud charges, either alone or as the predicate to RICO or money laundering charges, if the conduct arises under the internal revenue laws. Conduct arising under the internal revenue laws includes a defendant's submission of a document or information to the IRS. A United States Attorney also must obtain Tax Division approval to bring charges based on state tax violations if the case involves parallel federal tax violations.",
+        "1. Mail, Wire or Bank Fraud Charges. The Tax Division may approve mail, wire or bank fraud charges in tax-related cases involving schemes to defraud the Government or other persons if there was a large fraud loss or a substantial pattern of conduct and there is a significant benefit to bringing the charges instead of or in addition to Title 26 violations. See generally JM 9-43.100 . Absent unusual circumstances, however, the Tax Division will not approve mail or wire fraud charges if a case involves only one person's tax liability or when all submissions to the IRS were truthful.",
+        "Examples of situations where, with Tax Division approval, a United States Attorney’s Office may appropriately use mail, wire or bank fraud charges in a tax case include:",
+        "1. when a target has filed multiple fraudulent returns seeking tax refunds, using fictitious names, or using the names of real taxpayers without their knowledge, appropriate charges may include mail fraud (18 U.S.C. § 1341) or wire fraud (18 U.S.C. §1343);\n2. when a target has promoted a fraudulent tax scheme, appropriate charges may include mail fraud (18 U.S.C. § 1341) or wire fraud (18 U.S.C. §1343);\n3. when a target has induced a financial institution to approve refund anticipation loans on the basis of the fraudulent information submitted to the IRS, appropriate charges may include bank fraud charges (18 U.S.C. § 1344).",
+        "The Government may derive significant benefits at different stages of the litigation by using mail, wire or bank fraud charges. First, at the charging stage, the charges may support the Government's effort to forfeit the proceeds of the fraud scheme or may enable the Government to describe the entire scheme in the indictment. Second, at trial, the charges may support the Government's presentation of all relevant evidence of the scheme or permit flexibility in the Government's choice of witnesses. And third, at sentencing, the charges may support the Government's efforts to obtain full restitution.",
+        "1. Racketeering and Money Laundering Charges Based on Tax Offenses. The Tax Division will not authorize the use of mail, wire or bank fraud charges to convert routine tax prosecutions into RICO or money laundering cases, but will authorize prosecution of tax-related RICO and money laundering offenses when unusual circumstances warrant such a prosecution. A United States Attorney’s Office who wishes to bring a RICO charge (18 U.S.C. § 1962) in any criminal matter arising under the internal revenue laws must first obtain the authorization of the Tax Division and the Criminal Division's Violent Crime and Racketeering Section. See JM 9-110.101 . This requirement also applies to RICO cases where the predicate act is a state tax violation and there is a parallel federal violation. A United States Attorney’s Office who wishes to bring a money laundering charge (18 U.S.C. § 1956) based on conduct arising under the internal revenue laws, must first obtain the authorization of the Tax Division and, if necessary, the Criminal Division's Money Laundering, Narcotics and Forfeiture Section. See JM 9-105.300 .",
+        "[updated January 2026] [cited in JM 6-2.000 ]"
+      ],
+      "parent_section_heading": "6-4.210 - Tax-Related Mail, Wire, or Bank Fraud, RICO, or Money Laundering Charges",
+      "source_update_notes": [
+        "[updated January 2026]"
+      ]
+    },
+    {
+      "heading": "6-4.211 - Standards of Review",
+      "section_id": "6-4.211",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "1. Prosecution. The Principles of Federal Prosecution set forth the standards that govern the Tax Division's review of a criminal tax matter to determine whether to authorize prosecution. See JM 9-27.220 .  In addition to those Principles, the Tax Division also considers factors such as uniformity, balanced and broad enforcement goals, and Department and IRS priorities and policies in criminal enforcement matters. See generally JM 6-4.010 .\n2. Grand Jury Investigation. When it reviews a criminal tax matter to decide whether it should authorize a grand jury investigation, the Tax Division considers whether articulable facts support a reasonable belief that a target or subject is committing or has committed a tax crime.",
+        "[updated June 2020] [cited in JM 6-2.000 ; 6-4.123 ]"
+      ],
+      "parent_section_heading": "6-4.211 - Standards of Review",
+      "source_update_notes": [
+        "[updated June 2020]"
+      ]
+    },
+    {
+      "heading": "6-4.212 - Categories of Matters Reviewed",
+      "section_id": "6-4.212",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "1. IRS Referrals. The Tax Division utilizes a complex/non-complex case designation procedure to expedite the review of administrative criminal tax matters that the IRS has referred while maintaining uniformity of prosecution standards. Complex Matters. The Tax Division designates as \"complex\" referrals that have the following characteristics: a) the IRS utilized an indirect method of proof in developing the case; b) the facts or legal issues are complicated; or c) the case contains technical and/or sensitive issues or tax or policy issues. A docket attorney from one of the three regional Criminal Enforcement Sections reviews each complex referral and prepares a prosecution memorandum (\"pros. memo\") that analyzes the evidence, highlights procedural and/or substantive problems with the case, and makes recommendations for further action. At least one senior Criminal Enforcement Section attorney reviews each pros. memo. The Tax Division then decides to authorize or decline prosecution. Non-complex Matters. Non-complex matters are referrals that are relatively straightforward and uncomplicated and that do not present technical tax or sensitive policy issues. Senior Criminal Enforcement Section attorneys review these referrals to ensure that they do not present issues that require in-depth review. The Tax Division transmits a non-complex matter to the appropriate United States Attorney’s Office within two weeks of receiving the referral from the IRS. In turn, the United States Attorney’s Office must consider the matter within 90 days. See JM 6-4.244 .\n2. United States Attorney Requests for Grand Jury Authorization. When a United States Attorney requests that the Tax Division authorize a grand jury investigation into a matter arising under the internal revenue laws, Criminal Enforcement Section personnel review the request and then approve or deny it in a timely manner. See JM 6-4.122 and 6-4.123 .",
+        "[updated February 2018]"
+      ],
+      "parent_section_heading": "6-4.212 - Categories of Matters Reviewed",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    },
+    {
+      "heading": "6-4.213 - Review of Direct Referrals",
+      "section_id": "6-4.213",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "The Tax Division monitors all matters that the IRS refers directly to the United States Attorneys’ Offices. See JM 6-4.243 . If the Tax Division determines that the IRS has improperly referred a matter to the United States Attorney’s Office, the Tax Division will inform the United States Attorney’s Office to forward the matter to the Tax Division for review.",
+        "[updated February 2018] [cited in JM 6-4.213 ]"
+      ],
+      "parent_section_heading": "6-4.213 - Review of Direct Referrals",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    },
+    {
+      "heading": "6-4.214 - Conferences",
+      "section_id": "6-4.214",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "If time and circumstances permit, the Tax Division generally grants a taxpayer's written request for a conference with the Division in Washington, D.C. If the taxpayer makes the request for a conference after the Tax Division has forwarded the matter to the United States Attorney’s Office, the Tax Division will deny the request and suggest that the taxpayer ask the United States Attorney’s Office for a conference. The United States Attorney’s Office has discretion to grant or deny a taxpayer's request for a conference. On rare occasions, the Tax Division may ask a United States Attorney’s Office to hold a conference and submit a written recommendation about whether the Division should change its decision regarding prosecution.",
+        "During the conference, the Tax Division usually advises conferees of the proposed charges, the method of proof, and the income and tax computations that the IRS recommended. The Division also advises them that these may change. The taxpayer or the taxpayer's representative may present explanations or evidence for the Tax Division to consider in reaching a decision regarding prosecution. The conferees may not use the conference, however, as an opportunity to explore the Government's evidence.",
+        "The Government may use any statements made by the taxpayer at the conference not only to evaluate the matter, but also in any court proceeding, whether criminal or civil. See Fed. R. Evid. 801(d)(2). The Government does not, however, use in general court proceedings statements made at these conferences by attorneys for the taxpayer, i.e., vicarious admissions. The Government may also develop investigative leads from any information provided at the conference. The Tax Division permits plea negotiations during conferences in non-grand jury cases. A plea obtained in such a case must be consistent with the Tax Division's major count policy and the policies of the appropriate United States Attorney's Office. See Tax Division Directive No. 86-58 (May 14, 1986), supplemented by Memorandum dated October 1, 2013, available at Criminal Tax Manual, Chapter 3 .",
+        "[updated June 2020"
+      ],
+      "parent_section_heading": "6-4.214 - Conferences",
+      "source_update_notes": []
+    },
+    {
+      "heading": "6-4.218 - Tax Division Authorizations and Declinations",
+      "section_id": "6-4.218",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "The final authority for the prosecution or declination of all criminal matters arising under the internal revenue laws rests with the Assistant Attorney General, Tax Division. 28 C.F.R. § 0.70.",
+        "[updated September 2007] [cited in JM 6-2.000 ]"
+      ],
+      "parent_section_heading": "6-4.218 - Tax Division Authorizations and Declinations",
+      "source_update_notes": [
+        "[updated September 2007]"
+      ]
+    },
+    {
+      "heading": "6-4.219 - Assistance of Criminal Enforcement Section Personnel",
+      "section_id": "6-4.219",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "The Tax Division will consider the following reasons in support of a United States Attorney's Office’s request for litigation assistance:",
+        "1. Recusal of the United States Attorney and his/her office; and\n2. The United States Attorney's Office’s lack of sufficient resources, personnel or expertise. The Tax Division generally expects the United States Attorneys’ Offices to handle non-complex matters that they have accepted for prosecution. See JM 6-4.244 .",
+        "[updated February 2018] [cited in JM 6-4.244 ]"
+      ],
+      "parent_section_heading": "6-4.219 - Assistance of Criminal Enforcement Section Personnel",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    },
+    {
+      "heading": "6-4.240 - United States Attorneys' Offices' Responsibilities",
+      "section_id": "6-4.240",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "The United States Attorneys’ Offices are normally responsible for the investigation and prosecution of criminal tax matters that the Tax Division has authorized.",
+        "[updated February 2018]"
+      ],
+      "parent_section_heading": "6-4.240 - United States Attorneys' Offices' Responsibilities",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    },
+    {
+      "heading": "6-4.242 - Recommendation Following a Grand Jury Investigation",
+      "section_id": "6-4.242",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "At the conclusion of a tax or joint tax and non-tax grand jury investigation, the United States Attorney’s Office should submit to the Tax Division a written analysis of the investigation, along with a recommendation regarding whether the Government should bring charges or decline prosecution. If the United States Attorney’s Office is recommending that the Government should bring non-tax charges as well, the analysis must explain how the non-tax charges relate to the tax charges. See JM 6-4.125 .",
+        "Where possible, the United States Attorney’s Office must ensure that the Tax Division receives the material at least 60 days prior to the expiration of the statute of limitations.",
+        "[updated February 2018] [cited in JM 6-2.000 ; 6-4.122 ; 6-4.125 ]"
+      ],
+      "parent_section_heading": "6-4.242 - Recommendation Following a Grand Jury Investigation",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    },
+    {
+      "heading": "6-4.243 - Review of Direct Referral Matters",
+      "section_id": "6-4.243",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "The Tax Division authorizes the IRS to refer directly to the United States Attorney’s Office to conduct a grand jury investigation or for prosecution the following categories of matters:",
+        "1. Excise taxes. This category includes all 26 U.S.C. and 18 U.S.C. offenses involving taxes imposed under Subtitles C, D, and E of the Internal Revenue Code (26 U.S.C.), except taxes imposed under Chapter 24 (withholding from wages), 32A parts I through III (motor and aviation fuels), and 38D (ozone-depleting chemicals).\n2. Multiple filings of false and fictitious returns claiming refunds. This category includes all 18 U.S.C. §§ 286 and 287 charges that arise when a taxpayer files, in a single tax year, two or more returns on which false refunds are claimed. This category does not include, and the IRS may not directly refer to the United States Attorney’s Office, cases involving return preparers who falsified returns to claim refunds or cases involving persons who submitted false or fictitious claims for refund to the IRS through the Electronic Filing (ELF) program. (18 U.S.C. §§ 286 and 287).\n3. Trust fund matters. This category involves alleged violations of the trust fund laws. (26 U.S.C. §§ 7215 and 7512).\n4. \"Ten percenter\" matters. This category includes wage-related cases in which the holder of a winning bet pays a nominee a percentage of winnings in exchange for the nominee's redemption of the winning bet. The IRS may directly refer such cases to the United States only if they involve an arrest that occurs at the time of the offense. 26 U.S.C. § 7206(2).\n5. IRS Form 8300 Returns. This category involves cases in which a taxpayer who receives cash in a trade or business and is required under 26 U.S.C. § 6050I to file an IRS Form 8300, fails to file or files a false Form 8300. With some exceptions, the Tax Division authorizes direct referrals in such cases to prosecute violations under 26 U.S.C. §§ 7203 and 7206. See Tax Division Directive No. 87-61 (February 27, 1987), available at Criminal Tax Manual, Chapter 3.",
+        "The United States Attorney’s Office may initiate or decline prosecution of direct referral matters without first obtaining Tax Division approval, but in all other tax matters may initiate proceedings only after the Tax Division authorizes prosecution. Once a prosecution of any tax matter, including a direct referral matter, is initiated, however, the United States Attorney’s Office may not dismiss the indictment, information, or complaint unless and until the Tax Division authorizes dismissal. See JM 6-4.246 .",
+        "[updated June 2020] [cited in JM 6-4.110 ; 6-4.122 ]"
+      ],
+      "parent_section_heading": "6-4.243 - Review of Direct Referral Matters",
+      "source_update_notes": [
+        "[updated June 2020]"
+      ]
+    },
+    {
+      "heading": "6-4.244 - Review of Non-complex Matters",
+      "section_id": "6-4.244",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "Within 90 days of receiving a designated non-complex matter, a United States Attorney’s Office must either initiate proceedings or request that the Tax Division decline the matter ( see JM 6-4.245 ) or handle it ( see JM 6-4.219 ).",
+        "[updated February 2018] [cited in JM 6-4.212 ; 6-4.219 ]"
+      ],
+      "parent_section_heading": "6-4.244 - Review of Non-complex Matters",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    },
+    {
+      "heading": "6-4.245 - Request to Decline Prosecution",
+      "section_id": "6-4.245",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "1. Request by United States Attorney’s Office. A United States Attorney’s Office who concludes that the Government should not prosecute a particular tax matter must submit a written recommendation to the Tax Division for consideration. The Assistant Attorney General, Tax Division, will then evaluate the matter and determine whether the matter should be prosecuted or declined. If the Assistant Attorney General determines that the matter should be prosecuted, the United States Attorney’s Office will be requested to proceed. If the United States Attorney’s Office declines to proceed, Criminal Enforcement Section personnel from the Tax Division will handle the matter. The United States Attorney’s Office must send the recommendation to the Chief of the appropriate Criminal Tax Enforcement Section sufficiently in advance of the expiration of the statute of limitations or any other deadlines to give the Assistant Attorney General, Tax Division, sufficient time to consider the recommendation and to give Tax Division personnel sufficient time to prepare for prosecution.\n2. Grand Jury No Bill. Once a grand jury returns a no bill or otherwise acts on the merits in declining to return an indictment, the United States Attorney’s Office must not present the same matter (i.e., the same transaction or event and the same putative defendant) to another grand jury or present it again to the same grand jury without the prior approval of the Assistant Attorney General, Tax Division. Ordinarily, the Assistant Attorney General does not give that approval unless the Government finds additional or newly discovered evidence or there would be a clear miscarriage of justice if the Government did not make a second attempt to obtain an indictment.",
+        "[updated February 2018] [cited in JM 6-2.000 ; 6-4.244 ; 9-27.640 ]"
+      ],
+      "parent_section_heading": "6-4.245 - Request to Decline Prosecution",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    },
+    {
+      "heading": "6-4.246 - Request to Dismiss Prosecution",
+      "section_id": "6-4.246",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "The United States Attorney may not dismiss an indictment, information, or complaint unless and until the Tax Division approves the dismissal. There are two exceptions to this rule: 1) the grand jury returns a superseding indictment; or 2) the defendant has died. In all other cases, an Assistant United States Attorney must submit to the Tax Division a written request for dismissal which outlines the reasons for the request and indicates that the United States Attorney concurs with the request.",
+        "[updated September 2007] [cited in JM 6-2.000 ; 6-4.243 ]"
+      ],
+      "parent_section_heading": "6-4.246 - Request to Dismiss Prosecution",
+      "source_update_notes": [
+        "[updated September 2007]"
+      ]
+    },
+    {
+      "heading": "6-4.247 - United States Attorney's Office's Protest of Declination",
+      "section_id": "6-4.247",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "If a United States Attorney’s Office disagrees with the Tax Division's decision to decline prosecution of a matter arising out of a grand jury investigation, the United States Attorney’s Office may submit a written request for reconsideration explaining why prosecution is warranted.",
+        "[updated February 2018]"
+      ],
+      "parent_section_heading": "6-4.247 - United States Attorney's Office's Protest of Declination",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    },
+    {
+      "heading": "6-4.248 - Status Reports",
+      "section_id": "6-4.248",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "After the Tax Division refers a criminal tax case to the United States Attorney’s Office, the United States Attorney’s Office should keep the Division apprised of all developments through periodic case status reports.  As the case progresses, the Tax Division requires the following information:",
+        "1. A copy of the indictment returned (or no billed), or the information filed that reflects the date of the return (or no bill) or filing;\n2. The date of arraignment and kind of plea;\n3. The date of trial;\n4. The verdict and date verdict returned;\n5. The date and terms of sentence;\n6. The date of appeal and appellate decision; and\n7. copy of any press release.",
+        "It is important for the United States Attorney’s Office to provide the Tax Division with timely and regular updates regarding significant developments in pending cases. The Tax Division's files must reflect the true case status so that, upon completion of the criminal case, the Division can close the criminal case in a timely manner and return it to the IRS.",
+        "[updated February 2018]"
+      ],
+      "parent_section_heading": "6-4.248 - Status Reports",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    },
+    {
+      "heading": "6-4.249 - Return of Reports and Exhibits",
+      "section_id": "6-4.249",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "After obtaining both a final judgment from the trial court and a final appellate decision, the United States Attorney’s Office should take the following actions:",
+        "1. Retain grand jury materials under secure conditions, in accordance with the requirements of Federal Rule of Criminal Procedure 6(e) for maintaining the secrecy of grand jury material;\n2. Return all exhibits and other materials that the Government obtained from witnesses; and\n3. Return to the SAC, by certified mail, return receipt requested, all non-grand jury reports, exhibits, and other materials that the IRS furnished for use in the investigation or trial.",
+        "[updated February 2018]"
+      ],
+      "parent_section_heading": "6-4.249 - Return of Reports and Exhibits",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    },
+    {
+      "heading": "6-4.270 - Criminal Division Responsibility",
+      "section_id": "6-4.270",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "The Criminal Division of the Department of Justice is responsible for prosecuting persons who have committed the following tax-related offenses:",
+        "- liquor tax\n- narcotics\n- stamp tax\n- firearms\n- wagering\n- coin-operated gambling and amusement machines\n- malfeasance offenses that IRS personnel have committed\n- forcible rescue of seized property\n- corrupt or forcible interference with an officer or employee acting under the internal revenue laws (but not omnibus clause)\n- counterfeiting, mutilation, removal, or misuse of stamps",
+        "See 28 C.F.R. §§ 0.55, 0.70.",
+        "[updated February 2018]"
+      ],
+      "parent_section_heading": "6-4.270 - Criminal Division Responsibility",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    },
+    {
+      "heading": "6-4.310 - Major Count Policy in Plea Agreements",
+      "section_id": "6-4.310",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "Disposition of tax cases through pleas . The Government disposes of an overwhelming percentage of all criminal tax cases by entry of a plea of guilty. The Tax Division authorizes the United States Attorney’s Office to accept a plea of guilty to the major count(s) of the indictment or information, without first obtaining Tax Division approval. The United States Attorney’s Office also may seek a plea to more than the major count(s) if it thinks the Government should accept such a plea. In most cases, the Tax Division identifies the major count(s) that have been authorized for prosecution in the Tax Division's prosecution memorandum or in its case transmittal letter.",
+        "Major Count Designations . When it designates the major count, the Tax Division primarily considers the following:",
+        "1. Felony counts have priority over misdemeanor counts.\n2. Tax evasion counts (26 U.S.C. § 7201) have priority over all other substantive tax counts.\n3. The count charged in the indictment or information that carries the longest prison sentence is the major count.\n4. As between counts under the same statute, the count involving the greatest financial detriment to the United States (i.e., the greatest additional tax due and owing) is the major count.\n5. As between counts, if the financial detriment does not differ significantly, the relative flagrancy of the offense is determinative.",
+        "The United States Attorney’s Office may request the Tax Division to consider other factors not included above.",
+        "Other Factors in Designating Major Count . The Tax Division may need to designate more than a single count as a major count when the computed guideline sentencing range exceeds the maximum sentence that the court can impose under a single count. If the Government charges both tax and non-tax counts, the Tax Division's selection of which tax count to designate as the major count may not have any effect on the applicable guideline range. This lack of effect occurs when the offense level of the group or groups of non-tax offenses is nine (9) or more levels higher than the offense level of the group containing the tax charges. See U.S.S.G. §§ 3D1.2 and 3D1.4. In such a case, if its designation will not affect the applicable guideline range, the Tax Division may designate a less serious tax offense in the group as the major count.",
+        "If all of the tax charges are not part of the same course of conduct or common scheme or plan, the Department's plea policy for Sentencing Guidelines cases may require that the Tax Division either designate one count from each group of unrelated counts as major counts or designate one count from one of the groups of unrelated counts as the major count and have the prosecutor obtain a stipulation from the defendant establishing the commission of the offenses in the other group. See U.S.S.G. § 1B1.2(c). The Tax Division engages in this process to determine the combined offense level for the case under U.S.S.G. § 3D1.4.",
+        "No Reduction from Felony to Misdemeanor . When the major count of a tax indictment charges a felony offense, the United States Attorney’s Office may not accept a plea to a lesser-included offense nor substitute a misdemeanor offense for the felony offense charged. Absent unusual circumstances, the Tax Division will not approve the reduction of a charge from a felony to a misdemeanor merely to secure a plea.",
+        "Post-Plea Dismissal of Remaining Counts . After the court accepts a defendant's guilty plea to one or more major counts and imposes a sentence, the United States Attorney’s Office may move to dismiss the remaining counts of the indictment or information.",
+        "Pleas Taken in Advance of Indictment or Information . A defendant who has not yet been charged sometimes indicates an intent to enter a guilty plea to the major count(s). If this occurs, the United States Attorney’s Office, when presenting the factual basis for the prosecution, in compliance with Federal Rule of Criminal Procedure 11, must include the full extent of the defendant's tax violations on all of the counts in order to demonstrate the defendant's actual criminal intent. In most cases, all of the tax charges are related. Consequently, even if the defendant pleads to only a single count, the court should take into account the tax loss from all of the years when it determines the tax loss for the offense to which the defendant pleads.",
+        "[updated June 2020] [cited in JM 6-2.000 ]"
+      ],
+      "parent_section_heading": "6-4.310 - Major Count Policy in Plea Agreements",
+      "source_update_notes": [
+        "[updated June 2020]"
+      ]
+    },
+    {
+      "heading": "6-4.320 - Nolo Contendere Pleas",
+      "section_id": "6-4.320",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "Under Department of Justice policy, all government attorneys should oppose the acceptance of nolo contendere pleas unless the United States Attorney and the appropriate Assistant Attorney General conclude that the circumstances of the case are so unusual that acceptance of such a plea would be in the public interest. In cases involving tax charges, the United States Attorney’s Office may not consent to a plea of \"nolo contendere\" except in the most unusual circumstances and only after the Assistant Attorney General, Tax Division, has approved a written request. See JM 9-16.010 and 9-27.500 . The United States Attorney’s Office also should oppose dismissal of any charges to which the defendant does not plead nolo contendere. See JM 9-27.530 .",
+        "[updated February 2018] [cited in JM 6-2.000 ]"
+      ],
+      "parent_section_heading": "6-4.320 - Nolo Contendere Pleas",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    },
+    {
+      "heading": "6-4.330 - Alford Pleas",
+      "section_id": "6-4.330",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "The United States Attorney’s Office may not consent to a so-called Alford plea except in the most unusual circumstances and only after the Assistant Attorney General, Tax Division, or a higher Departmental official, has approved a written request. S ee JM 9-16.015 and 9-27.440 .",
+        "Furthermore, if a defendant tenders an Alford plea to fewer than all of the charges and the court accepts it over the Government's objection, the United States Attorney’s Office must proceed to trial on all of the remaining counts that are not barred on double jeopardy grounds, unless the Assistant Attorney General, Tax Division, approves dismissal of the remaining charges.",
+        "[updated February 2018] [cited in JM 6-2.000 ]"
+      ],
+      "parent_section_heading": "6-4.330 - Alford Pleas",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    },
+    {
+      "heading": "6-4.340 - Sentencing",
+      "section_id": "6-4.340",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "Rule 32(i)(4)(A)(iii) of the Federal Rules of Criminal Procedure permits the Government to make a statement to the court at the time of sentencing. The United States Attorney’s Office should make a full statement of the facts, including the amount of tax that the defendant evaded for all relevant conduct, how the defendant perpetrated and concealed the fraud, the defendant's past criminal record, and all other information that the court may consider important in imposing an appropriate sentence.",
+        "As stated in the United States Sentencing Guidelines, see U.S.S.G. § 2T1.1, intro. comment, “because of the limited number of criminal tax prosecutions relative to the estimated incidence of such violations, deterring others from violating the tax laws is a primary consideration underlying [the] guidelines.” Because of the exceptional importance of general deterrence in criminal tax prosecutions, and because a sentence commensurate with the gravity of the offense acts as a deterrent to would-be violators, a sentencing recommendation advocating for a term in prison is almost always warranted in a criminal tax case. A court’s order of probation and a defendant’s payment of civil tax liability rarely constitutes a satisfactory disposition of a criminal tax case, especially because the IRS and the Tax Division considered the sentencing factors under 18 U.S.C. § 3553(a) in determining that the case warranted criminal prosecution.",
+        "Notwithstanding the foregoing, the United States Attorney may agree to a sentence of probation (preferably with alternative conditions of confinement) when: (1) the defendant pleads guilty; (2) the sentencing guidelines range is 0-6 months (and the defendant has a Criminal History Category of I); and (3) the United States Attorney personally signs and approves a written memorandum that identifies those unusual and exceptional circumstances that support the appropriateness of agreeing to probation. Examples of exceptional circumstances include the need to secure cooperation against a more culpable party or  serious, post-indictment degradation in the evidence available for trial (such as the death of a witness or the loss or suppression of evidence). The United States Attorney’s Office must keep this memorandum in the case file and must forward a copy to the Tax Division when closing the case.",
+        "[updated February 2018]"
+      ],
+      "parent_section_heading": "6-4.340 - Sentencing",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    },
+    {
+      "heading": "6-4.350 - Costs of Prosecution",
+      "section_id": "6-4.350",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "Congress has provided that, after a jury or court convicts a defendant of any of the principal substantive criminal tax offenses (e.g., 26 U.S.C. §§ 7201, 7203, 7206(1) and (2)), the court must order the defendant to pay the Government's costs of prosecution. Thus, the United States Attorney’s Office should seek recovery of the costs of prosecution in criminal tax cases.",
+        "[updated February 2018]"
+      ],
+      "parent_section_heading": "6-4.350 - Costs of Prosecution",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    },
+    {
+      "heading": "6-4.360 - Compromise of Criminal Liability/Civil Settlement",
+      "section_id": "6-4.360",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "While statutory authority under 26 U.S.C. § 7122(a) does exist for the Attorney General, after referral of a case to the Department, to enter into agreements to compromise criminal tax cases without prosecution, as a matter of longstanding policy, such authority is very rarely exercised. If, consistent with the Principles of Federal Prosecution, it is concluded that there is a reasonable probability of conviction and that prosecution would advance the administration of the internal revenue laws, any decision to forgo prosecution on the ground that the taxpayer is willing to pay a fixed sum to the United States, would be susceptible to the attack that a taxpayer who is able to pay whatever amount of money the government demanded had been given preferential treatment.",
+        "Consequently, proposed criminal tax cases are reviewed without any consideration being given to the matter of civil liability or the collection of taxes, penalties, and interest. In short, proposed criminal tax cases are examined with the view to determining whether a violation has occurred, to the exclusion of any consideration of civil liability.",
+        "Absent extraordinary circumstances, such as permanent loss of tax revenues unless immediate protective action is taken, settlement of the civil liability is postponed until after sentence has been imposed in the criminal case, except when the court chooses to defer sentencing pending the outcome of such settlement. In this event, the IRS should be notified so that it can begin civil negotiations with the defendant.",
+        "However, the Tax Division strongly encourages, but does not require, that a plea agreement include certain civil admissions by the defendant, including: (1) admission of either receipt of enumerated amounts of unreported income or claimed enumerated amounts of illegal deductions or improper credits for years set forth in the plea agreement; (2) a stipulation that defendant is liable for the fraud penalty imposed by the Internal Revenue Code (26 U.S.C. § 6663) on the understatements of liability for the years involved; and (3) an agreement by the defendant to file, prior to sentencing, complete and correct initial or amended personal returns for the years subject to the above admissions and, if requested, to provide the IRS with information regarding the years covered by the returns and to pay, at sentencing, all additional taxes, penalties and interest which are due and owing; and (4) an agreement by the defendant not to file any claims for refund of taxes, penalties, or interest for amounts attributable to the returns filed incident to the plea.",
+        "[updated February 2018] [cited in JM 6-6.200 ]"
+      ],
+      "parent_section_heading": "6-4.360 - Compromise of Criminal Liability/Civil Settlement",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    },
+    {
+      "heading": "6-4.370 - Restitution",
+      "section_id": "6-4.370",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "Section 209 of the Mandatory Victims Restitution Act mandates that when negotiating plea agreements, prosecutors must give consideration “to seeking that the defendant provide full restitution to all victims of all charges contained in the indictment or information, without regard to the counts to which the defendant actually plead[s].” Pub. L. No. 104-132 § 209; 18 U.S.C. § 3551 note; see also Attorney General Guidelines for Victim and Witness Assistance ; Principles of Federal Prosecution, JM §§ 9-16.320. To assist prosecutors with this statutory and Department requirement, standard language for the restitution portion of plea agreements in tax cases is included in the Criminal Tax Manual, Chapter 44.09 .",
+        "A United States Attorney’s Office should direct any questions about restitution in criminal tax cases to the Criminal Appeals and Tax Enforcement Policy Section (CATEPS) of the Tax Division.",
+        "[updated November 2022]"
+      ],
+      "parent_section_heading": "6-4.370 - Restitution",
+      "source_update_notes": [
+        "[updated November 2022]"
+      ]
+    },
+    {
+      "heading": "6-4.400 - Parallel Proceedings",
+      "section_id": "6-4.400",
+      "source_url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures",
+      "blocks": [
+        "Consistent with the Department's policies for coordinating criminal, civil, and administrative actions, the Tax Division uses all available judicial remedies and procedures to enforce the tax laws. These actions include criminal prosecutions, civil injunction actions, summons enforcement actions, collection actions, and the defense of civil refund suits. The Government may take these actions simultaneously or sequentially.",
+        "[updated February 2018]"
+      ],
+      "parent_section_heading": "6-4.400 - Parallel Proceedings",
+      "source_update_notes": [
+        "[updated February 2018]"
+      ]
+    }
+  ],
+  "outgoing_references": [
+    {
+      "text": "6-4.010",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.010"
+    },
+    {
+      "text": "6-4.011",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.011"
+    },
+    {
+      "text": "6-4.110",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.110"
+    },
+    {
+      "text": "6-4.120",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.120"
+    },
+    {
+      "text": "6-4.121",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.121"
+    },
+    {
+      "text": "6-4.122",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.122"
+    },
+    {
+      "text": "6-4.123",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.123"
+    },
+    {
+      "text": "6-4.125",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.125"
+    },
+    {
+      "text": "6-4.126",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.126"
+    },
+    {
+      "text": "6-4.130",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.130"
+    },
+    {
+      "text": "6-4.200",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.200"
+    },
+    {
+      "text": "6-4.209",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.209"
+    },
+    {
+      "text": "6-4.210",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.210"
+    },
+    {
+      "text": "6-4.211",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.211"
+    },
+    {
+      "text": "6-4.212",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.212"
+    },
+    {
+      "text": "6-4.213",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.213"
+    },
+    {
+      "text": "6-4.214",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.214"
+    },
+    {
+      "text": "6-4.218",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.218"
+    },
+    {
+      "text": "6-4.219",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.219"
+    },
+    {
+      "text": "6-4.240",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.240"
+    },
+    {
+      "text": "6-4.242",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.242"
+    },
+    {
+      "text": "6-4.243",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.243"
+    },
+    {
+      "text": "6-4.244",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.244"
+    },
+    {
+      "text": "6-4.245",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.245"
+    },
+    {
+      "text": "6-4.246",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.246"
+    },
+    {
+      "text": "6-4.247",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.247"
+    },
+    {
+      "text": "6-4.248",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.248"
+    },
+    {
+      "text": "6-4.249",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.249"
+    },
+    {
+      "text": "6-4.270",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.270"
+    },
+    {
+      "text": "6-4.310",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.310"
+    },
+    {
+      "text": "6-4.320",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.320"
+    },
+    {
+      "text": "6-4.330",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.330"
+    },
+    {
+      "text": "6-4.340",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.340"
+    },
+    {
+      "text": "6-4.350",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.350"
+    },
+    {
+      "text": "6-4.360",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.360"
+    },
+    {
+      "text": "6-4.370",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.370"
+    },
+    {
+      "text": "6-4.400",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.400"
+    },
+    {
+      "text": "JM 6-4.200",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.200"
+    },
+    {
+      "text": "here",
+      "url": "http://taxnet/Criminal/CriminalMap.aspx"
+    },
+    {
+      "text": "Criminal Tax Manual 1.13",
+      "url": "https://www.justice.gov/tax/foia-library"
+    },
+    {
+      "text": "JM 6-4.211",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.211#6-4.211"
+    },
+    {
+      "text": "FOIA Library web page",
+      "url": "https://www.justice.gov/tax/foia-library"
+    },
+    {
+      "text": "JM 6-4.243",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.243"
+    },
+    {
+      "text": "JM 6-4.310",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.310"
+    },
+    {
+      "text": "JM 6-2.000",
+      "url": "https://www.justice.gov/jm/jm-6-2000-prior-approvals"
+    },
+    {
+      "text": "JM 6-4.242",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.242"
+    },
+    {
+      "text": "Tax Division Directive No. 86-59",
+      "url": "https://www.justice.gov/sites/default/files/tax/legacy/2014/08/05/CTM%20Chapter%203.pdf"
+    },
+    {
+      "text": "Criminal Tax Manual, Chapter 3",
+      "url": "https://www.justice.gov/tax/foia-library"
+    },
+    {
+      "text": "JM 6-4.243",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.243"
+    },
+    {
+      "text": "JM 6-4.212",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.212#6-4.212"
+    },
+    {
+      "text": "JM 6-4.211(B)",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.211"
+    },
+    {
+      "text": "JM 6-2.000",
+      "url": "https://www.justice.gov/jm/jm-6-2000-prior-approvals"
+    },
+    {
+      "text": "6-4.212",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.212#6-4.212"
+    },
+    {
+      "text": "JM 6-4.200",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.200"
+    },
+    {
+      "text": "JM 6-4.242",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.242"
+    },
+    {
+      "text": "IRM 9.5.14.12.2(3)",
+      "url": "https://www.irs.gov/irm/part9/irm_09-005-014#idm139781951081184"
+    },
+    {
+      "text": "JM 6-4.242",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.242"
+    },
+    {
+      "text": "JM 6-4.242",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.242#6-4.242"
+    },
+    {
+      "text": "Criminal Tax Manual, Chapter 3",
+      "url": "https://www.justice.gov/tax/foia-library"
+    },
+    {
+      "text": "JM 6-1.110",
+      "url": "https://www.justice.gov/jm/jm-6-1000-policy#6-1.110#6-1.110"
+    },
+    {
+      "text": "6-2.000",
+      "url": "https://www.justice.gov/jm/jm-6-2000-prior-approvals"
+    },
+    {
+      "text": "6-4.010",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.010#6-4.010"
+    },
+    {
+      "text": "6-4.125",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.125#6-4.125"
+    },
+    {
+      "text": "6-4.210",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.210#6-4.210"
+    },
+    {
+      "text": "Memorandum dated September 18, 2012",
+      "url": "https://www.justice.gov/sites/default/files/tax/legacy/2012/09/18/Indictments_IdentityFraud.pdf"
+    },
+    {
+      "text": "Criminal Tax Manual, Chapter 3",
+      "url": "https://www.justice.gov/tax/foia-library"
+    },
+    {
+      "text": "JM 9-43.100",
+      "url": "https://www.justice.gov/jm/jm-9-43000-mail-fraud-and-wire-fraud#9-43.100"
+    },
+    {
+      "text": "JM 9-110.101",
+      "url": "https://www.justice.gov/jm/jm-9-110000-organized-crime-and-racketeering#9-110.101"
+    },
+    {
+      "text": "JM 9-105.300",
+      "url": "https://www.justice.gov/jm/jm-9-105000-money-laundering#9-105.300"
+    },
+    {
+      "text": "JM 6-2.000",
+      "url": "https://www.justice.gov/jm/jm-6-2000-prior-approvals"
+    },
+    {
+      "text": "JM 9-27.220",
+      "url": "https://www.justice.gov/jm/jm-9-27000-principles-federal-prosecution#9-27.220"
+    },
+    {
+      "text": "JM 6-4.010",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.010"
+    },
+    {
+      "text": "JM 6-2.000",
+      "url": "https://www.justice.gov/jm/jm-6-2000-prior-approvals"
+    },
+    {
+      "text": "6-4.123",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.123#6-4.123"
+    },
+    {
+      "text": "JM 6-4.244",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.244"
+    },
+    {
+      "text": "JM 6-4.122",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.122"
+    },
+    {
+      "text": "6-4.123",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.123"
+    },
+    {
+      "text": "JM 6-4.243",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.243"
+    },
+    {
+      "text": "JM 6-4.213",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.213#6-4.213"
+    },
+    {
+      "text": "Criminal Tax Manual, Chapter 3",
+      "url": "https://www.justice.gov/tax/foia-library"
+    },
+    {
+      "text": "JM 6-2.000",
+      "url": "https://www.justice.gov/jm/jm-6-2000-prior-approvals"
+    },
+    {
+      "text": "JM 6-4.244",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.244"
+    },
+    {
+      "text": "JM 6-4.244",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.244#6-4.244"
+    },
+    {
+      "text": "JM 6-4.125",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.125"
+    },
+    {
+      "text": "JM 6-2.000",
+      "url": "https://www.justice.gov/jm/jm-6-2000-prior-approvals"
+    },
+    {
+      "text": "6-4.122",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.122#6-4.122"
+    },
+    {
+      "text": "6-4.125",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.125#6-4.125"
+    },
+    {
+      "text": "JM 6-4.246",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.246"
+    },
+    {
+      "text": "JM 6-4.110",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.110#6-4.110"
+    },
+    {
+      "text": "6-4.122",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.122#6-4.122"
+    },
+    {
+      "text": "JM 6-4.245",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.245"
+    },
+    {
+      "text": "JM 6-4.219",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.219"
+    },
+    {
+      "text": "JM 6-4.212",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.212#6-4.212"
+    },
+    {
+      "text": "6-4.219",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.219#6-4.219"
+    },
+    {
+      "text": "JM 6-2.000",
+      "url": "https://www.justice.gov/jm/jm-6-2000-prior-approvals"
+    },
+    {
+      "text": "6-4.244",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.244#6-4.244"
+    },
+    {
+      "text": "9-27.640",
+      "url": "https://www.justice.gov/jm/jm-9-27000-principles-federal-prosecution#9-27.640#9-27.640"
+    },
+    {
+      "text": "JM 6-2.000",
+      "url": "https://www.justice.gov/jm/jm-6-2000-prior-approvals"
+    },
+    {
+      "text": "6-4.243",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.243#6-4.243"
+    },
+    {
+      "text": "JM 6-2.000",
+      "url": "https://www.justice.gov/jm/jm-6-2000-prior-approvals"
+    },
+    {
+      "text": "JM 9-16.010",
+      "url": "https://www.justice.gov/jm/jm-9-16000-pleas-federal-rule-criminal-procedure-11#9-16.010"
+    },
+    {
+      "text": "9-27.500",
+      "url": "https://www.justice.gov/jm/jm-9-27000-principles-federal-prosecution#9-27.500"
+    },
+    {
+      "text": "JM 9-27.530",
+      "url": "https://www.justice.gov/jm/jm-9-27000-principles-federal-prosecution#9-27.530"
+    },
+    {
+      "text": "JM 6-2.000",
+      "url": "https://www.justice.gov/jm/jm-6-2000-prior-approvals"
+    },
+    {
+      "text": "JM 9-16.015",
+      "url": "https://www.justice.gov/jm/jm-9-16000-pleas-federal-rule-criminal-procedure-11#9-16.015"
+    },
+    {
+      "text": "9-27.440",
+      "url": "https://www.justice.gov/jm/jm-9-27000-principles-federal-prosecution#9-27.440"
+    },
+    {
+      "text": "JM 6-2.000",
+      "url": "https://www.justice.gov/jm/jm-6-2000-prior-approvals"
+    },
+    {
+      "text": "JM 6-6.200",
+      "url": "https://www.justice.gov/jm/jm-6-6000-compromises-and-concessions#6-6.200#6-6.200"
+    },
+    {
+      "text": "Attorney General Guidelines for Victim and Witness Assistance",
+      "url": "https://www.justice.gov/media/1254671/dl?inline"
+    },
+    {
+      "text": "Chapter 44.09",
+      "url": "https://www.justice.gov/tax/foia-library"
+    }
+  ],
+  "text": "6-4.000 - Criminal Tax Case Procedures\n\n6-4.010\tFederal Criminal Tax Enforcement\n6-4.011\tCriminal Tax Manual and Other Tax Division Publications\n6-4.110\tIRS Administrative Investigations\n6-4.120\tGrand Jury Investigations—Generally\n6-4.121\tIRS Requests to Authorize Grand Jury Investigations\n6-4.122\tUnited States Attorney's Grand Jury Investigations and Prosecutions\n6-4.123\tJoint United States Attorney—IRS Request to Expand Tax Grand Jury Investigation\n6-4.125\tIRS Transmittal of United States Attorney's Recommendation, Special Agent's and Criminal Tax Counsel's Reports, and Exhibits from Grand Jury Investigation\n6-4.126\tRestriction on Disclosure of Grand Jury Matters to IRS for Civil Use\n6-4.130\tSearch Warrants\n6-4.200\tTax Division Jurisdiction and Procedures\n6-4.209\tStolen Identity Refund Fraud Charges\n6-4.210\tTax-Related Mail, Wire, or Bank Fraud, RICO, or Money Laundering Charges\n6-4.211\tStandards of Review\n6-4.212\tCategories of Matters Reviewed\n6-4.213\tReview of Direct Referrals\n6-4.214\tConferences\n6-4.218\tTax Division Authorizations and Declinations\n6-4.219\tAssistance of Criminal Enforcement Section Personnel\n6-4.240\tUnited States Attorneys' Offices' Responsibilities\n6-4.242\tRecommendation Following a Grand Jury Investigation\n6-4.243\tReview of Direct Referral Matters\n6-4.244\tReview of Non-complex Matters\n6-4.245\tRequest to Decline Prosecution\n6-4.246\tRequest to Dismiss Prosecution\n6-4.247\tUnited States Attorney's Office's Protest of Declination\n6-4.248\tStatus Reports\n6-4.249\tReturn of Reports and Exhibits\n6-4.270\tCriminal Division Responsibility\n6-4.310\tMajor Count Policy in Plea Agreements\n6-4.320\tNolo Contendere Pleas\n6-4.330\tAlford Pleas\n6-4.340\tSentencing\n6-4.350\tCosts of Prosecution\n6-4.360\tCompromise of Criminal Liability/Civil Settlement\n6-4.370\tRestitution\n6-4.400\tParallel Proceedings\n\n6-4.010 - Federal Criminal Tax Enforcement\n\nThe Government helps to preserve the integrity of this Nation's self-assessment tax system through vigorous and uniform criminal enforcement of the internal revenue laws. Criminal prosecutions punish tax law violators and deter other persons who would violate those laws. To achieve maximum deterrence, the Government must pursue broad, balanced, and uniform criminal tax enforcement. Uniformity in tax cases is necessary because tax enforcement potentially affects more individuals than any other area of criminal enforcement. Broad and balanced enforcement is essential to effectively deter persons of varying economic and vocational status, violators in different geographic areas, and different types of tax law violations.\n\nTo achieve uniform, broad, and balanced criminal tax enforcement, the Attorney General has authorized the Tax Division to oversee all federal criminal tax enforcement and to authorize or decline investigations and prosecutions in tax matters. See JM 6-4.200 . For a map reflecting the geographical assignments of the Tax Division Criminal Enforcement Sections, see here . For contact information, including mailing addresses and telephone and fax numbers, see Criminal Tax Manual 1.13 .\n\n[updated June 2020] [cited in JM 6-4.211 ]\n\n6-4.011 - Criminal Tax Manual and Other Tax Division Publications\n\nThe Tax Division's Criminal Tax Manual (2012) contains comprehensive discussions of statutes, methods of proof, various specialized areas, and policies and procedures pertaining to criminal tax prosecutions. The Manual also contains indictment and information forms and jury instructions. All prosecutors involved in federal criminal tax cases should consult the Manual for guidance on handling criminal tax cases. The Criminal Tax Manual may be accessed from the Tax Division's FOIA Library web page . The Tax Division also compiles other resources useful in criminal tax prosecutions. Should those resources conflict with this Title of the JM, this Title controls.\n\n[updated June 2020]\n\n6-4.110 - IRS Administrative Investigations\n\nThe special agents of IRS Criminal Investigation (CI) conduct the administrative investigations into allegations of criminal violations arising under the internal revenue laws and related provisions of Title 18, U.S.C. (e.g.,18 U.S.C. §§ 286, 287, 371, 1341).   CI generally initiates investigations as a result of one of the following:\n\n- Fraud referrals from other divisions within the IRS;\n- Information provided by other government entities;\n- Information provided by private parties; or/and\n- Matters or projects developed within CI.\n\nCI approves for investigation matters that it finds to have criminal fraud prosecution potential or that it deems to warrant further inquiry.  Special agents pursue those matters to the extent available resources permit.\n\nSpecial agents conduct joint investigations in cooperation with representatives of IRS operating divisions.  Special agents usually investigate matters jointly with revenue agents when taxpayers have filed false returns or have willfully failed to file tax returns.  Joint investigations with revenue officers usually evolve from a willful failure to pay tax.\n\nAfter an administrative investigation is completed, the special agent must prepare a special agent's report (SAR), together with exhibits, in order to recommend that the Government prosecute the matter. The SAR contains a detailed account of the investigation and the special agent's recommendations, and is reviewed by both the special agent's supervisors and the Chief Counsel, Criminal Tax Division (CT Counsel). CT Counsel then prepares a Criminal Enforcement Memorandum (CEM) that discusses the nature of the crime(s) for which the agent recommends prosecution, the evidence relied upon to prove the crime(s), technical or legal issues, anticipated difficulties in prosecution, and the special agent's specific recommendation. Thereafter, if CI concludes that the Government should prosecute the matter, the CI Special Agent-in-Charge (SAC) refers the matter to the Tax Division or, in some cases, the United States Attorney’s Office. See JM 6-4.243 . When the IRS directly refers a matter to the United States Attorney’s Office, it simultaneously forwards a copy of the transmittal letter to the Tax Division.\n\nDuring an administrative investigation of a criminal tax case, the IRS may refer the case directly and simultaneously to both the United States Attorney’s Office and the Tax Division for an expedited guilty plea, if only legal-source income is involved (i.e., neither narcotics nor organized crime), and the taxpayer's counsel states that the taxpayer wishes to enter such a guilty plea. The plea must be consistent with the Tax Division's major count policy. See JM 6-4.310 .\n\nWhen the IRS refers a criminal matter to the Department of Justice, it may share returns or return information with the Department of Justice ( see 26 U.S.C. § 6103(h)(2)). Once a criminal referral is made, the IRS, including CI, may not issue or commence an action to enforce an administrative summons with respect to the taxpayer for the same tax and the same taxable period. See 26 U.S.C. § 7602(d).\n\nWhen the Tax Division declines a matter that the IRS referred to it for prosecution, the IRS can take whatever administrative action it thinks is appropriate under the circumstances, including further investigation by CI.  Should CI choose to investigate the declined matter further, its agents can use IRS summonses when conducting that investigation.  26 U.S.C. § 7602(d).  The IRS may resubmit the matter to the Tax Division as a new referral.\n\n[updated June 2020]\n\n6-4.120 - Grand Jury Investigations—Generally\n\nAlthough a federal grand jury is empowered to investigate both tax and non-tax violations of federal criminal laws, the Tax Division must first approve and authorize the United States Attorney's Office’s use of a grand jury to investigate criminal tax violations ( see 28 C.F.R. § 0.70). The Tax Division has delegated to the United States Attorneys’ Offices, however, the authority to approve grand jury investigations of certain false and fictitious claims for tax refunds in violation of 18 U.S.C. § 286 and 18 U.S.C. § 287 (other than those investigations involving a professional tax return preparer).\n\n[updated June 2020] [cited in JM 6-2.000 ]\n\n6-4.121 - IRS Requests to Authorize Grand Jury Investigations\n\nIn addition to using administrative process to secure evidence in an investigation, CI also may request that the Tax Division authorize a grand jury investigation when CI either cannot complete its investigation or otherwise determines that it cannot feasibly gather evidence through the administrative process. The IRS's request to authorize a grand jury investigation constitutes a referral of the matter to the Department of Justice. Once a criminal referral is made, the IRS, including CI, may not issue or commence an action to enforce an administrative summons with respect to the taxpayer for the same tax and the same taxable period. See 26 U.S.C. § 7602(d).\n\n[updated February 2018]\n\n6-4.122 - United States Attorney's Grand Jury Investigations and Prosecutions\n\n1. Tax Division Referrals for Prosecution. The Tax Division authorizes the United States Attorneys’ Offices to conduct grand jury investigations into matters arising under the internal revenue laws to the extent necessary to perfect those tax charges that the Tax Division refers for possible prosecution.\n2. Tax Division Referrals for Grand Jury Investigation. The Tax Division authorizes the United States Attorneys’ Offices to conduct grand jury investigations into matters arising under the internal revenue laws to the extent necessary to 1) perfect the tax charges for which the Tax Division authorizes an investigation or 2) determine whether the Tax Division should authorize prosecution. See JM 6-4.242 .\n3. Expansion of Non-tax Grand Jury Investigation to Possible Federal Criminal Tax Violations. The Assistant Attorney General, Tax Division, has delegated limited authority to the United States Attorneys’ Offices to expand non-tax investigations in order to inquire into possible federal criminal tax violations, designate targets (subjects), determine the scope of the expanded investigation, and terminate such proceedings. Before a United States Attorney’s Office may file an information or seek the return of an indictment on matters arising under the internal revenue laws in an expanded investigation, however, the Tax Division must first authorize the specific tax charges. See Tax Division Directive No. 86-59 (October 1, 1986), available in Criminal Tax Manual, Chapter 3 .\n4. IRS Direct Referrals for Prosecution. In limited categories of cases, the Tax Division authorizes the IRS to refer certain matters arising under the internal revenue laws directly to the United States Attorney’s Office for prosecution. See JM 6-4.243 . In turn, the Tax Division authorizes the United States Attorney’s Office to conduct grand jury investigations into these matters, to the extent necessary to perfect the charges that the IRS has directly referred.\n\n[updated June 2020] [cited in JM 6-4.212 ]\n\n6-4.123 - Joint United States Attorney—IRS Request to Expand Tax Grand Jury Investigation\n\nThe United States Attorney’s Office may not, without Tax Division approval, expand grand jury investigations into matters arising under the internal revenue laws to include targets that the Tax Division did not previously authorize. The United States Attorney’s Office, together with the IRS, must submit a written request to obtain Tax Division approval. The request must establish the basis for the Tax Division to authorize expansion of the investigation. See JM 6-4.211(B) .\n\n[updated June 2020] [cited in JM 6-2.000 ; 6-4.212 ]\n\n6-4.125 - IRS Transmittal of United States Attorney's Recommendation, Special Agent's and Criminal Tax Counsel's Reports, and Exhibits from Grand Jury Investigation\n\nWhen a grand jury investigation is complete and the United States Attorney’s Office concludes that the Government has gathered sufficient evidence to proceed with prosecution, the United States Attorney’s Office should request that the special agent assigned to the matter prepare a SAR. After the SAR is completed, the special agent should request that CT Counsel review the SAR and prepare a CEM. Then, the SAC must forward the SAR, with copies of the relevant exhibits, and the CEM to the Tax Division for review and authorization. At the same time, the United States Attorney’s Office or the SAC must forward to the Tax Division the United States Attorney's Office’s written recommendation regarding prosecution of a target(s) for tax violations. See JM 6-4.200 . Whenever possible, the Tax Division will complete its review of the prosecution recommendation within thirty (30) days of receiving the transmittal letter, reports, and exhibits. See JM 6-4.242 .\n\nThe IRS also must transmit a recommendation against prosecution resulting from a grand jury investigation to the Tax Division for evaluation. Alternatively, the IRS must advise the Tax Division that it has no recommendation. See IRM 9.5.14.12.2(3) ; see also JM 6-4.242 . The Tax Division will complete its evaluation of the matter and authorize declination or other actions within thirty (30) days of receiving the recommendation.\n\n[updated June 2020] [cited in JM 6-4.242 ]\n\n6-4.126 - Restriction on Disclosure of Grand Jury Matters to IRS for Civil Use\n\nFederal Rule of Criminal Procedure 6(e)(3)(C)(i) prohibits the United States Attorney’s Office from disclosing \"matters occurring before the grand jury\" to the IRS for use in civil tax audit or administrative collection proceedings. See United States v. Baggot, 463 U.S. 476 (1983). The court may grant the Government's motion for disclosure of grand jury matters for use in certain civil proceedings, if the United States Attorney’s Office satisfies the exception requirements set forth in Rule 6(e)(3)(C)(i)(I), which require the Government to show that it will make the disclosure \"preliminarily to or in connection with a judicial proceeding....\" and that it has a \"particularized need\" for the requested materials. See United States v. John Doe, Inc. I , 481 U.S. 102, 108 (1987). Information that is not deemed to be \"matters occurring before the grand jury\" may be disclosed consistent with the requirements of 26 U.S.C. § 6103.\n\nThe United States Attorney’s Office must name all IRS personnel to whom grand jury material has been disclosed in a list provided to the district court that empaneled the grand jury whose material has been so disclosed. See Fed. R. Crim. P. 6(e)(3)(B).  Grand jury material is disclosed to IRS personnel under the following conditions:\n\n- Grand jury material remains under the aegis of the United States Attorney’s Office or Tax Division;\n- Disclosure of grand jury material may be made only to IRS personnel assisting the government attorney in the criminal investigation and only for the purpose of enforcing federal law;\n- All grand jury material, and any copies made thereof, must be returned to the United States Attorney’s Office or Tax Division at the conclusion of the grand jury investigation.\n\n[updated June 2020]\n\n6-4.130 - Search Warrants\n\nThe Assistant Attorney General, Tax Division, has delegated to the United States Attorney and other specified supervisory officials in United States Attorneys’ Offices the authority to approve search warrants in many matters arising under the internal revenue laws: a warrant directed at an office, structure, or premises of a target or subject of an investigation; a warrant directed to a provider of electronic communication services or remote computing services and relating to a subject or target of a criminal investigation; and a warrant directed to a disinterested third party owning a storage space business or similar business and relating to a subject or target of a criminal investigation. See Tax Division Directive No. 52 (2008), available at Criminal Tax Manual, Chapter 3 . The United States Attorney’s Office must, however, submit a written request and obtain the approval of the Tax Division for any search warrant where the target or subject is reasonably believed to be\n\n- an accountant,\n- a lawyer,\n- a physician,\n- a public official/political candidate,\n- a member of the clergy,\n- a news media representative,\n- a labor union official, or\n- an official of an organization exempt from tax under 26 U.S.C. § 501(c)(3)\n\nExcept as provided above, the United States Attorney’s Office must also submit a written request and obtain the approval of the Tax Division for any search warrant directed at an office, structure, or premises of a third party, i.e., a person who is not a target or subject of the investigation.\n\nAside from questions of strict legality, search warrants in tax investigations involve potential problems and issues intrinsic to tax cases.  The concept of seizing personal or business books and records as the evidence or instrumentality of a crime is not as direct or simple as the seizure of a contraband.  These documents usually contain much personal and confidential information and these very same documents, which, by their own nature, are not unusual, illegal, or dangerous, will be the evidence of or the instrumentality of the crime to be charged.  In addition to the controversial nature of such a seizure of documents, the requirement that the items to be seized must be named with specificity is more difficult to meet.  In addition to specifying the items to be seized and the place searched, the warrant must also specify a time frame.\n\n[updated June 2020]\n\n6-4.200 - Tax Division Jurisdiction and Procedures\n\nThe Assistant Attorney General, Tax Division, has responsibility for all criminal proceedings arising under the internal revenue laws, with the exception of proceedings that pertain to: misconduct of IRS personnel; taxes on liquor, narcotics, firearms, coin-operated gambling and amusement machines, and wagering; forcible rescue of seized property (26 U.S.C. § 7212(b)); corrupt or forcible interference with an officer or employee acting under the internal revenue laws (26 U.S.C. § 7212(a) (but not the \"omnibus clause\")); unauthorized disclosure of information (26 U.S.C. § 7213); and counterfeiting, mutilation, removal, or reuse of stamps (26 U.S.C. § 7208). See 28 C.F.R. § 0.70. The Tax Division must approve any and all criminal charges that a United States Attorney’s Office intends to bring against a defendant for conduct arising under the internal revenue laws, regardless of which criminal statute(s) the United States Attorney’s Office proposes to use in charging the defendant. See 28 C.F.R. § 0.70.\n\n[updated February 2018]\n\n[cited in JM 6-1.110 ; 6-2.000 ; 6-4.010 ; 6-4.125 ; 6-4.210 ]\n\n6-4.209 - Stolen Identity Refund Charges\n\nIn Stolen Identity Refund Fraud (\"SIRF\") cases, the Assistant Attorney General, Tax Division, has delegated to the United States Attorney’s Office the authority to (1) open tax-related grand jury investigations; (2) charge by criminal complaint persons engaged in SIRF crimes; and (3) seek and obtain seizure warrants for forfeiture of criminally derived proceeds arising from SIRF crimes, without prior approval from the Tax Division.  The IRS-CI may or may not participate in the SIRF investigation. All subsequent charging decisions by way of indictment, information, or superseding indictment/information must be authorized in advance by the Tax Division. Expedited review procedures between the United States Attorneys' Offices and the Tax Division are available for proposed indictments/informations arising from SIRF investigations. See Tax Division Directive No. 144 and Memorandum dated September 18, 2012 , from AAG Kathryn Keneally to All United States Attorneys re: Expedited and Parallel Review of Proposed Indictments Arising from Stolen Identity Refund Fraud, available at Criminal Tax Manual, Chapter 3 .\n\nSIRF cases involve a fraudulent claim (or attempted claim) for a tax refund wherein the fraudulent claim for refund (i.e. tax return) is in the name of a person whose personal identification information appears to have been stolen or unlawfully used to make the claim, and the claim is intended to benefit someone other than the person to whom the personal identification information belongs. SIRF cases also include the negotiation (or attempted negotiation), possession, or transfer of refund proceeds resulting from the above-defined scheme.\n\nFor purposes of illustration, SIRF crimes generally implicate the following criminal statutes: 18 U.S.C. § 286 (conspiracy as to false claims), 18 U.S.C. § 287 (false claims), 18 U.S.C. § 510 (Treasury check forgery), 18 U.S.C. § 641 (theft of public money), 18 U.S.C. § 1028 (identity theft), 18 U.S.C. § 1028A (aggravated identity theft), 18 U.S.C. § 1029 (access device fraud), 18 U.S.C. § 1341 (mail fraud), 18 U.S.C. § 1343 (wire fraud), 18 U.S.C. § 1708 (theft or receipt of stolen mail) and/or 18 U.S.C. § 1709 (mail theft by postal employee).\n\n[updated June 2020]\n\n6-4.210 - Tax-Related Mail, Wire, or Bank Fraud, RICO, or Money Laundering Charges\n\nA United States Attorney’s Office must obtain Tax Division approval before bringing mail, wire or bank fraud charges, either alone or as the predicate to RICO or money laundering charges, if the conduct arises under the internal revenue laws. Conduct arising under the internal revenue laws includes a defendant's submission of a document or information to the IRS. A United States Attorney also must obtain Tax Division approval to bring charges based on state tax violations if the case involves parallel federal tax violations.\n\n1. Mail, Wire or Bank Fraud Charges. The Tax Division may approve mail, wire or bank fraud charges in tax-related cases involving schemes to defraud the Government or other persons if there was a large fraud loss or a substantial pattern of conduct and there is a significant benefit to bringing the charges instead of or in addition to Title 26 violations. See generally JM 9-43.100 . Absent unusual circumstances, however, the Tax Division will not approve mail or wire fraud charges if a case involves only one person's tax liability or when all submissions to the IRS were truthful.\n\nExamples of situations where, with Tax Division approval, a United States Attorney’s Office may appropriately use mail, wire or bank fraud charges in a tax case include:\n\n1. when a target has filed multiple fraudulent returns seeking tax refunds, using fictitious names, or using the names of real taxpayers without their knowledge, appropriate charges may include mail fraud (18 U.S.C. § 1341) or wire fraud (18 U.S.C. §1343);\n2. when a target has promoted a fraudulent tax scheme, appropriate charges may include mail fraud (18 U.S.C. § 1341) or wire fraud (18 U.S.C. §1343);\n3. when a target has induced a financial institution to approve refund anticipation loans on the basis of the fraudulent information submitted to the IRS, appropriate charges may include bank fraud charges (18 U.S.C. § 1344).\n\nThe Government may derive significant benefits at different stages of the litigation by using mail, wire or bank fraud charges. First, at the charging stage, the charges may support the Government's effort to forfeit the proceeds of the fraud scheme or may enable the Government to describe the entire scheme in the indictment. Second, at trial, the charges may support the Government's presentation of all relevant evidence of the scheme or permit flexibility in the Government's choice of witnesses. And third, at sentencing, the charges may support the Government's efforts to obtain full restitution.\n\n1. Racketeering and Money Laundering Charges Based on Tax Offenses. The Tax Division will not authorize the use of mail, wire or bank fraud charges to convert routine tax prosecutions into RICO or money laundering cases, but will authorize prosecution of tax-related RICO and money laundering offenses when unusual circumstances warrant such a prosecution. A United States Attorney’s Office who wishes to bring a RICO charge (18 U.S.C. § 1962) in any criminal matter arising under the internal revenue laws must first obtain the authorization of the Tax Division and the Criminal Division's Violent Crime and Racketeering Section. See JM 9-110.101 . This requirement also applies to RICO cases where the predicate act is a state tax violation and there is a parallel federal violation. A United States Attorney’s Office who wishes to bring a money laundering charge (18 U.S.C. § 1956) based on conduct arising under the internal revenue laws, must first obtain the authorization of the Tax Division and, if necessary, the Criminal Division's Money Laundering, Narcotics and Forfeiture Section. See JM 9-105.300 .\n\n[updated January 2026] [cited in JM 6-2.000 ]\n\n6-4.211 - Standards of Review\n\n1. Prosecution. The Principles of Federal Prosecution set forth the standards that govern the Tax Division's review of a criminal tax matter to determine whether to authorize prosecution. See JM 9-27.220 .  In addition to those Principles, the Tax Division also considers factors such as uniformity, balanced and broad enforcement goals, and Department and IRS priorities and policies in criminal enforcement matters. See generally JM 6-4.010 .\n2. Grand Jury Investigation. When it reviews a criminal tax matter to decide whether it should authorize a grand jury investigation, the Tax Division considers whether articulable facts support a reasonable belief that a target or subject is committing or has committed a tax crime.\n\n[updated June 2020] [cited in JM 6-2.000 ; 6-4.123 ]\n\n6-4.212 - Categories of Matters Reviewed\n\n1. IRS Referrals. The Tax Division utilizes a complex/non-complex case designation procedure to expedite the review of administrative criminal tax matters that the IRS has referred while maintaining uniformity of prosecution standards. Complex Matters. The Tax Division designates as \"complex\" referrals that have the following characteristics: a) the IRS utilized an indirect method of proof in developing the case; b) the facts or legal issues are complicated; or c) the case contains technical and/or sensitive issues or tax or policy issues. A docket attorney from one of the three regional Criminal Enforcement Sections reviews each complex referral and prepares a prosecution memorandum (\"pros. memo\") that analyzes the evidence, highlights procedural and/or substantive problems with the case, and makes recommendations for further action. At least one senior Criminal Enforcement Section attorney reviews each pros. memo. The Tax Division then decides to authorize or decline prosecution. Non-complex Matters. Non-complex matters are referrals that are relatively straightforward and uncomplicated and that do not present technical tax or sensitive policy issues. Senior Criminal Enforcement Section attorneys review these referrals to ensure that they do not present issues that require in-depth review. The Tax Division transmits a non-complex matter to the appropriate United States Attorney’s Office within two weeks of receiving the referral from the IRS. In turn, the United States Attorney’s Office must consider the matter within 90 days. See JM 6-4.244 .\n2. United States Attorney Requests for Grand Jury Authorization. When a United States Attorney requests that the Tax Division authorize a grand jury investigation into a matter arising under the internal revenue laws, Criminal Enforcement Section personnel review the request and then approve or deny it in a timely manner. See JM 6-4.122 and 6-4.123 .\n\n[updated February 2018]\n\n6-4.213 - Review of Direct Referrals\n\nThe Tax Division monitors all matters that the IRS refers directly to the United States Attorneys’ Offices. See JM 6-4.243 . If the Tax Division determines that the IRS has improperly referred a matter to the United States Attorney’s Office, the Tax Division will inform the United States Attorney’s Office to forward the matter to the Tax Division for review.\n\n[updated February 2018] [cited in JM 6-4.213 ]\n\n6-4.214 - Conferences\n\nIf time and circumstances permit, the Tax Division generally grants a taxpayer's written request for a conference with the Division in Washington, D.C. If the taxpayer makes the request for a conference after the Tax Division has forwarded the matter to the United States Attorney’s Office, the Tax Division will deny the request and suggest that the taxpayer ask the United States Attorney’s Office for a conference. The United States Attorney’s Office has discretion to grant or deny a taxpayer's request for a conference. On rare occasions, the Tax Division may ask a United States Attorney’s Office to hold a conference and submit a written recommendation about whether the Division should change its decision regarding prosecution.\n\nDuring the conference, the Tax Division usually advises conferees of the proposed charges, the method of proof, and the income and tax computations that the IRS recommended. The Division also advises them that these may change. The taxpayer or the taxpayer's representative may present explanations or evidence for the Tax Division to consider in reaching a decision regarding prosecution. The conferees may not use the conference, however, as an opportunity to explore the Government's evidence.\n\nThe Government may use any statements made by the taxpayer at the conference not only to evaluate the matter, but also in any court proceeding, whether criminal or civil. See Fed. R. Evid. 801(d)(2). The Government does not, however, use in general court proceedings statements made at these conferences by attorneys for the taxpayer, i.e., vicarious admissions. The Government may also develop investigative leads from any information provided at the conference. The Tax Division permits plea negotiations during conferences in non-grand jury cases. A plea obtained in such a case must be consistent with the Tax Division's major count policy and the policies of the appropriate United States Attorney's Office. See Tax Division Directive No. 86-58 (May 14, 1986), supplemented by Memorandum dated October 1, 2013, available at Criminal Tax Manual, Chapter 3 .\n\n[updated June 2020\n\n6-4.218 - Tax Division Authorizations and Declinations\n\nThe final authority for the prosecution or declination of all criminal matters arising under the internal revenue laws rests with the Assistant Attorney General, Tax Division. 28 C.F.R. § 0.70.\n\n[updated September 2007] [cited in JM 6-2.000 ]\n\n6-4.219 - Assistance of Criminal Enforcement Section Personnel\n\nThe Tax Division will consider the following reasons in support of a United States Attorney's Office’s request for litigation assistance:\n\n1. Recusal of the United States Attorney and his/her office; and\n2. The United States Attorney's Office’s lack of sufficient resources, personnel or expertise. The Tax Division generally expects the United States Attorneys’ Offices to handle non-complex matters that they have accepted for prosecution. See JM 6-4.244 .\n\n[updated February 2018] [cited in JM 6-4.244 ]\n\n6-4.240 - United States Attorneys' Offices' Responsibilities\n\nThe United States Attorneys’ Offices are normally responsible for the investigation and prosecution of criminal tax matters that the Tax Division has authorized.\n\n[updated February 2018]\n\n6-4.242 - Recommendation Following a Grand Jury Investigation\n\nAt the conclusion of a tax or joint tax and non-tax grand jury investigation, the United States Attorney’s Office should submit to the Tax Division a written analysis of the investigation, along with a recommendation regarding whether the Government should bring charges or decline prosecution. If the United States Attorney’s Office is recommending that the Government should bring non-tax charges as well, the analysis must explain how the non-tax charges relate to the tax charges. See JM 6-4.125 .\n\nWhere possible, the United States Attorney’s Office must ensure that the Tax Division receives the material at least 60 days prior to the expiration of the statute of limitations.\n\n[updated February 2018] [cited in JM 6-2.000 ; 6-4.122 ; 6-4.125 ]\n\n6-4.243 - Review of Direct Referral Matters\n\nThe Tax Division authorizes the IRS to refer directly to the United States Attorney’s Office to conduct a grand jury investigation or for prosecution the following categories of matters:\n\n1. Excise taxes. This category includes all 26 U.S.C. and 18 U.S.C. offenses involving taxes imposed under Subtitles C, D, and E of the Internal Revenue Code (26 U.S.C.), except taxes imposed under Chapter 24 (withholding from wages), 32A parts I through III (motor and aviation fuels), and 38D (ozone-depleting chemicals).\n2. Multiple filings of false and fictitious returns claiming refunds. This category includes all 18 U.S.C. §§ 286 and 287 charges that arise when a taxpayer files, in a single tax year, two or more returns on which false refunds are claimed. This category does not include, and the IRS may not directly refer to the United States Attorney’s Office, cases involving return preparers who falsified returns to claim refunds or cases involving persons who submitted false or fictitious claims for refund to the IRS through the Electronic Filing (ELF) program. (18 U.S.C. §§ 286 and 287).\n3. Trust fund matters. This category involves alleged violations of the trust fund laws. (26 U.S.C. §§ 7215 and 7512).\n4. \"Ten percenter\" matters. This category includes wage-related cases in which the holder of a winning bet pays a nominee a percentage of winnings in exchange for the nominee's redemption of the winning bet. The IRS may directly refer such cases to the United States only if they involve an arrest that occurs at the time of the offense. 26 U.S.C. § 7206(2).\n5. IRS Form 8300 Returns. This category involves cases in which a taxpayer who receives cash in a trade or business and is required under 26 U.S.C. § 6050I to file an IRS Form 8300, fails to file or files a false Form 8300. With some exceptions, the Tax Division authorizes direct referrals in such cases to prosecute violations under 26 U.S.C. §§ 7203 and 7206. See Tax Division Directive No. 87-61 (February 27, 1987), available at Criminal Tax Manual, Chapter 3.\n\nThe United States Attorney’s Office may initiate or decline prosecution of direct referral matters without first obtaining Tax Division approval, but in all other tax matters may initiate proceedings only after the Tax Division authorizes prosecution. Once a prosecution of any tax matter, including a direct referral matter, is initiated, however, the United States Attorney’s Office may not dismiss the indictment, information, or complaint unless and until the Tax Division authorizes dismissal. See JM 6-4.246 .\n\n[updated June 2020] [cited in JM 6-4.110 ; 6-4.122 ]\n\n6-4.244 - Review of Non-complex Matters\n\nWithin 90 days of receiving a designated non-complex matter, a United States Attorney’s Office must either initiate proceedings or request that the Tax Division decline the matter ( see JM 6-4.245 ) or handle it ( see JM 6-4.219 ).\n\n[updated February 2018] [cited in JM 6-4.212 ; 6-4.219 ]\n\n6-4.245 - Request to Decline Prosecution\n\n1. Request by United States Attorney’s Office. A United States Attorney’s Office who concludes that the Government should not prosecute a particular tax matter must submit a written recommendation to the Tax Division for consideration. The Assistant Attorney General, Tax Division, will then evaluate the matter and determine whether the matter should be prosecuted or declined. If the Assistant Attorney General determines that the matter should be prosecuted, the United States Attorney’s Office will be requested to proceed. If the United States Attorney’s Office declines to proceed, Criminal Enforcement Section personnel from the Tax Division will handle the matter. The United States Attorney’s Office must send the recommendation to the Chief of the appropriate Criminal Tax Enforcement Section sufficiently in advance of the expiration of the statute of limitations or any other deadlines to give the Assistant Attorney General, Tax Division, sufficient time to consider the recommendation and to give Tax Division personnel sufficient time to prepare for prosecution.\n2. Grand Jury No Bill. Once a grand jury returns a no bill or otherwise acts on the merits in declining to return an indictment, the United States Attorney’s Office must not present the same matter (i.e., the same transaction or event and the same putative defendant) to another grand jury or present it again to the same grand jury without the prior approval of the Assistant Attorney General, Tax Division. Ordinarily, the Assistant Attorney General does not give that approval unless the Government finds additional or newly discovered evidence or there would be a clear miscarriage of justice if the Government did not make a second attempt to obtain an indictment.\n\n[updated February 2018] [cited in JM 6-2.000 ; 6-4.244 ; 9-27.640 ]\n\n6-4.246 - Request to Dismiss Prosecution\n\nThe United States Attorney may not dismiss an indictment, information, or complaint unless and until the Tax Division approves the dismissal. There are two exceptions to this rule: 1) the grand jury returns a superseding indictment; or 2) the defendant has died. In all other cases, an Assistant United States Attorney must submit to the Tax Division a written request for dismissal which outlines the reasons for the request and indicates that the United States Attorney concurs with the request.\n\n[updated September 2007] [cited in JM 6-2.000 ; 6-4.243 ]\n\n6-4.247 - United States Attorney's Office's Protest of Declination\n\nIf a United States Attorney’s Office disagrees with the Tax Division's decision to decline prosecution of a matter arising out of a grand jury investigation, the United States Attorney’s Office may submit a written request for reconsideration explaining why prosecution is warranted.\n\n[updated February 2018]\n\n6-4.248 - Status Reports\n\nAfter the Tax Division refers a criminal tax case to the United States Attorney’s Office, the United States Attorney’s Office should keep the Division apprised of all developments through periodic case status reports.  As the case progresses, the Tax Division requires the following information:\n\n1. A copy of the indictment returned (or no billed), or the information filed that reflects the date of the return (or no bill) or filing;\n2. The date of arraignment and kind of plea;\n3. The date of trial;\n4. The verdict and date verdict returned;\n5. The date and terms of sentence;\n6. The date of appeal and appellate decision; and\n7. copy of any press release.\n\nIt is important for the United States Attorney’s Office to provide the Tax Division with timely and regular updates regarding significant developments in pending cases. The Tax Division's files must reflect the true case status so that, upon completion of the criminal case, the Division can close the criminal case in a timely manner and return it to the IRS.\n\n[updated February 2018]\n\n6-4.249 - Return of Reports and Exhibits\n\nAfter obtaining both a final judgment from the trial court and a final appellate decision, the United States Attorney’s Office should take the following actions:\n\n1. Retain grand jury materials under secure conditions, in accordance with the requirements of Federal Rule of Criminal Procedure 6(e) for maintaining the secrecy of grand jury material;\n2. Return all exhibits and other materials that the Government obtained from witnesses; and\n3. Return to the SAC, by certified mail, return receipt requested, all non-grand jury reports, exhibits, and other materials that the IRS furnished for use in the investigation or trial.\n\n[updated February 2018]\n\n6-4.270 - Criminal Division Responsibility\n\nThe Criminal Division of the Department of Justice is responsible for prosecuting persons who have committed the following tax-related offenses:\n\n- liquor tax\n- narcotics\n- stamp tax\n- firearms\n- wagering\n- coin-operated gambling and amusement machines\n- malfeasance offenses that IRS personnel have committed\n- forcible rescue of seized property\n- corrupt or forcible interference with an officer or employee acting under the internal revenue laws (but not omnibus clause)\n- counterfeiting, mutilation, removal, or misuse of stamps\n\nSee 28 C.F.R. §§ 0.55, 0.70.\n\n[updated February 2018]\n\n6-4.310 - Major Count Policy in Plea Agreements\n\nDisposition of tax cases through pleas . The Government disposes of an overwhelming percentage of all criminal tax cases by entry of a plea of guilty. The Tax Division authorizes the United States Attorney’s Office to accept a plea of guilty to the major count(s) of the indictment or information, without first obtaining Tax Division approval. The United States Attorney’s Office also may seek a plea to more than the major count(s) if it thinks the Government should accept such a plea. In most cases, the Tax Division identifies the major count(s) that have been authorized for prosecution in the Tax Division's prosecution memorandum or in its case transmittal letter.\n\nMajor Count Designations . When it designates the major count, the Tax Division primarily considers the following:\n\n1. Felony counts have priority over misdemeanor counts.\n2. Tax evasion counts (26 U.S.C. § 7201) have priority over all other substantive tax counts.\n3. The count charged in the indictment or information that carries the longest prison sentence is the major count.\n4. As between counts under the same statute, the count involving the greatest financial detriment to the United States (i.e., the greatest additional tax due and owing) is the major count.\n5. As between counts, if the financial detriment does not differ significantly, the relative flagrancy of the offense is determinative.\n\nThe United States Attorney’s Office may request the Tax Division to consider other factors not included above.\n\nOther Factors in Designating Major Count . The Tax Division may need to designate more than a single count as a major count when the computed guideline sentencing range exceeds the maximum sentence that the court can impose under a single count. If the Government charges both tax and non-tax counts, the Tax Division's selection of which tax count to designate as the major count may not have any effect on the applicable guideline range. This lack of effect occurs when the offense level of the group or groups of non-tax offenses is nine (9) or more levels higher than the offense level of the group containing the tax charges. See U.S.S.G. §§ 3D1.2 and 3D1.4. In such a case, if its designation will not affect the applicable guideline range, the Tax Division may designate a less serious tax offense in the group as the major count.\n\nIf all of the tax charges are not part of the same course of conduct or common scheme or plan, the Department's plea policy for Sentencing Guidelines cases may require that the Tax Division either designate one count from each group of unrelated counts as major counts or designate one count from one of the groups of unrelated counts as the major count and have the prosecutor obtain a stipulation from the defendant establishing the commission of the offenses in the other group. See U.S.S.G. § 1B1.2(c). The Tax Division engages in this process to determine the combined offense level for the case under U.S.S.G. § 3D1.4.\n\nNo Reduction from Felony to Misdemeanor . When the major count of a tax indictment charges a felony offense, the United States Attorney’s Office may not accept a plea to a lesser-included offense nor substitute a misdemeanor offense for the felony offense charged. Absent unusual circumstances, the Tax Division will not approve the reduction of a charge from a felony to a misdemeanor merely to secure a plea.\n\nPost-Plea Dismissal of Remaining Counts . After the court accepts a defendant's guilty plea to one or more major counts and imposes a sentence, the United States Attorney’s Office may move to dismiss the remaining counts of the indictment or information.\n\nPleas Taken in Advance of Indictment or Information . A defendant who has not yet been charged sometimes indicates an intent to enter a guilty plea to the major count(s). If this occurs, the United States Attorney’s Office, when presenting the factual basis for the prosecution, in compliance with Federal Rule of Criminal Procedure 11, must include the full extent of the defendant's tax violations on all of the counts in order to demonstrate the defendant's actual criminal intent. In most cases, all of the tax charges are related. Consequently, even if the defendant pleads to only a single count, the court should take into account the tax loss from all of the years when it determines the tax loss for the offense to which the defendant pleads.\n\n[updated June 2020] [cited in JM 6-2.000 ]\n\n6-4.320 - Nolo Contendere Pleas\n\nUnder Department of Justice policy, all government attorneys should oppose the acceptance of nolo contendere pleas unless the United States Attorney and the appropriate Assistant Attorney General conclude that the circumstances of the case are so unusual that acceptance of such a plea would be in the public interest. In cases involving tax charges, the United States Attorney’s Office may not consent to a plea of \"nolo contendere\" except in the most unusual circumstances and only after the Assistant Attorney General, Tax Division, has approved a written request. See JM 9-16.010 and 9-27.500 . The United States Attorney’s Office also should oppose dismissal of any charges to which the defendant does not plead nolo contendere. See JM 9-27.530 .\n\n[updated February 2018] [cited in JM 6-2.000 ]\n\n6-4.330 - Alford Pleas\n\nThe United States Attorney’s Office may not consent to a so-called Alford plea except in the most unusual circumstances and only after the Assistant Attorney General, Tax Division, or a higher Departmental official, has approved a written request. S ee JM 9-16.015 and 9-27.440 .\n\nFurthermore, if a defendant tenders an Alford plea to fewer than all of the charges and the court accepts it over the Government's objection, the United States Attorney’s Office must proceed to trial on all of the remaining counts that are not barred on double jeopardy grounds, unless the Assistant Attorney General, Tax Division, approves dismissal of the remaining charges.\n\n[updated February 2018] [cited in JM 6-2.000 ]\n\n6-4.340 - Sentencing\n\nRule 32(i)(4)(A)(iii) of the Federal Rules of Criminal Procedure permits the Government to make a statement to the court at the time of sentencing. The United States Attorney’s Office should make a full statement of the facts, including the amount of tax that the defendant evaded for all relevant conduct, how the defendant perpetrated and concealed the fraud, the defendant's past criminal record, and all other information that the court may consider important in imposing an appropriate sentence.\n\nAs stated in the United States Sentencing Guidelines, see U.S.S.G. § 2T1.1, intro. comment, “because of the limited number of criminal tax prosecutions relative to the estimated incidence of such violations, deterring others from violating the tax laws is a primary consideration underlying [the] guidelines.” Because of the exceptional importance of general deterrence in criminal tax prosecutions, and because a sentence commensurate with the gravity of the offense acts as a deterrent to would-be violators, a sentencing recommendation advocating for a term in prison is almost always warranted in a criminal tax case. A court’s order of probation and a defendant’s payment of civil tax liability rarely constitutes a satisfactory disposition of a criminal tax case, especially because the IRS and the Tax Division considered the sentencing factors under 18 U.S.C. § 3553(a) in determining that the case warranted criminal prosecution.\n\nNotwithstanding the foregoing, the United States Attorney may agree to a sentence of probation (preferably with alternative conditions of confinement) when: (1) the defendant pleads guilty; (2) the sentencing guidelines range is 0-6 months (and the defendant has a Criminal History Category of I); and (3) the United States Attorney personally signs and approves a written memorandum that identifies those unusual and exceptional circumstances that support the appropriateness of agreeing to probation. Examples of exceptional circumstances include the need to secure cooperation against a more culpable party or  serious, post-indictment degradation in the evidence available for trial (such as the death of a witness or the loss or suppression of evidence). The United States Attorney’s Office must keep this memorandum in the case file and must forward a copy to the Tax Division when closing the case.\n\n[updated February 2018]\n\n6-4.350 - Costs of Prosecution\n\nCongress has provided that, after a jury or court convicts a defendant of any of the principal substantive criminal tax offenses (e.g., 26 U.S.C. §§ 7201, 7203, 7206(1) and (2)), the court must order the defendant to pay the Government's costs of prosecution. Thus, the United States Attorney’s Office should seek recovery of the costs of prosecution in criminal tax cases.\n\n[updated February 2018]\n\n6-4.360 - Compromise of Criminal Liability/Civil Settlement\n\nWhile statutory authority under 26 U.S.C. § 7122(a) does exist for the Attorney General, after referral of a case to the Department, to enter into agreements to compromise criminal tax cases without prosecution, as a matter of longstanding policy, such authority is very rarely exercised. If, consistent with the Principles of Federal Prosecution, it is concluded that there is a reasonable probability of conviction and that prosecution would advance the administration of the internal revenue laws, any decision to forgo prosecution on the ground that the taxpayer is willing to pay a fixed sum to the United States, would be susceptible to the attack that a taxpayer who is able to pay whatever amount of money the government demanded had been given preferential treatment.\n\nConsequently, proposed criminal tax cases are reviewed without any consideration being given to the matter of civil liability or the collection of taxes, penalties, and interest. In short, proposed criminal tax cases are examined with the view to determining whether a violation has occurred, to the exclusion of any consideration of civil liability.\n\nAbsent extraordinary circumstances, such as permanent loss of tax revenues unless immediate protective action is taken, settlement of the civil liability is postponed until after sentence has been imposed in the criminal case, except when the court chooses to defer sentencing pending the outcome of such settlement. In this event, the IRS should be notified so that it can begin civil negotiations with the defendant.\n\nHowever, the Tax Division strongly encourages, but does not require, that a plea agreement include certain civil admissions by the defendant, including: (1) admission of either receipt of enumerated amounts of unreported income or claimed enumerated amounts of illegal deductions or improper credits for years set forth in the plea agreement; (2) a stipulation that defendant is liable for the fraud penalty imposed by the Internal Revenue Code (26 U.S.C. § 6663) on the understatements of liability for the years involved; and (3) an agreement by the defendant to file, prior to sentencing, complete and correct initial or amended personal returns for the years subject to the above admissions and, if requested, to provide the IRS with information regarding the years covered by the returns and to pay, at sentencing, all additional taxes, penalties and interest which are due and owing; and (4) an agreement by the defendant not to file any claims for refund of taxes, penalties, or interest for amounts attributable to the returns filed incident to the plea.\n\n[updated February 2018] [cited in JM 6-6.200 ]\n\n6-4.370 - Restitution\n\nSection 209 of the Mandatory Victims Restitution Act mandates that when negotiating plea agreements, prosecutors must give consideration “to seeking that the defendant provide full restitution to all victims of all charges contained in the indictment or information, without regard to the counts to which the defendant actually plead[s].” Pub. L. No. 104-132 § 209; 18 U.S.C. § 3551 note; see also Attorney General Guidelines for Victim and Witness Assistance ; Principles of Federal Prosecution, JM §§ 9-16.320. To assist prosecutors with this statutory and Department requirement, standard language for the restitution portion of plea agreements in tax cases is included in the Criminal Tax Manual, Chapter 44.09 .\n\nA United States Attorney’s Office should direct any questions about restitution in criminal tax cases to the Criminal Appeals and Tax Enforcement Policy Section (CATEPS) of the Tax Division.\n\n[updated November 2022]\n\n6-4.400 - Parallel Proceedings\n\nConsistent with the Department's policies for coordinating criminal, civil, and administrative actions, the Tax Division uses all available judicial remedies and procedures to enforce the tax laws. These actions include criminal prosecutions, civil injunction actions, summons enforcement actions, collection actions, and the defense of civil refund suits. The Government may take these actions simultaneously or sequentially.\n\n[updated February 2018]"
+}

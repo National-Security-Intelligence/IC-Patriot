@@ -1,0 +1,93 @@
+{
+  "pdf_page": 41,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Chapter heading; two-column abbreviation-definition list; header and footer markings.",
+  "text": "UNCI ASS II [ILLEGIBLE]\n\nCHAPTER 2\n\nCIS\tCommonwealth of Independent States\nCISP\tCounterintelligence Support Program\nCIWS\tclose-in weapon system\nCJCS*\tChairman of the Joint Chiefs of Staff\nCKO\tcore knowledge online\nCL\tlight cruiser\nCLOS\tcommand to line-of-sight\ncm*\tcentimeter(s)\ncm2*\tsquare centimeter(s)\ncm3*\tcubic centimeter(s)\nCMC\tCentral Military Commission [China]\nCMF\tCyber Mission Force\nCN\tcounternarcotics\nCNA\tcomputer network attack\nCNCI\tComprehensive National Cybersecurity Initiative\nCND\tcomputer network defense\nCNE\tcomputer network exploitation\nCNO\tcomputer network operations; Chief of Naval Operations\nco\tcompany\nCO\tcommanding officer\nCOA\tcourse of action\nCOC\tcombat operations center\nCOCOM\tcombatant command (common usage) [Note: The Department of Defense Dictionary of Military and Associated Terms reserves COCOM for the command authority of a combatant command, using CCMD as the abbreviation for combatant command.]\nCODEL\tcongressional delegation\nCOG\tcombined operations group; center of gravity\nCOI\tcommunity of interest\n\nCOIN\tcounterinsurgency\nCOLISEUM\tCommunity Online Intelligence System for End Users and Managers\nCOMEX\tcommunications exercise\nCOMINT*\tcommunications intelligence\nCOMPUSEC\tcomputer security\nCOMSAT\tcommunications satellite\nCOMSEC*\tcommunications security\nCONOPS*\tconcept of operations\nCONPLAN*\tcontingency plan; concept plan\nCONUS*\tcontinental United States\nCOOP\tcontinuity of operations\nCOR\tCouncil of Representatives [Iraq]; contracting officer representative\nCOTS\tcommercial off-the-shelf\nCP\tcommand post\nCPA\tComprehensive Peace Agreement [Sudan]\nCPU\tcentral processing unit\nCPX\tcommand post exercise\nCR\tcollection requirement\nCRBM\tclose-range ballistic missile\nCS\tcombat support\nCSAR\tcombat search and rescue\nCSBM\tconfidence- and security-building measure\nCSG\tcarrier strike group\nCSNP\tnonpowered causeway section (non-self-propelled)\nCSS\tcombat service support; Central Security Service [NSA—often shown as NSA/CSS]\nCSTC-A\tCombined Security Transition Command–Afghanistan\nCSTO\tCollective Security Treaty Organization\n\nUNCI ASSIFI [ILLEGIBLE]\n28",
+  "word_count": 284,
+  "review_required": true,
+  "review_flags": [
+    "illegible_text"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 293,
+      "token_recall": 0.8873720136518771,
+      "token_precision": 0.9154929577464789,
+      "missing_tokens": {
+        "com": 3,
+        "con": 3,
+        "ass": 1,
+        "ex": 1,
+        "qcs": 1,
+        "inp": 1,
+        "ops": 1,
+        "citl": 1,
+        "s": 1,
+        "plan": 1,
+        "us": 1,
+        "countemarcotics": 1,
+        "networl": 1,
+        "deporrment": 1,
+        "resem": 1,
+        "cixdm": 1,
+        "aulhority": 1,
+        "d": 1,
+        "corrbatant": 1,
+        "mand": 1,
+        "usire": 1,
+        "coad": 1,
+        "abbrevi": 1,
+        "shonn": 1,
+        "ation": 1,
+        "cod": 1,
+        "el": 1,
+        "flf": 1,
+        "i": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 282,
+      "token_recall": 0.9609929078014184,
+      "token_precision": 0.954225352112676,
+      "missing_tokens": {
+        "unciass": 1,
+        "it": 1,
+        "cjcse": 1,
+        "em2": 1,
+        "col": 1,
+        "i": 1,
+        "com": 1,
+        "mand": 1,
+        "abbrevi": 1,
+        "ation": 1,
+        "couseum": 1
+      }
+    }
+  },
+  "embedded_ocr": "uNCI ASS    II  )\n\n      CHAPTER 2\n\n\n                CIS           Commonwealth of           COIN           counterinsurgency\n                                 Independent States                                                   COLISEUM     Community Online\n               CISP             Counterintelligence Support                              Intelligence System for End\n                              Program                                          Users and Managers\n            CIWS             close-in weapon system       COM EX        communications exercise\n            qcs•          Chairman of the joint        COM INP       communications intelligence\n                                    Chiefs of Staff                                              COMPUSEC    computer security\n           CKO            core knowledge online                                             COMSAT       communications satellite\n             CL                   light cruiser                COMSEC•       communications security\n            CLOS         command to line-of-sight                                        CON OPS*      concept of operations\n                        CITl*              centimeter( s)                                        CON PLAN*     contingency plan;\n               cm2•            square centimeter(s)                               concept plan\n              cm3•             cubic centimeter(s)          CON US•         continental United States\n          CMC            Central Military            COOP            continuity of operations\n                              Commission [China)                                           COR            Council of Representatives\n           CMF           Cyber Mission Force                                                [Iraq): contracting officer\n                                                                                           representative          CN             countemarcotics\n                                               COTS           commercial off-the-shelf           CNA           computer network attack\n                                                 CP           command post             CNCI          Comprehensive National\n                                   Cybersecurity Initiative         CPA           Comprehensive Peace\n                                                                          Agreement [Sudan]          CND           computer network defense\n                                               CPU              central processing unit           CNE            computer networl< exploitation\n                                               CPX          command post exercise          CNO           computer network operations:\n                                   Chief of Naval Operations       CR                collection requirement\n                co             company                 CRBM            close-range ballistic missile\n          co            commanding officer            cs             combat support\n          COA            course of action              CSAR          combat search and rescue\n          coc          combat operations center       CSBM            confidence- and\n                                                                                                  security-building measure          COCOM        combatant command\n                            (common usage) [Note: The       CSG              carrier strike group\n                                      Deporrment of Defense Dictionary                                                CSNP          nonpowered causeway\n                                      of Military and Associated Terms                                                                                            section (non-self-propelled)\n                                       reseM!S CIXDM for the command\n                                                                            combat service support;                                             aulhority d a corrbatant com-        css\n                                                                                           Central Security Service                                     mand. usire COAD as the abbrevi·\n                                                                                    [NSA-often shoNn as NSA/CSS]                                              ation for combatant command.]\n                                                    CSTC-A        Combined Security Transition          COD EL          congressional delegation\n                                                                              Command-Afghanistan\n          COG           combined operations group:\n                                                CSTO            Collective Security                                    center of gravity\n                                                                                      Treaty Organization\n             COi            community of interest\n\n\n\n\n\n UNCI ASS!Flf I)                                         28",
+  "tesseract_ocr": "UNCIASS It >\n\nCHAPTER 2\n\ncis\n\nCIsP\n\nCIWS\nCjCse\n\nCKO\nCL\nCLOS\ncm*\nem2*\ncm3*\ncmc\n\nCMF\nCN\nCNA\nCNCI\n\nCND\nCNE\nCNO\n\nco\nco\nCOA\ncoc\nCOCOM\n\nCODEL\nCOG\n\ncol\n\nUNCI ASSIFI I>\n\nCommonwealth of\nIndependent States\n\nCounterintelligence Support\nProgram\n\nclose-in weapon system\n\nChairman of the Joint\nChiefs of Staff\n\ncore knowledge online\nlight cruiser\n\ncommand to line-of-sight\ncentimeter(s)\n\nsquare centimeter(s)\ncubic centimeter(s)\n\nCentral Military\nCommission [China]\n\nCyber Mission Force\ncounternarcotics\n\ncomputer network attack\nComprehensive National\nCybersecurity Initiative\ncomputer network defense\ncomputer network exploitation\ncomputer network operations;\nChief of Naval Operations\ncompany\n\ncommanding officer\n\ncourse of action\n\ncombat operations center\n\ncombatant command\n(common usage) (Note: The\nDepartment of Defense Dictionary\nof Military and Associated Terms\nreserves COCOM for the command\nauthority of a combatant com-\nmand, using CCMD as the abbrevi-\nation for combatant command.)\n\ncongressional delegation\n\ncombined operations group;\ncenter of gravity\n\ncommunity of interest\n\n28\n\nCOIN\nCOUSEUM\n\nCOMEX\nCOMINT*®\nCOMPUSEC\nCOMSAT\nCOMSEC*\nCONOPS*\nCONPLAN*\n\nCONUS*\nCOOP\nCOR\n\nCOTS\ncP\nCPA\n\nCPX\nCR\nCRBM\n\nCSAR\nCSBM\n\nCSG\nCSNP\n\nCss\n\nCSTC-A\n\nCSTO\n\ncounterinsurgency\n\nCommunity Online\nIntelligence System for End\nUsers and Managers\n\ncommunications exercise\ncommunications intelligence\ncomputer security\ncommunications satellite\ncommunications security\nconcept of operations\n\ncontingency plan;\nconcept plan\n\ncontinental United States\ncontinuity of operations\nCouncil of Representatives\n\n[Iraq]: contracting officer\nrepresentative\n\ncommercial off-the-shelf\ncommand post\nComprehensive Peace\nAgreement [Sudan]\n\ncentral processing unit\ncommand post exercise\ncollection requirement\nclose-range ballistic missile\ncombat support\n\ncombat search and rescue\n\nconfidence- and\nsecurity-building measure\ncarrier strike group\nnonpowered causeway\nsection (non-self-propelled)\ncombat service support;\nCentral Security Service\n[NSA—often shown as NSA/CSS]\nCombined Security Transition\nCommand-—Afghanistan\n\nCollective Security\nTreaty Organization",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1643,
+    "total_tokens": 4970,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 264.8410949707031
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.95,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    40,
+    41,
+    42
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

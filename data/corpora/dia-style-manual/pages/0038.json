@@ -1,0 +1,74 @@
+{
+  "pdf_page": 38,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation-definition list with a vertical sidebar tab on the right edge reading 'Abbreviations'. Header at top right, page number at bottom center, footer at bottom right. Left column runs APOD through ASG; right column runs ASL through AWX.",
+  "text": "UNC ASSIFI D\n\nAPOD\taerial point of debarkation; air point of departure\nAQ\tal-Qaida\nAQAP\tal-Qaida in the Arabian Peninsula\nAQI\tal-Qaida in Iraq [now known as Islamic State of Iraq and the Levant (ISIL)]\nAQIM\tal-Qaida in the Lands of the Islamic Maghreb\nAQIS\tal-Qaida in the Indian Subcontinent\nAR\trepair ship\nARABSAT\tArab Satellite Communications Organization\nARC\tarmored reconnaissance carrier; cable repairing ship\nARENA\tNationalist Republican Alliance [El Salvador]\nARM\tantiradiation missile\nARPV\tadvanced remotely piloted vehicle\nARS\tsalvage ship\narty\tartillery\nARV\tarmored recovery vehicle; armored reconnaissance vehicle\nAS\tsubmarine tender\nASAP*\tas soon as possible\nASARS\tadvanced synthetic-aperture radar system\nASAT\tantisatellite\nASBM\tantiship ballistic missile\nASCM*\tantiship cruise missile\nASDS\tadvanced SEAL/swimmer delivery system\nASDV\tauxiliary SEAL/swimmer delivery vehicle\nASEAN\tAssociation of Southeast Asian Nations\nASF\tAfrican Standby Force\nASG\tAbu Sayyaf Group\n\nASL\tabove sea level\nASM\tair-to-surface missile\nASR\talternate supply route; submarine rescue ship\nASRAAM\tadvanced short-range air-to-air missile\nASROC\tantisubmarine rocket\nASSW\tantisurface ship warfare\nASUW\tantisurface warfare\nASV\tarmored support vehicle\nASW*\tantisubmarine warfare\nAT\tantitank; antiterrorism\nATA\tauxiliary ocean tug\nATACMS\tArmy Tactical Missile System\nATBM\tantitactical ballistic missile\nATC\tair traffic control; mini-armored troop carrier\nATF\tBureau of Alcohol, Tobacco, Firearms, and Explosives; fleet ocean tug\nATG\tantitank gun\nATGM*\tantitank guided missile\nAT&L\tAcquisition, Technology, and Logistics\nATM\tasynchronous transfer mode\nATTU\tAtlantic-to-the-Urals [region]\nATV\tadvanced technology vehicle; all-terrain vehicle\nAU\tAfrican Union\nAUV\tautonomous underwater vehicle\nAV\tarmored vehicle\nAVB\taviation logistic support ship\nAVLB\tarmored-vehicle-launched bridge\nAWACS*\tairborne warning and control system\nAWOL*\tabsent without leave\nAWT\twater transport [ship]\nAWX\tall-weather\n\nAbbreviations\n\n25\tUNC ASSIFI D",
+  "word_count": 294,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 292,
+      "token_recall": 0.9623287671232876,
+      "token_precision": 0.95578231292517,
+      "missing_tokens": {
+        "annored": 2,
+        "asslf": 1,
+        "i": 1,
+        "vehicleaqis": 1,
+        "anny": 1,
+        "8": 1,
+        "atiu": 1,
+        "ase": 1,
+        "an": 1,
+        "asslrn": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 296,
+      "token_recall": 0.9527027027027027,
+      "token_precision": 0.9591836734693877,
+      "missing_tokens": {
+        "a": 2,
+        "aq": 1,
+        "ei": 1,
+        "vehide": 1,
+        "aswt": 1,
+        "adantic": 1,
+        "assifif": 1,
+        "9": 1,
+        "ky": 1,
+        "by": 1,
+        "fe": 1,
+        "2": 1,
+        "iz": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSlf I  )\n\n\n\nAPOD             aerial point of debarkation;       ASL            above sea level\n                     air point of departure                                   ASM              air-to-surface missile\nAQ              al-Qaida                                      ASR              alternate supply route;\nAQAP           al-Qaida in the Arabian                            submarine rescue ship\n                  Peninsula                                  ASRAAM       advanced short-range\nAQI             al-Qaida In Iraq [now known                                air-to-air missile\n                    as Islamic State of Iraq and the                                  ASROC          antisubmarine rocket\n                   Levant (ISIL))\n                                 ASSW            antisurface ship warfare\nAQIM            al-Qaida in the Lands\n                              ASUW           antisurface warfare                 of the Islamic Maghreb\n                                      ASV           armored support vehicleAQIS            al-Qaida in the Indian\n                 Subcontinent               Asw•           antisubmarine warfare\nAR                repair ship                 AT                 antitank; antiterrorism\nARABSAT       Arab Satellite                ATA               auxiliary ocean tug\n                Communications Organization                                   ATACMS      Anny Tactical Missile System\nARC           armored reconnaissance                                   ATBM              antitactical ballistic missile\n                    carrier; cable repairing ship\n                                    ATC                air traffic control;\nARENA           Nationalist Republican                             mini-armored troop carrier\n                   Alliance [8 Salvador)\n                                        ATF            Bureau of Alcohol, Tobacco,\nARM              antiradiation missile                                    Firearms, and Explosives;\nARPV           advanced remotely                                         fleet ocean tug\n                   piloted vehicle                                    ATG              antitank gun\nARS              salvage ship                 ATGM•           antitank guided missile\narty                 artillery                    AT&L             Acquisition, Technology.\nARV            annored recovery vehicle;                           and Logistics\n                annored reconnaissance vehicle     ATM            asynchronous transfer mode\nAS              submarine tender            ATIU             Atlantic-to-the-Urals [region)\nASAP•            as soon as possible            ATV            advanced technology vehicle;\nASARS          advanced synthetic-aperture                               all-terrain vehicle\n                  radar system               AU               African Union\nASAT               antisatellite                AUV           autonomous\nASBM             antiship ballistic missile                            underwater vehicle\nASCM•           antiship cruise missile          AV            armored vehicle\nASDS           advanced SEAL/swimmer       AVB               aviation logistic support ship\n                   delivery system               AVLB             armored-vehicle-\nASDV              auxiliary SEAL/swimmer                             launched bridge\n                   delivery vehicle              AWACS•        airborne warning and\nASE AN          Association of Southeast                              control system\n                 Asian Nations               AWOl:          absent without leave\nASF              African Standby Force        AWT           water transport [ship]\nASG          Abu Sayyaf Group          AWX            all-weather\n\n\n\n                                        25                              UNC ASSlrn  )",
+  "tesseract_ocr": "APOD\n\nAQ\nAQAP\n\nAQ!\n\nAQIM\n\nAQIS\n\nAR\nARABSAT\n\nARC\n\nARENA\n\nARM\nARPV\n\nARS\n\narty\nARV\n\nAS\nASAP*\nASARS\n\nASAT\nASBM\nASCM*\nASDS\n\nASDV\n\nASEAN\n\nASF\nASG\n\naerial point of debarkation;\nair point of departure\n\nal-Qaida\n\nal-Qaida in the Arabian\nPeninsula\n\nal-Qaida in Iraq [now known\nas Islamic State of Iraq and the\nLevant (ISIL)]\n\nal-Qaida in the Lands\nof the Islamic Maghreb\n\nal-Qaida in the Indian\nSubcontinent\n\nrepair ship\n\nArab Satellite\nCommunications Organization\narmored reconnaissance\ncarrier; cable repairing ship\n\nNationalist Republican\nAlliance [EI Salvador]\n\nantiradiation missile\n\nadvanced remotely\npiloted vehicle\n\nsalvage ship\n\nartillery\n\narmored reconnaissance vehide\nsubmarine tender\n\nas soon as possible\n\nadvanced synthetic-aperture\nradar system\n\nantisatellite\nantiship ballistic missile\nantiship cruise missile\n\nadvanced SEAL/swimmer\ndelivery system\n\nauxiliary SEAL/swimmer\ndelivery vehicle\n\nAssociation of Southeast\nAsian Nations\n\nAfrican Standby Force\nAbu Sayyaf Group\n\n25\n\nASL\nASM\nASR\n\nASRAAM\n\nASROC\nASSW\nASUW\nASV\nASWt\nAT\n\nATA\nATACMS\nATBM\nATC\n\nATF\n\nATG\nATGM*\nAT&L\n\nATM\nATTU\nATV\n\nAU\nAUV\n\nAV\nAVB\nAVLB\n\nAWACS*\n\nAWOL\nAWT\nAWX\n\nabove sea level\nair-to-surface missile\n\nalternate supply route;\nsubmarine rescue ship\n\nadvanced short-range\nair-to-air missile\n\nantisubmarine rocket\nantisurface ship warfare\nantisurface warfare\narmored support vehicle\nantisubmarine warfare\nantitank; antiterrorism\nauxiliary ocean tug\n\nArmy Tactical Missile System\nantitactical ballistic missile\nair traffic control;\nmini-armored troop carrier\n\nBureau of Alcohol, Tobacco,\nFirearms, and Explosives;\nfleet ocean tug\n\nantitank gun\nantitank guided missile\n\nAcquisition, Technology,\nand Logistics\n\nasynchronous transfer mode\nAdantic-to-the-Urals [region]\n\nadvanced technology vehicle;\nall-terrain vehicle\n\nAfrican Union\n\nautonomous\nunderwater vehicle\n\narmored vehicle\naviation logistic support ship\n\narmored-vehicle-\nlaunched bridge\n\nairborne warning and\ncontrol system\n\nabsent without leave\nwater transport [ship]\n\nall-weather\n\nUNC ASSIFI >\n\nUNC ASSIFIF 9\n\n>\n>\nKy\na\n=\na\nbY\nfe)\n2\niz",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1808,
+    "total_tokens": 5135,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 282.8410949707031
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 25.17,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    37,
+    38,
+    39
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

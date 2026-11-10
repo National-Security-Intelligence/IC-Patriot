@@ -1,0 +1,25 @@
+# Local environments and credentials
+.venv/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.wrangler/
+node_modules/
+
+# Generated caches and local-only reference checkout
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+references/open-cowork/
+artifacts/previews/
+dist/
+build/
+
+# Temporary files
+*.tmp
+*.swp
+*.bak

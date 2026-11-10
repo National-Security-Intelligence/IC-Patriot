@@ -1,0 +1,67 @@
+{
+  "pdf_page": 81,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column. Header at top left, footer at bottom left and page number at bottom center.",
+  "text": "UNCI ASSIFI D)\n\nCHAPTER 3\n\nCapitalize the names of the celestial bodies the Sun, the Moon, and the planets (including, of course,\nthe Earth). When the name of one of these bodies is used in a sense not associated with its being a\ncelestial body, use lowercase.\n\nEarth orbit; near-Earth orbit; orbit the Earth; position on the Earth; the Earth's crust;\nbut digging in the earth [here earth is equivalent to dirt, not the name of the planet]\nMoon landing, moonlight\norbit the Sun, the Sun's rays; sunshine\n\nUse lowercase for descriptive geographic terms.\n\ntropical temperature\narctic conditions; arctic nights\npolar exploration\n\nNationalities, Tribes, and Other Groups of People\nCapitalize the names of racial, linguistic, and religious groupings, but use lowercase for terms based\non racial origin, color, or local usage. In most cases, lowercase the word clan; capitalize it only in the\nScottish context when preceding the clan name.\n\nAfrican-American\tShia; Shiite\nIndo-European\tSunni\nJewish\taborigine\nMaori\tblack\nNative American\twhite\nDarod clan\tbut Clan MacArthur\n\nCoined Names\nCapitalize full proper forms of coined names for military, economic, political, or other groupings.\nUse lowercase for the shortened forms of the names and for generic references.\n\nthe former Warsaw Pact; the pact; pact countries\nthe North Atlantic Treaty Organization; NATO; the alliance; allies; allied\nthe European Community; the community\nthe European Union\nthe Big Four\nthe Muslim World; Muslim countries\nthe Arab World\nthe former Soviet Bloc; the bloc\nSix-Party Talks\nthe Developing World\nthe Greens\nthe Intelligence Community [U.S.]; the community\nthe Defense Intelligence Community [U.S.]; the community\n\nCapitalize holidays, religious feasts, and names coined to designate historic or political events.\n\nNew Year's Day\tthe Holocaust\tthe Great Depression\nthe New Year\tthe Battle of the Bulge\tthe Rose Revolution\nthe Feast of the Passover\tthe Islamic Revolution\tthe New Deal\nthe Great Leap Forward\n\nUNCI ASSIFI D)\n68",
+  "word_count": 319,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 319,
+      "token_recall": 0.9717868338557993,
+      "token_precision": 0.9717868338557993,
+      "missing_tokens": {
+        "uncl": 1,
+        "assi": 1,
+        "ii": 1,
+        "eortji": 1,
+        "equlvajent": 1,
+        "don": 1,
+        "lndo": 1,
+        "assihi": 1,
+        "i": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 318,
+      "token_recall": 0.9779874213836478,
+      "token_precision": 0.9749216300940439,
+      "missing_tokens": {
+        "uncli": 1,
+        "ass": 1,
+        "if": 1,
+        "unc": 1,
+        "assifie": 1,
+        "sd": 1,
+        "us": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSI   II  )\n\n     CHAPTER 3\n\n\n                  Capitalize the names of the celestial bodies the Sun, the Moon, and the planets (including, of course,\n                 the Earth). When the name of one of these bodies is used in a sense not associated with its being a\n                     celestial body, use lowercase.\n\n                     Earth orbit; near-Earth orbit: orbit the Earth; position on the Earth; the Earth's crust;\n                         but digging in the earth [here eortJi Is equlvaJent to dirt. not the name of the planet]\n               Moon landing, moonlight\n                      orbit the Sun, the Sun's rays; sunshine\n\n              Use lowercase for descriptive geographic terms.\n\n                        tropical temperature\n                         arctic conditions; arctic nights\n                     polar exploration\n\n             Nationalities, Tribes, and Other Groups of People\n                   Capitalize the names of racial, linguistic, and religious groupings, but use lowercase for terms based\n              on racial origin, color, or local usage. In most cases, lowercase the word don: capitalize it only in the\n                  Scottish context when preceding the clan name.\n\n                    African-American                                 Shia; Shiite\n                    lndo-European                              Sunni\n                     Jewish                                        aborigine\n                   Maori                                       black\n                    Native American                           white\n                  Darod clan                                  but  Clan MacArthur\n\n           Coined Names\n                  Capitalize full proper forms of coined names for military, economic, political, or other groupings.\n              Use lowercase for the shortened forms of the names and for generic references.\n\n                     the former Warsaw Pact; the pact: pact countries\n                     the North Atlantic Treaty Organization; NATO: the alliance; allies; allied\n                     the European Community; the community\n                     the European Union\n                     the Big Four\n                     the Muslim World: Muslim countries\n                     the Arab World\n                     the former Soviet Bloc; the bloc\n                       Six-Party Talks\n                     the Developing World\n                     the Greens\n                     the Intelligence Community [U.S.]; the community\n                     the Defense Intelligence Community [U.S.]; the community\n\n                   Capitalize holidays. religious feasts, and names coined to designate historic or political events.\n              New Year's Day                  the Holocaust                   the Great Depression\n                      the New Year                    the Battle of the Bulge            the Rose Revolution\n                      the Feast of the Passover          the Islamic Revolution            the New Deal\n                      the Great Leap Forward\n\n\n\nUNCI ASSIHI I)                                         68",
+  "tesseract_ocr": "UNCLI ASS! IF >\n\nCHAPTER 3\n\nUNC! ASSIFIE SD\n\nCapitalize the names of the celestial bodies the Sun, the Moon, and the planets (including, of course,\nthe Earth). When the name of one of these bodies is used in a sense not associated with its being a\ncelestial body, use lowercase.\n\nEarth orbit; near-Earth orbit; orbit the Earth; position on the Earth; the Earth's crust;\nbut digging in the earth [here earth is equivalent to dirt, not the name of the planet]\n\nMoon landing, moonlight\n\norbit the Sun, the Sun’s rays; sunshine\n\nUse lowercase for descriptive geographic terms.\ntropical temperature\n\narctic conditions; arctic nights\npolar exploration\n\nNationalities, Tribes, and Other Groups of People\n\nCapitalize the names of racial, linguistic, and religious groupings, but use lowercase for terms based\non racial origin, color, or local usage. In most cases, lowercase the word clan; capitalize it only in the\nScottish context when preceding the clan name.\n\nAfrican-American Shia; Shiite\nIndo-European Sunni\n\nJewish aborigine\n\nMaori black\n\nNative American white\n\nDarod clan but Clan MacArthur\n\nCoined Names\nCapitalize full proper forms of coined names for military, economic, political, or other groupings.\nUse lowercase for the shortened forms of the names and for generic references.\n\nthe former Warsaw Pact; the pact: pact countries\n\nthe North Atlantic Treaty Organization; NATO; the alliance; allies; allied\nthe European Community; the community\n\nthe European Union\n\nthe Big Four\n\nthe Muslim World; Muslim countries\n\nthe Arab World\n\nthe former Soviet Bloc; the bloc\n\nSix-Party Talks\n\nthe Developing World\n\nthe Greens\n\nthe Intelligence Community (US.]}; the community\n\nthe Defense Intelligence Community [U.S.}; the community\n\nCapitalize holidays, religious feasts, and names coined to designate historic or political events.\n\nNew Year's Day the Holocaust the Great Depression\nthe New Year the Battle of the Bulge the Rose Revolution\nthe Feast of the Passover the Islamic Revolution the New Deal\nthe Great Leap Forward\n\n68",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1773,
+    "total_tokens": 5100,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 279.0229187011719
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 18.47,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    79,
+    80,
+    81
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

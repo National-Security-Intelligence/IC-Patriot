@@ -1,0 +1,100 @@
+{
+  "pdf_page": 142,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "single column with right sidebar tab; header and footer",
+  "text": "UNC ASSIFI D\n\n• Before a coordinating conjunction that joins two independent clauses (full sentences). Coordinating conjunctions are and, or, nor, for, but, and sometimes so and yet.\n\nTraffickers smuggle in both cocaine and marijuana, but domestic marijuana is available in small quantities.\n\nNote: Do not confuse a coordinating conjunction that joins independent clauses with one that joins verbs in the same clause. No comma is required before and in the following sentence:\n\nHe served in the Air Force until 1988 and has worked for DIA since then.\n\n• After a dependent clause that begins a sentence.\n\nBecause they needed funds to expand their operations, the insurgents became involved with drug trafficking.\n\nA comma usually is not necessary before a dependent clause that ends a sentence, especially a dependent clause that is closely related to the meaning of the main clause. In the following example, for instance, the ending dependent clause explains why the main clause is true.\n\nThe insurgents became involved with drug trafficking because they needed funds to expand their operations.\n\nHowever, a dependent clause that follows a sentence's main clause and is not essential to the meaning of the main clause—usually because it provides additional information or departs from the main clause in a new direction—may require a comma at the start.\n\nInsurgents in the mountains are well protected, whereas those attempting to operate in the lowlands are more vulnerable to interdiction.\n\n• After a dependent clause immediately following a coordinating conjunction that joins two independent clauses. (The coordinating conjunction in the following example is but.)\n\nThe Army commander initially claimed that guerrillas had attacked the convoy, but after operational details appeared in the press, he revealed that friendly troops had fired on the trucks.\n\nNote: Advocates of \"close\" punctuation also would use a comma between but and after—at the beginning of the dependent clause that follows the coordinating conjunction—because the dependent clause interrupts the primary flow of thought in the sentence. That way of punctuating the sentence, however, would result in commas on both sides of but, which many readers find excessive, so most writers and readers today are more comfortable with the comma at the end of the dependent clause (following press) but would not use a comma at the start of the dependent clause (before after).\n\n• After a long phrase that begins a sentence. No clear guidance defines long for this purpose. The role of the comma is to aid readers—by pointing out where the sentence changes from introduction to main clause—so look at the sentence as readers would. Usually you'll want a comma after an introductory phrase of more than three words. A comma is optional but may aid readability after a short introductory phrase followed by a capitalized word.\n\nBecause of his need for control, he expanded the operations of his organization.\nAfter his operation he retired from the firm.\nIn March, Andorra announced the establishment of a national riverine surveillance system.\n\n• Both before and after a long phrase or clause that occurs between the subject and the verb of a sentence.\n\nThe platoon, having been ordered to prepare to disable the bridge, attached explosive charges to the bridge supports.\n\nA clause or phrase such as this one between a sentence's subject and verb may interrupt the flow of thought too much and may make a sentence unnecessarily complex. Moving the interrupting clause to the beginning of the sentence (or occasionally to the end) may result in a better sentence.\n\nPunctuation\n\n129\nUNC ASSIFI D",
+  "word_count": 589,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 593,
+      "token_recall": 0.9645868465430016,
+      "token_precision": 0.9711375212224108,
+      "missing_tokens": {
+        "j": 2,
+        "dause": 2,
+        "a": 1,
+        "avaiable": 1,
+        "r": 1,
+        "traffk": 1,
+        "king": 1,
+        "low": 1,
+        "lands": 1,
+        "nore": 1,
+        "hclose": 1,
+        "tei": 1,
+        "aft": 1,
+        "er": 1,
+        "hwant": 1,
+        "introduc": 1,
+        "tory": 1,
+        "assi": 1,
+        "ie": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 587,
+      "token_recall": 0.9863713798977853,
+      "token_precision": 0.9830220713073005,
+      "missing_tokens": {
+        "cause": 1,
+        "low": 1,
+        "lands": 1,
+        "introduc": 1,
+        "tory": 1,
+        "dause": 1,
+        "assifif": 1,
+        "assifie": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFI  J\n\n\n\n\n• Before a coordinating conjunction that joins two independent clauses (full sentences). Coordinating\n  conjunctions are and, or, nor. for, but, and sometimes so and yet\n    Traffickers smuggle in both cocaine and marijuana, but domestic marijuana is avaiable in small quantities.\n  Note: Do not confuse a coordinating conjunction that joins independent clauses with one that joins\n  verbs in the same clause. No comma is required before and in the following sentence:\n   He served in the Air Force until 1988 and has worked for DIA since then.\n\n• ~r a dependent dause that begins a sentence.\n   Because they needed funds to expand their operations, the insurgents became involved with\n   drug trafficking.\n A comma usually is not necessary before a dependent clause that ends a sentence, especially a\n dependent clause that Is closely related to the meaning of the main clause. In the following example,\n  for instance, the ending dependent dause explains why the main clause is true.\n   The insurgents became involved with drug traffk:king because they needed funds to expand their operations.\n  However, a dependent clause that follows a sentence's main clause and is not essential to the meaning\n of the main clause-usually because it provides additional information or departs from the main\n  clause in a new direction-may require a comma at the start.\n    Insurgents in the mountains are well protected, whereas those attempting to operate in the low-\n    lands are more vulnerable to interdiction.\n• After a dependent clause immediately following a coordinating conjunction that joins two independent\n  clauses. (The coordinating conjunction in the following example is but)\n   The Army commander Initially claimed that guerrillas had attacked the convoy. but after operational\n    details appeared in the press, he revealed that friendly troops had fired on the trucks.\n  Nore: Advocates of Hclose\" punctuation also would use a comma between but and after-  at the\n  beginning of the dependent clause that follows the coordinating conjunction-because the dependent\n  clause interrupts the primary flow of thought in the sentence. That way of punctuating the sentence,\n  however. would result in commas on both sides of but. which many readers find excessive. so most\n  writers and readers today are more comfortable with the comma at the end of the dependent clause\n  (following press) but would not use a comma at the start of the dependent clause (before a(tei).\n• Aft.er a long phrase that begins a sentence. No clear guidance defines long for this purpose. The role of\n  the comma is to aid readers-by pointing out where the sentence changes from introduction to main\n  clause-so look at the sentence as readers would. Usually you'Hwant a comma after an introductory\n  phrase of more than three words. A comma is optional but may aid readability after a short introduc-\n  tory phrase followed by a capitalized word.\n   Because of his need for control, he expanded the operations of his organization.\n   After his operation he retired from the firm.\n    In March, Andorra announced the establishment of a national riverine surveillance system.\n• Both before and after a long phrase or clause that occurs between the subject and the verb of a sentence.\n   The platoon, having been ordered to prepare to disable the bridge, attached explosive charges\n   to the bridge supports.\n A clause or phrase such as this one between a sentence's subject and verb may interrupt the flow of\n  thought too much and may make a sentence unnecessarily complex. Moving the interrupting clause to\n  the beginning of the sentence (or occasionally to the end) may result in a better sentence.\n\n\n\n\n                                        129                              UNC ASSi~IE  J",
+  "tesseract_ocr": "* Before a coordinating conjunction that joins two independent clauses (full sentences). Coordinating\nconjunctions are and, or, nor, for, but, and sometimes so and yet.\n\nTraffickers smuggle in both cocaine and marijuana, but domestic marijuana is available in small quantities.\n\nNote: Do not confuse a coordinating conjunction that joins independent clauses with one that joins\nverbs in the same clause. No comma is required before and in the following sentence:\n\nHe served in the Air Force until 1988 and has worked for DIA since then.\n* After a dependent cause that begins a sentence.\n\nBecause they needed funds to expand their operations, the insurgents became involved with\ndrug trafficking.\n\nA comma usually is not necessary before a dependent clause that ends a sentence, especially a\ndependent clause that is closely related to the meaning of the main clause. In the following example,\nfor instance, the ending dependent clause explains why the main clause is true.\n\nThe insurgents became involved with drug trafficking because they needed funds to expand their operations.\n\nHowever, a dependent clause that follows a sentence’s main clause and is not essential to the meaning\nof the main clause—usually because it provides additional information or departs from the main\nclause in a new direction—may require a comma at the start.\n\nInsurgents in the mountains are well protected, whereas those attempting to operate in the low-\nlands are more vulnerable to interdiction.\n\n¢ After a dependent clause immediately following a coordinating conjunction that joins two independent\nclauses. (The coordinating conjunction in the following example is but.)\n\nThe Army commander initially claimed that guerrillas had attacked the convoy, but after operational\ndetails appeared in the press, he revealed that friendly troops had fired on the trucks.\n\nNote: Advocates of “close” punctuation also would use a comma between but and after—at the\nbeginning of the dependent clause that follows the coordinating conjunction—because the dependent\nclause interrupts the primary flow of thought in the sentence. That way of punctuating the sentence,\nhowever, would result in commas on both sides of but, which many readers find excessive, so most\nwriters and readers today are more comfortable with the comma at the end of the dependent clause\n(following press) but would not use a comma at the start of the dependent clause (before after).\n\n° After a long phrase that begins a sentence. No clear guidance defines long for this purpose. The role of\nthe comma is to aid readers—by pointing out where the sentence changes from introduction to main\nclause—so look at the sentence as readers would. Usually you’ want a comma after an introductory\nphrase of more than three words. A comma is optional but may aid readability after a short introduc-\ntory phrase followed by a capitalized word.\n\nBecause of his need for control, he expanded the operations of his organization.\nAfter his operation he retired from the firm.\nin March, Andorra announced the establishment of a national riverine surveillance system.\n\n* Both before and after a long phrase or dause that occurs between the subject and the verb of a sentence.\n\nThe platoon, having been ordered to prepare to disable the bridge, attached explosive charges\nto the bridge supports.\n\nA clause or phrase such as this one between a sentence’s subject and verb may interrupt the flow of\nthought too much and may make a sentence unnecessarily complex. Moving the interrupting clause to\nthe beginning of the sentence (or occasionally to the end) may result in a better sentence.\n\n129\n\nUNC ASSIFIf >\n\nUNC ASSIFIE >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2237,
+    "total_tokens": 5564,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 329.64111328125
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.71,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    142,
+    143,
+    144
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "dause": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 7871,
+      "completion_tokens": 149,
+      "total_tokens": 8020,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 225.78656005859375
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

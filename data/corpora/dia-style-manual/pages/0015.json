@@ -1,0 +1,67 @@
+{
+  "pdf_page": 15,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "single centered block of blue text with attribution below; faint header at top-left and faint footer at bottom-left",
+  "text": "[ILLEGIBLE]\n\nIn the dark days and darker nights when England\nstood alone—and most men save Englishmen\ndespaired of England’s life—he mobilized the\nEnglish language and sent it into battle.\n\n—President John F. Kennedy on Winston Churchill\n\n[ILLEGIBLE]",
+  "word_count": 40,
+  "review_required": true,
+  "review_flags": [
+    "illegible_text"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 43,
+      "token_recall": 0.8837209302325582,
+      "token_precision": 0.95,
+      "missing_tokens": {
+        "u": 1,
+        "f": 1,
+        "i": 1,
+        "a": 1,
+        "11": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 40,
+      "token_recall": 0.95,
+      "token_precision": 0.95,
+      "missing_tokens": {
+        "hl": 1,
+        "d": 1
+      }
+    }
+  },
+  "embedded_ocr": "u  f  (  I A',\"     11   )\n\n\n\n\n\n                    In the dark days and darker nights when England\n                   stood alone-and most men save Englishmen\n                   despaired of England's life- he mobilized the\n                   English language and sent it into battle.\n\n                               -President John  F. Kennedy on Winston Churchill",
+  "tesseract_ocr": "In the dark days and darker nights when England\nstood alone—and most men save Englishmen\ndespaired of England’s life—he mobilized the\nEnglish language and sent it into battle.\n\n—President John F Kennedy on Winston Churchill\n\nHl D",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 1345,
+    "completion_tokens": 104,
+    "total_tokens": 1449,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "neurons": 48.02727508544922
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 3.75,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    15
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "[ILLEGIBLE]\n\nIn the dark days and darker nights when England\nstood alone—and most men save Englishmen\ndesp aired of England’s life—he mobilized the\nEnglish language and sent it into battle.\n\n—President John F. Kennedy on Winston Churchill\n\n[ILLEGIBLE]",
+  "visual_corrections": [
+    {
+      "before": "desp aired",
+      "after": "despaired",
+      "basis": "Direct inspection of PDF page 15 at 129.6 DPI"
+    }
+  ],
+  "spot_checked": true
+}

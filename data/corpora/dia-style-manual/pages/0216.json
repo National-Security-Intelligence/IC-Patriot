@@ -1,0 +1,85 @@
+{
+  "pdf_page": 216,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header and footer; sidebar tab on right edge.",
+  "text": "UNC ASSIFI D\n\nself-motivated\nselfness\nself-propelled\nselfsame\nself-trained\nselloff (adj, n)\nsellout (adj, n)\nsemi (pref)\n  semiannual\n  semiarid\n  semi-armor-piercing\n  semiautomatic\n  semi-Christian (etc)\n  semidesert\n  semi-idleness\n  semi-indirect\n  semi-independent\n  semi-land-mobile\n  semiofficial\n  semitrailer\n  semi-winter-hardy\n  rest one word\nsendoff (adj, n)\nsendout (adj, n)\nseniormost\nsenso (cf)\n  all one word\nsepti (cf)\n  all one word\nserious-minded (um)\nservice-connected (um)\nserviceman\nservicemember\nservice life\nservicewide\nservoamplifier\nservocontrol\nservomechanism\nservomotor\nservosystem\nsesqui (cf)\n  all one word\nset-aside (n, um)\nsetback (n, um)\nset back (v)\nsetdown (n, um)\nset down (v)\nset-in (n, um)\nset in (v)\nsetoff (n, um)\nset off (v)\n\nset-on (n, um)\nsetout (n, um)\nsetpiece\nsetscrew\nsettler\nset-to (n, um)\nsetup (n, um)\nset up (v)\nsevenfold\nseven-up (n)\nseveralfold\nsewage (waste)\n  sewerage (drain system)\nshadowbox\nshadowboxing\nshadowgraph\nshadow line\nshakedown (adj, n)\nshake down (v)\nshakeout (adj, n)\nshake out (v)\nshakeup (adj, n)\nshake up (v)\nshallow-draft (um)\nshamefaced\nshameworthy\nshantytown\nshaped-charge (adj)\nshapeup (adj, n)\nsharecropper\nshareholder\nsharia\nsharia council\nsharia court\nsharia law\nsharp-angled (um)\nsharp-cut (um)\nsharp-edged (um)\nsharpshooter\nsharpshooting\nsharp-witted (um)\nshaykh\nsheep farm\nsheepherder\nsheepherding\nsheepland\nsheepshearing\nsheepskin\nsheetrock\nshelf life\nshelf plate\n\nshellback\nshellburst\nshellfire\nshellfish\nshell game\nshellhole\nshell-like\nshellproof\nshellshocked\nshelter half\nshield-shaped (um)\nShiism\n  Shia, Shiite (adj, n)\nshinbone\nshinguard\nshipboard\nshipborne\nshipbreaker\nshipbroker\nshipbuilder\nshipbuilding\nship-day\nshipload\nshipowner\nship-rigged (um)\nshipshape\nshipside\nshipwreck(ed)\nshipyard\nshirtband\nshirtwaist\nshock wave\nshoehorn\nshoelace\nshoestring\nshoo-in\nshootdown (adj, n)\nshoot down (v)\nshootoff (adj, n)\nshootout\nshopkeeping\nshoplifter\nshoplifting\nshop-made (um)\nshopowner\nshoptalk\nshopwindow\nshopworn\nshore-based (um)\nshore boat\nshoreland\n\nSpelling and\nCompounding\n\n203\nUNC ASSIFI D",
+  "word_count": 297,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 292,
+      "token_recall": 0.9897260273972602,
+      "token_precision": 0.9730639730639731,
+      "missing_tokens": {
+        "al": 3
+      }
+    },
+    "tesseract": {
+      "word_count": 292,
+      "token_recall": 0.9931506849315068,
+      "token_precision": 0.9764309764309764,
+      "missing_tokens": {
+        "ail": 1,
+        "shelifire": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFI   )\n\n\n\n\n  self-motivated                  set-on (n, um)                     shellback\n  selfness                        setout (n, um)                      shellburst\n  self-propelled                   setpiece                               shellfire\n  selfsame                       setscrew                              shellfish\n  self-trained                        settler                                 shell game\nselloff (adj, n)                       set-to (n, um)                      shellhole\nsellout (adj, n)                    setup (n, um)                          shell-like\nsemi (pref)                         set up (v)                         shellproof\n  semiannual                      sevenfold                         shellshocked\n  semiarid                      seven-up (n)                       shelter half\n  semi-armor-piercing             severalfold                       shield-shaped (um)\n  semiautomatic               sewage (waste)                   Shiism\n  semi-Christian (etc)             sewerage (drain system)            Shia, Shiite (adj, n)\n  semidesert                 shadowbox                     shinbone\n  semi-idleness                 shadowboxing                    shinguard\n  semi-indirect                 shadowgraph                    shipboard\n  semi-independent            shadow line                     shipborne\n  semi-land-mobile             shakedown (adj, n)                shipbreaker\n  semiofficial                    shake down (v)                   shipbroker\n  semitrailer                    shakeout (adj, n)                   shipbuilder\n  semi-winter-hardy             shake out (v)                       shipbuilding\n  rest one word                  shakeup (adj, n)                   ship-day\nsendoff (adj, n)                  shake up (v)                       shipload\nsendout (adj, n)                    shallow-draft (um)              shipowner\nseniormost                     shamefaced                        ship-rigged (um)\nsenso (cf)                     shameworthy                    shipshape\n  al/one word                    shantytown                        shipside\nsepti (cf)                        shaped-charge (adj)              shipwreck(ed)\n  al/one word                   shapeup (adj, n)                   shipyard\nserious-minded (um)             sharecropper                     shirtband\nservice-connected (um)           shareholder                        shirtwaist\nserviceman                        sharia                         shock wave\nservicemember                    sharia council                  shoehorn\nservice life                         sharia court                     shoelace\nservicewide                        sharia law                         shoestring\nservoamplifier                    sharp-angled (um)                shoo-in\nservocontrol                     sharp-cut (um)                shootdown (adj, n)\nservomechanism                 sharp-edged (um)               shoot down (v)\nservomotor                     sharpshooter                    shootoff (adj, n)\nservosystem                     sharpshooting                  shootout\nsesqui (cf)                        sharp-witted (um)               shopkeeping\n  al/one word                    shaykh                              shoplifter\nset-aside (n, um)                sheep farm                          shoplifting\nsetback (n, um)                 sheepherder                  shop-made (um)\nset back (v)                     sheepherding                 shopowner\nsetdown (n, um)                 sheepland                        shoptalk\nset down (v)                     sheepshearing                shopwindow\nset-in (n, um)                    sheepskin                    shopworn\nset in (v)                        sheetrock                      shore-based (um)\nsetoff (n, um)                       shelf life                        shore boat\nset off (v)                           shelf plate                       shoreland\n\n\n\n\n                                      203                              UNC ASSIFI   )",
+  "tesseract_ocr": "self-motivated\nselfness\nself-propelled\nselfsame\nself-trained\n\nselloff (adj, n)\n\nsellout (adj, n)\n\nsemi (pref)\nsemiannual\nsemiarid\nsemi-armor-piercing\nsemiautomatic\nsemi-Christian (etc)\nsemidesert\nsemi-idleness\nsemi-indirect\nsemi-independent\nsemi-land-mobile\nsemiofficial\nsemitrailer\nsemi-winter-hardy\nrest one word\n\nsendoff (adj, n)\n\nsendout (adj, n)\n\nseniormost\n\nsenso (cf)\nall one word\n\nsepti (cf)\nall one word\n\nserious-minded (um)\n\nservice-connected (um)\n\nserviceman\n\nservicemember\n\nservice life\n\nservicewide\n\nservoamplifier\n\nservocontrol\n\nservomechanism\n\nservomotor\n\nservosystem\n\nsesqui (cf)\nail one word\n\nset-aside (n, um)\n\nsetback (n, um)\n\nset back (v)\n\nsetdown (n, um)\n\nset down (v)\n\nset-in (n, um)\n\nset in (v)\n\nsetoff (n, um)\n\nset off (v)\n\nset-on (n, um)\nsetout (n, um)\nsetpiece\nsetscrew\nsettler\nset-to (n, um)\nsetup (n, um)\nset up (v)\nsevenfold\nseven-up (n)\nseveralfold\nsewage (waste)\nsewerage (drain system)\nshadowbox\nshadowboxing\nshadowgraph\nshadow line\nshakedown (adj, n)\nshake down (v)\nshakeout (adj, n)\nshake out (v)\nshakeup (adj, n)\nshake up (v)\nshallow-draft (um)\nshamefaced\nshameworthy\nshantytown\nshaped-charge (adj)\nshapeup (adj, n)\nsharecropper\nshareholder\nsharia\nsharia council\nsharia court\nsharia law\nsharp-angled (um)\nsharp-cut (um)\nsharp-edged (um)\nsharpshooter\nsharpshooting\nsharp-witted (um)\nshaykh\nsheep farm\nsheepherder\nsheepherding\nsheepland\nsheepshearing\nsheepskin\nsheetrock\nshelf life\nshelf plate\n\n203\n\nshellback\nshellburst\nshelifire\nshellfish\nshell game\nshellhole\nshell-like\nshellproof\nshellshocked\nshelter half\nshield-shaped (um)\nShiism\n\nShia, Shiite (adj, n)\nshinbone\nshinguard\nshipboard\nshipborne\nshipbreaker\nshipbroker\nshipbuilder\nshipbuilding\nship-day\nshipload\nshipowner\nship-rigged (um)\nshipshape\nshipside\nshipwreck(ed)\nshipyard\nshirtband\nshirtwaist\nshock wave\nshoehorn\nshoelace\nshoestring\nshoo-in\nshootdown (adj, n)\nshoot down (v)\nshootoff (adj, n)\nshootout\nshopkeeping\nshoplifter\nshoplifting\nshop-made (um)\nshopowner\nshoptalk\nshopwindow\nshopworn\nshore-based (um)\nshore boat\nshoreland\n\nUNC ASSIFI >\n\nUNC ASSIFI >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2410,
+    "total_tokens": 5737,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 346.80328369140625
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 42.34,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    214,
+    215,
+    216
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNC ASSIFI D\n\nself-motivated\nselfness\nself-propelled\nselfsame\nself-trained\nselloff (adj, n)\nsellout (adj, n)\nsemi (pref)\n  semiannual\n  semiacid\n  semi-armor-piercing\n  semiautomatic\n  semi-Christian (etc)\n  semidesert\n  semi-idleness\n  semi-indirect\n  semi-independent\n  semi-land-mobile\n  semiofficial\n  semitrailer\n  semi-winter-hardy\n  rest one word\nsendoff (adj, n)\nsendout (adj, n)\nseniornost\nsenso (cf)\n  all one word\nsepti (cf)\n  all one word\nserious-minded (um)\nservice-connected (um)\nserviceman\nservicemember\nservice life\nservicewide\nservoamplifier\nservocontrol\nservomechanism\nservomotor\nservosystem\nsesqui (cf)\n  all one word\nset-aside (n, um)\nsetback (n, um)\nset back (v)\nsetdown (n, um)\nset down (v)\nset-in (n, um)\nset in (v)\nsetoff (n, um)\nset off (v)\n\nset-on (n, um)\nsetout (n, um)\nsetpiece\nsetscrew\nsettler\nset-to (n, um)\nsetup (n, um)\nset up (v)\nsevenfold\nseven-up (n)\nseveralfold\nsewage (waste)\n  sewerage (drain system)\nshadowbox\nshadowboxing\nshadowgraph\nshadow line\nshakedown (adj, n)\nshake down (v)\nshakeout (adj, n)\nshake out (v)\nshakeup (adj, n)\nshake up (v)\nshallow-draft (um)\nshamefaced\nshameworthy\nshantytown\nshaped-charge (adj)\nshapeup (adj, n)\nsharecropper\nshareholder\nsharia\nsharia council\nsharia court\nsharia law\nsharp-angled (um)\nsharp-cut (um)\nsharp-edged (um)\nsharpshooter\nsharpshooting\nsharp-witted (um)\nshaykh\nsheep farm\nsheepherder\nsheepherding\nsheepland\nsheepshearing\nsheepskin\nsheetrock\nshelf life\nshelf plate\n\nshellback\nshellburst\nshellfire\nshellfish\nshell game\nshellhole\nshell-like\nshellproof\nshellshocked\nshelter half\nshield-shaped (um)\nShiism\n  Shia, Shiite (adj, n)\nshinbone\nshinguard\nshipboard\nshipborne\nshipbreaker\nshipbroker\nshipbuilder\nshipbuilding\nship-day\nshipload\nshipowner\nship-rigged (um)\nshipshape\nshipside\nshipwreck(ed)\nshipyard\nshirtband\nshirtwaist\nshock wave\nshoehorn\nshoelace\nshoestring\nshoo-in\nshootdown (adj, n)\nshoot down (v)\nshootoff (adj, n)\nshootout\nshopkeeping\nshoplifter\nshoplifting\nshop-made (um)\nshopowner\nshoptalk\nshopwindow\nshopworn\nshore-based (um)\nshore boat\nshoreland\n\nSpelling and\nCompounding\n\n203\nUNC ASSIFI D",
+  "before_proofread_text": "UNC ASSIFI D\n\nself-motivated\nselfness\nself-propelled\nselfsame\nself-trained\nselloff (adj, n)\nsellout (adj, n)\nsemi (pref)\n  semiannual\n  semiacid\n  semi-armor-piercing\n  semiautomatic\n  semi-Christian (etc)\n  semidesert\n  semi-idleness\n  semi-indirect\n  semi-independent\n  semi-land-mobile\n  semiofficial\n  semitrailer\n  semi-winter-hardy\n  rest one word\nsendoff (adj, n)\nsendout (adj, n)\nseniornost\nsenso (cf)\n  all one word\nsepti (cf)\n  all one word\nserious-minded (um)\nservice-connected (um)\nserviceman\nservicemember\nservice life\nservicewide\nservoamplifier\nservocontrol\nservomechanism\nservomotor\nservosystem\nsesqui (cf)\n  all one word\nset-aside (n, um)\nsetback (n, um)\nset back (v)\nsetdown (n, um)\nset down (v)\nset-in (n, um)\nset in (v)\nsetoff (n, um)\nset off (v)\n\nset-on (n, um)\nsetout (n, um)\nsetpiece\nsetscrew\nsettler\nset-to (n, um)\nsetup (n, um)\nset up (v)\nsevenfold\nseven-up (n)\nseveralfold\nsewage (waste)\n  sewerage (drain system)\nshadowbox\nshadowboxing\nshadowgraph\nshadow line\nshakedown (adj, n)\nshake down (v)\nshakeout (adj, n)\nshake out (v)\nshakeup (adj, n)\nshake up (v)\nshallow-draft (um)\nshamefaced\nshameworthy\nshantytown\nshaped-charge (adj)\nshapeup (adj, n)\nsharecropper\nshareholder\nsharia\nsharia council\nsharia court\nsharia law\nsharp-angled (um)\nsharp-cut (um)\nsharp-edged (um)\nsharpshooter\nsharpshooting\nsharp-witted (um)\nshaykh\nsheep farm\nsheepherder\nsheepherding\nsheepland\nsheepshearing\nsheepskin\nsheetrock\nshelf life\nshelf plate\n\nshellback\nshellburst\nshellfire\nshellfish\nshell game\nshellhole\nshell-like\nshellproof\nshellshocked\nshelter half\nshield-shaped (um)\nShiism\n  Shia, Shiite (adj, n)\nshinbone\nshinguard\nshipboard\nshipborne\nshipbreaker\nshipbroker\nshipbuilder\nshipbuilding\nship-day\nshipload\nshipowner\nship-rigged (um)\nshipshape\nshipside\nshipwreck(ed)\nshipyard\nshirtband\nshirtwaist\nshock wave\nshoehorn\nshoelace\nshoestring\nshoo-in\nshootdown (adj, n)\nshoot down (v)\nshootoff (adj, n)\nshootout\nshopkeeping\nshoplifter\nshoplifting\nshop-made (um)\nshopowner\nshoptalk\nshopwindow\nshopworn\nshore-based (um)\nshore boat\nshoreland\n\nSpelling and\nCompounding\n\n203\nUNC ASSIFI D",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "  semiacid",
+        "new": "  semiarid",
+        "reason": "Image shows 'semiarid'."
+      },
+      {
+        "old": "seniornost",
+        "new": "seniormost",
+        "reason": "Image shows 'seniormost'."
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8227,
+      "completion_tokens": 215,
+      "total_tokens": 8442,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "neurons": 240.985107421875
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

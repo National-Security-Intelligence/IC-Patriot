@@ -1,0 +1,61 @@
+{
+  "id": "jm-5-4000-statutes",
+  "title": "5-4.000 - Statutes",
+  "source_url": "https://www.justice.gov/jm/jm-5-4000-statutes",
+  "retrieved_at_utc": "2026-11-10T00:54:12.560212+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "b1d9f3a81b90645e7ecabeed4605ee3caa65ee16cb3267704dfdf65b7b25157d",
+  "raw_file": "raw/jm-5-4000-statutes.html",
+  "http_last_modified": "Mon, 09 Nov 2026 12:04:03 GMT",
+  "sections": [
+    {
+      "heading": "5-4.000 - Statutes",
+      "section_id": "5-4.000",
+      "source_url": "https://www.justice.gov/jm/jm-5-4000-statutes",
+      "blocks": [
+        "The principal statutes affecting the litigation activities of the Environment and Natural Resources Division are listed in JM 5-6.130 , 5-7.120 , 5-9.120 , 5-10.120 , 5-11.101 , 5-12.100 , 5-14.120 , and 5-15.201 .",
+        "[updated April  2018]"
+      ],
+      "parent_section_heading": "5-4.000 - Statutes",
+      "source_update_notes": [
+        "[updated April  2018]"
+      ]
+    }
+  ],
+  "outgoing_references": [
+    {
+      "text": "5-6.130",
+      "url": "https://www.justice.gov/jm/jm-5-6000-environmental-defense-section#5-6.130"
+    },
+    {
+      "text": "5-7.120",
+      "url": "https://www.justice.gov/jm/jm-5-7000-general-litigation-section#5-7.120"
+    },
+    {
+      "text": "5-9.120",
+      "url": "https://www.justice.gov/usam/usam-5-9000-policy-legislation-and-special-litigation-section#5-9.120"
+    },
+    {
+      "text": "5-10.120",
+      "url": "https://www.justice.gov/jm/jm-5-10000-wildlife-and-marine-resources-section#5-10.120"
+    },
+    {
+      "text": "5-11.101",
+      "url": "https://www.justice.gov/jm/jm-5-11000-environmental-crimes#5-11.101"
+    },
+    {
+      "text": "5-12.100",
+      "url": "https://www.justice.gov/jm/jm-5-12000-environmental-enforcement-section#5-12.100"
+    },
+    {
+      "text": "5-14.120",
+      "url": "https://www.justice.gov/usam/usam-5-14000-indian-resources-section#5-14.120"
+    },
+    {
+      "text": "5-15.201",
+      "url": "https://www.justice.gov/usam/usam-5-15000-land-acquisition-section#5-15.201"
+    }
+  ],
+  "text": "5-4.000 - Statutes\n\nThe principal statutes affecting the litigation activities of the Environment and Natural Resources Division are listed in JM 5-6.130 , 5-7.120 , 5-9.120 , 5-10.120 , 5-11.101 , 5-12.100 , 5-14.120 , and 5-15.201 .\n\n[updated April  2018]"
+}

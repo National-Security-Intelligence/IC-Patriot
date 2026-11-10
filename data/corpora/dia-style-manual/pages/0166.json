@@ -1,0 +1,78 @@
+{
+  "pdf_page": 166,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single main text column with a boxed sidebar on the right; header at top right, footer at bottom center and bottom right; vertical sidebar tab on the right edge.",
+  "text": "UNC ASSIFI D\n\nUnit Modifiers\nAuthors frequently encounter problems with compound modifiers that immediately precede the words they modify. When the words make sense only as a unit, the compound is a unit modifier and usually is written with a hyphen.\n\n• In \"short, swift streams,\" both short and swift modify streams independently (they are coordinate adjectives), and no hyphen is used to join the modifiers. (There is a comma, however, because the adjectives are coordinate; see comma usage in Chapter 6.)\n\n• In \"short tributary streams,\" tributary modifies streams, and short modifies tributary streams; the adjectives are cumulative, and no special mark is used to join them. Note, however, that each adjective logically could modify the noun separately; that is, \"short streams\" and \"tributary streams\" both make sense, even if these are not what the writer means.\n\n• In \"40-horsepower engine,\" neither 40 nor horsepower logically can modify engine by itself; the modifiers make sense only as a unit—hence the term \"unit modifier.\"\n\nA Caution About Modifier Strings\nBeware of stringing so many modifiers in front of a noun that your thought becomes difficult to comprehend. For example, \"weapon system development and acquisition cost reductions\" is hard to understand; the modifier string should be broken up, becoming \"cost reductions from weapon system development and acquisition.\"\n\nPart of the confusion for many authors is that a compound modifier receives different treatment when it follows the word it modifies:\n\nI bought an engine that is rated at 40 horsepower.\nI bought a 40-horsepower engine.\nAs a result of the conference, we now have standards that are agreed upon.\nAs a result of the conference, we now have agreed-upon standards.\n\nThus, the special treatment for a unit modifier is situational. Users of the word list in this chapter must bear this in mind. A compound modifier marked um in the list and linked with a hyphen retains the hyphen only when it precedes the word it modifies.\n\nHyphenated\nUnit modifiers immediately preceding the word or words they modify usually are hyphenated.\n\ndrought-stricken area\tstate-of-the-art technology\nEnglish-speaking nation\tU.S.-owned property\nfire-tested material\t1-inch diameter\nlump-sum payment\t2-inch-diameter pipe\nmost-favored-nation clause\t4-percent increase\n\nUse a hyphen in a unit modifier with an ordinal number in its literal sense (unless the modifier is a proper noun).\n\nfirst-stage booster\tsecond-class treatment\nfourth-quarter earnings\tthird-party statement\n\nIn addition, use hyphens in unit modifiers containing prepositional phrases.\n\nfly-by-night establishment\tquality-of-life incentives\nout-of-area operations\tunder-the-counter sales\n\nSpelling and Compounding\n\n153\nUNC ASSIFI D",
+  "word_count": 442,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 439,
+      "token_recall": 0.9703872437357631,
+      "token_precision": 0.9638009049773756,
+      "missing_tokens": {
+        "j": 1,
+        "frequendy": 1,
+        "swi": 1,
+        "independendy": 1,
+        "i": 1,
+        "hotsepower": 1,
+        "tlpon": 1,
+        "compoind": 1,
+        "retnins": 1,
+        "modifres": 1,
+        "usuahy": 1,
+        "dause": 1,
+        "assifll": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 445,
+      "token_recall": 0.9685393258426966,
+      "token_precision": 0.9751131221719457,
+      "missing_tokens": {
+        "a": 1,
+        "modiflers": 1,
+        "modifler": 1,
+        "s": 1,
+        "assife": 1,
+        "3": 1,
+        "assifit": 1,
+        "oo": 1,
+        "q": 1,
+        "5": 1,
+        "o": 1,
+        "oa": 1,
+        "pue": 1,
+        "sujjeds": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFI  J\n\n\n\nUnit Modifiers\nAuthors frequendy encounter problems with\ncompound modifiers that immediately precede                                     A Caution About Modifier Strings\nthe words they modify. When the words make\n                                              Beware of stringing so many modifiers in front\nsense only as a unit, the compound is a unit                                                     of a noun that your thought becomes difficult\nmodifier and usually is written with a hyphen.                                                    to comprehend. For example. \"weapon system\n• In \"short, swift streams,\" both short and          development and acquisition cost reductions\" is\n  swi~ modify streams independendy (they          hard to understand; the modifier string should\n  are coordinate adjectives), and no hyphen        be broken up, becoming \"cost reductions from\n                                            weapon system development and acquisition.\"   is used to join the modifiers. (There is a\n  comma, however, because the adjectives are\n  coordinate; see comma usage in Chapter 6.)\n• In \"short tributary streams,\" tributary modifies streams, and short modifies tributary streams; the adjectives\n  are cumulative, and no special mark is used to join them. Note, however, that each adjective logically\n  could modify the noun separately; that is, \"short streams\" and \"tributary streams\" both make sense. even\n    if these are not what the writer means.\n• In \"40-horsepower engine,\" neither 40 nor horsepower logically can modify engine by itself: the modifiers\n  make sense only as a unit-  hence the term \"unit modifier.\"\n\nPart of the confusion for many authors is that a compound modifier receives different treatment\nwhen it follows the word it modifies:\n      I bought an engine that is rated at 40 horsepower.\n      I bought a 40-hotsepower engine.\n   As a result of the conference, we now have standards that are agreed upon.\n   As a result of the conference. we now have agreed-tlpon standards.\n\nThus, the special treatment for a unit modifier is situational. Users of the word list in this chapter\nmust bear this in mind. A compoind modifier marked um in the list and linked with a hyphen retnins the hyphen\nonly when it precedes the word it modifres.\nHyphenated\nUnit modifiers immediately preceding the word or words they modify usuaHy are hyphenated.\n\n    drought-stricken area                          state-of-the-art technology\n    English-speaking nation                    U.S.-owned property\n    fire-tested material                                               I -inch diameter\n   lump-sum payment                          2-inch·diameter pipe\n    most-favored-nation dause                  4-percent increase\nUse a hyphen in a unit modifier with an ordinal number in Its literal sense (unless the modifier is a proper noun).\n\n     first-stage booster                            second-class treatment\n    fourth-quarter earnings                        third-party statement\n\nIn addition, use hyphens in unit modifiers containing prepositional phrases.\n\n    fly-by-night establishment                         quality-of-life incentives\n    out-of-area operations                      under-the-counter sales\n\n\n\n\n\n                                         153                              UNC ASSIFll D",
+  "tesseract_ocr": "Unit Modifiers\n\nAuthors frequently encounter problems with\ncompound modifiers that immediately precede\nthe words they modify. When the words make\nsense only as a unit, the compound is a unit\nmodifier and usually is written with a hyphen.\n\n* In “short, swift streams,” both short and\nswift modify streams independently (they\nare coordinate adjectives), and no hyphen\n\nA Caution About Modifier Strings\n\nBeware of stringing so many modiflers in front\nof a noun that your thought becomes difficult\nto comprehend. For example, “weapon system\ndevelopment and acquisition cost reductions” is\nhard to understand; the modifler string should\nbe broken up, becoming “cost reductions from\n\nis used to join the modifiers. (There is a weapon system development and acquisition.”\n\ncomma, however, because the adjectives are\ncoordinate; see comma usage in Chapter 6.)\n\n* In “short tributary streams,” tributary modifies streams, and short modifies tributary streams; the adjectives\nare cumulative, and no special mark is used to join them. Note, however, that each adjective logically\ncould modify the noun separately; that is, “short streams” and “tributary streams” both make sense, even\nif these are not what the writer means.\n\n* In “40-horsepower engine,” neither 40 nor horsepower logically can modify engine by itself; the modifiers\nmake sense only as a unit—hence the term “unit modifier.”\n\nPart of the confusion for many authors is that a compound modifier receives different treatment\nwhen it follows the word it modifies:\n\n| bought an engine that is rated at 40 horsepower.\n\n| bought a 40-horsepower engine.\n\nAs a result of the conference, we now have standards that are agreed upon.\nAs a result of the conference, we now have agreed-upon standards.\n\nThus, the special treatment for a unit modifier is situational. Users of the word list in this chapter\nmust bear this in mind. A compound modifier marked um in the list and linked with a hyphen retains the hyphen\nonly when it precedes the word it modifies.\n\nHyphenated\nUnit modifiers immediately preceding the word or words they modify usually are hyphenated.\n\ndrought-stricken area\nEnglish-speaking nation\nfire-tested material\nlump-sum payment\nmost-favored-nation clause\n\nstate-of-the-art technology\nU.S.-owned property\n|-inch diameter\n2-inch-diameter pipe\n4-percent increase\n\nUse a hyphen in a unit modifier with an ordinal number in its literal sense (unless the modifier is a proper noun).\n\nsecond-class treatment\nthird-party statement\n\nfirst-stage booster\nfourth-quarter earnings\n\nIn addition, use hyphens in unit modifiers containing prepositional phrases.\n\nquality-of-life incentives\nunder-the-counter sales\n\nfly-by-night establishment\nout-of-area operations\n\n153\n\nUNC ASSIFE 3\n\nUNC ASSIFit D\n\noO\nQ\n5|\na]\n°o\n=\n=|\nS\n=\noa\n\npue Sujjeds",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1752,
+    "total_tokens": 5079,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 276.7320251464844
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 17.44,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    166,
+    167,
+    168
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

@@ -1,0 +1,93 @@
+{
+  "pdf_page": 113,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single-column body text; header at top left and chapter title; footer at bottom left and bottom center.",
+  "text": "UNC ASSIFI D\nCHAPTER 5\n\nensuring that the plural part of the construction is nearer the verb. Also, if you combine not with either, the companion construction uses or, not nor: “The guerrillas were not interested in either the deserted camp or the remains of the shack that has served as its headquarters.”\n\nelevation. See altitude, elevation.\n\nembargo. See boycott, embargo.\n\nemigrate, immigrate. Emigrate, to leave a place permanently, usually is followed by from: “He emigrated from Germany.” Immigrate, to come to a place permanently, usually is followed by to: “He immigrated to Wisconsin.” When a sentence includes the idea of both, immigrate can be eliminated: “He emigrated from Germany to Wisconsin.”\n\neminent, imminent. A person who is eminent is prominent, of high rank, noteworthy, distinguished, or well known. Something that is imminent is impending, about to occur.\n\nemploy. See usage, use, employ, utilize.\n\nendemic, indigenous, native. [See tone box.]\n\nenemy. See collective nouns.\n\nenough. See ample, enough.\n\nensure. See assure, ensure, insure.\n\nentrance, entryway, entranceway. See adit, entrance, entryway, entranceway, portal.\n\nequal, equivalent. Equal emphasizes quantitative likeness: “The weapon inventories of the two countries are nearly equal.” Equivalent applies to qualitative similarities: “Although their inventories are not equal, the combat capabilities of the two countries are roughly equivalent.”\n\nevery. See only.\n\neveryone, everybody. Although these words have a plural sense, they are singular and require singular verbs and singular pronoun references. If you have trouble remembering that they are singular, try thinking of them as “every-single-one” and “every-single-body.”\n\nevident. See apparent, evident.\n\nevidently. See qualifiers.\n\nexecute. Writers overuse execute by combining it with a noun to describe an action when the verb equivalent of the noun will work on its own. For example, change “insurgents executed an attack” to “insurgents attacked.”\n\nexplicit, implicit. Explicit refers to something clearly stated rather than implied. Implicit is the opposite—something implied, not expressly stated.\n\nexplosive, explosives. Use explosive for a specific reference to a bursting or propelling charge: “a high-explosive round.” Normally use the plural form in an expression such as “explosives storage area.”\n\nexpose. See disclose, divulge, expose, reveal.\n\nextort. To extort is to obtain (something) by coercive means; the thing is extorted, not the person who has it. Write “Militants extorted money from villagers” rather than “Militants extorted villagers.”\n\nfarther, farthest, further, furthest, furthermore. Farther and farthest refer to physical or literal distance. Further and furthest are concerned with figurative or notional distance—degree, time, quantity. Furthermore, an adverb meaning “moreover” or “in addition,” is preferable for a passage such as “Furthermore, the Shia are likely to….”\n\nUNC ASSIFI D\n100",
+  "word_count": 436,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 443,
+      "token_recall": 0.9390519187358917,
+      "token_precision": 0.9541284403669725,
+      "missing_tokens": {
+        "uncl": 1,
+        "ass": 1,
+        "if": 1,
+        "altitjjde": 1,
+        "embar": 1,
+        "o": 1,
+        "emi1rate": 1,
+        "lmml1rate": 1,
+        "elimi": 1,
+        "nated": 1,
+        "distin": 1,
+        "guished": 1,
+        "emplay": 1,
+        "indipnous": 1,
+        "enou1h": 1,
+        "entronce": 1,
+        "entroncewoy": 1,
+        "pi": 1,
+        "nearty": 1,
+        "sin": 1,
+        "gular": 1,
+        "oppo": 1,
+        "site": 1,
+        "quan": 1,
+        "tity": 1,
+        "assif": 1,
+        "f": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 439,
+      "token_recall": 0.9658314350797267,
+      "token_precision": 0.9724770642201835,
+      "missing_tokens": {
+        "unclass": 1,
+        "ie": 1,
+        "unci": 1,
+        "assifie": 1,
+        "elimi": 1,
+        "nated": 1,
+        "distin": 1,
+        "guished": 1,
+        "sin": 1,
+        "gular": 1,
+        "explict": 1,
+        "oppo": 1,
+        "site": 1,
+        "quan": 1,
+        "tity": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASS!   If  )\n\n      CHAPTER 5\n\n\n                  ensuring that the plural part of the construction is nearer the verb. Also, if you combine not with either, the\n               companion construction uses or, not nor: \"The guerrillas were not interested in either the deserted camp\n                or the remains of the shack that has served as its headquarters.\"\n                elevation. See altitJJde, elevation.\n             embar&o. See boycott. embargo.\n              emi1rate, lmml1rate. Emigrate, to leave a place permanently, usually is followed by from:\n              \"He emigrated from Germany.\" Immigrate, to come to a place permanently. usually is followed by to:\n              \"He immigrated to Wisconsin.\" When a sentence includes the idea of both, immigrate can be elimi-\n                  nated: \"He emigrated from Germany to Wisconsin.\"\n              eminent, imminent. A person who is eminent is prominent. of high rank, noteworthy, distin-\n                  guished, or well known. Something that is imminent is impending, about to occur.\n              employ. See usage, use, emplay, utilize.\n              endemic, indipnous, native. [See tone box.]\n             enemy. See collective nouns.\n              enou1h. See ample, enough.\n               ensure. See assure, ensure, insure.\n               entrance, entryway, entranceway. See adit. entronce, entryway. entroncewoy. portaL\n                equal, equivalent. &pi/ emphasizes quantitative likeness: \"The weapon inventories of the two countries\n                   are nearty equal.\" Equivalent applies to qualitative similarities: \"Although their inventories are not equal, the\n               combat capabilities of the two countries are roughly equivalent.\"\n                every. See only.\n              everyone, everybody. Although these words have a plural sense, they are singular and require sin-\n                  gular verbs and singular pronoun references. If you have trouble remembering that they are singular.\n                   try thinking of them as \"every-single-one\" and \"every-single-body.\"\n                evident. See apparent, evident\n                evidently. See qualifiers.\n               execute. Writers overuse execute by combining it with a noun to describe an action when the verb\n                 equivalent of the noun will work on its own. For example, change \"insurgents executed an attack\" to\n                  \"insurgents attacked.\"\n                  explicit, implicit. Explicit refers to something clearly stated rather than implied. Implicit is the oppo-\n                site-something Implied, not expressly stated.\n                explosive, explosives. Use explosive for a specific reference to a bursting or propelling charge: •a\n                   high-explosive round.\" Normally use the plural form in an expression such as \"explosives storage area.\"\n              expose. See disclose, divulge, expose, reveal.\n                extort. To extort is to obtain (something) by coercive means: the thing is extorted, not the person\n            who has it. Write \"Militants extorted money from villagers\" rather than \"Militants extorted villagers.\"\n                farther, farthest, further, furthest, furthermore. Farther and farthest refer to physical or literal\n                   distance. Further and fUrthest are concerned with figurative or notional distance-degree, time. quan-\n                          tity. Furthermore, an adverb meaning \"moreover\" or \"in addition,\" is preferable for a passage such as\n                \"Furthermore, the Shia are likely to ... .\"\n\n\n\n\nUNC! ASSIF!f D                                          100",
+  "tesseract_ocr": "UNCLASS! IE >\n\nCHAPTER 5\n\nUNCI ASSIFIE (>\n\nensuring that the plural part of the construction is nearer the verb. Also, if you combine not with either, the\ncompanion construction uses or, not nor: “The guerrillas were not interested in either the deserted camp\nor the remains of the shack that has served as its headquarters.”\n\nelevation. See altitude, elevation.\nembargo. See boycott, embargo.\n\nemigrate, immigrate. Emigrate, to leave a place permanently, usually is followed by from:\n\n“He emigrated from Germany.” immigrate, to come to a place permanently, usually is followed by to:\n“He immigrated to Wisconsin.” When a sentence includes the idea of both, immigrate can be elimi-\nnated: “He emigrated from Germany to Wisconsin.”\n\neminent, imminent. A person who is eminent is prominent, of high rank, noteworthy, distin-\nguished, or well known. Something that is imminent is impending, about to occur.\n\nemploy. See usage, use, employ, utilize.\nendemic, indigenous, native. [See tone box]\n\nenemy. See collective nouns.\n\nenough. See ample, enough.\n\nensure. See assure, ensure, insure.\n\nentrance, entryway, entranceway. See adit, entrance, entryway, entranceway, portal.\n\nequal, equivalent. Equal emphasizes quantitative likeness: “The weapon inventories of the two countries\nare nearly equal.” Equivalent applies to qualitative similarities: “Although their inventories are not equal, the\ncombat capabilities of the two countries are roughly equivalent.”\n\nevery. See only.\n\neveryone, everybody. Although these words have a plural sense, they are singular and require sin-\n\ngular verbs and singular pronoun references. If you have trouble remembering that they are singular,\ntry thinking of them as “every-single-one” and “every-single-body.”\n\nevident. See apparent, evident.\nevidently. See qualifiers.\n\nexecute. Writers overuse execute by combining it with a noun to describe an action when the verb\nequivalent of the noun will work on its own. For example, change “insurgents executed an attack” to\n“insurgents attacked.”\n\nexplicit, implicit. Explict refers to something clearly stated rather than implied. implicit is the oppo-\nsite—something implied, not expressly stated.\n\nexplosive, explosives. Use explosive for a specific reference to a bursting or propelling charge: “a\nhigh-explosive round.” Normally use the plural form in an expression such as “explosives storage area.”\n\nexpose. See disclose, divulge, expose, reveal.\n\nextort. To extort is to obtain (something) by coercive means; the thing is extorted, not the person\nwho has it. Write “Militants extorted money from villagers” rather than “Militants extorted villagers.”\n\nfarther, farthest, further, furthest, furthermore. Farther and farthest refer to physical or literal\ndistance. Further and furthest are concerned with figurative or notional distance—degree, time, quan-\ntity. Furthermore, an adverb meaning “moreover” or “in addition,” is preferable for a passage such as\n\n“Furthermore, the Shia are likely to....\"\n\n100",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2402,
+    "total_tokens": 5729,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 345.9305725097656
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 21.73,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    112,
+    113,
+    114
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

@@ -1,0 +1,117 @@
+{
+  "pdf_page": 190,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header, footer, and a vertical sidebar on the right.",
+  "text": "UNC ASSIFIED\n\nF\nfacade\nfacecloth\nfacedown (adj, n)\nface-on (adj, n)\nface-off (adj, n)\nfaceplate\nface-saving (um)\nface-to-face (um)\nfaceup (adj, n)\nfactbook\nfact-check (v)\nfact checking (n)\nfactfinding\nfactsheet\nfadeaway (adj, n)\nfade-in (adj, n)\nfadeout (adj, n)\nfail-safe\nfainthearted\nfairground\nfair-haired (um)\nfairminded\nfairplay\nfairytale\nfait accompli, faits accompli\nfallback (adj, n)\nfall-in (adj, n)\nfalloff (n)\nfallout (adj, n)\nfallow land\nfalse-bottomed (um)\nfalsehood\nfancy-free (um)\nfanfare\nfan-jet\nfan-shaped (um)\nfan-tailed (um)\nfaraway (n, um)\nfar cry\nfar-distant (um)\nFar East (n)\n    Far Eastern (um)\nfarfetched\nfarflung\nfargone\nfar-left (adj)\nfar-leftist (um)\nfarm-bred (um)\nfarmhand\nfarmland\nfarmstead\nfarmworkers\nfar-off (um)\nfar-reaching (um)\nfar-right (adj)\nfar-rightist (um)\nfarseeing\nfar-set (um)\nfarsighted\nfarther (distance)\n    further (degree)\nfastback\nfast-breaking (um)\nfast-moving (um)\nfast track (n)\nfast-track (adj, v)\nfat-free (um)\nfather-in-law\nfat-soluble (um)\nfatwa\nfaultfinding\nfaultline\nfaux pas (singular and plural)\nfavor\nfax\nfear-free (um)\nfearmongering\nfeatherbed\nfeatherweight\nfedayee (singular rarely used),\n    fedayeen\nfed-up (um)\nfeebleminded\nfeedback (n)\nfeedbag\nfeedgrain\nfeedlot\nfeedstock\nfellow (cf)\n    fellowship\n    fellow traveler\n    rest two words\nfelt-lined (um)\nfelucca\nfence jumper\nfencepost\nfence-sitter\nfence-sitting (um)\nferro (cf)\n    ferro-carbon-titanium\n    ferro-uranium\n    rest one word\nfete\nfetish\nfever-stricken (um)\nfiber\nfiberboard\nfiberglass\nfiber-optic (adj)\nfiber-optics (n)\nfibro (cf)\n    fibro-osteoma\n    rest one word\nfield day\nfield-deploy (v)\nfieldglass\nfieldgoal\nfield-grade (adj)\nfield grade (n)\nfield-launch (v)\nfieldpiece\nfield-strip (v)\nfield-test (v)\nfield training\nfierce-looking (um)\nfiery-tempered (um)\nfighter-bomber\nfighter-interceptor\nfighter pilot\nfig leaf\nfigurehead\nfigure-of-eight (um)\nfigure work (printing)\nfile clerk\nfile-hard (um)\nfile name\nfill-in (adj, n)\nfillout (adj, n)\nfill-up (adj, n)\nfilmgoer\nfilmmaker, filmmaking\nfilmstrip\nfinback\nfine-cut (um, v)\nfine-drawn (um)\nfine-featured (um)\nfine-looking (um)\nfine-tune (v)\nfine-tuning\n\nSpelling and Compounding\n\n177\nUNC ASSIFIED",
+  "word_count": 340,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 319,
+      "token_recall": 0.9153605015673981,
+      "token_precision": 0.8588235294117647,
+      "missing_tokens": {
+        "asslfl": 1,
+        "titaniumfacade": 1,
+        "uraniumfacecloth": 1,
+        "wordfacedown": 1,
+        "feteface": 1,
+        "fetishface": 1,
+        "fiberface": 1,
+        "fiberboardface": 1,
+        "fiberglassfaceup": 1,
+        "osteomafactflndlng": 1,
+        "wordfactsheet": 1,
+        "field": 1,
+        "fieldglassfadeout": 1,
+        "fauldine": 1,
+        "piece": 1,
+        "fairmlnded": 1,
+        "accompll": 1,
+        "falts": 1,
+        "interceptorfallout": 1,
+        "leaffalse": 1,
+        "figureheadfalsehood": 1,
+        "clerkfan": 1,
+        "namefan": 1,
+        "filmgoerfar": 1,
+        "filmstripfarfetched": 1,
+        "finbackfarflung": 1,
+        "assifi": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 337,
+      "token_recall": 0.9881305637982196,
+      "token_precision": 0.9794117647058823,
+      "missing_tokens": {
+        "falts": 1,
+        "feediot": 1,
+        "assifl": 1,
+        "assifi": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSlfl   )\n\n\nF                              farmland                          ferro (cf)                                farmstead                          ferro-carbon-titaniumfacade\n                               farmworkers                      ferro-uraniumfacecloth\n                                       far-off (um)                               rest one wordfacedown (adj, n)\n                                    far-reaching (um)                   feteface-on (adj, n)\n                                       far-right (adj)                         fetishface-off (adj, n)\n                                         far-rightist (um)                    fever-stricken (um)faceplate\n                                    farseeing                           fiberface-saving (um)\n                                      far-set (um)                      fiberboardface-to-face (um)\n                                     farsighted                           fiberglassfaceup (adj, n)                                   farther (distance)                  fiber-optic (adj)factbook\n                                    further (degree)                  fiber-optics (n)fact-check (v)                                   fastback                            fibro (cf)fact checking (n)                                    fast-breaking (um)                 fibro-osteomafactflndlng\n                                  fast-moving (um)                        rest one wordfactsheet                                        fast track (n)                           field day\nfadeaway (adj, n)                                      fast-track (adj, v)                   field-deploy (v)fade-in (adj. n)                                       fat-free (um)                          fieldglassfadeout (adj, n)                                    father-in-law                        fieldgoal\nfail-safe                                      fat-soluble (um)                        field -grade (adj)\nfainthearted                                fatwa                                    field grade (n)\nfairground                                       faultfinding                         field-launch (v)\nfair-haired (um)                                    fauldine                                field piece\nfairmlnded                                  faux pas (singular and plural)        field-strip (v)fairplay                                  favor                                 field-test (v)\nfairytale                                     fax                                       field training\nfait accompll, falts accompli                                     fear-free (um)                     fierce-looking (um)\nfallback (adj, n)                                fearmongering                   fiery-tempered (um)\nfall-In (adj, n)                                 featherbed                      fighter-bomber\nfalloff (n)                                 featherweight                      fighter-interceptorfallout (adj, n)                                fedayee (singular rarely used),      fighter pilot\nfallow land                                   fedayeen                              fig leaffalse-bottomed (um)                                 fed-up (um)                      figureheadfalsehood                               feebleminded                       figure-of-eight (um)fancy-free (um)                               feedback (n)                        figure work (printing)fanfare                                feedbag                                     file clerkfan-jet                                   feedgrain                            file-hard (um)fan-shaped (um)                                   feedlot                                      file namefan-tailed (um)                                 feedstock                                    fill-in (adj. n)faraway (n, um)\n                                   fellow (cf)                               fillout (adj, n)far cry                                     fellowship                             fill-up (adj, n)far-distant (um)\n                                     fellow traveler                  filmgoerFar East (n)                                           rest two words                    filmmaker, filmmaking  Far Eastern (um)                                         felt-lined (um)                       filmstripfarfetched                                    felucca                            finbackfarflung                                  fence jumper                       fine-cut (um, v)fargone                                 fencepost                       fine-drawn (um)far-left (adj)                                     fence-sitter                        fine-featured (um)far-leftist (um)                                      fence-sitting (um)                  fine-looking (um)farm-bred (um)                                                                      fine-tune (v)\nfarmhand                                                                        fine-tuning\n\n\n\n\n                                        177                              UNC ASSIFI   )",
+  "tesseract_ocr": "F\n\nfacade\n\nfacecloth\nfacedown (adj, n)\nface-on (adj, n)\nface-off (adj, n)\nfaceplate\nface-saving (um)\nface-to-face (um)\nfaceup (adj, n)\nfactbook\nfact-check (v)\nfact checking (n)\nfactfinding\nfactsheet\nfadeaway (adj, n)\nfade-in (adj. n)\nfadeout (adj, n)\nfail-safe\nfainthearted\nfairground\nfair-haired (um)\nfairminded\nfairplay\n\nfairytale\n\nfait accompli, falts accompli\nfallback (adj, n)\nfall-in (adj, n)\nfalloff (n)\n\nfallout (adj, n)\nfallow land\nfalse-bottomed (um)\nfalsehood\nfancy-free (um)\nfanfare\n\nfan-jet\nfan-shaped (um)\nfan-tailed (um)\nfaraway (n, um)\nfar cry\nfar-distant (um)\nFar East (n)\n\nFar Eastern (um)\nfarfetched\nfarflung\nfargone\nfar-left (adj)\nfar-leftist (um)\nfarm-bred (um)\nfarmhand\n\nfarmland\nfarmstead\nfarmworkers\nfar-off (um)\nfar-reaching (um)\nfar-right (adj)\nfar-rightist (um)\nfarseeing\nfar-set (um)\nfarsighted\nfarther (distance)\nfurther (degree)\nfastback\nfast-breaking (um)\nfast-moving (um)\nfast track (n)\nfast-track (adj, v)\nfat-free (um)\nfather-in-law\nfat-soluble (um)\nfatwa\nfaultfinding\nfaultline\nfaux pas (singular and plural)\nfavor\nfax\nfear-free (um)\nfearmongering\nfeatherbed\nfeatherweight\nfedayee (singular rarely used),\nfedayeen\nfed-up (um)\nfeebleminded\nfeedback (n)\nfeedbag\nfeedgrain\nfeediot\nfeedstock\nfellow (cf)\nfellowship\nfellow traveler\nrest two words\nfelt-lined (um)\nfelucca\nfence jumper\nfencepost\nfence-sitter\nfence-sitting (um)\n\n177\n\nferro (cf)\nferro-carbon-titanium\n\nferro-uranium\nrest one word\nfete\nfetish\nfever-stricken (um)\nfiber\nfiberboard\nfiberglass\nfiber-optic (adj)\nfiber-optics (n)\nfibro (cf)\nfibro-osteoma\nrest one word\nfield day\nfield-deploy (v)\nfieldglass\nfieldgoal\nfield-grade (adj)\nfield grade (n)\nfield-launch (v)\nfieldpiece\nfield-strip (v)\nfield-test (v)\nfield training\nfierce-looking (um)\nfiery-tempered (um)\nfighter-bomber\nfighter-interceptor\nfighter pilot\nfig leaf\nfigurehead\nfigure-of-eight (um)\nfigure work (printing)\nfile clerk\nfile-hard (um)\nfile name\nfill-in (adj, n)\nfillout (adj, n)\nfill-up (adj, n)\nfilmgoer\nfilmmaker, filmmaking\nfilmstrip\nfinback\nfine-cut (um, v)\nfine-drawn (um)\nfine-featured (um)\nfine-looking (um)\nfine-tune (v)\nfine-tuning\n\nUNC ASSIFL >\n\nUNC ASSIFI >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2391,
+    "total_tokens": 5718,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 344.7305603027344
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 20.61,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    190,
+    191,
+    192
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "falts": 1
+  },
+  "original_vision_text": "UNC ASSIFIED\n\nF\nfacade\nfaceloth\nfacedown (adj, n)\nface-on (adj, n)\nface-off (adj, n)\nfaceplate\nface-saving (um)\nface-to-face (um)\nfaceup (adj, n)\nfactbook\nfact-check (v)\nfact checking (n)\nfactfinding\nfactsheet\nfadeaway (adj, n)\nfade-in (adj, n)\nfadeout (adj, n)\nfail-safe\nfainthearted\nfairground\nfair-haired (um)\nfairminded\nfairplay\nfairytale\nfait accompli, faits accompli\nfallback (adj, n)\nfall-in (adj, n)\nfalloff (n)\nfallout (adj, n)\nfallow land\nfalse-bottomed (um)\nfalsehood\nfancy-free (um)\nfanfare\nfan-jet\nfan-shaped (um)\nfan-tailed (um)\nfaraway (n, um)\nfar cry\nfar-distant (um)\nFar East (n)\n    Far Eastern (um)\nfarfetched\nfarflung\nfargone\nfar-left (adj)\nfar-leftist (um)\nfarm-bred (um)\nfarmhand\nfarmland\nfarmstead\nfarmworkers\nfar-off (um)\nfar-reaching (um)\nfar-right (adj)\nfar-rightist (um)\nfarseing\nfar-set (um)\nfarsighted\nfarther (distance)\n    further (degree)\nfastback\nfast-breaking (um)\nfast-moving (um)\nfast track (n)\nfast-track (adj, v)\nfat-free (um)\nfather-in-law\nfat-soluble (um)\nfatwa\nfaultfinding\nfaultline\nfaux pas (singular and plural)\nfavor\nfax\nfear-free (um)\nfearmongering\nfeatherbed\nfeatherweight\nfedayee (singular rarely used),\n    fedayeen\nfed-up (um)\nfeebleminded\nfeedback (n)\nfeedbag\nfeedgrain\nfeedlot\nfeedstock\nfellow (cf)\n    fellowship\n    fellow traveler\n    rest two words\nfelt-lined (um)\nfelucca\nfence jumper\nfencepost\nfence-sitter\nfence-sitting (um)\nferro (cf)\n    ferro-carbon-titanium\n    ferro-uranium\n    rest one word\nfete\nfetish\nfever-stricken (um)\nfiber\nfiberboard\nfiberglass\nfiber-optic (adj)\nfiber-optics (n)\nfibro (cf)\n    fibro-osteoma\n    rest one word\nfield day\nfield-deploy (v)\nfieldglass\nfieldgoal\nfield-grade (adj)\nfield grade (n)\nfield-launch (v)\nfieldpiece\nfield-strip (v)\nfield-test (v)\nfield training\nfierce-looking (um)\nfiery-tempered (um)\nfighter-bomber\nfighter-interceptor\nfighter pilot\nfig leaf\nfigurehead\nfigure-of-eight (um)\nfigure work (printing)\nfile clerk\nfile-hard (um)\nfile name\nfill-in (adj, n)\nfillout (adj, n)\nfill-up (adj, n)\nfilmgoer\nfilmmaker, filmmaking\nfilmstrip\nfinback\nfine-cut (um, v)\nfine-drawn (um)\nfine-featured (um)\nfine-looking (um)\nfine-tune (v)\nfine-tuning\n\nSpelling and Compounding\n\n177\nUNC ASSIFIED",
+  "before_proofread_text": "UNC ASSIFIED\n\nF\nfacade\nfaceloth\nfacedown (adj, n)\nface-on (adj, n)\nface-off (adj, n)\nfaceplate\nface-saving (um)\nface-to-face (um)\nfaceup (adj, n)\nfactbook\nfact-check (v)\nfact checking (n)\nfactfinding\nfactsheet\nfadeaway (adj, n)\nfade-in (adj, n)\nfadeout (adj, n)\nfail-safe\nfainthearted\nfairground\nfair-haired (um)\nfairminded\nfairplay\nfairytale\nfait accompli, faits accompli\nfallback (adj, n)\nfall-in (adj, n)\nfalloff (n)\nfallout (adj, n)\nfallow land\nfalse-bottomed (um)\nfalsehood\nfancy-free (um)\nfanfare\nfan-jet\nfan-shaped (um)\nfan-tailed (um)\nfaraway (n, um)\nfar cry\nfar-distant (um)\nFar East (n)\n    Far Eastern (um)\nfarfetched\nfarflung\nfargone\nfar-left (adj)\nfar-leftist (um)\nfarm-bred (um)\nfarmhand\nfarmland\nfarmstead\nfarmworkers\nfar-off (um)\nfar-reaching (um)\nfar-right (adj)\nfar-rightist (um)\nfarseing\nfar-set (um)\nfarsighted\nfarther (distance)\n    further (degree)\nfastback\nfast-breaking (um)\nfast-moving (um)\nfast track (n)\nfast-track (adj, v)\nfat-free (um)\nfather-in-law\nfat-soluble (um)\nfatwa\nfaultfinding\nfaultline\nfaux pas (singular and plural)\nfavor\nfax\nfear-free (um)\nfearmongering\nfeatherbed\nfeatherweight\nfedayee (singular rarely used),\n    fedayeen\nfed-up (um)\nfeebleminded\nfeedback (n)\nfeedbag\nfeedgrain\nfeedlot\nfeedstock\nfellow (cf)\n    fellowship\n    fellow traveler\n    rest two words\nfelt-lined (um)\nfelucca\nfence jumper\nfencepost\nfence-sitter\nfence-sitting (um)\nferro (cf)\n    ferro-carbon-titanium\n    ferro-uranium\n    rest one word\nfete\nfetish\nfever-stricken (um)\nfiber\nfiberboard\nfiberglass\nfiber-optic (adj)\nfiber-optics (n)\nfibro (cf)\n    fibro-osteoma\n    rest one word\nfield day\nfield-deploy (v)\nfieldglass\nfieldgoal\nfield-grade (adj)\nfield grade (n)\nfield-launch (v)\nfieldpiece\nfield-strip (v)\nfield-test (v)\nfield training\nfierce-looking (um)\nfiery-tempered (um)\nfighter-bomber\nfighter-interceptor\nfighter pilot\nfig leaf\nfigurehead\nfigure-of-eight (um)\nfigure work (printing)\nfile clerk\nfile-hard (um)\nfile name\nfill-in (adj, n)\nfillout (adj, n)\nfill-up (adj, n)\nfilmgoer\nfilmmaker, filmmaking\nfilmstrip\nfinback\nfine-cut (um, v)\nfine-drawn (um)\nfine-featured (um)\nfine-looking (um)\nfine-tune (v)\nfine-tuning\n\nSpelling and Compounding\n\n177\nUNC ASSIFIED",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "faceloth",
+        "new": "facecloth",
+        "reason": "Image shows 'facecloth'."
+      },
+      {
+        "old": "farseing",
+        "new": "farseeing",
+        "reason": "Image shows 'farseeing'."
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8033,
+      "completion_tokens": 582,
+      "total_tokens": 8615,
+      "prompt_tokens_details": {
+        "cached_tokens": 7936
+      },
+      "neurons": 70.46505737304688
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

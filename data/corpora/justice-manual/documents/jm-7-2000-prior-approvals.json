@@ -1,0 +1,118 @@
+{
+  "id": "jm-7-2000-prior-approvals",
+  "title": "7-2.000 - Antitrust Statutes",
+  "source_url": "https://www.justice.gov/jm/jm-7-2000-prior-approvals",
+  "retrieved_at_utc": "2026-11-10T00:54:16.999843+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "9f54542a6ea764848906993e5d1e69a4412f21a382c7bd64c40f9124e19e899b",
+  "raw_file": "raw/jm-7-2000-prior-approvals.html",
+  "http_last_modified": "Sun, 08 Nov 2026 03:39:57 GMT",
+  "sections": [
+    {
+      "heading": "7-2.000 - Antitrust Statutes",
+      "section_id": "7-2.000",
+      "source_url": "https://www.justice.gov/jm/jm-7-2000-prior-approvals",
+      "blocks": [
+        "7-2.100\tAntitrust Statutes\n7-2.200\tThe Sherman Act\n7-2.300\tThe Clayton Act\n7-2.400\tThe Antitrust Procedures and Penalties Act (Tunney Act)\n7-2.500\tOther Competition Laws"
+      ],
+      "parent_section_heading": "7-2.000 - Antitrust Statutes",
+      "source_update_notes": []
+    },
+    {
+      "heading": "7-2.100 - Antitrust Statutes",
+      "section_id": "7-2.100",
+      "source_url": "https://www.justice.gov/jm/jm-7-2000-prior-approvals",
+      "blocks": [
+        "General enforcement, by criminal and civil proceedings, of the federal antitrust laws and other laws relating to the protection of competition and the prohibition of restraints of trade and monopolization are assigned to the Antitrust Division.  28 C.F.R. § 0.40.",
+        "This includes violations of the Sherman Act, which prohibits conspiracies in restraint of trade and monopolization, attempted monopolization, and conspiracies to monopolize; and the Clayton Act, which prohibits anticompetitive mergers, among other things.",
+        "The Antitrust Division also investigates and prosecutes criminal violations under Title 18 affecting the competitive process, or affecting investigations into anticompetitive conduct. JM 7-1.200 .  This includes criminal actions for conspiring to defraud the federal government by violation of the antitrust laws.  28 C.F.R. § 0.40.",
+        "[updated April 2022]"
+      ],
+      "parent_section_heading": "7-2.100 - Antitrust Statutes",
+      "source_update_notes": [
+        "[updated April 2022]"
+      ]
+    },
+    {
+      "heading": "7-2.200 - The Sherman Act",
+      "section_id": "7-2.200",
+      "source_url": "https://www.justice.gov/jm/jm-7-2000-prior-approvals",
+      "blocks": [
+        "The Sherman Act prohibits (a) contracts, combinations, or conspiracies in restraint of interstate commerce or foreign trade (15 U.S.C. § 1), and (b) monopolization, attempts to monopolize, or combinations or conspiracies to monopolize interstate commerce or foreign trade (15 U.S.C. § 2), among other things.",
+        "While a violation of this Act may be prosecuted as a felony, in general, the Department reserves criminal prosecution under Section 1 for “per se” unlawful restraints of trade among competitors, e.g., price fixing, bid rigging, and market allocation agreements.  It may also bring, and has brought, criminal charges under Section 2.",
+        "Criminal violations of this Act carry a maximum prison sentence of 10 years. Criminal violations of this Act carry a maximum fine of the greatest of (a) twice the gross pecuniary gain derived from the crime, (b) twice the gross pecuniary loss caused to the victims by the crime, or (c) for defendant corporations: $100 million, and for individuals: $1,000,000.",
+        "[updated April 2022]"
+      ],
+      "parent_section_heading": "7-2.200 - The Sherman Act",
+      "source_update_notes": [
+        "[updated April 2022]"
+      ]
+    },
+    {
+      "heading": "7-2.300 - The Clayton Act",
+      "section_id": "7-2.300",
+      "source_url": "https://www.justice.gov/jm/jm-7-2000-prior-approvals",
+      "blocks": [
+        "The Clayton Act prohibits corporate and other mergers—and the acquisition of stock or assets—of competing companies, where the effect of such action may be substantially to lessen competition or tend to create a monopoly. Anticompetitive tying and exclusive dealing contracts are also prohibited, as are certain interlocking directorates. Violations of this Act are prosecuted civilly.",
+        "[updated February 2020]"
+      ],
+      "parent_section_heading": "7-2.300 - The Clayton Act",
+      "source_update_notes": [
+        "[updated February 2020]"
+      ]
+    },
+    {
+      "heading": "7-2.400 - The Antitrust Procedures and Penalties Act (Tunney Act)",
+      "section_id": "7-2.400",
+      "source_url": "https://www.justice.gov/jm/jm-7-2000-prior-approvals",
+      "blocks": [
+        "The Antitrust Procedures and Penalties Act (commonly known as the Tunney Act, 15 U.S.C. § 16(b)-(h)) subjects the Antitrust Division’s consent judgments to public scrutiny and comment. The Tunney Act requires that if the Division seeks a court-ordered consent judgment under the antitrust laws, it must file a Competitive Impact Statement that sets forth the information necessary for the court and public to evaluate the proposed consent judgment in light of the Division’s filed complaint and publish that statement and the proposed final judgment in the Federal Register to allow for at least a 60-day comment period.",
+        "After the end of the 60-day comment period, the Division must publish in the Federal Register any comments received and the Division’s reply before it can move the court to enter the proposed final judgment. When considering whether to enter the proposed final judgment, the court must generally approve the agreed-to judgment so long as it is in the public interest. Congress amended the Tunney Act in 2004 to clarify that that it does not compel the court to engage in extended review proceedings or permit any third party to intervene in the entry of the proposed judgment.",
+        "[added January 2025]"
+      ],
+      "parent_section_heading": "7-2.400 - The Antitrust Procedures and Penalties Act (Tunney Act)",
+      "source_update_notes": [
+        "[added January 2025]"
+      ]
+    },
+    {
+      "heading": "7-2.500 - Other Competition Laws",
+      "section_id": "7-2.500",
+      "source_url": "https://www.justice.gov/jm/jm-7-2000-prior-approvals",
+      "blocks": [
+        "In addition to representing the United States in enforcing federal antitrust laws and other laws relating to the protection of competition, the Antitrust Division supports other federal agencies with enforcement of statutes aimed at promoting competition.",
+        "[renumbered January 2025]"
+      ],
+      "parent_section_heading": "7-2.500 - Other Competition Laws",
+      "source_update_notes": []
+    }
+  ],
+  "outgoing_references": [
+    {
+      "text": "7-2.100",
+      "url": "https://www.justice.gov/jm/jm-7-2000-prior-approvals#7-2.100"
+    },
+    {
+      "text": "7-2.200",
+      "url": "https://www.justice.gov/jm/jm-7-2000-prior-approvals#7-2.200"
+    },
+    {
+      "text": "7-2.300",
+      "url": "https://www.justice.gov/jm/jm-7-2000-prior-approvals#7-2.300"
+    },
+    {
+      "text": "7-2.400",
+      "url": "https://www.justice.gov/jm/jm-7-2000-prior-approvals#7-2.400"
+    },
+    {
+      "text": "7-2.500",
+      "url": "https://www.justice.gov/jm/jm-7-2000-prior-approvals#500"
+    },
+    {
+      "text": "JM 7-1.200",
+      "url": "https://www.justice.gov/jm/jm-7-1000-policy"
+    }
+  ],
+  "text": "7-2.000 - Antitrust Statutes\n\n7-2.100\tAntitrust Statutes\n7-2.200\tThe Sherman Act\n7-2.300\tThe Clayton Act\n7-2.400\tThe Antitrust Procedures and Penalties Act (Tunney Act)\n7-2.500\tOther Competition Laws\n\n7-2.100 - Antitrust Statutes\n\nGeneral enforcement, by criminal and civil proceedings, of the federal antitrust laws and other laws relating to the protection of competition and the prohibition of restraints of trade and monopolization are assigned to the Antitrust Division.  28 C.F.R. § 0.40.\n\nThis includes violations of the Sherman Act, which prohibits conspiracies in restraint of trade and monopolization, attempted monopolization, and conspiracies to monopolize; and the Clayton Act, which prohibits anticompetitive mergers, among other things.\n\nThe Antitrust Division also investigates and prosecutes criminal violations under Title 18 affecting the competitive process, or affecting investigations into anticompetitive conduct. JM 7-1.200 .  This includes criminal actions for conspiring to defraud the federal government by violation of the antitrust laws.  28 C.F.R. § 0.40.\n\n[updated April 2022]\n\n7-2.200 - The Sherman Act\n\nThe Sherman Act prohibits (a) contracts, combinations, or conspiracies in restraint of interstate commerce or foreign trade (15 U.S.C. § 1), and (b) monopolization, attempts to monopolize, or combinations or conspiracies to monopolize interstate commerce or foreign trade (15 U.S.C. § 2), among other things.\n\nWhile a violation of this Act may be prosecuted as a felony, in general, the Department reserves criminal prosecution under Section 1 for “per se” unlawful restraints of trade among competitors, e.g., price fixing, bid rigging, and market allocation agreements.  It may also bring, and has brought, criminal charges under Section 2.\n\nCriminal violations of this Act carry a maximum prison sentence of 10 years. Criminal violations of this Act carry a maximum fine of the greatest of (a) twice the gross pecuniary gain derived from the crime, (b) twice the gross pecuniary loss caused to the victims by the crime, or (c) for defendant corporations: $100 million, and for individuals: $1,000,000.\n\n[updated April 2022]\n\n7-2.300 - The Clayton Act\n\nThe Clayton Act prohibits corporate and other mergers—and the acquisition of stock or assets—of competing companies, where the effect of such action may be substantially to lessen competition or tend to create a monopoly. Anticompetitive tying and exclusive dealing contracts are also prohibited, as are certain interlocking directorates. Violations of this Act are prosecuted civilly.\n\n[updated February 2020]\n\n7-2.400 - The Antitrust Procedures and Penalties Act (Tunney Act)\n\nThe Antitrust Procedures and Penalties Act (commonly known as the Tunney Act, 15 U.S.C. § 16(b)-(h)) subjects the Antitrust Division’s consent judgments to public scrutiny and comment. The Tunney Act requires that if the Division seeks a court-ordered consent judgment under the antitrust laws, it must file a Competitive Impact Statement that sets forth the information necessary for the court and public to evaluate the proposed consent judgment in light of the Division’s filed complaint and publish that statement and the proposed final judgment in the Federal Register to allow for at least a 60-day comment period.\n\nAfter the end of the 60-day comment period, the Division must publish in the Federal Register any comments received and the Division’s reply before it can move the court to enter the proposed final judgment. When considering whether to enter the proposed final judgment, the court must generally approve the agreed-to judgment so long as it is in the public interest. Congress amended the Tunney Act in 2004 to clarify that that it does not compel the court to engage in extended review proceedings or permit any third party to intervene in the entry of the proposed judgment.\n\n[added January 2025]\n\n7-2.500 - Other Competition Laws\n\nIn addition to representing the United States in enforcing federal antitrust laws and other laws relating to the protection of competition, the Antitrust Division supports other federal agencies with enforcement of statutes aimed at promoting competition.\n\n[renumbered January 2025]"
+}

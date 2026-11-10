@@ -1,0 +1,81 @@
+{
+  "pdf_page": 208,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header and footer; right sidebar tab.",
+  "text": "UNC ASSIFIED\n\nordinance (law)\n  ordnance (weapons)\norgano (cf)\n  all one word\northo (cf)\n  all one word\nout (cf)\n  out-and-out (um)\n  outfight\n  out-loud (um)\n  outmaneuver\n  outmigration\n  out-of-area (um)\n  out-of-date (um)\n  out-of-door(s) (um)\n  out-of-state (um)\n  out-of-the-way (um)\n  as prefix, one word\noutbox\nouter-city (um)\noutermost\nouter space\noutfit, -ted, -ting\noutward-bound (um)\noutyear\novenbaked\novendried\nover (cf)\n  overabundance\n  overactive\n  overage (older) (n, um)\n  overage (surplus)\n  overall\n  overfishing\n  overhaul\n  overriding\n  over-snow vehicle\n  over-the-counter (um)\n  rest one word\noxcart\noxide\noxy (cf)\n  all one word\n\nP\npacemaker\npace-setting (um)\npackhorse\npacksaddle\npackup (adj, n)\npadlock\npage-for-page (um)\npage proof\npage view\npainkiller\npainstaking\npaintball\npaintbrush\npaintmixer\npaintstained (um)\npaleo (cf)\n  paleo-Christian (etc)\n  rest one word\npallbearer\npan (cf)\n  Pan-American,\n  Pan-Asian,\n  Pan-Islamic (etc)\n  Pan American Union\npanchromatic\nPanhellenic\npantheism\n  rest one word\npaneled, -ing\npanic-stricken (um)\npanto (cf)\n  all one word\npaperback\npapercutter\npapermill\npaper-thin (um)\npaperweight\npara (cf)\n  para-anesthesia\n  paramilitary\n  rest one word\nparalleled, -ing\nparceled, -ing\nparenthesis,\n  parentheses\npar excellence\nparimutuel\npart-finished (um)\nparti (cf)\n  all one word\n\nparticle beam weapon\npartnership\npart owner\npart-time (adv, um)\npart-timer (n)\npart way\nparty giver\npartygoer\nparty line\npartywid\npassageway\npasscode\npassenger car\npasser(s)-by\npasskey\npass-in-review (adj, n)\npassout (adj, n)\npassphrase\npassport\npassthrough (adj, n)\npass through (v)\npassword\npassword-protect (v)\npast-due (um)\npasteurize\npastureland\npat-down (adj, n)\npathbreaker\npathfinder\npatho (cf)\n  all one word\npatri (cf)\n  all one word\npatrol, -led, -ling\nPatton tank\npawnbroker\npayback (adj, n)\npaycheck\npayday\npaydirt\npaygrade\npayload\npayoff (adj, n)\npayout (adj, n)\npayroll\npeacekeeping\npeace-loving (um)\npeace-building (um)\npeacemaking\npeacetime\npeacoat\n\nSpelling and\nCompounding\n\n195\nUNC ASSIFIED",
+  "word_count": 303,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 294,
+      "token_recall": 0.8877551020408163,
+      "token_precision": 0.8613861386138614,
+      "missing_tokens": {
+        "a": 5,
+        "lone": 5,
+        "assifi": 1,
+        "pacemakerorgano": 1,
+        "packhorseortho": 1,
+        "partway": 1,
+        "party": 1,
+        "wide": 1,
+        "palntball": 1,
+        "paintmlxer": 1,
+        "pass": 1,
+        "os": 1,
+        "phrase": 1,
+        "chrlstian": 1,
+        "wordouter": 1,
+        "pallbeareroutermost": 1,
+        "unionoven": 1,
+        "baked": 1,
+        "panchromaticovendried": 1,
+        "panhellenicover": 1,
+        "anesthesiaoxhide": 1,
+        "paramilitaryoxy": 1,
+        "partl": 1,
+        "assifie": 1,
+        "d": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 300,
+      "token_recall": 0.98,
+      "token_precision": 0.9702970297029703,
+      "missing_tokens": {
+        "afl": 2,
+        "oxhide": 1,
+        "part": 1,
+        "partywide": 1,
+        "assifie": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFI!  )\n\n\n\nordinance (law)                                                           particle beam weapon               p  ordnance (weapons)                                              partnership                             pacemakerorgano (cf)                                                        part owner                                   pace-setting (um)   all one word                                                        part-time (adv, um)                               packhorseortho (cf)                                                           part-timer (n)                                 packsaddle  a/lone word                                               partway                               packup (adj, n)out (cf)                                                            party giver\n                                padlock  out-and-out (um)                                               partygoer\n                                 page-for-page (um)  outfight                                                          party line                               page proof  out-loud (um)                                                    party wide\n                               page view  outmaneuver                                               passageway                                       painkiller  outmigration                                                 passcode\n                                   painstaking  out-of-area (um)                                               passenger car                                       palntball  out-of-date (um)                                                    passer(s)-by                                  paintbrush  out-of-door(s) (um)                                            passkey\n                                 paintmlxer  out-of-state (um)                                                  pass-in-review (adj. n)                                    paintstained (um)  out-of-the-way (um)                                            passout (adj, n)                                paleo (cf)  os prefix, one word                                                  pass phrase\n                                    paleo-Chrlstian (etc)outbox                                                          passport\n                                            rest one wordouter-city (um)                                                  passthrough (adj. n)                                   pallbeareroutermost                                                          pass through (v)\n                              pan (cf)outer space                                                 password                                 Pan-American,outfit. -ted, -ting                                                password-protect (v)                                     Pan-Asian,outward-bound (um)                                              past-due (um)\n                                      Pan-Islamic (etc)outyear                                                             pasteurize\n                               Pan American Unionoven baked                                                        pastureland\n                                 panchromaticovendried                                                   pat-down (adj, n)\n                                     Panhellenicover (cf)                                                        pathbreaker\n                                 pantheism  overabundance                                                    pathfinder\n                                           rest one word  overactive                                                   patho (cf)\n                                  paneled. -ing  overage (older) (n. um)                                                 a/lone word\n                                    panic-stricken (um)  overage (surplus)                                                          patri (cf)\n                               panto (cf)  overall                                                                                            all one word                                      a/lone word  overfishing                                                               patrol, -led, -ling\n                               paperback  overhaul                                                        Patton tank\n                                 papercutter  overriding                                                pawnbroker\n                                   papermill  over-snow vehicle                                            payback (adj. n)\n                                  paper-thin (um)  over-the-counter (um)                                         paycheck\n                               paperweight  rest one word                                                  payday\n                                para (cf)oxcart                                                                paydirt\n                                    para-anesthesiaoxhide                                                         paygrade\n                                      paramilitaryoxy (cf)                                                          payload\n                                            rest one word  a/lone word                                                        payoff (adj, n)\n                                       paralleled, -Ing                                                               payout (adj, n)\n                                   parceled, -Ing                                                                          payroll\n                                    parenthesis,                                                               peacekeeping\n                                  parentheses                                                                    peace-loving (um)\n                                par excellence                                                                     peace-building (um)\n                                 parimutuel                                                            peacemaking\n                                     part-finished (um)                                                              peacetime\n                                      partl (cf)                                                               peacoat\n                                     a/lone word\n\n\n\n\n                                       195                              UNC ASSIFIE D",
+  "tesseract_ocr": "ordinance (law)\nordnance (weapons)\n\norgano (cf)\nall one word\n\northo (cf)\nall one word\n\nout (cf)\nout-and-out (um)\noutfight\nout-loud (um)\noutmaneuver\noutmigration\nout-of-area (um)\nout-of-date (um)\nout-of-door(s) (um)\nout-of-state (um)\nout-of-the-way (um)\nas prefix, one word\n\noutbox\n\nouter-city (um)\n\noutermost\n\nouter space\n\noutfit, -ted, -ting\n\noutward-bound (um)\n\noutyear\n\novenbaked\n\novendried\n\nover (cf)\noverabundance\noveractive\noverage (older) (n, um)\noverage (surplus)\noverall\noverfishing\noverhaul\noverriding\nover-snow vehicle\nover-the-counter (um)\nrest one word\n\noxcart\n\noxhide\n\noxy (cf)\nafl one word\n\nP\n\npacemaker\npace-setting (um)\npackhorse\npacksaddle\npackup (adj, n)\npadlock\npage-for-page (um)\nPage proof .\npage view\npainkiller\npainstaking\npaintball\npaintbrush\npaintmixer\npaintstained (um)\npaleo (cf)\npaleo-Christian (etc)\nrest one word\npallbearer\npan (cf)\nPan-American,\nPan-Asian,\nPan-Islamic (etc)\nPan American Union\npanchromatic\nPanhellenic\npantheism\nrest one word\npaneled, -ing\nPanic-stricken (um)\npanto (cf)\nafl one word\npaperback\nPapercutter\npapermill\npaper-thin (um)\npaperweight\npara (cf)\npara-anesthesia\nparamilitary\nrest one word\nparalleled, -ing\nparceled, -ing\nparenthesis,\nparentheses\npar excellence\nparimutuel\npart-finished (um)\npart (cf)\n\nall one word\n\n195\n\nparticle beam weapon\npartnership\npart owner\npart-time (adv, um)\npart-timer (n)\npart way\nparty giver\npartygoer\nparty line\npartywide\npassageway\npasscode\nPassenger car\npasser(s)-by\npasskey\nPass-in-review (adj, n)\npassout (adj, n)\npassphrase\nPassport\npassthrough (adj, n)\npass through (v)\npassword\npassword-protect (v)\npast-due (um)\npasteurize\npastureland\npat-down (adj, n)\npathbreaker\npathfinder\npatho (cf)\n\nall one word\npatri (cf)\n\nall one word\npatrol, -led, -ling\nPatton tank\npawnbroker\npayback (adj, n)\npaycheck\npayday\npaydirt\npaygrade\npayload\npayoff (adj, n)\npayout (adj, n)\npayroll\npeacekeeping\n\npeace-loving (um)\npeace-building (um)\npeacemaking\npeacetime\n\npeacoat\n\nUNC ASSIFIE >\n\nUNC ASSIFIED",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2442,
+    "total_tokens": 5769,
+    "prompt_tokens_details": {
+      "cached_tokens": 3200
+    },
+    "neurons": 271.60906982421875
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 317.89,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    208,
+    209,
+    210
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

@@ -1,0 +1,82 @@
+{
+  "pdf_page": 18,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "1. Top-right vertical sidebar: \"Practical Advice for Writers and Editors\"\n2. Top-right header: \"UNCLASSIFIED\"\n3. Main body, top-left bulleted list (three bullets)\n4. Main body, top-right shaded box: \"Don't Confuse Passive Voice and Past Tense\"\n5. Main body, section heading: \"Activating the Passive\"\n6. Main body, paragraph under \"Activating the Passive\"\n7. Main body, bulleted list with examples under \"Activating the Passive\"\n8. Main body, section heading: \"Using Passive Voice Effectively\"\n9. Main body, paragraph and bulleted list under \"Using Passive Voice Effectively\"\n10. Main body, paragraph beginning \"But be careful!\"\n11. Main body, section heading: \"Rethink Expletive Constructions\"\n12. Main body, paragraph and example list under \"Rethink Expletive Constructions\"\n13. Bottom-center page number: \"5\"\n14. Bottom-right footer: \"UNCLASSIFIED\"",
+  "text": "Practical Advice for Writers and Editors\nUNCLASSIFIED\n• Is the subject of the sentence acted upon?\n• Does the sentence combine a form of to be with the past participle of a main verb? The simple forms of to be are is, am, are, was, and were. Compound forms are will be, is being, and has been. Past participles of main verbs usually end in -ed or -en (except for irregular verbs such as shot). Thus, passive verbs look like these: is divided, was shaken, has been shot.\n• If the actor appears in the sentence, is it in the prepositional phrase by someone or something? Or, if the actor doesn't appear in the sentence, does the sense of the sentence imply by someone or something?\nDon't Confuse Passive Voice and Past Tense\nBoth active and passive forms of a verb can appear in present, past, or even future tenses:\nActive: takes, took, will take\nPassive: is taken, was taken, will be taken\nActivating the Passive\nFar too often, writers accept passive voice because they can't think how to write in the active voice; in such cases, passive is more accidental than intentional. You can prevent this lack of control in your own writing by learning the following three methods to convert passive voice into active:\n• Reverse the object and the subject.\nPassive: The greatest area coverage is offered by open-wire lines.\nBut: Open-wire lines offer the greatest area coverage.\n• Delete the past participle main verb, leaving the form of to be as the only verb.\nPassive: The processing plants are located in the north.\nBut: The processing plants are in the north.\n• Change the verb. For example, received is an active counterpart of was given.\nPassive: About 17,000 people are employed in research institutes.\nBut: About 17,000 people work in research institutes.\nUsing Passive Voice Effectively\nIs passive voice always wrong? No, of course not. Passive constructions have legitimate uses:\n• When the object of the action is more important than the actor.\n• When the actor is obvious, unimportant, or unknown.\nBut be careful! You can stretch those justifications to cover most sentences if you try hard enough. Even when the object of an action is more important than the actor, a verb in passive voice may not be necessary. Notice that the second and third methods for activating the passive do not require you to alter the subject of the sentence. Instead, both of these methods change the verb. A good rule of thumb, then, is to use the passive voice only when you have a strong reason.\nRethink Expletive Constructions\nLike passive voice, expletive constructions (it is, it was, it will be, there are, there were, there will be) lengthen a sentence, delay the point, mask responsibility, and force the subject to follow the verb. The fix is often simple:\nUnemphatic: There was a second explosion that killed three soldiers.\nEmphatic: A second explosion killed three soldiers.\nUnemphatic: It is probable that voter turnout will be heavy.\nEmphatic: Voter turnout probably will be heavy.\n5\nUNCLASSIFIED",
+  "word_count": 512,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 508,
+      "token_recall": 0.984251968503937,
+      "token_precision": 0.9765625,
+      "missing_tokens": {
+        "uken": 1,
+        "shalu": 1,
+        "n": 1,
+        "e": 1,
+        "fectivety": 1,
+        "unempliatic": 1,
+        "kilted": 1,
+        "emplwtic": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 523,
+      "token_recall": 0.9521988527724665,
+      "token_precision": 0.97265625,
+      "missing_tokens": {
+        "2": 3,
+        "s": 2,
+        "a": 1,
+        "irreguiar": 1,
+        "7": 1,
+        "itis": 1,
+        "asecond": 1,
+        "tis": 1,
+        "fs": 1,
+        "e": 1,
+        "3": 1,
+        "m": 1,
+        "ce": 1,
+        "mj": 1,
+        "x": 1,
+        "j": 1,
+        "nf": 1,
+        "nm": 1,
+        "4": 1,
+        "rd": 1,
+        "cy": 1,
+        "g": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCLASSIFIED\n\n\n\n\n•  Is the subject of the sentence acted upon?\n• Does the sentence combine a form of to be\n  with the past participle of a main verb? The                                              Don't Confuse Passive Voice and Past Tense\n  simple forms of to be are is, am, are, was, and                                                 Both active and passive forms of a verb can\n  were. Compound forms are will be, is being.                                                 appear in present. past. or even future tenses:\n  and has been. Past participles of main verbs\n                                                          Active:   takes, took. will take  usually end in -ed or -en (except for irregular\n                                                          Passive:   is taken, was taken, will be uken  verbs such as shot). Thus, passive verbs look\n   like these: is divided, was shalu!n, has been shot\n•  If the actor appears in the sentence, is it in the prepositional phrase by someone or something? Or, if the\n  actor doesn't appear in the sentence, does the sense of the sentence imply by someone or something?\n\nActivating the Passive\nFar too often, writers accept passive voice because they can't think how to write in the active voice;\nin such cases, passive is more accidental than Intentional. You can prevent this lack of control in your\nown writing by learning the following three methods to convert passive voice into active:\n• Reverse the object and the subject.\n      Passive:   The greatest area coverage Is offered by open-wire lines.\n     But:       Open-wire lines offer the greatest area coverage.\n• Delete the past participle main verb. leaving the form of to be as the only verb.\n      Passive:   The processing plants are located in the north.\n     But:      The processing plants are in the north.\n• Change the verb. For example, received is an active counterpart of was given.\n      Passive:   About 17.000 people are employed in research institutes.\n     But:      About 17,000 people work in research institutes.\n\nUsing Passive Voice E.(fectivety\nIs passive voice always wrong? No, of course not. Passive constructions have legitimate uses:\n• When the object of the action is more important than the actor.\n• When the actor is obvious, unimportant. or unknown.\nBut be careful! You can stretch those justifications to cover most sentences if you try hard enough.\nEven when the object of an action is more important than the actor, a verb in passive voice may not\nbe necessary. Notice that the second and third methods for activating the passive do not require you\nto alter the subject of the sentence. Instead, both of these methods change the verb. A good rule of\nthumb, then, is to use the passive voice only when you have a strong reason.\n\nRethink Expletive Constructions\nLike passive voice, expletive constructions (it is, it was, it will be, there are. there were, there will be)\nlengthen a sentence. delay the point, mask responsibility, and force the subject to follow the verb.\nThe fix is often simple:\n     Unempliatic: There was a second explosion that kilted three soldiers.\n     Emphatic:   A second explosion killed three soldiers.\n     Unemphatic:  It is probable that voter turnout will be heavy.\n     Emplwtic:    Voter turnout probably will be heavy.\n\n\n\n\n                                       5                                        UNCLASSIFIED",
+  "tesseract_ocr": "* Is the subject of the sentence acted upon?\n* Does the sentence combine a form of to be\n\nwith the past participle of a main verb? The Don't Confuse Passive Voice and Past Tense\nsimple forms of to be are is, am, are, was, and Both active and passive forms of a verb can\nwere. Compound forms are will be, is being, appear in present, past, or even future tenses:\n\nand has been. Past participles of main verbs\nusually end in -ed or -en (except for irreguiar\nverbs such as shot). Thus, passive verbs look\nlike these: is divided, was shaken, has been shot.\n* If the actor appears in the sentence, is it in the prepositional phrase by someone or something? Or, if the\nactor doesn’t appear in the sentence, does the sense of the sentence imply by someone or something?\n\nActive: takes, took, will take\nPassive: is taken, was taken, will be taken\n\nActivating the Passive\n\nFar too often, writers accept passive voice because they can't think how to write in the active voice;\nin such cases, passive is more accidental than intentional. You can prevent this lack of control in your\nown writing by learning the following three methods to convert passive voice into active:\n\n* Reverse the object and the subject.\n\nPassive: The greatest area coverage is offered by open-wire lines.\nBut: Open-wire lines offer the greatest area coverage.\n\n* Delete the past participle main verb, leaving the form of to be as the only verb.\n\nPassive: | The processing plants are located in the north.\nBut: The processing plants are in the north.\n\n* Change the verb. For example, received is an active counterpart of was given.\n\nPassive: | About 17,000 people are employed in research institutes.\nBut: About |! 7,000 people work in research institutes.\n\nUsing Passive Voice Effectively\nIs passive voice always wrong? No, of course not. Passive constructions have legitimate uses:\n\n¢ When the object of the action is more important than the actor.\n» When the actor is obvious, unimportant, or unknown.\n\nBut be careful! You can stretch those justifications to cover most sentences if you try hard enough.\nEven when the object of an action is more important than the actor, a verb in passive voice may not\nbe necessary. Notice that the second and third methods for activating the passive do not require you\nto alter the subject of the sentence. instead, both of these methods change the verb. A good rule of\nthumb, then, is to use the passive voice only when you have a strong reason.\n\nRethink Expletive Constructions\n\nLike passive voice, expletive constructions (itis, it was, it will be, there are, there were, there will be)\nlengthen a sentence, delay the point, mask responsibility, and force the subject to follow the verb.\nThe fix is often simple:\n\nUnemphatic: There was a second explosion that killed three soldiers.\nEmphatic: | Asecond explosion killed three soldiers.\n\nUnemphatic: {tis probable that voter turnout will be heavy.\nEmphatic: Voter turnout probably will be heavy.\n\nUNCLASSIFIED\n\nUNCLASSIFIED\n\n$\nFs\nE\n[3\na\nm\n&\n2\nce)\nS\n2\n\nmJ\nx\nJ\nnf\n2\nnm\n&\n>\nS\n4\na\nrd\nCy\ng",
+  "layout_usage": {
+    "prompt_tokens": 1103,
+    "completion_tokens": 210,
+    "total_tokens": 1313,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "neurons": 52.990909576416016
+  },
+  "transcription_usage": {
+    "prompt_tokens": 1456,
+    "completion_tokens": 664,
+    "total_tokens": 2120,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 107.0138168334961
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 11.58,
+  "ocr_consensus_missing_tokens": {}
+}

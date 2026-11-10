@@ -1,0 +1,96 @@
+{
+  "pdf_page": 229,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header and footer. Left column read top to bottom, then middle column, then right column.",
+  "text": "UNCI ASSIFI D\n\nCHAPTER 7\n\nwaylaid\nwaylay\nwaymark\nwaypoint\nwayside\nway station\nway-up (adj, n)\nweak-eyed (um)\nweak-kneed (um)\nweakminded\nweaponmaking\nweapon system(s)\nweasel-worded (um)\nweatherbeaten\nweather-borne (um)\nweathercock\nweather-hardened (um)\nweather map\nweather-marked (um)\nweatherproof\nweatherproofing\nweatherstrip\nweatherworn\nweb browser\nwebcam\nwebcast\nweb-crawling\nweb feed\nweb forum\nweb hosting\nwebinar\nwebmaster\nwebpage\nweb server\nwebsite\nweed-choked (um)\nweekday\nweekend\nweeklong (adj)\nweek-old (adj)\nweighbridge\nweigh-in (adj, n)\nwelder\nwell-armed (um)\nwell-being (n)\nwell-born (adj)\nwell-bred (adj)\nwell-clad (um)\nwell-deserving (um)\nwell-doer\nwell-doing (n, um)\n\nwell-drained (um)\nwell-drilling (um)\nwell-equipped (um)\nwell field\nwell-grown (um)\nwellhead\nwellhouse\nwell-informed (um)\nwell-kept (adj)\nwell-known (um)\nwell-looking (um)\nwell-off (adj)\nwell-positioned (um)\nwell-read (adj)\nwell-regarded (um)\nwell-set-up (um)\nwell-settled (um)\nwell-spoken (adj)\nwellspring\nwell-thought-of (um)\nwell-thought-out (um)\nwell-to-do (adj)\nwell-trained (um)\nwell-wisher\nwell-wishing (um)\nwell-worn (um)\nwell water (adj, n)\nwelterweight\nW-engine\nwestbound\nwest-central (um)\nwest end\nwestern (direction)\n    Western (relating to\n    countries of the West)\nWestern-government-\n    backed (um)\nWest European (um)\n    Western Europe (n)\nwesternmost\nwest-facing (um)\nwestgoing\nwest-northwest\nwest-southwest\nwestward\nwetland\nwharf boat\nwharfhand\nwharfside\nwhatever\nwhatnot (n)\n\nwhatsoever\nwheatfield\nwheatgrower\nwheatland\nwheat-rich (um)\nwheatstalk\nwheelbarrow\nwheelbase\nwheelbox\nwheelchair\nwheel-cut (um)\nwheeler-dealer\nwheelhouse\nwheelpower\nwheelspin\nwheelwright\nwhenever\nwhen-issued (um)\nwhereabouts\nwhereafter\nwhereas\nwhereat\nwhereby\nwherefore\nwherefrom\nwherein\nwhereof\nwhereon\nwhereto\nwhereunder\nwhereupon\nwherever\nwherewith\nwherewithal\nwhet (stimulate)\nwhichever\nwhimsy\nwhipcord\nwhip hand\nwhiplash\nwhipsaw\nwhirlpool\nwhirlwind\nwhiskey(s)\nwhistlestop\nwhite book (diplomatic)\nwhitecap (nonliteral)\nwhitecoat (n)\nwhite-collar (nonliteral) (adj)\nwhite flag\nwhite goods\n\nUNCI ASSIFI D\n216",
+  "word_count": 303,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 310,
+      "token_recall": 0.932258064516129,
+      "token_precision": 0.9537953795379538,
+      "missing_tokens": {
+        "where": 2,
+        "web": 2,
+        "uncl": 1,
+        "assifif": 1,
+        "way": 1,
+        "mark": 1,
+        "wheats": 1,
+        "talk": 1,
+        "weapon": 1,
+        "making": 1,
+        "wheel": 1,
+        "power": 1,
+        "after": 1,
+        "from": 1,
+        "master": 1,
+        "page": 1,
+        "westem": 1,
+        "govemment": 1,
+        "assiflf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 301,
+      "token_recall": 0.9867109634551495,
+      "token_precision": 0.9801980198019802,
+      "missing_tokens": {
+        "unc": 1,
+        "assifif": 1,
+        "assifieid": 1,
+        "govemment": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCL ASSIFIF  )\n\n      CHAPTER 7\n\n\n                  waylaid                           well-drained (um)               whatsoever\n                 waylay                                well-drilling (um)                  wheatfield\n              way mark                        well-equipped (um)             wheatgrower\n                waypoint                          well field                       wheatland\n                wayside                        well-grown (um)                 wheat-rich (um)\n              way station                      wellhead                      wheats talk\n               way-up (adj, n)                   wellhouse                    wheelbarrow\n               weak-eyed (um)                  well-informed (um)              wheelbase\n               weak-kneed (um)                 well-kept (adj)                 wheelbox\n              weakminded                   well-known (um)                 wheelchair\n              weapon making                    well-looking (um)                wheel-cut (um)\n              weapon system(s)                  well-off (adj)                    wheeler-dealer\n               weasel-worded (um)              well-positioned (um)            wheelhouse\n                weatherbeaten                   well-read (adj)                 wheel power\n                weather-borne (um)              well-regarded (um)              wheelspin\n               weathercock                      well-set-up (um)                wheelwright\n                weather-hardened (um)            well-settled (um)               whenever\n               weather map                    well-spoken (adj)                when-issued (um)\n               weather-marked (um)             wellspring                     whereabouts\n               weatherproof                    well-thought-of (um)            where after\n                weatherproofing                 well-thought-out (um)           whereas\n                 weatherstrip                     well-to-do (adj)                whereat\n               weatherworn                      well-trained (um)              whereby\n             web browser                     well-wisher                    wherefore\n             webcam                          well-wishing (um)              where from\n               webcast                        well-worn (um)                 wherein\n                web-crawling                      well water (adj, n)              whereof\n             web feed                        welterweight                 whereon\n             web forum           W -engine                     whereto\n             web hosting                   westbound                   whereunder\n                webinar                          west-central (um)              whereupon\n             web master                    west end                      wherever\n             web page                       western (direction)             wherewith\n             web server                    Western (relating to           wherewithal\n                website                             countries of the West)        whet (stimulate)\n               weed-choked (um)            Westem-govemment-           whichever\n              weekday                         backed (um)                 whimsy\n              weekend                   West European (um)            whipcord\n               weeklong (adj)                  Western Europe (n)           whip hand\n                week-old (adj)                 westernmost                    whiplash\n                 weighbridge                       west-facing (um)               whipsaw\n                 weigh-in (adj, n)                  westgoing                        whirlpool\n                welder                         west-northwest                 whirlwind\n                well-armed (um)                west-southwest                   whiskey(s)\n                  well-being (n)                  westward                        whistlestop\n                 well-born (adj)                  wetland                         white book (diplomatic)\n                 well-bred (adj)                 wharf boat                     whitecap (nonliteral)\n                   well-clad (um)                  wharfhand                      whitecoat (n)\n                  well-deserving (um)              wharfside                         white-collar (nonliteral) (adj)\n                 well-doer                      whatever                       white flag\n                 well-doing (n, um)              whatnot (n)                     white goods\n\n\n\n\nUNCI ASSIFlf D                                        216",
+  "tesseract_ocr": "UNC ASSIFIF >\n\nCHAPTER 7\n\nUNCI ASSIFIEID\n\nwaylaid\n\nwaylay\n\nwaymark\nwaypoint\n\nwayside\n\nway station\nway-up (adj, n)\nweak-eyed (um)\nweak-kneed (um)\nweakminded\nweaponmaking\nweapon system(s)\nweasel-worded (um)\nweatherbeaten\nweather-borne (um)\nweathercock\nweather-hardened (um)\nweather map\nweather-marked (um)\nweatherproof\nweatherproofing\nweatherstrip\nweatherworn\n\nweb browser\nwebcam\n\nwebcast\nweb-crawling\n\nweb feed\n\nweb forum\n\nweb hosting\nwebinar\nwebmaster\nwebpage\n\nweb server\nwebsite\nweed-choked (um)\nweekday\n\nweekend\nweeklong (adj)\nweek-old (adj)\nweighbridge\nweigh-in (adj, n)\nwelder\nwell-armed (um)\nwell-being (n)\nwell-born (adj)\nwell-bred (adj)\nwell-clad (um)\nwell-deserving (um)\nwell-doer\nwell-doing (n, um)\n\nwell-drained (um)\nwell-drilling (um)\nwell-equipped (um)\nwell field\nwell-grown (um)\nwellhead\nwellhouse\nwell-informed (um)\nwell-kept (adj)\nwell-known (um)\nwell-looking (um)\nwell-off (adj)\nwell-positioned (um)\nwell-read (adj)\nwell-regarded (um)\nwell-set-up (um)\nwell-settled (um)\nwell-spoken (adj)\nwellspring\nwell-thought-of (um)\nwell-thought-out (um)\nwell-to-do (adj)\nwell-trained (um)\nwell-wisher\nwell-wishing (um)\nwell-worn (um)\nwell water (adj, n)\nwelterweight\nW-engine\nwestbound\nwest-central (um)\nwest end\nwestern (direction)\nWestern (relating to\ncountries of the West)\nWestern-govemment-\nbacked (um)\nWest European (um)\nWestern Europe (n)\nwesternmost\nwest-facing (um)\nwestgoing\nwest-northwest\nwest-southwest\nwestward\nwetland\nwharf boat\nwharfhand\nwharfside\nwhatever\nwhatnot (n)\n\n216\n\nwhatsoever\nwheatfield\nwheatgrower\nwheatland\nwheat-rich (um)\nwheatstalk\nwheelbarrow\nwheelbase\nwheelbox\nwheelchair\nwheel-cut (um)\nwheeler-dealer\nwheelhouse\nwheelpower\nwheelspin\nwheelwright\nwhenever\nwhen-issued (um)\nwhereabouts\nwhereafter\nwhereas\nwhereat\nwhereby\nwherefore\nwherefrom\nwherein\nwhereof\nwhereon\nwhereto\nwhereunder\nwhereupon\nwherever\nwherewith\nwherewithal\nwhet (stimulate)\nwhichever\nwhimsy\nwhipcord\n\nwhip hand\nwhiplash\nwhipsaw\nwhirlpool\nwhirlwind\nwhiskey(s)\nwhistlestop\nwhite book (diplomatic)\nwhitecap (nonliteral)\nwhitecoat (n)\nwhite-collar (nonliteral) (adj)\nwhite flag\n\nwhite goods",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2095,
+    "total_tokens": 5422,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 314.15020751953125
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 52.32,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    229,
+    230,
+    231
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "assifif": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8059,
+      "completion_tokens": 204,
+      "total_tokens": 8263,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 236.91383361816406
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

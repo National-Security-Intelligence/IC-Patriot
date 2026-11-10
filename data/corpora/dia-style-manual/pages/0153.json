@@ -1,0 +1,71 @@
+{
+  "pdf_page": 153,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "single column with headings, header and footer",
+  "text": "UNCI ASSIFIED\n\nCHAPTER 6\n\nParentheses\nUse a set of parentheses—( )—for the following:\n\n• As with commas or dashes, to set off an interruption within a sentence. When parentheses are used with an interruption, they reduce the emphasis on it, making it like a whispered aside.\n\n The country’s exports (tin and lead) are not sufficient for a favorable trade balance.\n The country’s trade balance suffers from inadequate exports (tin and lead only).\n\nIn the second example above, the final parenthesis precedes the sentence period. If a complete sentence (or sentences) is used parenthetically, the end punctuation goes inside the final parenthesis, as in the following:\n\n The country’s trade balance suffers from inadequate exports. (Only tin and lead were exported in 2009, and those were at low levels.)\n\nFor a parenthetical expression within a parenthetical element, see the rules for using square brackets (page 123).\n\n• To enclose a cross-reference.\n\n Exports of tin were only slightly greater than those for lead (Figure 2).\n Exports of tin were only slightly greater than those for lead. (See Appendix A.)\n\n• To enclose numbers or letters that mark items in a series within a sentence.\n\n The Defense Ministry wants to acquire (1) attack helicopters, (2) Patriot missiles, and (3) main battle tanks.\n\nNote: This example is to illustrate the mechanics of presenting the parenthetical elements; such a simple series normally does not need numbering of its items.\n\n• To enclose translations or explanations, particularly for foreign expressions.\n\n Memories of the Anschluss (Nazi Germany’s annexation of Austria) still influence Austrian politics today.\n Subordinate to Algeria’s Ministry of National Defense is its Department of Intelligence and Security, or DRS (Departement de Renseignement et de Securite).\n Be particularly careful not to confuse the possessive its with the contraction it’s (for “it is” or “it has”).\n\nPeriod\nA period brings a reader to a full stop at the end of a sentence. DIA also uses periods for the following:\n\n• For bulleted material as part of a product’s body text. For textual products (but not briefing slides), end each bulleted item (or each subbulleted item) with a period (unless the context calls for different ending punctuation, such as a question mark). Use this form regardless of whether a bulleted item is a word, phrase, or full sentence. If a bulleted item has multiple sentences, punctuate these as normal sentences.\n\n • The first item in a bulleted list.\n • The second item in the bulleted list.\n  – A subbullet.\n  – A second subbullet.\n\nFor briefing slides, although each bulleted item begins with an initial capital letter, the bulleted items normally have no end punctuation. If a bulleted element has multiple sentences, only the final one has no end punctuation.\n\n• At the end of an in-paragraph heading. In-paragraph headings normally are bolded, and the period that ends such a heading also should be bolded. For example, the following is the beginning of a passage from Chapter 3 of this style manual and uses an in-paragraph heading.\n\nUNCI ASSIFIED\n140",
+  "word_count": 501,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 505,
+      "token_recall": 0.9683168316831683,
+      "token_precision": 0.9760479041916168,
+      "missing_tokens": {
+        "puncwation": 2,
+        "uncl": 1,
+        "assll": 1,
+        "if": 1,
+        "in": 1,
+        "i": 1,
+        "nore": 1,
+        "memolies": 1,
+        "ansch": 1,
+        "uss": 1,
+        "nce": 1,
+        "deportement": 1,
+        "buueted": 1,
+        "assiflf": 1,
+        "40": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 498,
+      "token_recall": 0.9899598393574297,
+      "token_precision": 0.9840319361277445,
+      "missing_tokens": {
+        "unclassifif": 1,
+        "23": 1,
+        "parenthetica": 1,
+        "asecond": 1,
+        "unclassified": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSll If  )\n\n      CHAPTER 6\n\n            Parentheses\n              Use a set of parentheses-( )-for the following:\n                     • As with commas or dashes, to set off an interruption within a sentence. When parentheses are used\n                    with an interruption, they reduce the emphasis on it, making it like a whispered aside.\n\n                 The country's exports (tin and lead) are not sufficient for a favorable trade balance.\n                 The country's trade balance suffers from inadequate exports (tin and lead only).\n\n                       In the second example above, the final parenthesis precedes the sentence period. If a complete\n                   sentence (or sentences) is used parenthetically, the end punctuation goes inside the final parenthesis,\n                    as in the following:\n\n                 The country's trade balance suffers from inadequate exports. (Only tin and lead were exported in\n                     2009, and those were at low levels.)\n                  For a parenthetical expression within a parenthetical element, see the rules for using square\n                   brackets (page 123).\n                         • To enclose a cross-reference.\n                    Exports of tin were only slightly greater than those for lead (Figure 2).\n                    Exports of tin were only slightly greater than those for lead. (See Appendix A.)\n\n                         • To enclose numbers or letters that mark items in a series within a sentence.\n                  The Defense Ministry wants to acquire (I) attack helicopters, (2) Patriot missiles, and (3) main battle tanks.\n                     Nore: This example Is to illustrate the mechanics of presenting the parenthetical elements; such a\n                    simple series normally does not need numbering of Its items.\n\n                         • To enclose translations or explanations, particularly for foreign expressions.\n                   Memolies of the Ansch/uss (Nazi Germany's annexation of Austria) still in~nce Austrian politics today.\n                     Subordinate to Algeria's Ministry of National Defense is its Department of Intelligence and Security,\n                       or DRS (Deportement de Renseignement et de Securite).\n                  Be particularly careful not to confuse the possessive its with the contraction it's (for \"it is\" or \"it has\").\n\n            Period\n             A period brings a reader to a full stop at the end of a sentence. DIA also uses periods for the following:\n                         • For buUeted material as part of a product's body text. For textual products (but not briefing slides). end\n                   each bulleted item (or each subbulleted item) with a period (unless the context calls for different ending\n                     punctuation. such as a question mark). Use this form regardless of whether a bulleted item is a word,\n                     phrase, or full sentence. If a bulleted item has multiple sentences, punctuate these as normal sentences.\n\n                               • The first item in a bulleted list.\n                               • The second item in the bulleted list.\n                                   - A subbullet.\n                                   - A second subbullet.\n\n                  For briefing slides, although each bulleted item begins with an initial capital letter. the bulleted items\n                   normally have no end puncwation. If a bulleted element has multiple sentences. only the final one has\n                no end puncwation.\n                         • At the end of an in-paragraph heading. In-paragraph headings normally are bolded, and the period that\n                  ends such a heading also should be bolded. For example, the following is the beginning of a passage\n                  from Chapter 3 of this style manual and uses an in-paragraph heading.\n\n\n\n UNCI ASSIFlf  )                                                       1-40",
+  "tesseract_ocr": "UNCLASSIFIF >\n\nCHAPTER 6\n\nParentheses\nUse a set of parentheses—{ )—for the following:\n\n* As with commas or dashes, to set off an interruption within a sentence. When parentheses are used\nwith an interruption, they reduce the emphasis on it, making it like a whispered aside.\n\nThe country’s exports (tin and lead) are not sufficient for a favorable trade balance.\nThe country's trade balance suffers from inadequate exports (tin and lead only).\n\nIn the second example above, the final parenthesis precedes the sentence period. If a complete\nsentence (or sentences) is used parenthetically, the end punctuation goes inside the final parenthesis,\nas in the following:\n\nThe country's trade balance suffers from inadequate exports. (Only tin and lead were exported in\n2009, and those were at low levels.)\n\nFor a parenthetical expression within a parenthetical element, see the rules for using square\nbrackets (page | 23).\n\n* To enclose a cross-reference.\n\nExports of tin were only slightly greater than those for lead (Figure 2).\nExports of tin were only slightly greater than those for lead. (See Appendix A.)\n\n* To enclose numbers or letters that mark items in a series within a sentence.\n\nThe Defense Ministry wants to acquire (1) attack helicopters, (2) Patriot missiles, and (3) main battle tanks.\nNote: This example is to illustrate the mechanics of presenting the parenthetica! elements; such a\nsimple series normally does not need numbering of its items.\n\n* To enclose translations or explanations, particularly for foreign expressions.\n\nMemories of the Anschluss (Nazi Germany's annexation of Austria) still influence Austrian politics today.\nSubordinate to Algeria’s Ministry of National Defense is its Department of Intelligence and Security,\n\nor DRS (Departement de Renseignement et de Securite).\nBe particularly careful not to confuse the possessive its with the contraction it’s (for “it is” or “it has”).\n\nPeriod\nA period brings a reader to a full stop at the end of a sentence. DIA also uses periods for the following:\n\n* For bulleted material as part of a product's body text. For textual products (but not briefing slides), end\neach bulleted item (or each subbulleted item) with a period (unless the context calls for different ending\npunctuation, such as a question mark). Use this form regardless of whether a bulleted item is a word,\nphrase, or full sentence. If a bulleted item has multiple sentences, punctuate these as normal sentences.\n\n© The first item in a bulleted list.\n\n* The second item in the bulleted list.\n—- A subbullet.\n— Asecond subbullet.\n\nFor briefing slides, although each bulleted item begins with an initial capital letter, the bulleted items\nnormally have no end punctuation. If a bulleted element has multiple sentences, only the final one has\nno end punctuation.\n\n* At the end of an in-paragraph heading. In-paragraph headings normally are bolded, and the period that\nends such a heading also should be bolded. For example, the following is the beginning of a passage\nfrom Chapter 3 of this style manual and uses an in-paragraph heading.\n\nUNCLASSIFIED 140",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2169,
+    "total_tokens": 5496,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 320.51239013671875
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 30.89,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    151,
+    152,
+    153
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

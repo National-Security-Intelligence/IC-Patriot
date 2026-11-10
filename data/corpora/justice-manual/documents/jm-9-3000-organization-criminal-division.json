@@ -1,0 +1,33 @@
+{
+  "id": "jm-9-3000-organization-criminal-division",
+  "title": "9-3.000 - Organization Of The Criminal Division",
+  "source_url": "https://www.justice.gov/jm/jm-9-3000-organization-criminal-division",
+  "retrieved_at_utc": "2026-11-10T00:54:28.877922+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "e922c068e80dc9f0501f25f00d5fa02f3cb8590c92b8125cfae302d7024eca45",
+  "raw_file": "raw/jm-9-3000-organization-criminal-division.html",
+  "http_last_modified": "Mon, 09 Nov 2026 01:51:14 GMT",
+  "sections": [
+    {
+      "heading": "9-3.000 - Organization Of The Criminal Division",
+      "section_id": "9-3.000",
+      "source_url": "https://www.justice.gov/jm/jm-9-3000-organization-criminal-division",
+      "blocks": [
+        "The Organization Chart for the Criminal Division is posted at https://www.justice.gov/d9/2023-09/criminal_division_organizational_chart.pdf .",
+        "[updated April 2022]"
+      ],
+      "parent_section_heading": "9-3.000 - Organization Of The Criminal Division",
+      "source_update_notes": [
+        "[updated April 2022]"
+      ]
+    }
+  ],
+  "outgoing_references": [
+    {
+      "text": "https://www.justice.gov/d9/2023-09/criminal_division_organizational_chart.pdf",
+      "url": "https://www.justice.gov/d9/2023-09/criminal_division_organizational_chart.pdf"
+    }
+  ],
+  "text": "9-3.000 - Organization Of The Criminal Division\n\nThe Organization Chart for the Criminal Division is posted at https://www.justice.gov/d9/2023-09/criminal_division_organizational_chart.pdf .\n\n[updated April 2022]"
+}

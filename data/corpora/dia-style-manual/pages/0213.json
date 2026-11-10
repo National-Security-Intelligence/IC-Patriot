@@ -1,0 +1,76 @@
+{
+  "pdf_page": 213,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header and footer; left column first, then middle, then right.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 7\n\nreal estate\nreal-time (um)\nreal time (n)\nreal-world (um)\near-area (um)\nrear end\nrear-guard (um)\nrearmost\nrear service\nrear services area\nrearview (um)\nrebel, -led, -ling\nreconnaissance\nreconnoiter\nrecordbreaker\nrecordbreaking\nrecordkeeping\nrecordmaking\nrecti (cf)\n  all one word\nrecto (cf)\n  all one word\nrecyclable\nred carpet\nredeye\nred-haired (um)\nredhanded\nredhead(ed)\nred-hot (um)\nred line (literal)\nredline (nonliteral)\nredtape (nonliteral)\nreduced-observable (adj, n)\nrefer, -red, -ring\nreferable\nreferendum, referendums\nrefueled, -ing\nrefusenik\nregionwide\nregime protection\nreinforce\nreleasability\nreligio (cf)\n  all one word\nremodeler\nremote control (adj, n)\nremote-controlled (adj)\nremote-sensing (um)\nrenaissance\nrent-free\nrepair shop\n\nrepairway\nreparable\nrepellant (n)\n  repellent (adj)\nrepresentative at large\nrepresentative-elect\nrequester\nresearch study\nresearch worker\nresino (cf)\n  all one word\nresponder (electronics)\nrest home\nrestroom\nrésumé\nretro (cf)\n  retrofire\n  retrofit\n  retro-ocular\n  retro-operative\nretrorocket\n  rest one word\nreveled, -er, -ing\nreverse-engineer (v)\nreverse-engineering\nrheo (cf)\n  all one word\nrhino (cf)\n  all one word\nrhizo (cf)\n  all one word\nrhod(o) (cf)\n  all one word\nrhomb(o) (cf)\n  all one word\nricefield\nricegrowing\nriceland\nrice water\nridge line\nridgetop\nrifleshot\nright-angle (um, v)\nright-angled (um)\nright away\nright-click (n, v)\nright field\nright-hand (adj)\nright-handed (um)\nrightmost\nright-of-way\n\nright-to-work (adj)\nrightwing (adj)\nright wing (n)\nrightwinger\nrig-up (adj, n)\nrim-deep (um)\nrimfire\nrimlock\nringbolt\nring-in (adj, n)\nringlead (v)\nringleader\nring-off (adj, n)\nring-shaped (um)\nringside\nringtone\nring-up (adj, n)\nringworm\nriot control\nripcord\nripsaw\nriptide\nrip-up (adj, n)\nrisque\nrivaled, -ing\nriverbank\nriverbed\nriverborne\nriver bottom\nriver-crossing (um)\nriverflow\nriver-formed (um)\nriverfront\nriverhead\nriverine\nriverside\nroadblock\nroadbound (um)\nroadbuilding\nroadhead\nroadhog\nroadmap\nroad-mobile (um)\nroad scraper\nroad show\nroadside\nroad-test (v)\nroadway\nroad-weary (um)\nrockbottom (nonliteral)\nrock-climbing (um)\n\nUNCLASSIFIED\n\n200",
+  "word_count": 314,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 323,
+      "token_recall": 0.8823529411764706,
+      "token_precision": 0.9076433121019108,
+      "missing_tokens": {
+        "a": 7,
+        "lone": 7,
+        "uncl": 2,
+        "d": 2,
+        "road": 2,
+        "assif": 1,
+        "ll": 1,
+        "rearend": 1,
+        "rim": 1,
+        "lock": 1,
+        "ring": 1,
+        "bolt": 1,
+        "auone": 1,
+        "resume": 1,
+        "al": 1,
+        "er": 1,
+        "red": 1,
+        "eye": 1,
+        "head": 1,
+        "hog": 1,
+        "remodel": 1,
+        "dick": 1,
+        "assiflf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 314,
+      "token_recall": 0.9936305732484076,
+      "token_precision": 0.9936305732484076,
+      "missing_tokens": {
+        "rear": 1,
+        "fipcord": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSIF ll D\n\n      CHAPTER 7\n\n\n                    real estate                       repairway                        right-to-work (adj)\n                   real-time (um)                    reparable                         rightwing (adj)\n                    real time (n)                        repellant (n)                         right wing (n)\n                  real-world (um)                      repellent (adj)                   rightwinger\n                  rear-area (um)                     representative at large             rig-up (adj, n)\n               rearend                           representative-elect             rim-deep (um)\n                 rear-guard (um)                  requester                          rimfire\n                rearmost                        research study                   rim lock\n                  rear service                      research worker                    ring bolt\n                 rear services area                 resino (cf)                            ring-in (adj, n)\n                 rearview (um)                    aUone word                       ringlead (v)\n                   rebel, -led, -ling                 responder (electronics)            ringleader\n                 reconnaissance                     rest home                          ring-off (adj, n)\n                 reconnoiter                    restroom                        ring-shaped (um)\n                recordbreaker                 resume                             ringside\n                 recordbreaking                    retro (cf)                         ringtone\n                recordkeeping                        retrofire                        ring-up (adj. n)\n                recordmaking                          retrofit                     ringworm\n                    recti (cf)                            retro-ocular                       riot control\n                     al/one word                        retro-operative                 ripcord\n                 recto (cf)                          retrorocket                    ripsaw\n                     a/lone word                             rest one word                       riptide\n                  recyclable                          reveled, -er, -ing                  rip-up (adj. n)\n                red carpet                       reverse-engineer (v)               risque\n                 red eye                           reverse-engineering                 rivaled, ·ing\n                 red-haired (um)                 rheo (cf)                         riverbank\n               redhanded                           a/lone word                      riverbed\n                redhead(ed)                      rhino (cf)                        riverborne\n                 red-hot (um)                         a/lone word                        river bottom\n                 red line (literal)                    rhizo (cf)                           river-crossing (um)\n                   redline (nonliteral)                   a/lone word                      riverflow\n                 redtape (nonliteral)               rhod(o) (cf)                      river-formed (um)\n                reduced-observable (adj, n)          a/lone word                       riverfront\n                     refer, -red, ·ring                rhomb(o) (cf)                     riverhead\n                  referable                             a/lone word                        riverine\n                referendum, referendums           ricefield                            riverside\n                   refueled, ·Ing                     ricegrowing                     roadblock\n                  refusenik                           riceland                       roadbound (um)\n                 regionwide                          rice water                        roadbuilding\n                regime protection                 ridge line                       road head\n                  reinforce                         ridgetop                        road hog\n                    releasability                          rifleshot                     roadmap\n                     religio (cf)                           right-angle (um, v)               road-mobile (um)\n                     a/lone word                        right-angled (um)                road scraper\n               remodel er                          right away                      road show\n               remote control (adj, n)             right-dick (n, v)                   roadside\n                 remote-controlled (adj)             right field                         road-test (v)\n                 remote-sensing (um)               right-hand (adj)                 roadway\n                  renaissance                       right-handed (um)               road-weary (um)\n                   rent-free                         rightmost                     rockbottom (nonliteral)\n                   repair shop                        right-of-way                      rock-climbing (um)\n\n\n\n\nUNCl ASSIFlf D                                       200",
+  "tesseract_ocr": "UNCLASSIFIED\n\nCHAPTER 7\n\nUNCLASSIFIED\n\nreal estate\nreal-time (um)\nreal time (n)\nreal-world (um)\nrear-area (um)\nrear end\nrear-guard (um)\nrearmost\nrear service\nrear services area\nrearview (um)\nrebel, -led, -ling\nreconnaissance\nreconnoiter\nrecordbreaker\nrecordbreaking\nrecordkeeping\nrecordmaking\nrecti (cf)\n\nall one word\nrecto (cf)\n\nall one word\nrecyclable\nred carpet\nredeye\nred-haired (um)\nredhanded\nredhead(ed)\nred-hot (um)\nred line (literal)\nredline (nonliteral)\nredtape (nonliteral)\nreduced-observable (adj, n)\nrefer, -red, -ring\nreferable\nreferendum, referendums\nrefueled, -ing\nrefusenik\nregionwide\nregime protection\nreinforce\nreleasability\nreligio (cf)\n\nall one word\nremodeler\nremote control (adj, n)\nremote-controlled (adj)\nremote-sensing (um)\nrenaissance\nrent-free\nrepair shop\n\nrepairway\nreparable\nrepellant (n)\n\nrepellent (adj)\nrepresentative at large\nrepresentative-elect\nrequester\nresearch study\nresearch worker\nresino (cf)\n\nall one word\nresponder (electronics)\nrest home\nrestroom\nrésumé\nretro (cf)\n\nretrofire\n\nretrofit\n\nretro-ocular\n\nretro-operative\n\nretrorocket\n\nrest one word\nreveled, -er, -ing\nreverse-engineer (v)\nreverse-engineering\nrheo (cf)\n\nall one word\nrhino (cf)\n\nall one word\nrhizo (cf)\n\nall one word\nrhod(o) (cf)\n\nall one word\nrhomb(o) (cf)\n\nall one word\nricefield\nricegrowing\nriceland\nrice water\nridge line\nridgetop\nrifleshot\nright-angle (um, v)\nright-angled (um)\nright away\nright-click (n, v)\nright field\nright-hand (adj)\nright-handed (um)\nrightmost\nright-of-way\n\nright-to-work (adj)\nrightwing (adj)\nright wing (n)\nrightwinger\nrig-up (adj, n)\nrim-deep (um)\nrimfire\n\nrimlock\n\nringbolt\n\nring-in (adj, n)\nringlead (v)\nringleader\nring- off (adj, n)\nring-shaped (um)\nringside\n\nringtone\n\nring-up (adj, n)\nringworm\n\nriot control\nfipcord\n\nripsaw\n\nriptide\n\nrip-up (adj, n)\nrisque\n\nrivaled, -ing\nriverbank\nriverbed\nriverborne\n\nriver bottom\nriver-crossing (um)\nriverflow\nriver-formed (um)\nriverfront\nriverhead\nriverine\n\nriverside\nroadblock\nroadbound (um)\nroadbuilding\nroadhead\nroadhog\nroadmap\nroad-mobile (um)\nroad scraper\nroad show\nroadside\nroad-test (v)\nroadway\nroad-weary (um)\nrockbottom (nonliteral)\nrock-climbing (um)\n\n200",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2424,
+    "total_tokens": 5751,
+    "prompt_tokens_details": {
+      "cached_tokens": 2112
+    },
+    "neurons": 298.7247314453125
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 312.11,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    211,
+    212,
+    213
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

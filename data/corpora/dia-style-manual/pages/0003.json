@@ -1,0 +1,58 @@
+{
+  "pdf_page": 3,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "1. Top paragraph (full width): appeal-rights notice.\n2. Address block (left-aligned, below paragraph): Defense Intelligence Agency / 7400 Pentagon / ATTN: FAC-2A1 (FOIA) / Washington, D.C. 20301-7400.\n3. Closing salutation (centered-right): \"Sincerely,\"\n4. Signature block (right side): handwritten signature, then \"Alesia Y. Williams\" and \"Chief, FOIA and Declassification Services Office.\"\n5. Enclosure notation (left margin, aligned with signature block): \"Enclosure.\"",
+  "text": "You may also exercise your right to file an administrative appeal by writing to the address below and referring to case number 0374-2014. Your appeal must be postmarked no later than 90 days after the date of this letter.\n\nDefense Intelligence Agency\n7400 Pentagon\nATTN: FAC-2A1 (FOIA)\nWashington, D.C. 20301-7400\n\nSincerely,\n\nAlesia Y. Williams\nChief, FOIA and Declassification Services Office\n\nEnclosure",
+  "word_count": 65,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 66,
+      "token_recall": 0.9545454545454546,
+      "token_precision": 0.9692307692307692,
+      "missing_tokens": {
+        "7": 1,
+        "400": 1,
+        "2al": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 68,
+      "token_recall": 0.9558823529411765,
+      "token_precision": 1.0,
+      "missing_tokens": {
+        "posuss": 1,
+        "mh": 1,
+        "hind": 1
+      }
+    }
+  },
+  "embedded_ocr": "You may also exercise your right to file an administrative appeal by writing to the address below\nand referring to case number 0374-2014. Your appeal must be postmarked no later than 90 days\nafter the date of this letter.\n\n      Defense Intelligence Agency\n      7 400 Pentagon\n     ATTN: FAC-2Al (FOIA)\n       Washington, D.C. 20301-7400\n\n                                              Sincerely,\n\n    ~~\n Enclosure                                 Alesia Y. Williams\n                                             Chief, FOIA and Declassification Services Office",
+  "tesseract_ocr": "You may also exercise your right to file an administrative appeal by writing to the address below\nand referring to case number 0374-2014. Your appeal must be postmarked no later than 90 days\nafter the date of this letter.\n\nDefense Intelligence Agency\n7400 Pentagon\n\nATTN: FAC-2A1 (FOIA)\nWashington, D.C. 20301-7400\n\nSincerely,\n\n[Posuss Mh hind\nEnclosure Alesia Y. Williams\nChief, FOIA and Declassification Services Office",
+  "layout_usage": {
+    "prompt_tokens": 1103,
+    "completion_tokens": 125,
+    "total_tokens": 1228,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "neurons": 43.71818542480469
+  },
+  "transcription_usage": {
+    "prompt_tokens": 1371,
+    "completion_tokens": 104,
+    "total_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 43.60472869873047
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 6.02,
+  "ocr_consensus_missing_tokens": {}
+}

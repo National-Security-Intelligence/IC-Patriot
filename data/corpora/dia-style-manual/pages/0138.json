@@ -1,0 +1,105 @@
+{
+  "pdf_page": 138,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with header, bulleted body text, indented examples, and a vertical sidebar on the right.",
+  "text": "UNC ASSIF D\n\n• Do not use an apostrophe and a lowercase s for the plural of a unit of measure, as units of measure appear the same for both singular and plural instances.\n\n67 km (not 67 kms)\t550 t (not 550 t's)\n\n• Do not use an apostrophe for the plural of an abbreviation ending in an uppercase letter or a number.\n\nICBMs\tSS-25s\nMiGs\tH-11s\n\nBrackets\nSquare Brackets\nUse square brackets—[ ]—for the following:\n\n• To enclose a parenthetical expression inside a set of parentheses.\n\nThe temperature in the room (20 °Celsius [80 °Fahrenheit]) was the main reason the meeting broke up early.\n\n• To enclose an interpolation, such as an editorial remark, within a direct quotation. However, a parenthetical remark that is part of the original material being quoted and that is within parentheses would remain in parentheses.\n\nThe defense minister stated that he would \"resolve the apparent policy shift with him [the prime minister] before the meeting.\"\n\nIf you need to label a mistake, such as a misspelling or wrongly used word, within a direct quotation, you can show sic (in roman rather than italic type) within square brackets immediately following the error you are labeling.\n\nThe article seemed to be cursed from the start, as its title first appeared as \"Elections in Chili [sic] Likely To Topple President.\"\n\nThis interpolation tells readers that you are aware of the mistake and did not introduce it. Use this technique sparingly, however, as readers also may wonder why you felt the need to quote erroneous material. A better alternative, if it is available, is to present the quotation in a way that will allow you to omit the erroneous text.\n\nAngle Brackets\nUse angle brackets—< >—for Intelink and Internet URLs (uniform resource locators), email addresses, and account names when you present them in text, but omit angle brackets with live links. This technique was devised to clearly distinguish between punctuation that is part of an electronic address and punctuation for the sentence. It also allows for a break to be made in a URL that is too long to appear on a single line; make such a break at internal punctuation within the URL, and do not add any sort of punctuation at the break in the line. You may have to insert the angle brackets a second time to make them appear in text if Word automatically converts the URL to a hyperlink.\n\nThe World Factbook is available on JWICS at <https://www.cia.us.qiat/DI/Factbook/index.html> and on NIPRNET at <https://www.cia.gov/library/publications/the-world-factbook/>.\n\nAngle brackets are unnecessary when referring to a website name, even if \".com\" is part of the name.\n\nThe group used Twitter to spread word of the demonstration.\nThe online newspaper Boston.com carried a photo of the suspect.\n\n125\nUNC ASSIF D\n\nPunctuation",
+  "word_count": 480,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 480,
+      "token_recall": 0.9541666666666667,
+      "token_precision": 0.9541666666666667,
+      "missing_tokens": {
+        "remarlt": 2,
+        "assifie": 1,
+        "lowercases": 1,
+        "mi": 1,
+        "gs": 1,
+        "lls": 1,
+        "paren": 1,
+        "thetical": 1,
+        "shaw": 1,
+        "la": 1,
+        "anfle": 1,
+        "lntelink": 1,
+        "foctbook": 1,
+        "onjwics": 1,
+        "qlat": 1,
+        "dl": 1,
+        "n": 1,
+        "iprn": 1,
+        "et": 1,
+        "i": 1,
+        "assifi": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 478,
+      "token_recall": 0.9790794979079498,
+      "token_precision": 0.975,
+      "missing_tokens": {
+        "lls": 1,
+        "paren": 1,
+        "thetical": 1,
+        "lf": 1,
+        "wics": 1,
+        "qlat": 1,
+        "huni": 1,
+        "25": 1,
+        "assifie": 1,
+        "assifif": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFIE  )\n\n\n\n\n• Do not use an apostrophe and a lowercases for the plural of a unit of measure, as units of measure\n  appear the same for both singular and plural instances.\n   67 km (not 67 kms)                     550 t (not 550 t's)\n• Do not use an apostrophe for the plural of an abbreviation ending in an uppercase letter or a number.\n   ICBMs                                    SS-25s\n    Mi Gs                                            H-lls\n\nBrackets\nSquare Brackets\nUse square brackets-[ }-for the following:\n• To enclose a parenthetical expression inside a set of parentheses.\n   The temperature in the room (20 °Celsius [80 °Fahrenheit]) was the main reason the meeting\n   broke up early.\n• To enclose an interpolation, such as an editorial remarlt, within a direct quotation. However, a paren-\n  thetical remarlt that is part of the original material being quoted and that is within parentheses would\n  remain in parentheses.\n   The defense minister stated that he would \"resolve the apparent policy shift with him\n    [the prime minister] before the meeting.\"\nIf you need to label a mistake. such as a misspelling or wrongly used word, within a direct quotation, you can\nshaw sic (in roman rather than italic type) within square brackets immediately following the error you are la~.\n   The article seemed to be cursed from the start, as its title first appeared as \"Elections in Chili [sic]\n    Likely To Topple President.\"\nThis interpolation tells readers that you are aware of the mistake and did not introduce it. Use this\ntechnique sparingly, however, as readers also may wonder why you felt the need to quote erroneous\nmaterial. A better alternative, if it is available, is to present the quotation in a way that will allow you\nto omit the erroneous text.\n\nAnfle Brackets\nUse angle brackets-< >-for lntelink and Internet URLs (uniform resource locators), email\naddresses, and account names when you present them in text, but omit angle brackets with live links.\nThis technique was devised to clearly distinguish between punctuation that is part of an electronic\naddress and punctuation for the sentence. It also allows for a break to be made in a URL that is too\nlong to appear on a single line; make such a break at internal punctuation within the URL. and do\nnot add any sort of punctuation at the break in the line. You may have to insert the angle brackets a\nsecond time to make them appear in text if Word automatically converts the URL to a hyperlink.\n    The World Foctbook is available onJWICS at <https://www.cia.us.qlat/Dl/Factbook/index.html>\n   and on N IPRN ET at <https: //www.cia.gov/library I publications/the-world-factbook/ >.\nAngle brackets are unnecessary when referring to a website name, even if \".com\" is part of the name.\n   The group used Twitter to spread word of the demonstration.\n   The online newspaper Boston.com carried a photo of the suspect.\n\n\n\n\n\n                                         125                              UNC ASSIFI• )",
+  "tesseract_ocr": "* Do not use an apostrophe and a lowercase s for the plural of a unit of measure, as units of measure\nappear the same for both singular and plural instances.\n\n67 km (not 67 kms) 550 t (not 550 t's)\n\n* Do not use an apostrophe for the plural of an abbreviation ending in an uppercase letter or a number.\nICBMs SS-25s\nMiGs H-lls\n\nBrackets\n\nSquare Brackets\n\nUse square brackets—{ }—for the following:\n* To enclose a parenthetical expression inside a set of parentheses.\n\nThe temperature in the room (20 °Celsius [80 °Fahrenheit]) was the main reason the meeting\nbroke up early.\n\n* To enclose an interpolation, such as an editorial remark, within a direct quotation. However, a paren-\nthetical remark that is part of the original material being quoted and that is within parentheses would\nremain in parentheses.\n\nThe defense minister stated that he would “resolve the apparent policy shift with him\n[the prime minister] before the meeting.”\n\nlf you need to label a mistake, such as a misspelling or wrongly used word, within a direct quotation, you can\nshow sic (in roman rather than italic type) within square brackets immediately following the error you are labeling.\n\nThe article seemed to be cursed from the start, as its title first appeared as “Elections in Chili [sic]\nLikely To Topple President.”\n\nThis interpolation tells readers that you are aware of the mistake and did not introduce it. Use this\ntechnique sparingly, however, as readers also may wonder why you felt the need to quote erroneous\nmaterial. A better alternative, if it is available, is to present the quotation in a way that will allow you\nto omit the erroneous text.\n\nAngle Brackets\n\nUse angle brackets—< >—for intelink and Internet URLs (uniform resource locators), email\naddresses, and account names when you present them in text, but omit angle brackets with live links.\nThis technique was devised to clearly distinguish between punctuation that is part of an electronic\naddress and punctuation for the sentence. It also allows for a break to be made in a URL that is too\nlong to appear on a single line; make such a break at internal punctuation within the URL, and do\nnot add any sort of punctuation at the break in the line. You may have to insert the angle brackets a\nsecond time to make them appear in text if Word automatically converts the URL to a hyperlink.\n\nThe World Factbook is available on |WICS at <https://www.cia.us.qlat/ DI/Factbook/index.huni>\nand on NIPRNET at <https://www.cia.gov/library/publications/the-world-factbook/>.\n\nAngle brackets are unnecessary when referring to a website name, even if “.com” is part of the name.\n\nThe group used Twitter to spread word of the demonstration.\nThe online newspaper Boston.com carried a photo of the suspect.\n\n(25\n\nUNC ASSIFIE >\n\nUNC ASSIFIF >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2035,
+    "total_tokens": 5362,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 305.8941955566406
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 17.94,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    136,
+    137,
+    138
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "assifie": 1,
+    "qlat": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 6693,
+      "completion_tokens": 197,
+      "total_tokens": 6890,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 198.89564514160156
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

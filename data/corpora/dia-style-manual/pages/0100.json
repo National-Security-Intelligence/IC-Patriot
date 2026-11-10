@@ -1,0 +1,59 @@
+{
+  "pdf_page": 100,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column; header top right; chapter title centered right; page number bottom center; footer bottom right.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 5: Current Usage\n\n87\nUNC ASSI",
+  "word_count": 8,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 15,
+      "token_recall": 0.3333333333333333,
+      "token_precision": 0.625,
+      "missing_tokens": {
+        "a": 2,
+        "l": 1,
+        "fk": 1,
+        "if": 1,
+        "i": 1,
+        "u": 1,
+        "ic": 1,
+        "j": 1,
+        "11": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 5,
+      "token_recall": 1.0,
+      "token_precision": 0.625,
+      "missing_tokens": {}
+    }
+  },
+  "embedded_ocr": "l fK A  '>If   I)\n\n\n\n\n\n       CHAPTER 5: Current Usage\n\n\n\n\n\n87                                   U  IC  A'J':,11   ,)",
+  "tesseract_ocr": "87\n\nCHAPTER 5: Current Usage",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1043,
+    "total_tokens": 4370,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 197.67601013183594
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 15.5,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    100,
+    101,
+    102
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

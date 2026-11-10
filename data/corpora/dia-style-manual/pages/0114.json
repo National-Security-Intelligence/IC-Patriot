@@ -1,0 +1,122 @@
+{
+  "pdf_page": 114,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single-column body text with a right-margin sidebar tab; header at top right, footer at bottom center and bottom right.",
+  "text": "UNC ASSIFI D\n\nfewer, fewer than, less, less than. Use fewer and fewer than with numbers or units counted individually: “fewer gantry cranes,” “fewer than seven main battle tanks.” Use less and less than with quantities of things measured with a total (weight, bulk, sums) or conceptually: “less water,” “less gross national product,” “less enthusiastic,” “less than 125 metric tons of stainless steel plates.” See also amount, number.\n\nfinancial, fiscal, monetary. Financial is the broadest of these terms, though it sometimes refers more specifically to large-scale transactions. Fiscal applies to governmental policies and procedures related to money. Monetary applies to the money itself—to the coinage and currency or to the policies relating to their circulation.\n\nfirst, second, third, and so on. Use these terms for reference to a list or sequence rather than firstly, secondly, thirdly, and so forth.\n\nflagrant. See blatant, flagrant.\n\nflaunt, flout. To flaunt is to show off; to flout is to show contempt.\n\nflounder, founder. To flounder is to struggle clumsily or helplessly, as in confusion. To founder is to cave in or sink, as in a ship filling with water and sinking.\n\nfoot, feet. Use foot with a modifier preceding a noun: “a 6-foot pole.” Use feet if the modifier follows the noun: “a pole 6 feet long.” (However, keep in mind that in most circumstances DIA intelligence products should be using metric units.)\n\nfor. See as, because, for, since.\n\nforego, forgo. To forego is to precede in time or place; to forgo is to do without something.\n\nforeword, forward. A foreword is a prefatory or introductory note. Forward usually is a directional reference for “at or near the front,” although it has a number of other meanings. In a publication, a foreword is an introduction that comes forward of the main body of the publication.\n\nformer, latter. These terms refer to one of a series of two things, not more than two. In referring to parts of a series of three or more things, use terms such as first or last.\n\nfortuitous. See accidental, fortuitous, contingent, incidental, opportune.\n\nfor which. See where, in which, for which.\n\nfrom … to, from … through. An expression such as “paid from 13 July to 7 August” does not include the final day (“7 August” in this instance). Using through rather than to, however, would include the final day.\n\nfurther, furthest, furthermore. See farther, farthest, further, furthest, furthermore.\n\ngeographic, geographical. Use the simpler geographic.\n\ngovernmental crisis. See crisis.\n\ngroup. See collective nouns.\n\nhalf (and other fractions). See all, any, half (and other fractions), more, most, none, part, percent, percentage, some.\n\nhanged, hung. Use hanged for the past tense of hang when referring to executions. For other senses, use hung.\n\nheadquarters. Headquarters is a plural noun that can take either a singular or plural verb. Use of a plural verb is more common, especially when the emphasis is on location: “The company’s headquarters are in Washington, DC.” Use of a singular verb is common when the emphasis is on authority: “Corporation headquarters has issued new rules for trading commodities.”\n\nCurrent Usage\n\n101\nUNC ASSIFI D",
+  "word_count": 518,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 521,
+      "token_recall": 0.9328214971209213,
+      "token_precision": 0.9382239382239382,
+      "missing_tokens": {
+        "petcent": 2,
+        "asslf": 1,
+        "i": 1,
+        "jess": 1,
+        "flflcjf": 1,
+        "icial": 1,
+        "govemmental": 1,
+        "poli": 1,
+        "cles": 1,
+        "thitdly": 1,
+        "flagront": 1,
+        "intel": 1,
+        "ligence": 1,
+        "becouse": 1,
+        "for10": 1,
+        "opporwne": 1,
+        "fi": 1,
+        "om": 1,
+        "indude": 1,
+        "trial": 1,
+        "farrher": 1,
+        "urther": 1,
+        "urthermore": 1,
+        "1eo1raphic": 1,
+        "geo1raphical": 1,
+        "1overnmental": 1,
+        "aisis": 1,
+        "1roup": 1,
+        "age": 1,
+        "hun1": 1,
+        "hong": 1,
+        "headquar": 1,
+        "ters": 1,
+        "ioi": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 519,
+      "token_recall": 0.9710982658959537,
+      "token_precision": 0.972972972972973,
+      "missing_tokens": {
+        "jess": 1,
+        "poli": 1,
+        "cies": 1,
+        "biatant": 1,
+        "intel": 1,
+        "ligence": 1,
+        "fortultous": 1,
+        "cisis": 1,
+        "percent": 1,
+        "age": 1,
+        "headquar": 1,
+        "ters": 1,
+        "10": 1,
+        "3": 1,
+        "assifif": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSlf I  )\n\n\n\nfewer, fewer than, less, less than. Use fewer and fewer than with numbers or units counted\nindividually: \"fewer gantry cranes,\" \"fewer than seven main battle tanks.\" Use Jess and less than with\nquantities of things measured with a total (weight, bulk. sums) or conceptually: \"less water,\" \"less\ngross national product.\" \"less enthusiastic,\" \"less than 125 metric tons of stainless steel plates.\"\nSee also amount, number.\nfinancial, fiscal, monetary. FlflCJf'ICial is the broadest of these terms, though it sometimes refers\nmore specifically to large-scale transactions. Fiscal applies to govemmental policies and procedures\nrelated to money. Monetary applies to the money itself-  to the coinage and currency or to the poli·\ncles relating to their circulation.\nfirst, second, third, and so on. Use these terms for reference to a list or sequence rather than\nfirstly. secondly. thitdly. and so forth.\nflagrant. See blatant. flagront\nflaunt, flout. To flaunt is to show off; to flout is to show contempt.\nflounder, founder. To flounder is to struggle clumsily or helplessly, as in confusion. To founder is to\ncave in or sink. as in a ship filling with water and sinking.\nfoot, feet. Use foot with a modifier preceding a noun: \"a 6-foot pole.\" Use feet if the modifier\nfollows the noun: \"a pole 6 feet long.\" (However, keep in mind that in most circumstances DIA intel-\nligence products should be using metric units.)\nfor. See as, becouse, for, since.\nforego, for10. To forego is to precede in time or place; to forgo is to do without something.\nforeword, forward. A foreword is a prefatory or introductory note. Forward usually is a directional\nreference for \"at or near the front,\" although it has a number of other meanings. In a publication, a\nforeword is an introduction that comes forward of the main body of the publication.\nformer, latter. These terms refer to one of a series of two things, not more than two. In referring\nto parts of a series of three or more things, use terms such as first or last.\nfortuitous. See accidental, fortuitous, contingent, incidental, opporwne.\nfor which. See where, in which, for which.\nfrom ... to, from ... through. An expression such as \"paid fi\"om 13 July to 7 August\" does not indude\nthe final day (\"7 August\" in this instance). Using through rather than to, however, would include the trial day.\nfurther, furthest, furthermore. See farrher, farthest, (Urther. furthest, (Urthermore.\n1eo1raphic, geo1raphical. Use the simpler geographic.\n1overnmental crisis. See aisis.\n1roup. See collective nouns.\nhalf (and other fractions). See all, any. half (and other fractions), more, most. none, part. petcent, petcent-\nage, some.\nhanged, hun1. Use hanged for the past tense of hong when referring to executions. For other\nsenses, use hung.\nheadquarters. Headquarters is a plural noun that can take either a singular or plural verb. Use of a\nplural verb is more common, especially when the emphasis is on location: \"The company's headquar-\nters are in Washington. DC.\" Use of a singular verb is common when the emphasis is on authority:\n\"Corporation headquarters has Issued new rules for trading commodities.\"\n\n\n\n                                              IOI                               UNC ASSIFI   )",
+  "tesseract_ocr": "fewer, fewer than, less, less than. Use fewer and fewer than with numbers or units counted\nindividually: “fewer gantry cranes,” “fewer than seven main battle tanks.” Use less and Jess than with\nquantities of things measured with a total (weight, bulk, sums) or conceptually: “less water,” “less\ngross national product,” “less enthusiastic,” “less than 125 metric tons of stainless steel plates.”\nSee also amount, number.\n\nfinancial, fiscal, monetary. Financial is the broadest of these terms, though it sometimes refers\nmore specifically to large-scale transactions. Fiscal applies to governmental policies and procedures\nrelated to money. Monetary applies to the money itself—to the coinage and currency or to the poli-\ncies relating to their circulation.\n\nfirst, second, third, and so on. Use these terms for reference to a list or sequence rather than\n\nfirstly, secondly, thirdly, and so forth.\nflagrant. See biatant, flagrant.\nflaunt, flout. To flaunt is to show off; to flout is to show contempt.\n\nflounder, founder. To flounder is to struggle clumsily or helplessly, as in confusion. To founder is to\ncave in or sink, as in a ship filling with water and sinking.\n\nfoot, feet. Use foot with a modifier preceding a noun: “a 6-foot pole.” Use feet if the modifier\nfollows the noun: “a pole 6 feet long.” (However, keep in mind that in most circumstances DIA intel-\nligence products should be using metric units.)\n\nfor. See as, because, for, since.\nforego, forgo. To forego is to precede in time or place; to forgo is to do without something.\n\nforeword, forward. A foreword is a prefatory or introductory note. Forward usually is a directional\nreference for “at or near the front,” although it has a number of other meanings. In a publication, a\nforeword is an introduction that comes forward of the main body of the publication.\n\nformer, latter. These terms refer to one of a series of two things, not more than two. In referring\nto parts of a series of three or more things, use terms such as first or last.\n\nfortultous. See accidental, fortuitous, contingent, incidental, opportune.\nfor which. See where, in which, for which.\n\nfrom ... to, from ... through. An expression such as “paid from 13 July to 7 August” does not include\nthe final day (“7 August” in this instance). Using through rather than to, however, would include the final day.\n\nfurther, furthest, furthermore. See farther, farthest, further, furthest, furthermore.\ngeographic, geographical. Use the simpler geographic.\n\ngovernmental crisis. See cisis.\n\ngroup. See collective nouns.\n\nhalf (and other fractions). See all, any, half (and other fractions), more, most, none, part, percent, percent-\nage, some.\n\nhanged, hung. Use hanged for the past tense of hang when referring to executions. For other\nsenses, use hung.\n\nheadquarters. Headquarters is a plural noun that can take either a singular or plural verb. Use of a\nplural verb is more common, especially when the emphasis is on location: “The company’s headquar-\nters are in Washington, DC.” Use of a singular verb is common when the emphasis is on authority:\n“Corporation headquarters has issued new rules for trading commodities.”\n\n10\n\nUNC ASSIFI 3\n\nUNC ASSIFIF >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2402,
+    "total_tokens": 5729,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 345.9305725097656
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 21.73,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    112,
+    113,
+    114
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "jess": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8122,
+      "completion_tokens": 157,
+      "total_tokens": 8279,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 233.50473022460938
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

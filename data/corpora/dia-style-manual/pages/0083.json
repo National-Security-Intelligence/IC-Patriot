@@ -1,0 +1,71 @@
+{
+  "pdf_page": 83,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column. Header at top left and top center, footer at bottom left and bottom center.",
+  "text": "UNC ASSIFI\nCHAPTER 3\n\nTitles and Headings\nFor titles of publications (books, journals, magazines, newspapers, newsletters, reports, etc.), articles in publications, television and radio programs, sections, chapters, headings, figures, tables, and headings and subheadings within tables, follow these guidelines:\n\n• Capitalize the first and last word and the first word following an em-dash or colon; nouns, pronouns, verbs (including the to of an infinitive), adjectives, adverbs; prepositions and conjunctions longer than three letters; and parts of compounds that would be capitalized standing alone.\n\n• Use lowercase—except for the first or last word or the first after a colon or em-dash—for the articles a, an, and the; prepositions shorter than four letters (at, by, for, in, of, on, to, and so on); conjunctions shorter than four letters (and, as, but, if, or, nor); and the second element of a compound numeral.\n\nSpotting Terrorists: What To Look for and Where To Look\nWarlords and Other Militant Leaders\nPacific Alliance—The United States and Japan\n\"Nothing but Trouble: Divisions Within the Party\"\n\nCross-References\nIn cross-references, use initial capitalization for the common noun portion of numerical or letter designations of chapters, parts, sections, phases, stages, graphics, tables, appendixes, and so on.\n\ncovered in Chapter 3\n(see Figure 13)\nincluded in Appendix B\ndetailed in Table 5\nexpected in Phase 3\n\nWord Equivalents of Abbreviations/Acronyms\nThe capitals used for an abbreviation—including an acronym—do not necessitate capitals for their word equivalents. If the abbreviation/acronym is for a proper name, use capitals for the words; otherwise, use lowercase.\n\nthe Strategic Arms Reduction Treaty (START)\nthe Intermediate-Range Nuclear Forces (INF) Treaty\na treaty applying to all intermediate-range nuclear force (INF) operations within ground-controlled\nintercept (GCI) coverage\n\nEmphasis\nAvoid using capitals for emphasis. Boldfaced type, italics, and placement (centering or indenting) are more effective, less distracting means to provide emphasis.\n\nSeasons\nUse lowercase for the seasons of the year. [Note: the ... of is not necessary in passages dealing with a season of a specific year: not \"a conference in the spring of 2007,\" but \"a conference in spring 2007.\"]\n\na meeting in summer 1999\nno later than fall 2008\n\nMilitary Equipment Designators\nUse initial capitalization for the nicknames for aircraft, ships, and other weapon systems, including NATO-designated nicknames for military equipment. Use class with the name of a class of ships to indicate that the name is for the entire class, not just the first ship from the class; however, class is\n\nUNC ASSIFI\n70",
+  "word_count": 418,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 424,
+      "token_recall": 0.964622641509434,
+      "token_precision": 0.9784688995215312,
+      "missing_tokens": {
+        "o": 2,
+        "ul": 1,
+        "jci": 1,
+        "assi": 1,
+        "ii": 1,
+        "letten": 1,
+        "co": 1,
+        "l": 1,
+        "ounds": 1,
+        "ls": 1,
+        "1": 1,
+        "unci": 1,
+        "assiflf": 1,
+        "i": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 420,
+      "token_recall": 0.9857142857142858,
+      "token_precision": 0.9904306220095693,
+      "missing_tokens": {
+        "unci": 1,
+        "ass": 1,
+        "it": 1,
+        "assififid": 1,
+        "7": 1,
+        "999": 1
+      }
+    }
+  },
+  "embedded_ocr": "Ul\\JCI ASSI  II  )\n\n      CHAPTER 3\n\n              Titles and Headings\n                 For titles of publications (books, journals. magazines, newspapers, newsletters, reports. etc.), articles in\n                     publications, television and radio programs, sections, chapters, headings, figures, tables, and headings and\n                  subheadings within tables, follow these guidelines:\n                     • Capitalize the first and last word and the first word following an em-dash or colon; nouns, pronouns, verbs\n                       (including the to of an infinitive), adjectives, adverbs; prepositions and conjunctions longer than three letten;\n                  and parts of CO\"l>Ounds that would be capitalized standing alone.\n                     • Use lowercase-except for the first or last word or the first after a colon or em-dash-for the articles o,\n                       an, and the; prepositions shorter than four letters (at, by. for, in, of. on, to, and so on); conjunctions shorter\n                   than four letters (and, as, but, if. or, nor); and the second element of a compound numeral.\n                      Spotting Terrorists: What To Look for and Where To Look\n                   Warlords and Other Militant Leaders\n                          Pacific Alliance-The United States and Japan\n                  \"Nothing but Trouble: Divisions Within the Party\"\n\n            Cross-References\n                     In cross-references, use initial capitalization for the common noun portion of numerical or letter\n                  designations of chapters, parts, sections, phases. stages, graphics, tables. appendixes, and so on.\n                    covered in Chapter 3                         (see Figure 13)\n                      included in Appendix B                        detailed in Table 5\n                    expected In Phase 3\n\n          Word Equivalents of Abbreviations/ Acronyms\n              The capitals used for an abbreviation-including an acronym-do not necessitate capitals for their\n              word equivalents. If the abbreviation/acronym is for a proper name, use capitals for the words;\n                  otherwise, use lowercase.\n                     the Strategic Arms Reduction Treaty (START)\n                     the Intermediate-Range Nuclear Forces (INF) Treaty\n                    a treaty applying to all intermediate-range nuclear force (INF) operations within ground-controlled\n                           intercept (GCI) coverage\n\n           Emphasis\n                Avoid using capitals for emphasis. Boldfaced type, italics, and placement (centering or indenting) are\n              more effective, less distracting means to provide emphasis.\n\n            Seasons\n              Use lowercase for the seasons of the year. [Note: the ... o(ls not necessary in passages dealing with a season of\n                 a specific year. not \"a conference in the spring of 2007,\" but \"a conference in spring 2007.1\n                    a meeting in summer 1999\n                  no later than fall 2008\n\n             Military Equipment Designators\n              Use initial capitalization for the nicknames for aircraft, ships, and other weapon systems, including\n               NATO-designated nicknames for military equipment. Use class with the name of a class of ships to\n                   indicate that the name is for the entire class, not just the first ship from the class; however, class is\n\n\n\nUNCI ASSIFlf I)                                        70",
+  "tesseract_ocr": "UNCI ASS! It >\n\nCHAPTER 3\n\nUNC! ASSIFIFID\n\nTitles and Headings\n\nFor titles of publications (books, journals, magazines, newspapers, newsletters, reports, etc.), articles in\npublications, television and radio programs, sections, chapters, headings, figures, tables, and headings and\nsubheadings within tables, follow these guidelines:\n\n* Capitalize the first and last word and the first word following an em-dash or colon; nouns, pronouns, verbs\n\n(including the to of an infinitive), adjectives, adverbs; prepositions and conjunctions longer than three letters;\nand parts of compounds that would be capitalized standing alone.\n\n* Use lowercase—except for the first or last word or the first after a colon or em-dash—for the articles a,\nan, and the; prepositions shorter than four letters (at, by, for, in, of, on, to, and so on); conjunctions shorter\nthan four letters (and, as, but, if, or, nor); and the second element of a compound numeral.\n\nSpotting Terrorists: What To Look for and Where To Look\nWarlords and Other Militant Leaders\n\nPacific Alliance—The United States and Japan\n\n“Nothing but Trouble: Divisions Within the Party”\n\nCross-References\n\nIn cross-references, use initial capitalization for the common noun portion of numerical or letter\ndesignations of chapters, parts, sections, phases, stages, graphics, tables, appendixes, and so on.\n\ncovered in Chapter 3 (see Figure 13)\nincluded in Appendix B detailed in Table 5\nexpected in Phase 3\n\nWord Equivalents of Abbreviations/Acronyms\n\nThe capitals used for an abbreviation—including an acronym—do not necessitate capitals for their\nword equivalents. If the abbreviation/acronym is for a proper name, use capitals for the words;\notherwise, use lowercase.\n\nthe Strategic Arms Reduction Treaty (START)\n\nthe Intermediate-Range Nuclear Forces (INF) Treaty\n\na treaty applying to all intermediate-range nuclear force (INF) operations within ground-controlled\nintercept (GCI) coverage\n\nEmphasis\nAvoid using capitals for emphasis. Boldfaced type, italics, and placement (centering or indenting) are\nmore effective, less distracting means to provide emphasis.\n\nSeasons\nUse lowercase for the seasons of the year. [Note: the ... of is not necessary in passages dealing with a season of\na specific year: not “a conference in the spring of 2007,” but “a conference in spring 2007.7]\n\na meeting in summer !999\nno later than fall 2008\n\nMilitary Equipment Designators\nUse initial capitalization for the nicknames for aircraft, ships, and other weapon systems, including\n\nNATO-designated nicknames for military equipment. Use class with the name of a class of ships to\nindicate that the name is for the entire class, not just the first ship from the class; however, class is\n\n70",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2038,
+    "total_tokens": 5365,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 307.9320068359375
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 24.56,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    82,
+    83,
+    84
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

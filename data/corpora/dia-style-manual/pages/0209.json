@@ -1,0 +1,101 @@
+{
+  "pdf_page": 209,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Header, three-column word list, footer.",
+  "text": "UNC ASSIFIED\n\nCHAPTER 7\n\npea-green (um)\npeakload (n, um)\npeanut\npea-sized (um)\npeat-roofed (um)\npebble-strewn (um)\npeddler\npeeloff (adj, n)\npeephole\npeer-to-peer (adj)\npegleg\npenciled, -ing\npendant (n)\n  pendent (hanging)\n  pendant number (ship)\npenknife\npenmanship\npen name\npennyworth\npenta (cf)\n  penta-acetate\n  rest one word\npent-up (um)\npeptalk\nper capita\npercent\npercentage\npercentile\nper centum\nper diem\nperestroyka\nperi (pref)\n  peri-insular\n  rest one word\nperiled, -ing\npermafrost\npermit, -ted, -ting\nper se\npersona non grata\npersulfide\npestridden (um)\npetaled, -ing\npetro (cf)\n  petro-occipital (etc)\n  rest one word\npharmaco (cf)\n  pharmaco-oryctology\n  rest one word\npharming\nphased-array (adj)\nphasedown (adj, n)\n\nphase down (v)\nphase-in (adj, n)\nphase in (v)\nphasemeter\nphaseout (adj, n)\nphase out (v)\npheno (cf)\n  all one word\nphenomenon, phenomena\nphilistine\nphilo (cf)\n  philo-French (etc)\n  rest one word\nphishing\nphono (cf)\n  all one word\nphony\nphospho (cf)\n  all one word\nphoto (cf)\n  photo atlas\n  photo interpretation\n  photo-offset\n  photooxidation\n  photoreconnaissance\n  rest one word\nphreno (cf)\n  all one word\nphysico (cf)\n  all one word\nphysio (cf)\n  all one word\npianoforte\npickax\npicket line\npicklock\npick-me-up (adj, n)\npickoff (adj, n)\npickover (adj, n)\npick over (v)\npickpocket\npickup (adj, n)\npick up (v)\npicture book\npiece goods\npiece de resistance\npiecemeal\npiece rate\npiecework\npieceworker\npierside\n\npiezo (cf)\n  piezo-oscillator\n  rest one word\npigeonhole\npiggyback\npikestaff\npiledriver\npile-driving (um)\npileup (adj, n)\npilot boat\npilot light\npinball\npinch-hit (v)\npinch-hitter\npinfeather\npinhole\npinhook\npinpoint\npinprick\npinup (adj, n)\npinwheel\npipe bomb\npipedream\npipefitter\npipefitting\npipelayer\npipelaying\npipeline\npipe smoker\npipestem\npipet\npistol-whip (v)\npistonhead\npitch-black (um)\npitchblende\npitch-dark (um)\npitchfork\npitchout (adj, n)\npitchup (adj, n)\npitfall\npitot tube\nplacecard\nplacekick\nplace name\nplague-infested (um)\nplain-clothed (adj)\nplainclothes (um)\nplainclothesman\nplain-looking (um)\nplain-spoken (um)\nplaintext\n\nUNC ASSIFIED\n196",
+  "word_count": 314,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 316,
+      "token_recall": 0.9208860759493671,
+      "token_precision": 0.9267515923566879,
+      "missing_tokens": {
+        "a": 4,
+        "lone": 3,
+        "assiflf": 2,
+        "uncl": 1,
+        "lj": 1,
+        "phase": 1,
+        "meter": 1,
+        "piled": 1,
+        "river": 1,
+        "r": 1,
+        "e": 1,
+        "c": 1,
+        "arone": 1,
+        "percentum": 1,
+        "piston": 1,
+        "head": 1,
+        "perse": 1,
+        "pickup": 1,
+        "unci": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 312,
+      "token_recall": 0.9839743589743589,
+      "token_precision": 0.9777070063694268,
+      "missing_tokens": {
+        "uncl": 1,
+        "assififd": 1,
+        "unci": 1,
+        "assifif": 1,
+        "peddier": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSIFlf lJ\n\n      CHAPTER 7\n\n\n                 pea-green (um)                  phase down {v)                   piezo (cf)\n                peakload (n, um)                  phase-in (adj, n)                      piezo-oscillator\n                peanut                         phase in (v)                               rest one word\n                  pea-sized (um)                  phase meter                     pigeonhole\n                 peat-roofed (um)                phaseout (adj, n)                 piggyback\n                pebble-strewn (um)              phase out (v)                       pikestaff\n                 peddler                      pheno (cf)                           piled river\n                  peeloff (adj, n)                       a/lone word                        pile-driving (um)\n                peephole                     phenomenon, phenomena         pileup (adj, n)\n                 peer-to-peer (adj)                    philistine                             pilot boat\n                 pegleg                              philo (cf)                             pilot light\n                   penciled, -ing                       philo-French (etc)                 pinball\n                pendant (n)                                      r'e$C one word                      pinch-hit (v)\n                 pendent {hanging)               phishing                           pinch-hitter\n                 pendant number {ship)         phono (cf)                        pinfeather\n                 penknife                         aRone word                     pinhole\n               penmanship                   phony                         pinhook\n               pen name                     phospho (cf)                      pinpoint\n               pennyworth                         a/lone word                      pinprick\n                penta (cf)                      photo (cf)                       pinup (adj, n)\n                   penta-acetate                  photo atlas                    pinwheel\n                        rest one word                    photo interpretation            pipe bomb\n                 pent-up (um)                       photo-offset                 pipedream\n                 peptalk                           photooxidation                   pipefitter\n               per capita                         photoreconnaissance             pipefitting\n                 percent                                  rest one word                     pipelayer\n                 percentage                    phreno (cf)                        pipelaying\n                  percentile                            a/lone word                       pipeline\n              percentum                       physico (cf)                      pipe smoker\n               per diem                                        all one word                    pipestem\n                 perestroyka                      physio (cf)                         pipet\n                  peri (pref)                       a#one word                      pistol-whip (v)\n                     peri-insular                     pianoforte                        piston head\n                        rest one word                    pickax                             pitch-black (um)\n                    periled, -ing                        picket line                        pitchblende\n                permafrost                        picklock                          pitch-dark (um)\n                  permit, -ted, -ting                pick-me-up (adj, n)                 pitchfork\n               perse                              pickoff (adj, n)                     pitchout (adj, n)\n                persona non grata                pickover (adj, n)                  pitchup (adj, n)\n                   persulfide                          pick over (v)                              pitfall\n                 pestridden (um)                  pickpocket                         pitot tube\n                  petaled, -ing                     pickup (adj, n)                     placecard\n                petro (cf)                      pickup (v)                         placekick\n                    petro-occipital (etc)             picture book                      place name\n                        rest one word                     piece goods                       plague-infested (um)\n               pharmaco (cf)                     piece de resistance                 plain-clothed (adj)\n                  pharmaco-oryctology           piecemeal                          plainclothes (um)\n                        rest one word                    piece rate                        plainclothesman\n                pharming                      piecework                         plain-looking (um)\n                 phased-array (adj)               pieceworker                     plain-spoken (um)\n              phasedown (adj, n)                 pierside                            plaintext\n\n\n\n\nUNCI ASSIFlf  )                                          196",
+  "tesseract_ocr": "UNCL ASSIFIFD\n\nCHAPTER 7\n\nUNCI ASSIFIF >\n\npea-green (um)\n\npeakload (n, um)\n\npeanut\n\npea-sized (um)\n\npeat-roofed (um)\n\npebble-strewn (um)\n\npeddier\n\npeeloff (adj, n)\n\npeephole\n\npeer-to-peer (adj)\n\npegleg\n\npenciled, -ing\n\npendant (n)\npendent (hanging)\npendant number (ship)\n\npenknife\n\npenmanship\n\npen name\n\npennyworth\n\npenta (cf)\npenta-acetate\nrest one word\n\npent-up (um)\n\npeptalk\n\nper capita\n\npercent\n\npercentage\n\npercentile\n\nper centum\n\nper diem\n\nperestroyka\n\nperi (pref)\nperi-insular\nrest one word\n\nperiled, -ing\n\npermafrost\n\npermit, -ted, -ting\n\nper se\n\npersona non grata\n\npersulfide\n\npestridden (um)\n\npetaled, -ing\n\npetro (cf)\npetro-occipital (etc)\nrest one word\n\npharmaco (cf)\npharmaco-oryctology\nrest one word\n\npharming\n\nphased-array (adj)\n\nphasedown (adj, n)\n\nphase down (v)\nphase-in (adj, n)\nphase in (v)\nphasemeter\nphaseout (adj, n)\nphase out (v)\npheno (cf)\nall one word\nphenomenon, phenomena\nphilistine\nphilo (cf)\nphilo-French (etc)\nrest one word\nphishing\nphono (cf)\nall one word\nphony\nphospho (cf)\nall one word\nphoto (cf)\nphoto atlas\nphoto interpretation\nphoto-offset\nphotooxidation\nphotoreconnaissance\nrest one word\nphreno (cf)\nall one word\nphysico (cf)\nall one word\nphysio (cf)\nall one word\npianoforte\npickax\npicket line\npicklock\npick-me-up (adj, n)\npickoff (adj, n)\npickover (adj, n)\npick over (v)\npickpocket\npickup (adj, n)\npick up (v)\npicture book\npiece goods\npiece de resistance\npiecemeal\npiece rate\npiecework\npieceworker\npierside\n\n196\n\npiezo (cf)\npiezo-oscillator\nrest one word\npigeonhole\npiggyback\npikestaff\npiledriver\npile-driving (um)\npileup (adj, n)\npilot boat\npilot light\npinball\npinch-hit (v)\npinch-hitter\npinfeather\npinhole\npinhook\nPinpoint\npinprick\npinup (adj, n)\npinwheel\npipe bomb\n\npipefitting\npipelayer\npipelaying\npipeline\n\npipe smoker\npipestem\n\npipet\n\npistol-whip (v)\npistonhead\npitch-black (um)\npitchblende\npitch-dark (um)\npitchfork\n\npitchout (adj, n)\npitchup (adj, n)\npitfall\n\npitot tube\nplacecard\nplacekick\n\nplace name\nplague-infested (um)\nplain-clothed (adj)\nplainclothes (um)\nplainclothesman\nplain-looking (um)\nplain-spoken (um)\nplaintext",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2442,
+    "total_tokens": 5769,
+    "prompt_tokens_details": {
+      "cached_tokens": 3200
+    },
+    "neurons": 271.60906982421875
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 317.89,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    208,
+    209,
+    210
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNC ASSIFIED\n\nCHAPTER 7\n\npea-green (um)\npeakload (n, um)\npeanut\npea-sized (um)\npeat-roofed (um)\npebble-strewn (um)\npeddler\npeeloff (adj, n)\npeephole\npeer-to-peer (adj)\npegle\npenciled, -ing\npendant (n)\n  pendent (hanging)\n  pendant number (ship)\npenknife\npenmanship\npen name\npennyworth\npenta (cf)\n  penta-acetate\n  rest one word\npent-up (um)\npeptalk\nper capita\npercent\npercentage\npercentile\nper centum\nper diem\nperestroyka\nperi (pref)\n  peri-insular\n  rest one word\nperiled, -ing\npermafrost\npermit, -ted, -ting\nper se\npersona non grata\npersulfide\npestridden (um)\npetaled, -ing\npetro (cf)\n  petro-occipital (etc)\n  rest one word\npharmaco (cf)\n  pharmaco-oryctology\n  rest one word\npharming\nphased-array (adj)\nphasedown (adj, n)\n\nphase down (v)\nphase-in (adj, n)\nphase in (v)\nphasemeter\nphaseout (adj, n)\nphase out (v)\npheno (cf)\n  all one word\nphenomenon, phenomena\nphilistine\nphilo (cf)\n  philo-French (etc)\n  rest one word\nphishing\nphono (cf)\n  all one word\nphony\nphospho (cf)\n  all one word\nphoto (cf)\n  photo atlas\n  photo interpretation\n  photo-offset\n  photooxidation\n  photoreconnaissance\n  rest one word\nphreno (cf)\n  all one word\nphysico (cf)\n  all one word\nphysio (cf)\n  all one word\npianoforte\npickax\npicket line\npicklock\npick-me-up (adj, n)\npickoff (adj, n)\npickover (adj, n)\npick over (v)\npickpocket\npickup (adj, n)\npick up (v)\npicture book\npiece goods\npiece de resistance\npiecemeal\npiece rate\npiecework\npieceworker\npierside\n\npiezo (cf)\n  piezo-oscillator\n  rest one word\npigeonhole\npiggyback\npikestaff\npiledriver\npile-driving (um)\npileup (adj, n)\npilot boat\npilot light\npinball\npinch-hit (v)\npinch-hitter\npinfeather\npinhole\npinhook\npinpoint\npinprick\npinup (adj, n)\npinwheel\npipe bomb\npipedream\npipefitter\npipefitting\npipelayer\npipelaying\npipeline\npipe smoker\npipestem\npipet\npistol-whip (v)\npistonhead\npitch-black (um)\npitchblende\npitch-dark (um)\npitchfork\npitchout (adj, n)\npitchup (adj, n)\npitfall\npitot tube\nplacecard\nplacekick\nplace name\nplague-infested (um)\nplain-clothed (adj)\nplainclothes (um)\nplainclothesman\nplain-looking (um)\nplain-spoken (um)\nplaintext\n\nUNC ASSIFIED\n196",
+  "before_proofread_text": "UNC ASSIFIED\n\nCHAPTER 7\n\npea-green (um)\npeakload (n, um)\npeanut\npea-sized (um)\npeat-roofed (um)\npebble-strewn (um)\npeddler\npeeloff (adj, n)\npeephole\npeer-to-peer (adj)\npegle\npenciled, -ing\npendant (n)\n  pendent (hanging)\n  pendant number (ship)\npenknife\npenmanship\npen name\npennyworth\npenta (cf)\n  penta-acetate\n  rest one word\npent-up (um)\npeptalk\nper capita\npercent\npercentage\npercentile\nper centum\nper diem\nperestroyka\nperi (pref)\n  peri-insular\n  rest one word\nperiled, -ing\npermafrost\npermit, -ted, -ting\nper se\npersona non grata\npersulfide\npestridden (um)\npetaled, -ing\npetro (cf)\n  petro-occipital (etc)\n  rest one word\npharmaco (cf)\n  pharmaco-oryctology\n  rest one word\npharming\nphased-array (adj)\nphasedown (adj, n)\n\nphase down (v)\nphase-in (adj, n)\nphase in (v)\nphasemeter\nphaseout (adj, n)\nphase out (v)\npheno (cf)\n  all one word\nphenomenon, phenomena\nphilistine\nphilo (cf)\n  philo-French (etc)\n  rest one word\nphishing\nphono (cf)\n  all one word\nphony\nphospho (cf)\n  all one word\nphoto (cf)\n  photo atlas\n  photo interpretation\n  photo-offset\n  photooxidation\n  photoreconnaissance\n  rest one word\nphreno (cf)\n  all one word\nphysico (cf)\n  all one word\nphysio (cf)\n  all one word\npianoforte\npickax\npicket line\npicklock\npick-me-up (adj, n)\npickoff (adj, n)\npickover (adj, n)\npick over (v)\npickpocket\npickup (adj, n)\npick up (v)\npicture book\npiece goods\npiece de resistance\npiecemeal\npiece rate\npiecework\npieceworker\npierside\n\npiezo (cf)\n  piezo-oscillator\n  rest one word\npigeonhole\npiggyback\npikestaff\npiledriver\npile-driving (um)\npileup (adj, n)\npilot boat\npilot light\npinball\npinch-hit (v)\npinch-hitter\npinfeather\npinhole\npinhook\npinpoint\npinprick\npinup (adj, n)\npinwheel\npipe bomb\npipedream\npipefitter\npipefitting\npipelayer\npipelaying\npipeline\npipe smoker\npipestem\npipet\npistol-whip (v)\npistonhead\npitch-black (um)\npitchblende\npitch-dark (um)\npitchfork\npitchout (adj, n)\npitchup (adj, n)\npitfall\npitot tube\nplacecard\nplacekick\nplace name\nplague-infested (um)\nplain-clothed (adj)\nplainclothes (um)\nplainclothesman\nplain-looking (um)\nplain-spoken (um)\nplaintext\n\nUNC ASSIFIED\n196",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "pegle\n",
+        "new": "pegleg\n",
+        "reason": "The image shows 'pegleg'."
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8009,
+      "completion_tokens": 135,
+      "total_tokens": 8144,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "neurons": 226.3123779296875
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

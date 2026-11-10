@@ -1,0 +1,80 @@
+1/79 | PDF pages [1, 2, 3]: cached
+2/79 | PDF pages [16, 17, 18]: cached
+3/79 | PDF pages [7, 8, 9]: cached
+4/79 | PDF pages [4, 5, 6]: cached
+5/79 | PDF pages [15]: 38 words; 3.8s
+6/79 | PDF pages [12]: 171 words; 10.1s
+7/79 | PDF pages [22, 24]: 543 words; 14.6s
+8/79 | PDF pages [28, 30]: 733 words; 19.1s
+9/79 | PDF pages [20, 21]: 909 words; 23.6s
+10/79 | PDF pages [25, 26]: 1009 words; 28.2s
+11/79 | PDF pages [31, 32, 33]: 751 words; 27.3s
+12/79 | PDF pages [34, 35, 36]: 1193 words; 28.5s
+13/79 | PDF pages [37, 38, 39]: 767 words; 25.2s
+14/79 | PDF pages [40, 41, 42]: 752 words; 23.0s
+15/79 | PDF pages [43, 44, 45]: 714 words; 24.2s
+16/79 | PDF pages [46, 47, 48]: 776 words; 22.1s
+17/79 | PDF pages [49, 50]: 499 words; 20.1s
+18/79 | PDF pages [52, 53, 54]: 724 words; 17.6s
+19/79 | PDF pages [55, 56, 57]: 768 words; 21.3s
+20/79 | PDF pages [67, 68, 69]: 407 words; 13.7s
+21/79 | PDF pages [61, 62, 63]: 730 words; 20.5s
+22/79 | PDF pages [64, 65, 66]: 760 words; 20.5s
+23/79 | PDF pages [58, 59, 60]: 771 words; 28.7s
+24/79 | PDF pages [85, 86, 87]: 201 words; 11.8s
+25/79 | PDF pages [73, 74, 75]: 1390 words; 22.4s
+26/79 | PDF pages [76, 77, 78]: 1383 words; 21.5s
+27/79 | PDF pages [79, 80, 81]: 1003 words; 18.5s
+28/79 | PDF pages [82, 83, 84]: 1190 words; 24.6s
+29/79 | PDF pages [91, 92, 93]: 1399 words; 19.1s
+30/79 | PDF pages [97, 98, 99]: 972 words; 20.3s
+31/79 | PDF pages [88, 89, 90]: 1634 words; 26.8s
+32/79 | PDF pages [100, 101, 102]: 617 words; 15.5s
+33/79 | PDF pages [94, 95, 96]: 1166 words; 27.2s
+34/79 | PDF pages [103, 104, 105]: 1924 words; 25.9s
+35/79 | PDF pages [106, 107, 108]: 1750 words; 24.3s
+36/79 | PDF pages [112, 113, 114]: 1525 words; 21.7s
+37/79 | PDF pages [109, 110, 111]: 1644 words; 26.2s
+38/79 | PDF pages [70, 71, 72]: 481 words; 83.4s
+39/79 | PDF pages [115, 116, 117]: 1676 words; 27.0s
+40/79 | PDF pages [133, 134, 135]: 69 words; 11.1s
+41/79 | PDF pages [121, 122, 123]: 1380 words; 22.9s
+42/79 | PDF pages [118, 119, 120]: 1601 words; 25.9s
+43/79 | PDF pages [127, 128, 129]: 638 words; 18.5s
+44/79 | PDF pages [124, 125, 126]: 1372 words; 23.0s
+45/79 | PDF pages [130, 131, 132]: 388 words; 19.0s
+46/79 | PDF pages [136, 137, 138]: 1265 words; 17.9s
+47/79 | PDF pages [148, 149, 150]: 1006 words; 17.8s
+48/79 | PDF pages [142, 143, 144]: 1626 words; 22.7s
+49/79 | PDF pages [145, 146, 147]: 1350 words; 30.6s
+50/79 | PDF pages [139, 140, 141]: 1513 words; 31.7s
+51/79 | PDF pages [151, 152, 153]: 1390 words; 30.9s
+52/79 | PDF pages [157, 158, 159]: 716 words; 15.6s
+53/79 | PDF pages [154, 155, 156]: 1505 words; 25.2s
+54/79 | PDF pages [166, 167, 168]: 1021 words; 17.4s
+55/79 | PDF pages [169, 170, 171]: 747 words; 20.8s
+56/79 | PDF pages [163, 164, 165]: 1075 words; 25.3s
+57/79 | PDF pages [172, 173, 174]: 766 words; 22.5s
+58/79 | PDF pages [175, 176, 177]: 763 words; 26.0s
+59/79 | PDF pages [178, 179, 180]: 786 words; 22.2s
+60/79 | PDF pages [182, 183]: 529 words; 16.2s
+61/79 | PDF pages [184, 185, 186]: 812 words; 23.4s
+62/79 | PDF pages [187, 188, 189]: 802 words; 25.8s
+63/79 | PDF pages [190, 191, 192]: 784 words; 20.6s
+64/79 | PDF pages [193, 194, 195]: 776 words; 22.4s
+65/79 | PDF pages [196, 197, 198]: 759 words; 22.1s
+66/79 | PDF pages [199, 200, 201]: 796 words; 22.5s
+67/79 | PDF pages [202, 203, 204]: 848 words; 20.8s
+68/79 | PDF pages [205, 206, 207]: 767 words; 19.2s
+ERROR page [217, 218, 219]: <urlopen error [Errno 32] Broken pipe>
+ERROR page [220, 221, 222]: Remote end closed connection without response
+ERROR page [214, 215, 216]: <urlopen error [Errno 54] Connection reset by peer>
+72/79 | PDF pages [226, 227, 228]: 803 words; 94.4s
+73/79 | PDF pages [160, 161, 162]: 602 words; 374.5s
+74/79 | PDF pages [229, 230, 231]: 654 words; 52.3s
+75/79 | PDF pages [223, 224, 225]: 765 words; 206.1s
+76/79 | PDF pages [211, 212, 213]: 816 words; 312.1s
+77/79 | PDF pages [208, 209, 210]: 825 words; 317.9s
+78/79 | PDF pages [235, 236]: 192 words; 76.8s
+79/79 | PDF pages [232, 233, 234]: 265 words; 110.8s
+{"total_pages": 237, "extracted_pages": 228, "missing_pages": [214, 215, 216, 217, 218, 219, 220, 221, 222], "words": 75141}

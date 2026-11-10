@@ -1,0 +1,158 @@
+{
+  "id": "jm-5-2000-prior-approvals",
+  "title": "5-2.000 - Actions for Which Prior ENRD Authorization Is Needed",
+  "source_url": "https://www.justice.gov/jm/jm-5-2000-prior-approvals",
+  "retrieved_at_utc": "2026-11-10T00:54:12.570078+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "221a90ccabc3e25f6239fe841956de5a2c5a8dc1e6115fcb7cd248844e5d6ef9",
+  "raw_file": "raw/jm-5-2000-prior-approvals.html",
+  "http_last_modified": "Mon, 09 Nov 2026 01:49:55 GMT",
+  "sections": [
+    {
+      "heading": "5-2.000 - Actions for Which Prior ENRD Authorization Is Needed",
+      "section_id": "5-2.000",
+      "source_url": "https://www.justice.gov/jm/jm-5-2000-prior-approvals",
+      "blocks": [
+        "The following actions generally described below cannot be taken by United States Attorneys without prior authorization from the Division in accordance with the referenced JM provision. This table is provided as a matter of convenience for United States Attorneys. United States Attorneys should consult the referenced JM provision for further details and all applicable requirements.",
+        "JM SECTION\tACTION REQUIRING APPROVAL\n5-1.302\tFiling complaints, consent decrees and other agreements for entry of judgment or dismissal in all non-direct referral civil cases where the United States is a plaintiff.\n5-5.112\tEntering into a stipulation concluding the substantive rights of the United States or consent to entry of judgment is required in all non-direct referral matters and in direct referral matters involving enforcement of wildlife-related statutes listed in JM 5-10.120 .\n5-5.125\tFiling a separate action in suits against federal agencies, or federal employees acting in their official capacity, if a basis for a counterclaim exists.\n5-5.210\tCompromising, closing, or dismissing certain claims or cases under the supervision of ENRD for which authority is not otherwise expressly granted to United States Attorneys.\n5-5.230\tCompromising, closing, or dismissing cases identified in Part II.D of ENRD Directive No. 2024-02 .\n5-6.112\tInitiating certain actions under the Clean Water Act and the Rivers and Harbors Act under the supervision of the Environmental Defense Section.\n5-6.321\tInitiating certain cases under the supervision of the Environmental Defense Section.\n5-7.321\tInitiating certain cases under the supervision of the Natural Resources Section.\n5-7.600\tSettling, compromising or dismissing any non-direct referral claim or case under the supervision of the Natural Resources Section.\n5-8.620 ; 5-8.630\tSettling or dismissing ENRD cases on appeal.\n5-9.321\tInitiating certain cases under the supervision of the Law and Policy Section.\n5-10.321\tInitiating or defending certain cases under the supervision of the Wildlife and Marine Resource Section.\n5-11.119\tTable summarizing numerous approval and notification requirements for cases under the supervision of the Environmental Crimes Section.\n5-12.111; 5-12.121; 5-12.320\tIn cases under the supervision of the Environmental Enforcement Section, filing or amending a complaint or counterclaim; filing a claim or otherwise initiating process or filing a counterclaim in a bankruptcy or probate matter; raising issues involving statutes administered by the EPA or other Federal agencies; compromising, closing or dismissing a case or claim; or modifying or enforcing a consent decree or judgment.\n5-14.310\tInitiating, settling or dismissing certain cases under the supervision of the Indian Resources Section.\n5-15.300 - 5-15.322\tInitiating a land condemnation case under the supervision of the Land Acquisition Section.\n5-15.321 ; 5-15.600 ; 5-15.631 ; 5-15.640\tSettling or dismissing certain cases under the supervision of the Land Acquisition Section.\n5-15.526\tApplying for a citation in contempt under Fed. R. Civ. P. 70 in certain cases under the supervision of the Land Acquisition Section.\n5-15.543\tAltering pleadings to modify or change the estate being condemned or the description of the property.\n5-15.544\tExcluding property acquired by declaration of taking or entering into stipulations to exclude property of high value.\n5-15.550\tWaiving a jury trial in cases in the major-tract program.\n5-15.650\tDismissing condemnation cases as to any of the land included in the instructions to condemn, or changing the interest or estate to be acquired.",
+        "[Updated August 2024]"
+      ],
+      "parent_section_heading": "5-2.000 - Actions for Which Prior ENRD Authorization Is Needed",
+      "source_update_notes": [
+        "[Updated August 2024]"
+      ]
+    }
+  ],
+  "outgoing_references": [
+    {
+      "text": "5-1.302",
+      "url": "https://www.justice.gov/jm/jm-5-1000-policy#5-1.302#5-1.302"
+    },
+    {
+      "text": "5-5.112",
+      "url": "https://www.justice.gov/jm/jm-5-5000-procedures#5-5.112"
+    },
+    {
+      "text": "JM 5-10.120",
+      "url": "https://www.justice.gov/jm/jm-5-10000-wildlife-and-marine-resources-section#5-10.120"
+    },
+    {
+      "text": "5-5.125",
+      "url": "https://www.justice.gov/jm/jm-5-5000-procedures#5-5.125"
+    },
+    {
+      "text": "5-5.210",
+      "url": "https://www.justice.gov/jm/jm-5-5000-procedures#5-5.210"
+    },
+    {
+      "text": "5-5.230",
+      "url": "https://www.justice.gov/jm/jm-5-5000-procedures#5-5.230#5-5.230"
+    },
+    {
+      "text": "ENRD Directive No. 2024-02",
+      "url": "https://www.justice.gov/d9/2024-08/directive_no._2024-02.pdf"
+    },
+    {
+      "text": "5-6.112",
+      "url": "https://www.justice.gov/jm/jm-5-6000-environmental-defense-section#5-6.112#5-6.112"
+    },
+    {
+      "text": "5-6.321",
+      "url": "https://www.justice.gov/jm/jm-5-6000-environmental-defense-section#5-6.321#5-6.321"
+    },
+    {
+      "text": "5-7.321",
+      "url": "https://www.justice.gov/jm/jm-5-7000-general-litigation-section#5-7.321#5-7.321"
+    },
+    {
+      "text": "5-7.600",
+      "url": "https://www.justice.gov/jm/jm-5-7000-general-litigation-section#5-7.600#5-7.600"
+    },
+    {
+      "text": "5-8.620",
+      "url": "https://www.justice.gov/jm/jm-5-8000-appellate-section#5-8.620#5-8.620"
+    },
+    {
+      "text": "5-8.630",
+      "url": "https://www.justice.gov/jm/jm-5-8000-appellate-section#5-8.630"
+    },
+    {
+      "text": "5-9.321",
+      "url": "https://www.justice.gov/jm/jm-5-9000-policy-legislation-and-special-litigation-section#5-9.321#5-9.321"
+    },
+    {
+      "text": "5-10.321",
+      "url": "https://www.justice.gov/jm/jm-5-10000-wildlife-and-marine-resources-section#5-10.321#5-10.321"
+    },
+    {
+      "text": "5-11.119",
+      "url": "https://www.justice.gov/jm/jm-5-11000-environmental-crimes#5-11.119"
+    },
+    {
+      "text": "5-12.111;",
+      "url": "https://www.justice.gov/jm/jm-5-12000-environmental-enforcement-section#5-12.111"
+    },
+    {
+      "text": "5-12.121;",
+      "url": "https://www.justice.gov/usam/usam-5-12000-environmental-enforcement-section#5-12.121"
+    },
+    {
+      "text": "5-12.320",
+      "url": "https://www.justice.gov/jm/jm-5-12000-environmental-enforcement-section#5-12.320"
+    },
+    {
+      "text": "5-14.310",
+      "url": "https://www.justice.gov/jm/jm-5-14000-indian-resources-section#5-14.310#5-14.310"
+    },
+    {
+      "text": "5-15.300",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.300#5-15.300"
+    },
+    {
+      "text": "-",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.300#5-15.300"
+    },
+    {
+      "text": "5-15.322",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.322#5-15.322"
+    },
+    {
+      "text": "5-15.321",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.321"
+    },
+    {
+      "text": "5-15.600",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.600"
+    },
+    {
+      "text": "5-15.631",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.631"
+    },
+    {
+      "text": "5-15.640",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.640"
+    },
+    {
+      "text": "5-15.526",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.526#5-15.526"
+    },
+    {
+      "text": "5-15.543",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.543#5-15.543"
+    },
+    {
+      "text": "5-15.544",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.544#5-15.544"
+    },
+    {
+      "text": "5-15.550",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.550#5-15.550"
+    },
+    {
+      "text": "5-15.650",
+      "url": "https://www.justice.gov/jm/jm-5-15000-land-acquisition-section#5-15.650#5-15.650"
+    }
+  ],
+  "text": "5-2.000 - Actions for Which Prior ENRD Authorization Is Needed\n\nThe following actions generally described below cannot be taken by United States Attorneys without prior authorization from the Division in accordance with the referenced JM provision. This table is provided as a matter of convenience for United States Attorneys. United States Attorneys should consult the referenced JM provision for further details and all applicable requirements.\n\nJM SECTION\tACTION REQUIRING APPROVAL\n5-1.302\tFiling complaints, consent decrees and other agreements for entry of judgment or dismissal in all non-direct referral civil cases where the United States is a plaintiff.\n5-5.112\tEntering into a stipulation concluding the substantive rights of the United States or consent to entry of judgment is required in all non-direct referral matters and in direct referral matters involving enforcement of wildlife-related statutes listed in JM 5-10.120 .\n5-5.125\tFiling a separate action in suits against federal agencies, or federal employees acting in their official capacity, if a basis for a counterclaim exists.\n5-5.210\tCompromising, closing, or dismissing certain claims or cases under the supervision of ENRD for which authority is not otherwise expressly granted to United States Attorneys.\n5-5.230\tCompromising, closing, or dismissing cases identified in Part II.D of ENRD Directive No. 2024-02 .\n5-6.112\tInitiating certain actions under the Clean Water Act and the Rivers and Harbors Act under the supervision of the Environmental Defense Section.\n5-6.321\tInitiating certain cases under the supervision of the Environmental Defense Section.\n5-7.321\tInitiating certain cases under the supervision of the Natural Resources Section.\n5-7.600\tSettling, compromising or dismissing any non-direct referral claim or case under the supervision of the Natural Resources Section.\n5-8.620 ; 5-8.630\tSettling or dismissing ENRD cases on appeal.\n5-9.321\tInitiating certain cases under the supervision of the Law and Policy Section.\n5-10.321\tInitiating or defending certain cases under the supervision of the Wildlife and Marine Resource Section.\n5-11.119\tTable summarizing numerous approval and notification requirements for cases under the supervision of the Environmental Crimes Section.\n5-12.111; 5-12.121; 5-12.320\tIn cases under the supervision of the Environmental Enforcement Section, filing or amending a complaint or counterclaim; filing a claim or otherwise initiating process or filing a counterclaim in a bankruptcy or probate matter; raising issues involving statutes administered by the EPA or other Federal agencies; compromising, closing or dismissing a case or claim; or modifying or enforcing a consent decree or judgment.\n5-14.310\tInitiating, settling or dismissing certain cases under the supervision of the Indian Resources Section.\n5-15.300 - 5-15.322\tInitiating a land condemnation case under the supervision of the Land Acquisition Section.\n5-15.321 ; 5-15.600 ; 5-15.631 ; 5-15.640\tSettling or dismissing certain cases under the supervision of the Land Acquisition Section.\n5-15.526\tApplying for a citation in contempt under Fed. R. Civ. P. 70 in certain cases under the supervision of the Land Acquisition Section.\n5-15.543\tAltering pleadings to modify or change the estate being condemned or the description of the property.\n5-15.544\tExcluding property acquired by declaration of taking or entering into stipulations to exclude property of high value.\n5-15.550\tWaiving a jury trial in cases in the major-tract program.\n5-15.650\tDismissing condemnation cases as to any of the land included in the instructions to condemn, or changing the interest or estate to be acquired.\n\n[Updated August 2024]"
+}

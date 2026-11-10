@@ -1,0 +1,80 @@
+{
+  "pdf_page": 40,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation-definition list; right sidebar tab labeled 'Abbreviations'; header and footer markings.",
+  "text": "UNC ASSIFI [ILLEGIBLE]\n\nCANUS\tCanada-United States\nCAP\tcombat air patrol\nCAPCO\t[former] Controlled Access Program Coordination Office [see SMP]\nCARICOM\tCaribbean Community\nCAS\tclose air support\ncav\tcavalry\nCBD\tchemical and biological defense\nCBM\tconfidence-building measure\nCBR\tchemical, biological, and radiological\nCBRN\tchemical, biological, radiological, and nuclear\nCBRNE\tchemical, biological, radiological, nuclear, and explosives\nCBU\tcluster bomb unit\nCBW\tchemical and biological warfare; chemical and biological weapon\nCC\tcommand center; command ship\nCCB\tcommand and control boat\nCCD\tcamouflage, concealment, and deception; charge-coupled device\nCCIR\tcommander's critical information requirement\nCCM\tcounter-countermeasure\nCCMD\tcombatant command [see COCOM]\nCCP\tChinese Communist Party\nCCTV\tclosed-circuit television; China Central Television\nCD*\tcompact disc\nCDC\tCenters for Disease Control and Prevention\nCDCM\tcoastal defense cruise missile\n\nCDI\tChief of Defence Intelligence [Canada]\nCD-R\trecordable compact disc\nCD-ROM*\tcompact disc–read-only memory\nCD-RW\trewriteable compact disc\nCECOM\tCommunications and Electronics Command\nCENTAM\tCentral America\nCEP\tcircular error probable\nCERT\tcomputer emergency response team\nCFE\tConventional Armed Forces in Europe\nCFV\tcavalry fighting vehicle\ncg\tcentigram(s)\nCG\tguided-missile cruiser; coast guard [or Coast Guard]\nCGN\tnuclear-powered guided-missile cruiser\nCGS\tcommon ground station\nCH\taviation cruiser\nCHG\tguided-missile aviation cruiser\nCHOD\tchief of defense\nCHOP\tchange of operational control\nCI\tcounterintelligence\nCIA*\tCentral Intelligence Agency\nCIA/CNC\tCentral Intelligence Agency Crime and Narcotics Center\nCIC\tcombat information center; combat intelligence center\nCICA\tConference on Interaction and Confidence-Building Measures in Asia\nCIG\tConsolidated Intelligence Guidance\nCINC\tcommander in chief\nCIOC\tCombined Intelligence Operations Center\n\nAbbreviations\n\n27\nUNC ASSIFI [ILLEGIBLE]",
+  "word_count": 266,
+  "review_required": true,
+  "review_flags": [
+    "illegible_text"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 255,
+      "token_recall": 0.9176470588235294,
+      "token_precision": 0.8796992481203008,
+      "missing_tokens": {
+        "assll": 1,
+        "1": 1,
+        "can": 1,
+        "us": 1,
+        "coi": 1,
+        "disccapco": 1,
+        "fonner": 1,
+        "commandcav": 1,
+        "americacbd": 1,
+        "teamcbr": 1,
+        "biologlcal": 1,
+        "europecbrn": 1,
+        "ct": 1,
+        "choo": 1,
+        "counterintelligenceccir": 1,
+        "a": 1,
+        "oa": 1,
+        "centerccmd": 1,
+        "seecocom": 1,
+        "centerccp": 1,
+        "interactioncctv": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 259,
+      "token_recall": 0.9768339768339769,
+      "token_precision": 0.9511278195488722,
+      "missing_tokens": {
+        "ccbd": 1,
+        "cccp": 1,
+        "cbc": 1,
+        "ee": 1,
+        "cl": 1,
+        "cla": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSll 1  )\n\n\n\nCAN US         Canada-United States           COi             Chief of Defence\nCAP           combat air patrol                                         Intelligence [Canada]\n                                    CD-R            recordable compact discCAPCO           [fonner] Controlled Access\n               Program Coordination         CD-ROM•      compact disc-\n                  Office [see SMP]                                      read-only memory\nCARICOM      Caribbean Community        CD-RW          rewriteable compact disc\nCAS             close air support            CECOM        Communications and\n                                                                            Electronics Commandcav               cavalry\n                                   CENTAM        Central AmericaCBD             chemical and\n                    biological defense             CEP               circular error probable\nCBM             confidence-building measure      CERT          computer emergency\n                                                                  response teamCBR             chemical, biologlcal.\n                and radiological               CFE             Conventional Armed Forces\n                                                                                            in EuropeCBRN            chemical, biological,\n                    radiological, and nuclear         CFV              cavalry fighting vehicle\nCBRNE          chemical. biological,                 ct:               centigram(s)\n                    radiological, nuclear,                                CG               guided-missile cruiser:\n               and explosives                                                                      coast guard [or Coast Guard]\nCBU              cluster bomb unit                               CGN            nuclear-powered\nCBW            chemical and biological                                 guided-missile cruiser\n                  warfare: chemical and                                   CGS         common ground station\n                    biological weapon\ncc           command center;           CH               aviation cruiser                               CHG             guided-missile             command ship\n                                                                             aviation cruiser\nCCB          command and control boat\n                             CHOO           chief of defense\nCCD            camouflage, concealment,\n                                CHOP          change of                and deception: charge·\n                                                                        operational control                 coupled device\n                                                                           counterintelligenceCCIR          commander's critical          a\n                  information requirement       OA-             Central Intelligence Agency\nCCM            counter-countermeasure        CIA/CNC       Central Intelligence Agency\n                                                          Crime and Narcotics CenterCCMD         combatant command\n              [seeCOCOM]                 CIC           combat information center:\n                                                          combat intelligence centerCCP            Chinese Communist Party\n                                     CICA           Conference on InteractionCCTV             closed-circuit television;\n                                                             and Confidence-Building                China Central Television\n                                                             Measures in Asia\nCD\"'           compact disc\n                                        CIG             Consolidated Intelligence\nCDC            Centers for Disease                                                               Guidance\n                 Control and Prevention\n                                     CINC         commander in chief\nCDCM            coastal defense cruise missile\n                                    CIOC         Combined Intelligence\n                                                                 Operations Center\n\n\n\n                                      27                               UNC ASSIFI   )",
+  "tesseract_ocr": "CANUS\n\nCAPCO\n\nCARICOM\n\nCBM\nCBR\n\nCBRN\n\nCBRNE\n\nCBU\n\nCBW\n\ncc\n\nCCB\nccbD\n\nCCIR\n\nccM\nCCMD\n\nCccp\nCCTV\n\nCcD*\ncbc\n\nCDCM\n\nCanada-United States\ncombat air patrol\n\n[former] Controlled Access\nProgram Coordination\nOffice [see SMP]\n\nCaribbean Community\nclose air support\ncavalry\n\nchemical and\nbiological defense\n\nconfidence-building measure\n\nchemical, biological,\nand radiological\n\nchemical, biological.\nradiological, and nuclear\n\nchemical, biological,\nradiological, nuclear,\nand explosives\n\ncluster bomb unit\n\nchemical and biological\nwarfare; chemical and\nbiological weapon\n\ncommand center;\ncommand ship\n\ncommand and control boat\n\ncamouflage, concealment,\nand deception; charge-\ncoupled device\n\ncommander's critical\ninformation requirement\n\ncounter-countermeasure\n\ncombatant command\n[see COCOM]\n\nChinese Communist Party\n\nclosed-circuit television;\nChina Central Television\n\ncompact disc\n\nCenters for Disease\nControl and Prevention\n\ncoastal defense cruise missile\n\n27\n\nCDI\n\nCD-R\nCD-ROM*\n\nCD-RW\nCECOM\n\nCENTAM\nCEP\nCERT\n\nCFE\nCFV\nee\ncG\nCGN\n\nCGS\nCH\nCHG\n\nCHOD\nCHOP\n\ncl\nClA*\nCIA/CNC\n\ncic\n\nCICA\n\nCIG\n\nCINC\ncioc\n\nChief of Defence\nIntelligence [Canada]\n\nrecordable compact disc\n\ncompact disc—\nread-only memory\n\nrewriteable compact disc\n\nCommunications and\nElectronics Command\n\nCentral America\ncircular error probable\n\ncomputer emergency\nresponse team\n\nConventional Armed Forces\nin Europe\n\ncavalry fighting vehicle\ncentigram(s)\n\nguided-missile cruiser;\ncoast guard [or Coast Guard]\n\nnuclear-powered\nguided-missile cruiser\n\ncommon ground station\naviation cruiser\n\nguided-missile\naviation cruiser\n\nchief of defense\n\nchange of\noperational control\n\ncounterintelligence\nCentral Intelligence Agency\n\nCentral Intelligence Agency\nCrime and Narcotics Center\n\ncombat information center;\ncombat intelligence center\n\nConference on Interaction\nand Confidence-Building\nMeasures in Asia\n\nConsolidated Intelligence\nGuidance\n\ncommander in chief\n\nCombined Intelligence\nOperations Center\n\nUNC ASSIFI >\n\nUNC ASSIFI >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1643,
+    "total_tokens": 4970,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 264.8410949707031
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.95,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    40,
+    41,
+    42
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

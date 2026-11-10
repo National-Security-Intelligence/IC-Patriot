@@ -1,0 +1,93 @@
+{
+  "pdf_page": 140,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with header, footer, page number, and two shaded boxes; sidebar on right.",
+  "text": "UNCLASSIFIED\n\nThe prime minister said the following in a speech outside the parliament building on 27 March 2010:\n  My government is not responsible for the tragic events of 25 March. Irresponsible individuals rioted, destroyed public property, and endangered all our citizens. The government had no choice except to stop these illegal activities.\n\nImproper Colon Use\nDo not use a colon between a verb and its objects or between a preposition and its objects, unless the colon sets off an indented list.\n  Not:  The Army wants several U.S. military systems, such as: attack helicopters, Patriot missiles, and Humvees.\n  But:  The Army wants several U.S. military systems: attack helicopters, Patriot missiles, and Humvees.\n  Or:  The Army wants several U.S. military systems, such as attack helicopters, Patriot missiles, and Humvees.\n  Or:  The Army wants several U.S. military systems:\n    • Attack helicopters.\n    • Patriot missiles.\n    • Humvees.\nFor the introduction to the indented list above, the sentence could have been written like this: \"The Army wants several U.S. military systems, such as\"; even though this introduction would not be grammatically wrong, the such as is unnecessary, as the colon by itself is sufficient to introduce the list that follows.\n\nPunctuation for Source Reference Citations (Endnotes) in Intelligence Products\nPlacement of Reference Numbers in Text in Relation to Sentence Punctuation. Endnote references in the text of a product are numbered sequentially, beginning with 1, and should be placed as close as reasonably possible after the text to which the number refers—but always at the end of a clause or phrase and after ending punctuation (comma, semicolon, period, and quotation marks). Often the endnote reference number can go at the end of a sentence, as in the first sample below.\n  ... end of sentence.¹ New sentence....\n  Two days later the so-called Green Revolution began;² young members of the People's Progressive Party rioted in the capital.\n  Although the prime minister insisted that his administration was not responsible for the rioting in the capital,³ he offered little justification for the brutality of the repressive measures he is believed to have ordered to bring quiet to the city's streets.\nPunctuating Multiple Reference Numbers in the Same Location. For writing in academia, authors almost never need multiple footnote or endnote reference numbers in the same location. Instead, they use a single reference number, which corresponds to a footnote or endnote presenting information for the multiple sources. This practice is not practical for DIA's intelligence products, however, because of the coding DIA uses for posting products and because selected endnotes may have to be sanitized for some dissemination. As a result, DIA products sometimes have multiple endnotes in the same location. Multiple reference numbers should be separated with a comma and a space after each reference number.\n  ... end of sentence.⁴, ⁵, ⁶ New sentence....\n\nPunctuation\n\n127\nUNCLASSIFIED",
+  "word_count": 476,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 480,
+      "token_recall": 0.9291666666666667,
+      "token_precision": 0.9369747899159664,
+      "missing_tokens": {
+        "unc": 2,
+        "govemment": 2,
+        "l": 2,
+        "asslf": 1,
+        "20": 1,
+        "io": 1,
+        "or": 1,
+        "misshes": 1,
+        "us": 1,
+        "mtltary": 1,
+        "thou": 1,
+        "h": 1,
+        "introduttion": 1,
+        "foaows": 1,
+        "i": 1,
+        "1": 1,
+        "2": 1,
+        "capltal": 1,
+        "beheved": 1,
+        "wrttlng": 1,
+        "nutiple": 1,
+        "refererice": 1,
+        "nooibers": 1,
+        "runber": 1,
+        "footn0te": 1,
+        "rrajltiple": 1,
+        "howeyer": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "assif": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 466,
+      "token_recall": 0.9721030042918455,
+      "token_precision": 0.9516806722689075,
+      "missing_tokens": {
+        "foomote": 2,
+        "unc": 2,
+        "mititary": 1,
+        "systerns": 1,
+        "hunwees": 1,
+        "ta": 1,
+        "muttiple": 1,
+        "muttipie": 1,
+        "assif": 1,
+        "assifi": 1,
+        "id": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSlf    )\n\n\n\n\n\n The prime minister said the following in a speech outside the parliament building on 27 March 20 IO:\n    My govemment is not responsible for the tragic events of 25 March. Irresponsible individuals\n       rioted, destroyed public property. and endangered all our citizens. The govemment had no\n      choice except to stop these illegal activities.\n\n\nImproper Colon Use\nDo not use a colon between a verb and its objects or between a preposition and its objects, unless the\ncolon sets off an indented list.\n   Not:   The Army wants several U.S. military systems, such as: attack helicopters, Patriot missHes,\n         and Humvees.\n   But:   The Army wants several U.S. military systems: attack helicopters, Patriot missiles,\n          and Humvees.\n   Or:   The Army wants several U.S. military systems, such as attack helicopters, Patriot missiles,\n          and Humvees.\n   Or.    The Army wants several us. mtltary systems:\n             • Attack helicopters.\n              •  Patriot missiles.\n             • Humvees.\nFor the Introduction to the indented list above, the sentence could have been written like this: \"The Army\nwants several U.S. military systems. such u\"; even thou&h this introduttion would not be grammatically\nwrong. the such as Is unnecessary. as the colon by itself Is sufficient to Introduce the list that foaows.\n\n\n\nPunctuation for Source Reference Citations (Endnotes) in Intelligence Products\nPlacement of Reference Numbers in Text in Relation to Sentence Punctuation. Endnote\nreferences In the text of a product are numbered sequentially, beginning with I, and should be placed\nas close as reasonably possible after the text to which the number refers-but always at the end of a\nclause or phrase and after ending punctuation (comma. semicolon, period, and quotation marks). Often\nthe endnote reference number can go at the end of a sentence, as in the first sample below.\n   . . . end of sentence. 1 New sentence ....\n Two days later the so-called Green Revolution began:2 young members of the People's Progressive\n    Party rioted In the capital.\n  Although the prime minister insisted that his administration was not responsible for the rioting In the\n    capltal,l he offered little justification for the brutality of the repressive measures he is beHeved to\n   have ordered to bring quiet to the city's streets.\nPunctuating Multiple Reference Numbers In the Same Location. For wrttlng in academia,\nauthors almost never need nUtiple footnote or endnote refererice nooibers In the same location. Instead.\nthey use a single reference runber, which corresponds to a footn0te or endnote presenting information\nfor the rrAJltiple sources. This practice is not practical for DIA's intelligence products. howeYer; because\nof the coding DIA uses for posting productS and because selected endnotes may have to be sanitized l'or\nsome dissemination. As a result. DIA products sometimes have multiple endnotes in the same location.\nMultiple reference numbers should be separated with a comma and a space after each reference number.\n   ... end of sentence.4• 5, 6 New sentence ....\n\n\n\n\n\n                                     127                              UNC ASSIF-1   )",
+  "tesseract_ocr": "The prime minister said the following in a speech outside the parliament building on 27 March 2010:\n\nMy government is not responsible for the tragic events of 25 March. Irresponsible individuals\n\nrioted, destroyed public property, and endangered all our citizens. The government had no\nchoice except to stop these illegal activities.\n\nImproper Colon Use\n\nDo not use a colon between a verb and its objects or between a preposition and its objects, unless the\ncolon sets off an indented list.\n\nNot: The Army wants several U.S. mititary systems, such as: attack helicopters, Patriot missiles,\nand Humvees.\n\nBut: The Army wants several U.S. military systems: attack helicopters, Patriot missiles,\nand Humvees.\n\nOr; The Army wants several U.S. military systems, such as attack helicopters, Patriot missiles,\nand Humvees.\nOr: — The Army wants several U.S. military systerns:\n* Attack helicopters.\n© Patriot missiles.\n° Hunwees.\n\nFor the introduction to the indented list above, the sentence could have been written like this: “The Army\nwants several U.S. military systems, such as”; even though this introduction would not be grammatically\nwrong, the such as Is unnecessary, as the colon by itself Is sufficient to introduce the list that follows.\n\nPunctuation for Source Reference Citations (Endnotes) in Intelligence Products\n\nPlacement of Reference Numbers in Text in Relation ta Sentence Punctuation. Endnote\nreferences in the text of a product are numbered sequentially, beginning with |, and should be placed\nas close as reasonably possible after the text to which the number refers—but always at the end of a\nclause or phrase and after ending punctuation (comma, semicolon, period, and quotation marks). Often\nthe endnote reference number can go at the end of a sentence, as in the first sample below.\n\n... end of sentence.! New sentence...\n\nTwo days later the so-called Green Revolution began;? young members of the People’s Progressive\nParty rioted in the capital.\n\nAlthough the prime minister insisted that his administration was not responsible for the rioting in the\ncapital,” he offered little justification for the brutality of the repressive measures he is believed to\nhave ordered to bring quiet to the city's streets.\n\nPunctuating Muttiple Reference Numbers in the Same Location. For writing in academia,\nauthors almost never need muttipie foomote or endnote reference numbers in the same location. instead,\nthey use a single reference number, which corresponds to a foomote or endnote presenting information\nfor the multiple sources. This practice is not practical for DIA's intelligence products, however, because\nof the coding DIA uses for posting products and because selected endnotes may have to be sanitized for\nsome dissemination. As a result, DIA products sometimes have multiple endnotes in the same location.\nMultiple reference numbers should be separated with a comma and a space after each reference number.\n\n127\n\nUNC ASSIF, >\n\nUNC ASSIFI ID",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2200,
+    "total_tokens": 5527,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 325.604736328125
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 31.73,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    139,
+    140,
+    141
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

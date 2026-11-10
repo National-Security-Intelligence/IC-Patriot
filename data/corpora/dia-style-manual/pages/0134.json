@@ -1,0 +1,58 @@
+{
+  "pdf_page": 134,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column; header at top-right, centered chapter title, page number and footer at bottom.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 6: Punctuation\n\n121\nUNCLASSIFIED",
+  "word_count": 6,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 9,
+      "token_recall": 0.4444444444444444,
+      "token_precision": 0.6666666666666666,
+      "missing_tokens": {
+        "ijnc": 1,
+        "a": 1,
+        "lf": 1,
+        "i": 1,
+        "j": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 6,
+      "token_recall": 0.6666666666666666,
+      "token_precision": 0.6666666666666666,
+      "missing_tokens": {
+        "unclassif": 1,
+        "dd": 1
+      }
+    }
+  },
+  "embedded_ocr": "IJNC  A'>'>lf   I j)\n\n\n\n\n\n        CHAPTER 6: Punctuation\n\n\n\n\n\n121",
+  "tesseract_ocr": "CHAPTER 6: Punctuation\n\n121 UNCLASSIF DD",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 230,
+    "total_tokens": 3557,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 108.98509979248047
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 11.11,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    133,
+    134,
+    135
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

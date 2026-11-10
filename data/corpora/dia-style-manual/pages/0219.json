@@ -1,0 +1,99 @@
+{
+  "pdf_page": 219,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header and footer.",
+  "text": "UNCL ASSIFI D\n\nCHAPTER 7\n\nsonobuoy\tSpanish-born (um)\tspokesman\nsoon-to-be (um)\tSpanish-speaking (um)\tspokesperson\nsore point\tspare-parts (um)\tspokeswoman\nsorry-looking (um)\tspare room\tspoon-fed (um)\nso-seeming (um)\tspark plug (literal)\tspoon-shaped (um)\nso-so\tsparkplug (nonliteral)\tsportsmanlike\nsoul-searching (um)\tspearhead\tspot check (n)\nsound-absorbing (um)\tspear phishing\tspot-check (v)\nsound field\tspear-shaped (um)\tspot-checked (um)\nsoundingboard\tspecial forces\tspotwelded (um)\nsound-minded (um)\tspecial-interest (um)\tspray-washed (um)\nsoundoff (adj, n)\tspecial operations\tspread-eagle (adj, v)\nsoundproof\tspecial-purpose (um)\tspreadout (n, um)\nsoundtrack\tspecter\tspread-set (v)\nsound wave\tspectra (cf)\tspreadsheet\nsourfaced\t    all one word\tspringboard\nsour grapes\tspectrum, spectra\tspring fever\nsouthbound\tspeechwriter\tspringhead\nsouth-central\tspeechwriting\tspringtime\nsoutheast\tspeedboat\tspur line\nsoutheast-bound\tspeedtrap\tspyglass\nsouth end\tspeedup (adj, n)\tspyhole\nsouthernmost\tspeed up (v)\tspyware\nsouthgoing\tspeed writing\tsquare-bottomed (um)\nsouthpaw\tspellbinding\tsquare-built (um)\nsouth side\tspellbound\tsquare deal\nsouth-sider\tspell-check (v)\tsquare-headed\nsouth-southeast\tspell-checker (n)\tsquare meter\nsouth-southwest\tspendthrift\tsquare-rigged (um)\nsouthward\tspent-fuel (adj)\tsquare root\nsouthwest\tSpetsnaz\tsquare-set (um)\nsoybean\tspheno (cf)\tsqueeze-in (adj, n)\nspace age\t    spheno-occipital\tsqueezeout (adj, n)\nspace-based (um)\t        rest one word\tsqueeze play\nspacebar\tspider web (n)\tS-ray\nspaceborne\tspiderweb (um, v)\tS-shaped\nspacecraft\tspillover (adj, n)\tstackup (adj, n)\nspaceflight\tspill over (v)\tstadium, stadiums\nspace key\tspillway\tstaff member\nspace launch\tspinoff (adj, n)\tstagecoach\nspace mine\tspin off (v)\tstagehand\nspace plane\tspinup (adj, n)\tstage-manage\nspaceship\tspin up (v)\tstage-managing\nspace station\tspiraled, -ing\tstage-struck (um)\nspace suit\tspirituous (liquor)\tstaging area\nspace-time\tspitfire\tstainless steel\nspace tracking (adj, n)\tsplashdown (adj, n)\tstaircase\nspace walk\tsplash down (v)\tstairstep\nspam\tsplit second\tstakeout (n)\nspammer\tsplitup (n, um)\tstalemate\nSpanish-Arab\tspoilsport\tstalking horse\n\nUNCL ASSIFI D\t206",
+  "word_count": 321,
+  "review_required": true,
+  "review_flags": [
+    "proofread_uncertainty",
+    "unapplied_proofread_suggestions",
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 321,
+      "token_recall": 0.9750778816199377,
+      "token_precision": 0.9750778816199377,
+      "missing_tokens": {
+        "assll": 1,
+        "if": 1,
+        "trap": 1,
+        "speea": 1,
+        "spy": 1,
+        "ware": 1,
+        "spacewalk": 1,
+        "assifif": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 316,
+      "token_recall": 0.990506329113924,
+      "token_precision": 0.9750778816199377,
+      "missing_tokens": {
+        "unclassifif": 1,
+        "assifif": 1,
+        "3": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCL ASSll If )\n\n      CHAPTER 7\n\n\n               sonobuoy                       Spanish-born (um)              spokesman\n                soon-to-be (um)                  Spanish-speaking (um)           spokesperson\n                sore point                        spare-parts (um)              spokeswoman\n                  sorry-looking (um)               spare room                     spoon-fed (um)\n                so-seeming (um)                 spark plug {literal)               spoon-shaped {um)\n                so-so                            sparkplug {nonliteral)             sportsmanlike\n                  soul-searching {um)              spearhead                       spot check (n)\n                sound-absorbing (um)            spear phishing                   spot-check {v)\n               sound field                      spear-shaped (um)               spot-checked (um)\n                soundingboard                      special forces                   spotwelded {um)\n               sound-minded {um)                 special-interest {um)             spray-washed (um)\n                soundoff {adj, n)                    special operations                spread-eagle (adj, v)\n               soundproof                      special-purpose (um)             spreadout {n, um)\n                soundtrack                      specter                          spread-set (v)\n               sound wave                      spectra {cf)                     spreadsheet\n                 sourfaced                                      all one word                     springboard\n                sour grapes                     spectrum. spectra                 spring fever\n               southbound                     speechwriter                    springhead\n                  south-central                     speechwriting                    springtime\n                 southeast                      speedboat                      spur line\n                southeast-bound                speed trap                         spyglass\n                south end                     speedup {adj, n)                  spyhole\n               southernmost                  speea up {v)                     spy ware\n                 southgoing                    speed writing                  square-bottomed (um)\n               southpaw                           spellbinding                       square-built (um)\n                south side                       spellbound                      square deal\n                  south-sider                        spell-check (v)                  square-headed\n                 south-southeast                   spell-checker (n)                 square meter\n                south-southwest                   spendthrift                       square-rigged (um)\n                southward                          spent-fuel (adj)                  square root\n                southwest                       Spetsnaz                         square-set (um)\n                soybean                      spheno (cf)                      squeeze-in (adj, n)\n                space age                           spheno-occipital               squeezeout (adj, n)\n                space-based (um)                       rest one word                  squeeze play\n                spacebar                         spider web {n)                    S-ray\n                spaceborne                    spiderweb (um, v)               S-shaped\n                  spacecraft                           spillover (adj, n)                  stackup (adj, n)\n                   spaceflight                                  spill over (v)                      stadium, stadiums\n                space key                           spillway                               staff member\n                space launch                       spinoff (adj, n)                   stagecoach\n                space mine                         spin off (v)                      stagehand\n                space plane                      spinup (adj, n)                   stage-manage\n                 spaceship                          spin up (v)                       stage-managing\n                space station                        spiraled, -ing                      stage-struck (um)\n                space suit                          spirituous (liquor)                  staging area\n                 space-time                            spitfire                              stainless steel\n                space tracking (adj, n)            splashdown (adj, n)                 staircase\n               spacewalk                        splash down (v)                     stairstep\n              spam                                    split second                      stakeout (n)\n              spammer                            splitup (n, um)                   stalemate\n                Spanish-Arab                      spoilsport                           stalking horse\n\n\n\n\nUNCL ASSIFIF [)                                       206",
+  "tesseract_ocr": "UNCLASSIFIF D\n\nCHAPTER 7\n\nUNCL ASSIFIF [3\n\nsonobuoy\nsoon-to-be (um)\nsore point\nsorry-looking (um)\nso-seeming (um)\nso-so\nsoul-searching (um)\nsound-absorbing (um)\nsound field\nsoundingboard\nsound-minded (um)\nsoundoff (adj, n)\nsoundproof\nsoundtrack\n\nsound wave\nsourfaced\n\nsour grapes\nsouthbound\nsouth-central\nsoutheast\nsoutheast-bound\nsouth end\nsouthernmost\n\nsouth-sider\nsouth-southeast\nsouth-southwest\nsouthward\nsouthwest\nsoybean\n\nspace age\nspace-based (um)\nspacebar\nspaceborne\nspacecraft\nspaceflight\n\nspace key\n\nspace launch\nspace mine\nspace plane\nspaceship\n\nspace station\nspace suit\nspace-time\nspace tracking (adj, n)\nspace walk\n\nspam\n\nspammer\nSpanish-Arab\n\nSpanish-born (um)\nSpanish-speaking (um)\nSpare-parts (um)\nspare room\nspark plug (literal)\nsparkplug (nonliteral)\nspearhead\nspear phishing\nspear-shaped (um)\nspecial forces\nspecial-interest (um)\nspecial operations\nspecial-purpose (um)\nspecter\nspectra (cf)\n\nall one word\nspectrum, spectra\nspeechwriter\nspeechwriting\nspeedboat\nspeedtrap\nspeedup (adj, n)\nspeed up (v)\nspeed writing\nspellbinding\nspellbound\nspell-check (v)\nspell-checker (n)\nspendthrift\nspent-fuel (adj)\nSpetsnaz\nspheno (cf)\n\nspheno-occipital\n\nrest one word\nspider web (n)\nspiderweb (um, v)\nspillover (adj, n)\nspill over (v)\nspillway\nspinoff (adj, n)\nspin off (v)\nspinup (adj, n)\nspin up (v)\nspiraled, -ing\nspirituous (liquor)\nspitfire .\nsplashdown (adj, n)\nsplash down (v)\nsplit second\nsplitup (n, um)\nspoilsport\n\nspokesman\nspokesperson\nspokeswoman\nspoon-fed (um)\nspoon-shaped (um)\nsportsmanlike\nspot check (n)\nspot-check (v)\nspot-checked (um)\nspotwelded (um)\nspray-washed (um)\nspread-eagle (adj, v)\nspreadout (n, um)\nspread-set (v)\nspreadsheet\nspringboard\n\nspring fever\nspringhead\nspringtime\n\nspur line\n\nspyglass\n\nspyhole\n\nspyware\nsquare-bottomed (um)\nsquare-built (um)\nsquare deal\nsquare-headed\nsquare meter\nsquare-rigged (um)\nsquare root\nsquare-set (um)\nsqueeze-in (adj, n)\nsqueezeout (adj, n)\nSqueeze play\n\nS-ray\n\nS-shaped\n\nstackup (adj, n)\nstadium, stadiums\nstaff member\nstagecoach\nstagehand\nstage-manage\nstage-managing\nstage-struck (um)\nStaging area\nstainless steel\nstaircase\n\nStairstep\n\nstakeout (n)\nstalemate\n\nstalking horse\n\n206",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2556,
+    "total_tokens": 5883,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 364.44110107421875
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 44.61,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    217,
+    218,
+    219
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "assifif": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [
+      {
+        "old": "spare-parts (um)\tspare room",
+        "new": "spare-parts (um)\tspare room",
+        "reason": "no change needed"
+      },
+      {
+        "old": "spark plug (literal)\tsparkplug (nonliteral)",
+        "new": "spark plug (literal)\tsparkplug (nonliteral)",
+        "reason": "no change needed"
+      }
+    ],
+    "unresolved": [
+      "Header text 'UNCL ASSIFI D' is partially faded; not altered"
+    ],
+    "usage": {
+      "prompt_tokens": 8109,
+      "completion_tokens": 2724,
+      "total_tokens": 10833,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 513.1865844726562
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

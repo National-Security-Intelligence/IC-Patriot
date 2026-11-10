@@ -1,0 +1,59 @@
+{
+  "pdf_page": 128,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column word-substitution table with headers 'For' and 'Try'; classification markings at top-right and bottom-right; page number at bottom center; vertical sidebar tab 'Current Usage' on right edge.",
+  "text": "UNCLASSIFIED\n\nFor\tTry\ngeneral public\tpublic\nhas (have) the ability (capability, capacity) to\tcan\nhope for the future\thope\nhour of noon\tnoon\nimportant essentials\tessentials\nin addition . . . also\tin addition\nin an effort to determine\tto determine\nin a number of cases\tsome, sometimes\nin a position to\tcan, able to\ninasmuch as\tbecause\nin a suspicious manner\tsuspiciously\nin case\tif\ninclude among them\tinclude\nin conjunction with\tand, or\nin connection with\tin, on, about, with\nindividual persons\tindividuals\nin lieu of\tinstead\nin order that\tso\nin order to\tto\nin regard to\tregarding, on, about, concerning\nin relation to\tconcerning, regarding, about\nin short supply\tscarce\ninsofar as\tbecause, since, as\nin terms of\tin, for\nin the amount of\tfor\nin the city (town) of\tin\nin the course of\tin, during, while\nin the event that (of)\tif\nin the interest of\tfor\nin the interim period between\tin the interim\nin the majority of instances\tusually\nin the midst of\tamid\nin the month of\tin\nin the near future\tsoon, shortly\nin the process of fighting\tfighting, while fighting\nin the vicinity of\tnear, around\nin this day and age\ttoday\nin 2 years' time\tin 2 years\nin view of the fact that\tsince, because, although\njoin together\tjoin\njust recently\trecently\nlarge in size\tlarge\nlast of all\tlast, finally\nlaunch a new operation\tlaunch an operation, begin\nlink together\tlink\n\nCurrent Usage\n\n115\n\nUNCLASSIFIED",
+  "word_count": 246,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 246,
+      "token_recall": 0.983739837398374,
+      "token_precision": 0.983739837398374,
+      "missing_tokens": {
+        "unc": 2,
+        "assifi": 1,
+        "assiflf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 247,
+      "token_recall": 0.9757085020242915,
+      "token_precision": 0.9796747967479674,
+      "missing_tokens": {
+        "unc": 2,
+        "5": 1,
+        "assife": 1,
+        "3": 1,
+        "assifie": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFI   )\n\n\n\nFor                               Try\ngeneral public                                 public\nhas (have) the ability (capability, capacity) to  can\nhope for the future                     hope\nhour of noon                          noon\nimportant essentials                            essentials\nin addition ... also                                in addition\nin an effort to determine                     to determine\nin a number of cases                     some, sometimes\nin a position to                                can, able to\ninasmuch as                              because\nin a suspicious manner                         suspiciously\nin case                                                       if\ninclude among them                          include\nin conjunction with                       and.or\nin connection with                                      in, on, about, with\nindividual persons                              individuals\nin lieu of                                     instead\nin order that                             so\nin order to                                 to\nin regard to                                   regarding, on, about, concerning\nin relation to                                concerning, regarding, about\nin short supply                               scarce\ninsofar as                                  because, since. as\nin terms of                                              in, for\nin the amount of                             for\nin the city (town) of                              in\nin the course of                                         in, during, while\nin the event that (of)                                   if\nin the interest of                             for\nin the interim period between                   in the interim\nin the majority of instances                    usually\nin the midst of                           amid\nin the month of                                   in\nin the near future                           soon, shortly\nin the process of fighting                         fighting, while fighting\nin the vicinity of                                near, around\nin this day and age                         today\nin 2 years' time                                    in 2 years\nin view of the fact that                          since, because, although\njoin together                                     join\njust recently                                  recently\nlarge in size                                     large\nlast of all                                                last, finally\nlaunch a new operation                      launch an operation, begin\nlink together                                       link\n\n\n\n                                    115                              UNC ASSIFlf  )",
+  "tesseract_ocr": "For\ngeneral public\n\nhas (have) the ability (capability, capacity) to\n\nhope for the future\nhour of noon\nimportant essentials\n\nin addition . . . also\n\nin an effort to determine\nin a number of cases\n\nin a position to\ninasmuch as\n\nin a suspicious manner\nin case\n\ninclude among them\n\nin conjunction with\n\nin connection with\nindividual persons\n\nin lieu of\n\nin order that\n\nin order to\n\nin regard to\n\nin relation to\n\nin short supply\n\ninsofar as\n\nin terms of\n\nin the amount of\n\nin the city (town) of\n\nin the course of\n\nin the event that (of)\n\nin the interest of\n\nin the interim period between\nin the majority of instances\nin the midst of\n\nin the month of\n\nin the near future\n\nin the process of fighting\nin the vicinity of\n\nin this day and age\n\nin 2 years’ time\n\nin view of the fact that\njoin together\n\njust recently\n\nlarge in size\n\nlast of all\n\nlaunch a new operation\nlink together\n\nTry\n\npublic\n\ncan\n\nhope\n\nnoon\n\nessentials\n\nin addition\n\nto determine\n\nsome, sometimes\ncan, able to\n\nbecause\n\nsuspiciously\n\nif\n\ninclude\n\nand, or\n\nin, on, about, with\nindividuals\n\ninstead\n\nso\n\nto\n\nregarding, on, about, concerning\nconcerning, regarding, about\nscarce\n\nbecause, since, as\n\nin, for\n\nfor\n\nin\n\nin, during, while\n\nif\n\nfor\n\nin the interim\n\nusually\n\namid\n\nin\n\nsoon, shortly\nfighting, while fighting\nnear, around\n\ntoday\n\nin 2 years\n\nsince, because, although\njoin\n\nrecently\n\nlarge\n\nlast, finally\n\nlaunch an operation, begin\nlink\n\n5\n\nUNC ASSIFE 3\n\nUNC ASSIFIE >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1326,
+    "total_tokens": 4653,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 230.25926208496094
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 18.54,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    127,
+    128,
+    129
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

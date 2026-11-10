@@ -1,0 +1,71 @@
+{
+  "pdf_page": 73,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with header, section headings, bulleted paragraph, indented example lists, and three-column word lists; footer with page number.",
+  "text": "UNCI ASSI II )\n\nCHAPTER 3\n\nCommon Nouns in Proper Names\nCapitalize common nouns as parts of proper names but not when the common noun is separated from the rest of the name by a word or phrase or when the common noun stands for the name of the place or thing.\n\n• The Persian Gulf is an exception because of its prominence in military writing. Thus, we write “the Gulf War,” “Gulf states,” etc. Use lowercase for gulf as a common noun referring to any other gulf—for example, “Operations in the Gulf of Aden have increased because of pirates’ activities in the gulf.”\n\nQuebec Province; Province of Quebec; Quebec, Canada’s separatist province; the province\nthe Panama Canal; the canal\nthe Volga River; the river\nVolgograd Command Post and Barracks; the command post; the barracks in Volgograd\nGwadar Port; the port\nPuerto Quetzal; the port\nTarget Intelligence Conference; the conference\nthe Gulf of Aden; the gulf\nthe English Channel; the channel\nKorean Peninsula; the peninsula\n\nCapitalize treaty when it is part of the proper noun title or shortened title of a signed treaty; however, use lowercase for the word treaty when it is part of the name of an agreement that is not yet signed. Use lowercase for treaty when it stands alone for an agreement.\n\nthe Conventional Armed Forces in Europe Treaty; the CFE Treaty; the treaty\nA conventional forces in Latin America treaty has never been developed.\nThe treaty was signed in 1973 but was not approved by the legislatures of all participating nations until 1984.\ntreaty-limited equipment\n\nUse lowercase for constitution in most cases; use initial capitalization only when referring to the U.S. Constitution.\n\nDerivatives of Proper Names\nCapitalize the proper name portion of names that retain an association with their origin.\n\nBailey bridge [a bridge type]\tInternet websites\tneo-Stalinism\nCastroite sympathies\tIslamization\tPatton tank\ndegrees Celsius\tLeninist doctrine\tPonzi scheme\ndegrees Fahrenheit\tMarxism\tTrojan horse\nDoppler effect\tMorse code\tWorld Wide Web\n\nUse lowercase for derivatives of proper names when they have acquired independent meanings. (The U.S. Government Printing Office Style Manual, available on NIPRNET, contains a more extensive list.)\n\nanglicize\tindia ink\tpitot tube\nangstrom unit\titalicize\tplaster of paris\narabic numerals\titalic type\tquisling\narctic clothing\tjeep [as vehicle type, not trade name]\tquixotic\nartesian well\tjoule\tquonset hut\nbohemian\tmacadamized road\troentgen\n\nUNCI ASSIFI )\t60",
+  "word_count": 396,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 402,
+      "token_recall": 0.9676616915422885,
+      "token_precision": 0.9823232323232324,
+      "missing_tokens": {
+        "l": 2,
+        "if": 1,
+        "guff": 1,
+        "how": 1,
+        "ever": 1,
+        "lslamization": 1,
+        "e": 1,
+        "t": 1,
+        "ensive": 1,
+        "i": 1,
+        "jncl": 1,
+        "assl": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 396,
+      "token_recall": 0.9797979797979798,
+      "token_precision": 0.9797979797979798,
+      "missing_tokens": {
+        "ass": 1,
+        "it": 1,
+        "unc": 1,
+        "assifit": 1,
+        "guifas": 1,
+        "guif": 1,
+        "how": 1,
+        "ever": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCI ASSI  If  )\n\n      CHAPTER 3\n\n\n           Common Nouns in Proper Names\n                   Capitalize common nouns as parts of proper names but not when the common noun is separated\n               from the rest of the name by a word or phrase or when the common noun stands for the name of\n                 the place or thing.\n\n                         • The Persian Gulf is an exception because of its prominence in military writing. Thus, we write \"the\n                   Gulf War,\" \"Gulf states,\" etc. Use lowercase for guff as a common noun referring to any other gulf-\n                    for example, \"Operations in the Gulf of Aden have increased because of pirates' activities in the gulf.\"\n\n                 Quebec Province; Province of Quebec; Quebec, Canada's separatist province; the province\n                      the Panama Canal; the canal\n                     the Volga River; the river\n                    Volgograd Command Post and Barracks; the command post; the barracks in Volgograd\n                Gwadar Port; the port\n                    Puerto Quetzal: the port\n                     Target Intelligence Conference; the conference\n                     the Gulf of Aden; the gulf\n                     the English Channel; the channel\n                   Korean Peninsula: the peninsula\n\n                   Capitalize treaty when it is part of the proper noun title or shortened title of a signed treaty; how-\n                   ever, use lowercase for the word treaty when it is part of the name of an agreement that is not yet\n                   signed. Use lowercase for treaty when it stands alone for an agreement.\n\n                     the Conventional Armed Forces in Europe Treaty; the CFE Treaty; the treaty\n                A conventional forces in Latin America treaty has never been developed.\n                 The treaty was signed in 1973 but was not approved by the legislatures of all participating\n                         nations until 1984.\n                        treaty-limited equipment\n\n              Use lowercase for constitution in most cases; use initial capitalization only when referring to the U.S.\n                  Constitution.\n                 Derivatives of Proper Names\n                   Capitalize the proper name portion of names that retain an association with their origin.\n                        Bailey bridge [a bridge type)          Internet websites                  neo-Stalinism\n                      Castroite sympathies                lslamization                      Patton tank\n                    degrees Celsius                      Leninist doctrine                  Ponzi scheme\n                    degrees Fahrenheit              Marxism                         Trojan horse\n                   Doppler effect                 Morse code                  World Wide Web\n              Use lowercase for derivatives of proper names when they have acquired independent meanings.\n                (The U.S. Government Printing Office Style Manual, available on NIPRNET. contains a more e><t.ensive list.)\n                         anglicize                              india ink                            pitot tube\n                    angstrom unit                            italicize                             plaster of paris\n                       arabic numerals                           italic type                            quisling\n                         arctic clothing                     jeep [as vehicle type. not trade name]  quixotic\n                        artesian well                        joule                          quonset hut\n                   bohemian                     macadamized road               roentgen\n\n\n\n\n i.JNCl ASSl~ l l  )                                       60",
+  "tesseract_ocr": "UNCI ASS! It >\n\nCHAPTER 3\n\nUNC ASSIFIT >\n\nCommon Nouns in Proper Names\n\nCapitalize common nouns as parts of proper names but not when the common noun is separated\nfrom the rest of the name by a word or phrase or when the common noun stands for the name of\nthe place or thing.\n\n* The Persian Gulf is an exception because of its prominence in military writing. Thus, we write “the\nGulf War,” “Gulf states,” etc. Use lowercase for guifas a common noun referring to any other guif—\nfor example, “Operations in the Gulf of Aden have increased because of pirates’ activities in the gulf.”\n\nQuebec Province; Province of Quebec; Quebec, Canada’s separatist province; the province\nthe Panama Canal; the canal\n\nthe Volga River; the river\n\nVolgograd Command Post and Barracks; the command post; the barracks in Volgograd\nGwadar Port; the port\n\nPuerto Quetzal; the port\n\nTarget Intelligence Conference; the conference\n\nthe Gulf of Aden; the gulf\n\nthe English Channel; the channel\n\nKorean Peninsula; the peninsula\n\nCapitalize treaty when it is part of the proper noun title or shortened title of a signed treaty; how-\never, use lowercase for the word treaty when it is part of the name of an agreement that is not yet\nsigned. Use lowercase for treaty when it stands alone for an agreement.\n\nthe Conventional Armed Forces in Europe Treaty; the CFE Treaty; the treaty\nA conventional forces in Latin America treaty has never been developed.\n\nThe treaty was signed in 1973 but was not approved by the legislatures of all participating\nnations until 1984.\n\ntreaty-limited equipment\n\nUse lowercase for constitution in most cases; use initial capitalization only when referring to the U.S.\nConstitution.\n\nDerivatives of Proper Names\n\nCapitalize the proper name portion of names that retain an association with their origin.\n\nBailey bridge [a bridge type) Internet websites neo-Stalinism\nCastroite sympathies Islamization Patton tank\ndegrees Celsius Leninist doctrine Ponzi scheme\ndegrees Fahrenheit Marxism Trojan horse\nDoppler effect Morse code World Wide Web\n\nUse lowercase for derivatives of proper names when they have acquired independent meanings.\n(The U.S. Government Printing Office Style Manual, available on NIPRNET, contains a more extensive list.)\n\nanglicize india ink pitot tube\nangstrom unit italicize plaster of paris\narabic numerals italic type quisling\narctic clothing jeep [as vehicle type, not trade name] quixotic\nartesian well joule quonset hut\nbohemian macadamized road roentgen\n\n60",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2266,
+    "total_tokens": 5593,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 331.0942077636719
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.43,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    73,
+    74,
+    75
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

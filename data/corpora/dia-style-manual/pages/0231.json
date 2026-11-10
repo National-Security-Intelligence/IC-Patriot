@@ -1,0 +1,94 @@
+{
+  "pdf_page": 231,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header and footer; middle column contains X and Y section headings, right column contains Z section heading. Left column read top to bottom, then middle column, then right column.",
+  "text": "UNCI ASSIFI D\n\nworking-class (adj)\nworking-level (adj)\nworkingman\nworkingwoman\nworkload\nworkman\nworkmanlike\nworkmanship\nwork order\nworkout (adj, n)\nworkplace\nworksaving\nworksheet\nwork shift\nworkshoe\nworkshop\nworksite\nworkspace\nworkstand\nworkstation\nworkstream\nworktable\nworktime\nworkup (adj, n)\nworkweek\nworkyard\nworkyear\nworld-class (adj)\nworld consciousness\nworld line\nworld power\nworldview\nworld-weary (adj)\nworldwide\nWorld Wide Web\nworndown (um)\nwornout (um)\nworrywart\nworshiped, -er, -ing\nworst case\nworthwhile\nwraparound (adj, n)\nwrap-up (adj, n)\nwrap up (v)\nwristband\nwristbone\nwristlock\nwristwatch\nwriteback (adj, n)\nwrite-in (adj, n)\nwrite in (v)\n\nwriteoff (adj, n)\nwrite off (v)\nwriteup (adj, n)\nwrite up (v)\nwrongdoer\nwrong-ended (um)\nwrong-minded (um)\nwrong-thinking (um)\nwrought iron\nwrought-up (um)\nW-shaped\nW-surface\nW-type\n\nX\nX-body\nX-ed\nX-ray\nX-virus\nX-shaped\n\nY\nyardarm\nyard-deep (um)\nyard-long (um)\nyardstick\nyard-wide (um)\nY-chromosome\nyearbook\nyearday\nyearend\nyear-hour (um)\nyearlong (um)\nyear-old\nyear-round\nyellowcake (uranium)\nyellow fever\nyes-man\nyesteryear\nY-joint\nY-level\nyoung-looking (um)\nyouth-centric (adj)\nyouthlike\nY-potential\nY-shaped\nY-track\nY-tube\n\nZ\nzakat\nZ-bar\nZ-chromosome\nzeppelin\nzero(s)\nzero-day (adj)\nzero-dimensional (um)\nzero-emission (adj)\nzero-gravity (um)\nzero-option (um)\nzero-sum (um)\nzigzag\nzinc-coated (um)\nzinc-white (um)\n\nASSI D",
+  "word_count": 224,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 232,
+      "token_recall": 0.9137931034482759,
+      "token_precision": 0.9464285714285714,
+      "missing_tokens": {
+        "work": 4,
+        "uncl": 1,
+        "assifie": 1,
+        "works": 1,
+        "hoe": 1,
+        "stand": 1,
+        "stream": 1,
+        "yard": 1,
+        "year": 1,
+        "world": 1,
+        "view": 1,
+        "yea": 1,
+        "rend": 1,
+        "womout": 1,
+        "youth": 1,
+        "like": 1,
+        "assiflf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 223,
+      "token_recall": 0.9820627802690582,
+      "token_precision": 0.9776785714285714,
+      "missing_tokens": {
+        "jncl": 1,
+        "assifie": 1,
+        "sst": 1,
+        "at": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSIFIE  )\n\n\n\n\n                  working-class (adj)                writeoff (adj, n)                  working-level (adj)                write off (v)         z\n                                                                                    zakat               workingman                     writeup (adj, n)\n                                                                               Z-bar              workingwoman                   write up (v)\n                                                                    Z-chromosome               workload                    wrongdoer\n                                                                                     zeppelin              workman                     wrong-ended (um)\n                                                                                           zero(s)                workmanlike                  wrong-minded (um)\n                                                                               zero-day (adj)               workmanship                    wrong-thinking (um)\n                                                                                 zero-dimensional (um)              work order                    wrought iron\n                                                                                  zero-emission (adj)               workout (adj, n)                wrought-up (um)\n                                                                                        zero-gravity (um)                workplace            W -shaped\n                                                                                 zero-option (um)                worksaving           W -surface\n                                                                           zero-sum (um)               worksheet            W -type\n                                                                                          zigzag              work shift\n                                                                                     zinc-coated (um)               works hoe\n                                                                                       zinc-white (um)               workshop         x\n                 worksite                     X-body\n               workspace                    X-ed\n              work stand                      X-ray\n                 workstation                       X-virus\n              work stream                   X-shaped\n                worktable\n               worktime                          y\n              workup (adj. n)\n                                             yardarm              workweek\n                                               yard-deep (um)              work yard\n                                                   yard-long (um)              work year\n                                                      yardstick                  world-class (adj)\n                                                 yard-wide (um)                world consciousness\n                                          Y-chromosome                world line\n                                             yearbook                world power\n                                                 yearday                world view\n                                                 yea rend                world-weary (adj)\n                                                year-hour (um)                worldwide\n                                                  yearlong (um)              World Wide Web\n                                                    year-old              worndown (um)\n                                                year-round             womout(um)\n                                                  yellowcake (uranium)               worrywart\n                                                 yellow fever                 worshiped, -er, -ing\n                                             yes-man                worst case\n                                                   yesteryear                worthwhile\n                                                         Y-joint               wraparound (adj, n)\n                                                         Y-level               wrap-up (adj, n)\n                                                  young-looking (um)              wrap up (v)\n                                                    youth-centric (adj)                 wristband\n                                                youth like                 wristbone\n                                                       Y-potential                  wristlock\n                                                Y-shaped                 wristwatch\n                                                    Y-track                 writeback (adj, n)\n                                                 Y-tube                   write-in (adj, n)\n                  write in (v)\n\n\n\n\n\n UNCI ASSIFlf D",
+  "tesseract_ocr": "JNCL ASSIFIE\n\nSSt at\n\nworking-class (adj)\nworking-level (adj)\nworkingman\nworkingwoman\nworkload\nworkman\nworkmanlike\nworkmanship\nwork order\nworkout (adj, n)\nworkplace\nworksaving\nworksheet\n\nwork shift\nworkshoe\nworkshop\nworksite\nworkspace\nworkstand\nworkstation\nworkstream\nworktable\nworktime\n\nworkup (adj, n)\nworkweek\nworkyard\nworkyear\nworld-class (adj)\nworld consciousness\nworld line\n\nworld power\nworldview\nworld-weary (adj)\nworldwide\n\nWorld Wide Web\nworndown (um)\nwornout (um)\nworrywart\nworshiped, -er, -ing\nworst case\nworthwhile\nwraparound (adj, n)\nwrap-up (adj, n)\nwrap up (v)\nwristband\nwristbone\nwristlock\nwristwatch\nwriteback (adj, n)\nwrite-in (adj, n)\nwrite in (v)\n\nwriteoff (adj, n)\nwrite off (v)\nwriteup (adj, n)\nwrite up (v)\nwrongdoer\nwrong-ended (um)\nwrong-minded (um)\nwrong-thinking (um)\nwrought iron\nwrought-up (um)\nW-shaped\nW-surface\n\nW-type\n\nX\n\nX-body\nX-ed\nX-ray\nX-virus\nX-shaped\n\nY\n\nyardarm\nyard-deep (um)\nyard-long (um)\nyardstick\nyard-wide (um)\nY-chromosome\nyearbook\n\nyearday\n\nyearend\nyear-hour (um)\nyearlong (um)\nyear-old\nyear-round\nyellowcake (uranium)\nyellow fever\nyes-man\nyesteryear\n\nY-joint\n\nY-level\nyoung-looking (um)\nyouth-centric (adj)\nyouthlike\nY-potential\nY-shaped\n\nY-track\n\nY-tube\n\nZ\n\nzakat\n\nZ-bar\nZ-chromosome\nzeppelin\n\nzero(s)\n\nzero-day (adj)\nzero-dimensional (um)\nzero-emission (adj)\nzero-gravity (um)\nzero-option (um)\nzero-sum (um)\nzigzag\n\nzinc-coated (um)\nzinc-white (um)",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2095,
+    "total_tokens": 5422,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 314.15020751953125
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 52.32,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    229,
+    230,
+    231
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "assifie": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 4750,
+      "completion_tokens": 330,
+      "total_tokens": 5080,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 160.413818359375
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

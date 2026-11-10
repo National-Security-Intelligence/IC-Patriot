@@ -1,0 +1,92 @@
+{
+  "pdf_page": 94,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with a right-side vertical sidebar tab labeled 'Numbers'. Header at top right, footer at bottom with page number and header text.",
+  "text": "UNC ASSIFI D\n\nClock Time\nUse numerals and the 24-hour system.\n    The managers met at 0745.\n    The meeting has been postponed to 1725.\n\nMoney\nExpress values in U.S. money with numerals preceded by a dollar sign. Indicating U.S.$ (or USD) is not\nnecessary unless foreign dollars could be understood. If you need to show foreign currency, follow it\nwith the dollar amount in parentheses. Use words, not symbols, when indicating foreign currencies.\nHyphenate unit modifiers involving money just as you would other unit modifiers involving numerals.\nUse the word dollars (or cents for amounts less than a dollar) when you are giving generalized or\nindefinite amounts.\n    The missile system cost the Iranians nearly $500 million.\n    The military purchased $5 million worth of radio-relay equipment.\n    The group paid 5 million South Korean won ($4,325) for safe return of the hostage.\n    The equipment cost the government nearly 100 million pounds (about $156 million). [not £100 million]\n    The company offered its workers a $1.53-per-hour increase in wages.\n    He called the conference a $50-million boondoggle.\n    He paid about 40 cents tax on every dollar he earned.\n    The work cost the firm thousands of dollars.\n\nPercentages\nUse numerals with percentages. Write out the word percent in text. The percent sign (%) is accept-\nable in tables and graphics if space is tight, but normally write out percent in the text portions of\ntables and graphics, and especially in footnotes to them.\n    The plan projects a 5-percent increase by 1990.\n    He formed a joint venture that was 59 percent Chinese and 41 British.\n    Agricultural products make up 20 to 25 percent of the country's imports.\n\nTimes Phrases\nFor expressions showing the relationship of a larger quantity to a smaller one (often accompanied by\nthe word times or its equivalent), follow the basic rules for numbers less than or equal to or greater\nthan 10 unless a decimal is involved; for such expressions with decimals, use numerals.\n    five times as large                                10 times greater\n    2.5 times faster\n    The number of tanks is five times greater than before the war.\n    Missiles increased to 100 in 1991, 5 times the previous total.\n\nRatios, Odds, Returns\nUse numerals.\n    The pilot-to-aircraft ratio is 1.2:1.\n    He had a 50-50 chance of winning.\n    The measure passed with a 50-to-1 vote.\n\n81\nUNC ASSIFI D\n\nNumbers",
+  "word_count": 400,
+  "review_required": true,
+  "review_flags": [
+    "proofread_uncertainty",
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 402,
+      "token_recall": 0.9353233830845771,
+      "token_precision": 0.94,
+      "missing_tokens": {
+        "i": 7,
+        "s": 4,
+        "so": 4,
+        "00": 3,
+        "asslfl": 1,
+        "uso": 1,
+        "56": 1,
+        "milion": 1,
+        "fonned": 1,
+        "io": 1,
+        "0": 1,
+        "assifif": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 396,
+      "token_recall": 0.98989898989899,
+      "token_precision": 0.98,
+      "missing_tokens": {
+        "3": 1,
+        "pian": 1,
+        "8l": 1,
+        "assifif": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSlfl   )\n\n\n\nClock Time\nUse numerals and the 24-hour system.\n\n   The managers met at 0745.\n   The meeting has been postponed to 1725.\n\nMoney\nExpress values in U.S. money with numerals preceded by a dollar sign. Indicating U.S.$ (or USO) is not\nnecessary unless foreign dollars could be understood. If you need to show foreign currency, follow it\nwith the dollar amount In parentheses. Use words, not symbols, when indicating foreign currencies.\nHyphenate unit modifiers involving money just as you would other unit modifiers involving numerals.\nUse the word dollars (or cents for amounts less than a dollar) when you are giving generalized or\nindefinite amounts.\n\n   The missile system cost the Iranians nearly $500 million.\n   The military purchased $S million worth of radio-relay equipment.\n   The group paid S million South Korean won ($4,325) for safe return of the hostage.\n   The equipment cost the government nearly I 00 million pounds (about$ I 56 million). [not£ I 00 milion]\n   The company offered its workers a $1 .53-per-hour increase in wages.\n   He called the conference a $SO-million boondoggle.\n   He paid about 40 cents tax on every dollar he earned.\n   The work. cost the firm thousands of dollars.\n\nPercentages\nUse numerals with percentages. Write out the word percent in text. The percent sign (%) is accept-\nable in tables and graphics if space is tight, but normally write out percent in the text portions of\ntables and graphics, and especially in footnotes to them.\n\n   The plan projects a S-percent increase by 1990.\n   He fonned a joint venture that was 59 percent Chinese and 41 British.\n    Agricultural products make up 20 to 25 percent of the country's Imports.\n\nTimes Phrases\nFor expressions showing the relationship of a larger quantity to a smaller one (often accompanied by\nthe word times or its equivalent), follow the basic rules for numbers less than or equal to or greater\nthan IO unless a decimal is involved; for such expressions with decimals, use numerals.\n     five times as large                                                I 0 times greater\n    2.5 times faster\n\n   The number of tanks is five times greater than before the war.\n     Missiles increased to  I 00 in 1991 , S times the previous total.\n\nRatios, Odds, Returns\nUse numerals.\n\n   The pilot-to-aircraft ratio is 1.2: I.\n   He had a SO-SO chance of winning.\n   The measure passed with a SO-to-I vote.\n\n\n\n\n\n                                               81                              UNC ASSIFIF  )",
+  "tesseract_ocr": "UNC ASSIFi 3\n\nClock Time\n\nUse numerals and the 24-hour system.\n\nThe managers met at 0745.\nThe meeting has been postponed to 1725.\n\nMoney\n\nExpress values in U.S. money with numerals preceded by a dollar sign. Indicating U.S.$ (or USD) is not\nnecessary unless foreign dollars could be understood. If you need to show foreign currency, follow it\nwith the dollar amount in parentheses. Use words, not symbols, when indicating foreign currencies.\nHyphenate unit modifiers involving money just as you would other unit modifiers involving numerals.\nUse the word dollars (or cents for amounts less than a dollar) when you are giving generalized or\nindefinite amounts.\n\nThe missile system cost the Iranians nearly $500 million.\n\nThe military purchased $5 million worth of radio-relay equipment.\n\nThe group paid 5 million South Korean won ($4,325) for safe return of the hostage.\n\nThe equipment cost the government nearly 100 million pounds (about $156 million). [not £100 million]\nThe company offered its workers a $1.53-per-hour increase in wages.\n\nHe called the conference a $50-million boondoggle.\n\nHe paid about 40 cents tax on every dollar he earned.\n\nThe work cost the firm thousands of dollars.\n\nPercentages\n\nUse numerals with percentages. Write out the word percent in text. The percent sign (%) is accept-\nable in tables and graphics if space is tight, but normally write out percent in the text portions of\ntables and graphics, and especially in footnotes to them.\n\nThe pian projects a 5-percent increase by 1990.\nHe formed a joint venture that was 59 percent Chinese and 41 British.\nAgricultural products make up 20 to 25 percent of the country’s imports.\n\nTimes Phrases\n\nFor expressions showing the relationship of a larger quantity to a smaller one (often accompanied by\nthe word times or its equivalent), follow the basic rules for numbers less than or equal to or greater\nthan 10 unless a decimal is involved; for such expressions with decimals, use numerals.\n\nfive times as large 10 times greater\n2.5 times faster\n\nThe number of tanks is five times greater than before the war.\nMissiles increased to 100 in 1991, 5 times the previous total.\n\nRatios, Odds, Returns\n\nUse numerals.\n\nThe pilot-to-aircraft ratio is |.2:1.\nHe had a 50-50 chance of winning.\nThe measure passed with a 50-to-| vote.\n\n8l . UNC ASSIFIF >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2066,
+    "total_tokens": 5393,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 309.2760314941406
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 27.21,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    94,
+    95,
+    96
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "assifif": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [
+      "Header/footer classification marking is partially illegible; not reconstructed."
+    ],
+    "usage": {
+      "prompt_tokens": 7470,
+      "completion_tokens": 99,
+      "total_tokens": 7569,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 209.39564514160156
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

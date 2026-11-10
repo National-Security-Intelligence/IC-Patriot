@@ -1,0 +1,102 @@
+{
+  "pdf_page": 221,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list; chapter heading top left; header top left; footer page number bottom center.",
+  "text": "UNCI ASSIFI D\n\nCHAPTER 7\n\nstoplight\nstopoff (adj, n)\nstop off (v)\nstopover (adj, n)\nstop over (v)\nstopwatch\nstorage room\nstorefront\nstorm-swept (um)\nstorm-tossed (um)\nstoryboard\nstoryteller\nstorytelling\nstorywriting\nstouthearted\nstoutheartedness\nstovepipe\nstowaway (adj, n)\nstow away (v)\nslowdown (adj, n)\nstraightaway\nstraight-backed (um)\nstraight-cut (um)\nstraightedge\nstraight-edged (um)\nstraight face\nstraight-faced (um)\nstraightforward\nstraight-legged (um)\nstraight line\nstraight-lined (um)\nstraight-out (n, um)\nstraight time\nstraight-up (um)\nstraitjacket\nstraitlaced\nstranglehold\nS-trap\nstraphanger\nstrap-on (adj)\nstrap on (v)\nstrato (cf)\n  all one word\nstratum, strata\nstraw-built (um)\nstrawhat\nstrawman (nonliteral)\nstraw-roofed (um)\nstraw vote\nstreambank\nstreambed\n\nstreamflow\nstreamline\nstreamlined\nstreamside\nstreetcar\nstreetsmart\nstreetwise\nstretchout (adj, n)\nstrikebreaker\nstrike-in (adj, n)\nstrikeout (adj, n)\nstrikeover (adj, n)\nstrip mine (n)\nstrip-mine (v)\nstriptease\nstrong-arm (adj, v)\nstrongback (nautical)\nstrong-backed (um)\nstrongbox\nstronghearted\nstronghold\nstrongman (nonliteral)\nstrong-minded (um)\nstrongpoint (military\n  fortification)\nstrong point (personal forte)\nstrong-willed (um)\nstuckup (n, um)\nstumblingblock\nstylebook\nstyle guide\nstyle manual\nstyle sheet\nstylus, styluses\nsub (pref)\n  subarctic\n  subbalance\n  subbasement\n  subcommittee\n  sub-Himalayan (etc)\n  submachinegun\n  subpolar\n  subpoena, -ed\n  sub rosa\n  Sub-Saharan Africa (n)\n  Sub-Saharan African (um)\n  subspecies\n  substandard\n  sub-subcommittee\n  subsystem\n  rest one word\n\nsubject matter expert\nsubject-object\nsubter (pref)\n  all one word\nsuccor\nsuch-and-such\nsuck-in (adj, n)\nsugar beet\nsugarcane\nsugar-coat (v)\nsugar-coated (um)\nsugar-cured (um)\nsugar mill\nsulfa (cf)\n  all one word\nsulfo (cf)\n  all one word\nsulfon (cf)\n  all one word\nsulfureted, -ing\nsummer school\nsummertime (season)\nsun-baked (um)\nsunbath (n)\nsunbathe (v)\nsunbeam\nsunblind\nsun blindness\nsunburn\nsunburst\nsun-cured (um)\nsundial\nsundown\nsun-dried (um)\nsun-dry (v)\nsunglare\nsunglass\nsunglow\nsunlamp\nsunlit\nSunna\nSunni\nsunray\nsunrise\nsunset\nsunshade\nsunshine\nsunspot\nsunstroke\nsun-synchronous (um)\nsuntan\n\nUNCI ASSIFI D\n208",
+  "word_count": 308,
+  "review_required": true,
+  "review_flags": [
+    "proofread_uncertainty",
+    "unapplied_proofread_suggestions",
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 307,
+      "token_recall": 0.9446254071661238,
+      "token_precision": 0.9415584415584416,
+      "missing_tokens": {
+        "uncl": 2,
+        "ollone": 2,
+        "stream": 2,
+        "ass": 1,
+        "if": 1,
+        "z": 1,
+        "olloneword": 1,
+        "ohone": 1,
+        "fortifiction": 1,
+        "a": 1,
+        "lone": 1,
+        "bank": 1,
+        "bed": 1,
+        "assifie": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 307,
+      "token_recall": 0.9837133550488599,
+      "token_precision": 0.9805194805194806,
+      "missing_tokens": {
+        "ia": 1,
+        "ass": 1,
+        "if": 1,
+        "fortifiction": 1,
+        "unclassified": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASS!  If D\n z\n      CHAPTER 7\n\n\n                   stoplight                        streamflow                       subject matter expert\n                 stopoff (adj, n)                    streamline                        subject-object\n                stop off (v)                       streamlined                      subter (pref)\n                stopover (adj, n)                  streamside                        olloneword\n                stop over (v)                      streetcar                       succor\n                stopwatch                       streetsmart                     such-and-such\n                 storage room                     streetwise                         suck-in {adj, n)\n                  storefront                        stretchout (adj, n)                sugar beet\n               storm-swept (um)                 strikebreaker                    sugarcane\n                storm-tossed (um)                   strike-in (adj, n)                   sugar-coat (v)\n                storyboard                        strikeout (adj, n)                  sugar-coated (um)\n                   storyteller                         strikeover (adj, n)                 sugar-cured (um)\n                   storytelling                           strip mine (n)                    sugar mill\n                  storywriting                       strip-mine (v)                        sulfa (cf)\n                 stouthearted                       striptease                            ollone word\n                 stoutheartedness                strong-arm (adj, v)                  sulfo (cf)\n                 stovepipe                        strongback (nautical)              oHone word\n               stowaway (adj, n)                 strong-backed (um)                sulfon (cf)\n               stow away (v)                   strongbox                           ollone word\n              slowdown (adj, n)                stronghearted                      sulfureted. -ing\n                 straightaway                     stronghold                  summer school\n                  straight-backed (um)             strongman (nonliteral)          summertime (season)\n                   straight-cut (um)                 strong-minded (um)             sun-baked (um)\n                  straightedge                       strongpoint (military              sunbath (n)\n                  straight-edged (um)                      fortifiction)                    sunbathe (v)\n                   straight face                      strong point (personal forte)     sunbeam\n                   straight-faced (um)                 strong-willed (um)                 sunblind\n                 straightforward                  stuckup (n. um)                  sun blindness\n                  straight-legged (um)              stumblingblock                 sunburn\n                   straight line                      stylebook                       sunburst\n                   straight-lined (um)                  style guide                      sun-cured (um)\n                   straight-out (n, um)                 style manual                       sundial\n                   straight time                        style sheet                   sundown\n                  straight-up (um)                      stylus, styluses                   sun-dried (um)\n                    straitjacket                     sub (pref)                       sun-dry (v)\n                   straitlaced                           subarctic                        sunglare\n                 stranglehold                       subbalance                      sunglass\n                 S-trap                          subbasement                 sunglow\n                 straphanger                     subcommittee                sunlamp\n                 strap-on (adj)                     sub-Himalayan (etc)               sunlit\n                 strap on (v)                      submachinegun               Sunna\n                  strato (cf)                         subpolar                       Sunni\n                     a/lone word                      subpoena, -ed                 sunray\n                 stratum. strata                   sub rosa                         sunrise\n                  straw-built (um)                   Sub-Saharan Africa (n)          sunset\n                strawhat                         Sub-Saharan African (um)       sunshade\n               strawman (nonliteral)               subspecies                     sunshine\n                straw-roofed (um)                 substandard                   sunspot\n                straw vote                       sub-subcommittee             sunstroke\n                stream bank                      subsystem                    sun-synchronous (um)\n                stream bed                               rest one word                   suntan\n\n\n\n\nUNCl ASSIFIE D                                       208",
+  "tesseract_ocr": "ia ASS! IF D\n\nCHAPTER 7\n\nstoplight\nstopoff (adj, n)\nstop off (v)\nstopover (adj, n)\nstop over (v)\nstopwatch\nstorage room\nstorefront\nstorm-swept (um)\nstorm-tossed (um)\nstoryboard\nstoryteller\nstorytelling\nstorywriting\nstouthearted\nstoutheartedness\nstovepipe\nstowaway (adj, n)\nstow away (v)\nslowdown (adj, n)\nstraightaway\nstraight-backed (um)\nstraight-cut (um)\nstraightedge\nstraight-edged (um)\nstraight face\nstraight-faced (um)\nstraightforward\nstraight-legged (um)\nstraight line\nstraight-lined (um)\nstraight-out (n, um)\nstraight time\nstraight-up (um)\nstraitjacket\nstraitlaced\nstranglehold\nS-trap\nstraphanger\nstrap-on (adj)\nstrap on (v)\nstrato (cf)\n\nall one word\nstratum, strata\nstraw-built (um)\nstrawhat\nstrawman (nonliteral)\nstraw-roofed (um)\nstraw vote\nstreambank\nstreambed\n\nstreamflow\nstreamline\nstreamlined\nstreamside\nstreetcar\nstreetsmart\nStreetwise\nstretchout (adj, n)\nstrikebreaker\nstrike-in (adj, n)\nstrikeout (adj, n)\nstrikeover (adj, n)\nstrip mine (n)\nstrip-mine (v)\nstriptease\nstrong-arm (adj, v)\nstrongback (nautical)\nstrong-backed (um)\nstrongbox\nstronghearted\nstronghold\nstrongman (nonliteral)\nstrong-minded (um)\nstrongpoint (military\nfortifiction)\nstrong point (personal forte)\nstrong-willed (um)\nstuckup (n, um)\nstumblingblock\nstylebook\nstyle guide\nstyle manual\nstyle sheet\nstylus, styluses\nsub (pref)\nsubarctic\nsubbalance\nsubbasement\nsubcommittee\nsub-Himalayan (etc)\nsubmachinegun\nsubpolar\nsubpoena, -ed\nsub rosa\nSub-Saharan Africa (n)\nSub-Saharan African (um)\nsubspecies\nsubstandard\nsub-subcommittee\n\nsubsystem\nrest one word\n\nsubject matter expert\nsubject-object\nsubter (pref)\n\nall one word\nsuccor\nsuch-and-such\nsuck-in (adj, n)\nsugar beet\nsugarcane\nsugar-coat (v)\nsugar-coated (um)\nsugar-cured (um)\nsugar mill\nsulfa (cf)\n\nall one word\n\nsulfo (cf)\nall one word\n\nsulfon (cf)\n\nall one word\nsulfureted, -ing\nsummer school\nsummertime (season)\nsun-baked (um)\nsunbath (n)\nsunbathe (v)\nsunbeam\nsunblind\nsun blindness\nsunburn\nsunburst\nsun-cured (um)\nsundial\nsundown\nsun-dried (um)\nsun-dry (v)\nsunglare\nsunglass\nsunglow\nsunlamp\nsunlit\nSunna\nSunni\nsunray\nsunrise\nsunset\nsunshade\nsunshine\nsunspot\nsunstroke\nsun-synchronous (um)\nsuntan\n\nUNCLASSIFIED\n\n208",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2665,
+    "total_tokens": 5992,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 376.3320007324219
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 48.84,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    220,
+    221,
+    222
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "fortifiction": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [
+      {
+        "old": "stow away (v)\tslowdown (adj, n)",
+        "new": "stow away (v)\tslowdown (adj, n)",
+        "reason": "no change needed"
+      }
+    ],
+    "unresolved": [
+      "Header text 'UNCI ASSIFI D' is partially faded; not altered"
+    ],
+    "usage": {
+      "prompt_tokens": 8109,
+      "completion_tokens": 2724,
+      "total_tokens": 10833,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 513.1865844726562
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

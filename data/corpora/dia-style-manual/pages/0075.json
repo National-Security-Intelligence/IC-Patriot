@@ -1,0 +1,109 @@
+{
+  "pdf_page": 75,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with header, indented examples, paragraphs, and footer with page number.",
+  "text": "UNCI ASS II )\n\nCHAPTER 3\n\nthe Washington Post\nthe Times\nthe Los Angeles [proper name of a ship]\nthe Hershey Company\n\nIn many European names, d’, de, della, den, du, la, l’, van, vander, von, and so forth normally are not capitalized except at the beginning of a sentence. The convention for the same particles for individuals born in English-speaking countries varies widely; try to find out how the individual capitalizes his or her name, but use the lowercase form if that information is not available.\n\nArabic Persons’ Names. When al- is part of a person’s name in Arabic, include the al- when writing out the individual’s full name the first time, as in “DIA judges that Iraqi Prime Minister Haydar al-Abadi will modify the plan.” For subsequent references to the same individual, drop the al-, as in this secondary reference in the same paper: “Diplomats have noted that Abadi expects the plan to include three phases.” Also, note the hyphen with the al in “Haydar al-Abadi”:\n\nIntelligence Community (IC) guidance requires first that IC agencies follow spellings of individuals’ names as they appear in The World Factbook no matter what transliteration practices might indicate. For the many Arabic names that do not appear in The World Factbook, IC guidance directs that agencies follow an IC standard for transliteration of Arabic. This standard calls for hyphens to “connect name elements within a name,” as in “Abd-al-Rahman” and “Abu-al-Bashar.” However, hyphens are not used in names that include Allah as part of the name (as in “Abdallah” or “Nasrallah”) or names marked by the lineage/family marker Al (as in “Al Saud”), though this latter situation is rare and occurs mostly with names of individuals in Gulf Arab royal houses.\n\nThe World Factbook is available on JWICS at <https://www.cia.us.qlat/DI/Factbook/index.html>.\n\nArabic Place Names. Presentation of al and similar elements associated with place names in Arabic follows different rules—those of the Board on Geographic Names (BGN), which the National Geospatial-Intelligence Agency (NGA) uses for most of the Middle East. For Arabic place names, al appears with an uppercase A, and no hyphen joins Al to the rest of the name, as in “Al Basrah” and “Al Qanbariyah” in Iraq.\n\nA further difference exists between the IC standard for presenting Arabic personal names and the BGN’s standard for spelling Arabic place names that include al. The IC standard for personal names transliterates the definite article al as it is written in Modern Standard Arabic (MSA)—alif lam. The BGN transliterates the definite article al in place names as it is pronounced in MSA. In MSA pronunciation, al is “assimilated” when followed by one of the 14 “sun letters.” When preceding the letter nun, for example, al is pronounced “an”—alif nun. Therefore, the BGN renders an Iraqi city as “An Najaf” rather than “Al Najaf.” Similar examples are “As Sulaymaniyah,” “Ar Ramadi,” “Ash Shamiyah,” “Ad Diwaniyah,” and so forth.\n\nNGA maintains a searchable database of place names using BGN standards on NIPRNET: <http://www.geonames.nga.mil/namesgaz/>. Search this database with “Options” set for “No Diacritics” and “BGN Standard” when you are seeking only BGN-approved spellings of place names.\n\nArabic Business/Organization Names. For names of businesses or business-related organizations with Arabic portions in their names, follow the presentation style for al, al, Al, or Al- as that element appears in the source of the information. Businesses and business-related organizations use a variety of styles for presenting such an element, as company literature, business websites, and business directories demonstrate. If multiple sources show conflicting styles for the same business or organization and you have no way of finding out what the company or organization itself prefers, use Al- as the default.\n\nDresser Al-Rushaid Valve & Instrument Ltd\tDallah al Baraka Group\nRas Al Khaimah Gas Commission\tDr. Al-Oufi Law Firm\n\nUNCI ASSIFI )\t62",
+  "word_count": 664,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 668,
+      "token_recall": 0.9700598802395209,
+      "token_precision": 0.9759036144578314,
+      "missing_tokens": {
+        "a": 2,
+        "de": 1,
+        "la": 1,
+        "i": 1,
+        "yan": 1,
+        "cap": 1,
+        "italized": 1,
+        "agen": 1,
+        "cies": 1,
+        "mosdy": 1,
+        "dl": 1,
+        "lntelligence": 1,
+        "modem": 1,
+        "najar": 1,
+        "aj": 1,
+        "khaimeh": 1,
+        "oufl": 1,
+        "nci": 1,
+        "assihf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 666,
+      "token_recall": 0.9714714714714715,
+      "token_precision": 0.9743975903614458,
+      "missing_tokens": {
+        "a": 2,
+        "at": 2,
+        "u": 1,
+        "nclassifif": 1,
+        "fa": 1,
+        "cap": 1,
+        "italized": 1,
+        "pian": 1,
+        "agen": 1,
+        "cies": 1,
+        "alich": 1,
+        "ol": 1,
+        "olif": 1,
+        "fam": 1,
+        "af": 1,
+        "_": 1,
+        "khaimeh": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCI ASS    II  )\n\n      CHAPTER 3\n\n\n                     the Washington Post\n                     the Times\n                     the Los Angeles [proper name of a ship)\n                     the Hershey Company\n                    In many European names. d', de, de/la, den, du, la, I', Yan, vander, von, and so forth normally are not cap-\n                      italized except at the beginning of a sentence. The convention for the same particles for individuals\n               born in English-speaking countries varies widely; try to find out how the individual capitalizes his or\n                her name. but use the lowercase form if that information is not available.\n              Arabic Persons' Names. When al- is part of a person's name in Arabic, include the a/.. when\n                  writing out the individual's full name the first time, as in \"DIA judges that Iraqi Prime Minister Haydar\n                  al-Abadi will modify the plan.\" For subsequent references to the same individual, drop the al-, as in\n                     this secondary reference in the same paper: \"Diplomats have noted that Abadi expects the plan to\n                  include three phases.\" Also, note the hyphen with the al in \"Haydar al-Abadi\":\n                        Intelligence Community (IC) guidance requires first that IC agencies follow spellings of individuals'\n                  names as they appear in The World Factbook no matter what transliteration practices might indicate.\n                    For the many Arabic names that do not appear in The World Factbook, IC guidance directs that agen·\n                        cies follow an IC standard for transliteration of Arabic. This standard calls for hyphens to \"connect\n                 name elements within a name.\" as in \"Abd-al-Rahman\" and \"Abu-al-Bashar.\" However, hyphens are\n                    not used in names that include Allah as part of the name (as in \"Abdallah\" or \"Nasrallah\") or names\n                  marked by the lineage/family marker Al (as in \"Al Saud\"), though this latter situation is rare and\n                    occurs mosdy with names of individuals in Gulf Arab royal houses.\n                     The World Factbook is available on JWICS at <https://www.cia.us.qlat/Dl/Factbook/index.html>.\n              Arabic Place Names. Presentation of al and similar elements associated with place names in Arabic\n                   follows different rules-those of the Board on Geographic Names (BGN), which the National Geospatial-\n                     lntelligence Agency (NGA) uses for most of the Middle East. For Arabic place names, al appears with an\n                 uppercase A, and no hyphen joins Al to the rest of the name. as in \"Al Basrah\" and \"Al Qanbariyah\" in Iraq.\n             A further difference exists between the IC standard for presenting Arabic personal names and\n                     the BGN's standard for spelling Arabic place names that include al. The IC standard for personal\n                  names transliterates the definite article al as it is written in Modem Standard Arabic (MSA)-alif\n                       lam. The BGN transliterates the definite article al in place names as it is pronounced in MSA. In MSA\n                      pronunciation, al is \"assimilated\" when followed by one of the 14 \"sun letters.\" When preceding the\n                        letter nun, for example. al is pronounced \"an\"-alif nun. Therefore, the BGN renders an Iraqi city\n                     as \"An Najar rather than \"Al Najaf.\" Similar examples are \"As Sulaymaniyah.\" \"Ar Ramadi,\" \"Ash\n                    Shamiyah,\" \"Ad Diwaniyah,\" and so forth.\n             NGA maintains a searchable database of place names using BGN standards on NIPRNET:\n                    <http://www.geonames.nga.mil/namesgaz/>. Search this database with \"Options\" set for \"No\n                         Diacritics\" and \"BGN Standard\" when you are seeking only BGN-approved spellings of place names.\n              Arabic Business/Organization Names. For names of businesses or business-related organizations\n                 with Arabic portions in their names, follow the presentation style for a/.., al, Al, or Al- as that element\n                 appears in the source of the information. Businesses and business-related organizations use a variety of\n                     styles for presenting such an element, as company literature, business websites, and business directories\n                 demonstrate. If multiple sources show conflicting styles for the same business or organization and you\n                 have no way of finding out what the company or organization itself prefers, use AJ- as the default.\n                    Dresser Al-Rushaid Valve & Instrument Ltd    Dallah al Baraka Group\n                    Ras Al Khaimeh Gas Commission            Dr. Al-Oufl Law Firm\n\n\n\n\n\nl NCI ASSIHf  )                                         62",
+  "tesseract_ocr": "UNCI ASS II >\n\nCHAPTER 3\n\nU NCLASSIFIF >\n\nthe Washington Post\nthe Times\n\nthe Los Angeles [proper name of a ship]\nthe Hershey Company\n\nIn many European names. d’, de, della, den, du, fa, |’, van, vander, von, and so forth normally are not cap-\nitalized except at the beginning of a sentence. The convention for the same particles for individuals\n\nborn in English-speaking countries varies widely; try to find out how the individual capitalizes his or\nher name, but use the lowercase form if that information is not available.\n\nArabic Persons’ Names. When at is part of a person's name in Arabic, include the a+ when\nwriting out the individual's full name the first time, as in “DIA judges that Iraqi Prime Minister Haydar\nal-Abadi will modify the pian.” For subsequent references to the same individual, drop the at, as in\nthis secondary reference in the same paper: “Diplomats have noted that Abadi expects the plan to\ninclude three phases.” Also, note the hyphen with the al in “Haydar al-Abadi”:\n\nIntelligence Community (IC) guidance requires first that IC agencies follow spellings of individuals’\nnames as they appear in The World Factbook no matter what transliteration practices might indicate.\nFor the many Arabic names that do not appear in The World Factbook, IC guidance directs that agen-\ncies follow an IC standard for transliteration of Arabic. This standard calls for hyphens to “connect\nname elements within a name,” as in “Abd-al-Rahman” and “Abu-al-Bashar.” However, hyphens are\nnot used in names that include Alich as part of the name (as in “Abdallah” or “Nasrallah”) or names\nmarked by the lineage/family marker Al (as in “Al Saud”), though this latter situation is rare and\noccurs mostly with names of individuals in Gulf Arab royal houses.\n\nThe World Factbook is available on JWICS at <https://www.cia.us.qlat/DI/Factbook/index.html>.\n\nArabic Place Names. Presentation of al and similar elements associated with place names in Arabic\nfollows different rules—those of the Board on Geographic Names (BGN), which the National Geospatial-\nIntelligence Agency (NGA) uses for most of the Middle East. For Arabic place names, al appears with an\nuppercase A, and no hyphen joins Al to the rest of the name, as in “Al Basrah” and “Al Qanbariyah” in Iraq.\n\nA further difference exists between the IC standard for presenting Arabic personal names and\n\nthe BGN's standard for spelling Arabic place names that include al. The IC standard for personal\nnames transliterates the definite article ol as it is written in Modern Standard Arabic (MSA)—olif\n\nfam. The BGN transliterates the definite article a/ in place names as it is pronounced in MSA. In MSA\nPronunciation, af is “assimilated” when followed by one of the 14 “sun letters.” When preceding the\nletter nun, for example, al is pronounced “an”—alif nun. Therefore, the BGN renders an Iraqi city\n\nas “An Najaf” rather than “Al Najaf.\" Similar examples are “As Sulaymaniyah,” “Ar Ramadi,” “Ash\nShamiyah,” “Ad Diwaniyah,” and so forth.\n\nNGA maintains a searchable database of place names using BGN standards on NIPRNET:\n<http://www.geonames.nga.mil/namesgaz/>. Search this database with “Options” set for “No\nDiacritics” and “BGN Standard” when you are seeking only BGN-approved spellings of place names.\n\nArabic Business/Organization Names. For names of businesses or business-related organizations\nwith Arabic portions in their names, follow the presentation style for al-, al, Al, or Al- as that element\nappears in the source of the information. Businesses and business-related organizations use a variety of\nstyles for presenting such an element, as company literature, business websites, and business directories\ndemonstrate. If multiple sources show conflicting styles for the same business or organization and you\nhave no way of finding out what the company or organization itself prefers, use Al- as the default.\n\nDresser Al-Rushaid Valve & instrument Ltd —_ Dallah al Baraka Group\nRas Al Khaimeh Gas Commission Dr. Al-Oufi Law Firm\n\n62",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2266,
+    "total_tokens": 5593,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 331.0942077636719
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.43,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    73,
+    74,
+    75
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "khaimeh": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 7682,
+      "completion_tokens": 200,
+      "total_tokens": 7882,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 226.1956329345703
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

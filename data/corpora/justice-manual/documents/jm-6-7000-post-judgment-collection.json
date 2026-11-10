@@ -1,0 +1,174 @@
+{
+  "id": "jm-6-7000-post-judgment-collection",
+  "title": "6-7.000 - Post-Judgment Collection",
+  "source_url": "https://www.justice.gov/jm/jm-6-7000-post-judgment-collection",
+  "retrieved_at_utc": "2026-11-10T00:54:16.278818+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "5c8120e80af07f6e1bec5f5ae9cdcb48d6a8b2ca89bc363ee3fb0c1b8c2b8e7d",
+  "raw_file": "raw/jm-6-7000-post-judgment-collection.html",
+  "http_last_modified": "Mon, 09 Nov 2026 01:50:51 GMT",
+  "sections": [
+    {
+      "heading": "6-7.000 - Post-Judgment Collection",
+      "section_id": "6-7.000",
+      "source_url": "https://www.justice.gov/jm/jm-6-7000-post-judgment-collection",
+      "blocks": [
+        "6-7.010\tIntroduction\n6-7.100\tTa x Division's Responsibility\n6-7.200\tUnited States Attorney's Responsibility\n6-7.300\tCompromise Authority of United States Attorneys\n6-7.400\tCollection of Tax Judgments - Collection Procedures\n6-7.420\tCollection of Tax Judgments - Disclosure and Use of Tax Returns and Tax Return Information\n6-7.430\tCollection of Tax Judgments - Assistance of IRS Personnel"
+      ],
+      "parent_section_heading": "6-7.000 - Post-Judgment Collection",
+      "source_update_notes": []
+    },
+    {
+      "heading": "6-7.010 - Introduction",
+      "section_id": "6-7.010",
+      "source_url": "https://www.justice.gov/jm/jm-6-7000-post-judgment-collection",
+      "blocks": [
+        "The collection of judgments is an essential part of the Tax Division’s work. It requires imagination, perseverance, and skill in using federal tax lien and levy law, post-judgment discovery, judicial sale procedures, the Federal Debt Collection Procedures Act (FDCPA), and state judgment execution laws. The Tax Division Collection Manual sets forth collection policies and offers suggestions about how to collect tax judgments. See http://www.justice.gov/tax/tax-division-judgement-collection-manual-2004 .",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "6-7.010 - Introduction",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "6-7.100 - Tax Division's Responsibility",
+      "section_id": "6-7.100",
+      "source_url": "https://www.justice.gov/jm/jm-6-7000-post-judgment-collection",
+      "blocks": [
+        "After a court has entered a money judgment in favor of the United States, either in a suit originating as a collection matter or on a counterclaim or cross-claim, the trial attorney will follow the collection steps outlined in the Tax Division Collection Manual. During this period of initial collection activity, the Tax Division has the primary responsibility for collecting the judgment.",
+        "If the trial attorney is unable to collect the entire amount of the judgment and the court or the parties terminate the litigation, the Tax Division generally refers the judgment to the IRS for further administrative collection and closes its file.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "6-7.100 - Tax Division's Responsibility",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "6-7.200 - United States Attorney's Responsibility",
+      "section_id": "6-7.200",
+      "source_url": "https://www.justice.gov/jm/jm-6-7000-post-judgment-collection",
+      "blocks": [
+        "There are two categories of tax judgment collection cases, for which the United States Attorney’s Offices have different responsibilities: cases that the Tax Division has formally referred to a United States Attorney’s Office for collection, and cases in which the United States Attorney’s Office assists the Tax Division in collection. <i>See </i>Tax Division Directive No. 139, located in 28 C.F.R. Pt. O, Subpt. Y, App., “Redelegation of Authority to Compromise and Close Civil Claims.”",
+        "1. Formal judgment collection referrals . On occasion, and only after consultation, the Tax Division may formally refer a judgment for collection to a United States Attorney’s Office. When it makes a formal referral, the Tax Division will send the United States Attorney’s Office a letter stating that it has formally referred the judgment collection case. In these formal judgment collection referrals, the United States Attorney’s Office has the primary responsibility to take further collection efforts and accordingly should take all necessary steps to collect the judgment and to protect the Government’s interests. When it refers the case to a United States Attorney’s Office, the Tax Division may concurrently request the IRS Advisory Services to advise the United States Attorney’s Office directly of the existence of potential assets for collection. The United States Attorney’s Office should advise the Tax Division if any problems arise, including any disagreements between the United States Attorney’s Office and the IRS about the handling of a formally-referred case. The Tax Division then will assist in resolving those problems. Should it appear that the Government needs to pursue additional litigation in order to collect the judgment, the Tax Division may withdraw the referral to the United States Attorney’s Office and take responsibility for the litigation.\n2. Case Assistance . Where the Tax Division retains primary collection responsibility and has not formally referred the case, the United States Attorney’s Office has more limited responsibilities. That Office may have open files and furnish assistance to the Tax Division trial attorney who is assigned to the case.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "6-7.200 - United States Attorney's Responsibility",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "6-7.300 - Compromise Authority of United States Attorneys",
+      "section_id": "6-7.300",
+      "source_url": "https://www.justice.gov/jm/jm-6-7000-post-judgment-collection",
+      "blocks": [
+        "The Tax Division authorizes the United States Attorney to compromise only those judgments that the Tax Division has formally referred to the United States Attorney’s Office for collection. Before compromising a judgment, the United States Attorney must obtain the written concurrence of the IRS.",
+        "For details of the extent of the United States Attorney’s settlement authority, see Tax Division Directive No. 139, located in 28 C.F.R. Pt. O, Subpt. Y, App., “Redelegation of Authority to Compromise and Close Civil Claims.”",
+        "The United States Attorney must refer to the Tax Division for resolution offers to compromise judgments where: 1) the United States Attorney and the IRS have a difference of opinion; or 2) the judgment exceeds the redelegated amount.",
+        "[updated April 2018] [cited in JM 6-2.000 ; 6-6.130 ; 6-6.420 ]"
+      ],
+      "parent_section_heading": "6-7.300 - Compromise Authority of United States Attorneys",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "6-7.400 - Collection of Tax Judgments—Collection Procedures",
+      "section_id": "6-7.400",
+      "source_url": "https://www.justice.gov/jm/jm-6-7000-post-judgment-collection",
+      "blocks": [
+        "Assistant United States Attorneys should consult the Tax Division's Collection Manual for a detailed discussion of special procedures used in collecting tax judgments, which are broader than those available under the Federal Debt Collection Procedure Act (28 U.S.C. §§ 3001-3308). For example, the IRS can use a levy to collect a tax judgment; state exemption statutes do not apply to tax judgments; and federal tax liens have special characteristics. See 26 U.S.C. § 6323. Additionally, post-judgment interest on tax judgments accrues at a different rate than the non-tax judgment rate and is compounded daily.",
+        "[updated June 2020]"
+      ],
+      "parent_section_heading": "6-7.400 - Collection of Tax Judgments—Collection Procedures",
+      "source_update_notes": [
+        "[updated June 2020]"
+      ]
+    },
+    {
+      "heading": "6-7.420 - Collection of Tax Judgments—Disclosure and Use of Tax Returns and Tax Return Information",
+      "section_id": "6-7.420",
+      "source_url": "https://www.justice.gov/jm/jm-6-7000-post-judgment-collection",
+      "blocks": [
+        "Pursuant to 26 U.S.C. § 6103(h)(2)(A), the IRS may disclose tax returns and return information of tax judgment debtors to the United States Attorney for use in collecting tax judgments. The statute prohibits the disclosure or use of such returns and return information to collect non-tax judgments in favor of the United States. The United States Attorney’s Office must use extreme care to ensure that returns and return information are used only to collect tax judgments and are not disclosed beyond the United States Attorney’s Office personnel directly engaged in the collection matter without first consulting with the Chief of the Tax Division’s Civil Trial Section, Southern Region. See also JM 6-1.130 (discussing confidentiality of tax return information supplied by IRS).",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "6-7.420 - Collection of Tax Judgments—Disclosure and Use of Tax Returns and Tax Return Information",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "6-7.430 - Collection of Tax Judgments—Assistance of IRS Personnel",
+      "section_id": "6-7.430",
+      "source_url": "https://www.justice.gov/jm/jm-6-7000-post-judgment-collection",
+      "blocks": [
+        "IRS Advisory Services personnel are specially trained in collecting taxes. The local Advisory Services staff also has access to financial data that is contained in tax returns the judgment debtor may have filed after the United States obtained the judgment. Assistant United States Attorneys may find this information useful in judgment collection efforts.",
+        "The United States Attorney’s Office should request that the IRS Advisory Services verify any financial statement that a taxpayer submits in connection with an offer to compromise a judgment or in response to a request for financial information.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "6-7.430 - Collection of Tax Judgments—Assistance of IRS Personnel",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    }
+  ],
+  "outgoing_references": [
+    {
+      "text": "Introduction",
+      "url": "https://www.justice.gov/jm/jm-6-7000-post-judgment-collection#Introduction"
+    },
+    {
+      "text": "Ta",
+      "url": "https://www.justice.gov/jm/jm-6-7000-post-judgment-collection#Duties of Post-Litigation Unit"
+    },
+    {
+      "text": "x Division's Responsibility",
+      "url": "https://www.justice.gov/jm/jm-6-7000-post-judgment-collection#6-7.100"
+    },
+    {
+      "text": "United States Attorney's Responsibility",
+      "url": "https://www.justice.gov/jm/jm-6-7000-post-judgment-collection#6-7.200"
+    },
+    {
+      "text": "Compromise Authority of United States Attorneys",
+      "url": "https://www.justice.gov/jm/jm-6-7000-post-judgment-collection#6-7.300"
+    },
+    {
+      "text": "Collection of Tax Judgments - Collection Procedures",
+      "url": "https://www.justice.gov/jm/jm-6-7000-post-judgment-collection#6-7.400"
+    },
+    {
+      "text": "Collection of Tax Judgments - Disclosure and Use of Tax Returns and Tax Return Information",
+      "url": "https://www.justice.gov/jm/jm-6-7000-post-judgment-collection#6-7.420"
+    },
+    {
+      "text": "Collection of Tax Judgments - Assistance of IRS Personnel",
+      "url": "https://www.justice.gov/jm/jm-6-7000-post-judgment-collection#6-7.430"
+    },
+    {
+      "text": "http://www.justice.gov/tax/tax-division-judgement-collection-manual-2004",
+      "url": "https://www.justice.gov/archives/tax/tax-division-judgement-collection-manual-2004"
+    },
+    {
+      "text": "JM 6-2.000",
+      "url": "https://www.justice.gov/jm/jm-6-2000-prior-approvals"
+    },
+    {
+      "text": "6-6.130",
+      "url": "https://www.justice.gov/jm/jm-6-6000-compromises-and-concessions#6-6.130"
+    },
+    {
+      "text": "6-6.420",
+      "url": "https://www.justice.gov/jm/jm-6-6000-compromises-and-concessions#6-6.420"
+    },
+    {
+      "text": "JM 6-1.130",
+      "url": "https://www.justice.gov/jm/jm-6-1000-policy#6-1.130"
+    }
+  ],
+  "text": "6-7.000 - Post-Judgment Collection\n\n6-7.010\tIntroduction\n6-7.100\tTa x Division's Responsibility\n6-7.200\tUnited States Attorney's Responsibility\n6-7.300\tCompromise Authority of United States Attorneys\n6-7.400\tCollection of Tax Judgments - Collection Procedures\n6-7.420\tCollection of Tax Judgments - Disclosure and Use of Tax Returns and Tax Return Information\n6-7.430\tCollection of Tax Judgments - Assistance of IRS Personnel\n\n6-7.010 - Introduction\n\nThe collection of judgments is an essential part of the Tax Division’s work. It requires imagination, perseverance, and skill in using federal tax lien and levy law, post-judgment discovery, judicial sale procedures, the Federal Debt Collection Procedures Act (FDCPA), and state judgment execution laws. The Tax Division Collection Manual sets forth collection policies and offers suggestions about how to collect tax judgments. See http://www.justice.gov/tax/tax-division-judgement-collection-manual-2004 .\n\n[updated April 2018]\n\n6-7.100 - Tax Division's Responsibility\n\nAfter a court has entered a money judgment in favor of the United States, either in a suit originating as a collection matter or on a counterclaim or cross-claim, the trial attorney will follow the collection steps outlined in the Tax Division Collection Manual. During this period of initial collection activity, the Tax Division has the primary responsibility for collecting the judgment.\n\nIf the trial attorney is unable to collect the entire amount of the judgment and the court or the parties terminate the litigation, the Tax Division generally refers the judgment to the IRS for further administrative collection and closes its file.\n\n[updated April 2018]\n\n6-7.200 - United States Attorney's Responsibility\n\nThere are two categories of tax judgment collection cases, for which the United States Attorney’s Offices have different responsibilities: cases that the Tax Division has formally referred to a United States Attorney’s Office for collection, and cases in which the United States Attorney’s Office assists the Tax Division in collection. <i>See </i>Tax Division Directive No. 139, located in 28 C.F.R. Pt. O, Subpt. Y, App., “Redelegation of Authority to Compromise and Close Civil Claims.”\n\n1. Formal judgment collection referrals . On occasion, and only after consultation, the Tax Division may formally refer a judgment for collection to a United States Attorney’s Office. When it makes a formal referral, the Tax Division will send the United States Attorney’s Office a letter stating that it has formally referred the judgment collection case. In these formal judgment collection referrals, the United States Attorney’s Office has the primary responsibility to take further collection efforts and accordingly should take all necessary steps to collect the judgment and to protect the Government’s interests. When it refers the case to a United States Attorney’s Office, the Tax Division may concurrently request the IRS Advisory Services to advise the United States Attorney’s Office directly of the existence of potential assets for collection. The United States Attorney’s Office should advise the Tax Division if any problems arise, including any disagreements between the United States Attorney’s Office and the IRS about the handling of a formally-referred case. The Tax Division then will assist in resolving those problems. Should it appear that the Government needs to pursue additional litigation in order to collect the judgment, the Tax Division may withdraw the referral to the United States Attorney’s Office and take responsibility for the litigation.\n2. Case Assistance . Where the Tax Division retains primary collection responsibility and has not formally referred the case, the United States Attorney’s Office has more limited responsibilities. That Office may have open files and furnish assistance to the Tax Division trial attorney who is assigned to the case.\n\n[updated April 2018]\n\n6-7.300 - Compromise Authority of United States Attorneys\n\nThe Tax Division authorizes the United States Attorney to compromise only those judgments that the Tax Division has formally referred to the United States Attorney’s Office for collection. Before compromising a judgment, the United States Attorney must obtain the written concurrence of the IRS.\n\nFor details of the extent of the United States Attorney’s settlement authority, see Tax Division Directive No. 139, located in 28 C.F.R. Pt. O, Subpt. Y, App., “Redelegation of Authority to Compromise and Close Civil Claims.”\n\nThe United States Attorney must refer to the Tax Division for resolution offers to compromise judgments where: 1) the United States Attorney and the IRS have a difference of opinion; or 2) the judgment exceeds the redelegated amount.\n\n[updated April 2018] [cited in JM 6-2.000 ; 6-6.130 ; 6-6.420 ]\n\n6-7.400 - Collection of Tax Judgments—Collection Procedures\n\nAssistant United States Attorneys should consult the Tax Division's Collection Manual for a detailed discussion of special procedures used in collecting tax judgments, which are broader than those available under the Federal Debt Collection Procedure Act (28 U.S.C. §§ 3001-3308). For example, the IRS can use a levy to collect a tax judgment; state exemption statutes do not apply to tax judgments; and federal tax liens have special characteristics. See 26 U.S.C. § 6323. Additionally, post-judgment interest on tax judgments accrues at a different rate than the non-tax judgment rate and is compounded daily.\n\n[updated June 2020]\n\n6-7.420 - Collection of Tax Judgments—Disclosure and Use of Tax Returns and Tax Return Information\n\nPursuant to 26 U.S.C. § 6103(h)(2)(A), the IRS may disclose tax returns and return information of tax judgment debtors to the United States Attorney for use in collecting tax judgments. The statute prohibits the disclosure or use of such returns and return information to collect non-tax judgments in favor of the United States. The United States Attorney’s Office must use extreme care to ensure that returns and return information are used only to collect tax judgments and are not disclosed beyond the United States Attorney’s Office personnel directly engaged in the collection matter without first consulting with the Chief of the Tax Division’s Civil Trial Section, Southern Region. See also JM 6-1.130 (discussing confidentiality of tax return information supplied by IRS).\n\n[updated April 2018]\n\n6-7.430 - Collection of Tax Judgments—Assistance of IRS Personnel\n\nIRS Advisory Services personnel are specially trained in collecting taxes. The local Advisory Services staff also has access to financial data that is contained in tax returns the judgment debtor may have filed after the United States obtained the judgment. Assistant United States Attorneys may find this information useful in judgment collection efforts.\n\nThe United States Attorney’s Office should request that the IRS Advisory Services verify any financial statement that a taxpayer submits in connection with an offer to compromise a judgment or in response to a request for financial information.\n\n[updated April 2018]"
+}

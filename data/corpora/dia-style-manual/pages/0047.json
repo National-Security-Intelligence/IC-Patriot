@@ -1,0 +1,74 @@
+{
+  "pdf_page": 47,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation-definition list under a chapter heading; header at top left, footer with page number at bottom center and header text at bottom left.",
+  "text": "UNC ASSIFI ( )\n\nCHAPTER 2\n\nG\n\ng*\tgram(s); acceleration of gravity\nG7\tGroup of Seven (major industrial nations): United States, United Kingdom, Canada, France, Germany, Italy, Japan\nG8\tGroup of Seven plus Russia\nG20\tGroup of 20: 19 of the world’s largest economies plus the European Union\nGAD\tguards artillery division\ngal*\tgallon(s)\nGBU\tguided bomb unit\nGCA\tground-controlled approach\nGCC\tGulf Cooperation Council; geographic combatant command\nGCCS\tGlobal Command and Control System\nGCHQ\tGovernment Communications Headquarters [United Kingdom]\nGCI\tground-controlled intercept\nGCSS\tGlobal Combat Support System\nGCTF\tGlobal Counterterrorism Force\nGDIP\tGeneral Defense Intelligence Program\nGDP*\tgross domestic product\nGEO\tgeosynchronous Earth orbit\nGEOINT*\tgeospatial intelligence\nGHQ\tgeneral headquarters\nGHz*\tgigahertz\nGID\tGeneral Intelligence Directorate\nGIG\tGlobal Information Grid\nGITS\tGeneral Intelligence Training System\n\nGIUK\tGreenland-Iceland-United Kingdom\nGLCM*\tground-launched cruise missile\nGLOC\tground line of communication\nGLONASS\tGlobal Navigation Satellite System\nGMI\tgeneral military intelligence\nGMRD\tguards motorized rifle division\nGMT*\tGreenwich Mean Time [see Coordinated Universal Time (UTC), also called Zulu in the U.S. military]\nGNP\tgross national product\nGOB\tground order of battle\nGOCO\tgovernment-owned, contractor-operated\nGOSP\tgas-oil separation plant\nGOSSIP\tGeotagged Open-Source Search Intelligence Program\nGOTS\tgovernment off-the-shelf\nGP\tgeneral purpose\nGPS*\tGlobal Positioning System\ngrp\tgroup\ngrt\tgross registered ton(s)\nGRU\tGeneral Staff Main Intelligence Directorate [Russia]\nGS\tGeneral Staff\nGSE\tground support equipment\nGSM\tGlobal System for Mobile Communications\nGSOMIA\tGeneral Security of Military Information Agreement\nGSTAR\tGlobal Strategic and Tactical Relay\nGTD\tguards tank division\nGTMO\tGuantanamo Bay\nGTO\tgeostationary transfer orbit\nGTPP\tgas turbine powerplant\n\nUNC ASSIFI ( )\n34",
+  "word_count": 271,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 276,
+      "token_recall": 0.9565217391304348,
+      "token_precision": 0.974169741697417,
+      "missing_tokens": {
+        "ul": 1,
+        "ci": 1,
+        "asslf": 1,
+        "ii": 1,
+        "gb": 1,
+        "gop": 1,
+        "geoinp": 1,
+        "l11": 1,
+        "jci": 1,
+        "assl": 1,
+        "ll": 1,
+        "d": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 266,
+      "token_recall": 0.9548872180451128,
+      "token_precision": 0.9372693726937269,
+      "missing_tokens": {
+        "unci": 2,
+        "assifie": 1,
+        "gccss": 1,
+        "gc": 1,
+        "gcsss": 1,
+        "assifieid": 1,
+        "gocco": 1,
+        "gosssip": 1,
+        "erp": 1,
+        "us": 1,
+        "milkary": 1
+      }
+    }
+  },
+  "embedded_ocr": "Ul\\CI ASSlf II  )\n\n      CHAPTER 2\n\n\n                                                    GIUK            Greenland-Iceland-United      G\n                                                                          Kingdom\n                 g•                gram(s); acceleration                                                GLCM*         ground-launched\n                                 of gravity\n                                                                                              cruise missile\n            G7            Group of Seven (major                                           GLOC          ground line of\n                                          industrial nations): United                                                                               communication\n                                        States, United Kingdom.\n                                               GLONASS       Global Navigation                                Canada, France, Germany,\n                                                  Italy, Japan                                                    Satellite System\n            GB            Group of Seven plus Russia       GMI              general military intelligence\n             G20           Group of 20: 19 of the        GMRD          guards motorized\n                                                                                                                             rifle division                                   world's largest economies\n                                     plus the European Union        GMT*          Greenwich Mean Time\n           GAD            guards artillery division                                    [see Coordinated Universal Time\n                                                                                           (UTC). also called Zulu in\n                   gal*                gallon(s)                                                                                               the U.S. military]\n           GBU            guided bomb unit                                           GNP            gross national product\n          GCA            ground-controlled approach                                          GOB           ground order of battle\n          GCC            Gulf Cooperation                                       GOCO         government-owned,\n                                    Council; geographic                                                                                     contractor-operated\n                                combatant command\n                                              GOSP             gas-oil separation plant\n           GCCS           Global Command\n                                                      GOSSIP        Geotagged Open-Source                               and Control System\n                                                                                   Search Intelligence Program\n          GCHQ         Government\n                                              GOTS          government off-the-shelf                               Communications\n                                 Headquarters [United          GP               general purpose\n                                    Kingdom]                      GPS•            Global Positioning System\n             GCI             ground-controlled intercept                                                                  grp             group\n            GCSS            Global Combat                      grt              gross registered ton(s)\n                                Support System\n                                            GRU            General Staff Main Intelligence\n            GCTF            Global Counterterrorism Force                                                                                            Directorate [Russia]\n             GDIP           General Defense                                               GS             General Staff\n                                         Intelligence Program\n                                                   GSE            ground support equipment\n            GOP•            gross domestic product\n                                             GSM            Global System for Mobile\n           GEO           geosynchronous Earth orbit                                                                            Communications\n           GEOINP        geospatial intelligence                                               GSOMIA        General Security of Military\n         GHQ            general headquarters                                 Information Agreement\n             GHz•             gigahertz                   GSTAR          Global Strategic\n                                                                              and Tactical Relay             GID             General Intelligence\n                                   Directorate              GTD            guards tank division\n             GIG             Global Information Grid       GTMO         Guantanamo Bay\n               GITS            General Intelligence          GTO            geostationary transfer orbit\n                                     Training System                                                  GTPP            gas turbine powerplant\n\n\n\n\nl11'JCI ASSl~ ll D                                         34",
+  "tesseract_ocr": "UNCI ASSIFIE >\n\nCHAPTER 2\n\nG\n\nG7\n\nG8\nG20\n\nGAD\ngal*\nGBU\n\nGcc\n\nGCCSs\n\nGCHQ\n\nGc!\nGCSSs\n\nGCTF\nGDIP\n\nGDP*\nGEO\nGEOINT*\nGHQ\nGHz\"\nGID\n\nGIG\nGITS\n\nUNCI ASSIFIEID\n\ngram(s); acceleration\nof gravity\n\nGroup of Seven (major\nindustrial nations): United\nStates, United Kingdom,\nCanada, France, Germany,\nItaly, Japan\n\nGroup of Seven plus Russia\n\nGroup of 20: 19 of the\nworld's largest economies\nplus the European Union\n\nguards artillery division\ngallon(s)\n\nguided bomb unit\nground-controlled approach\n\nGulf Cooperation\nCouncil; geographic\ncombatant command\n\nGlobal Command\nand Control System\n\nGovernment\nCommunications\nHeadquarters [United\nKingdom]\n\nground-controlled intercept\n\nGlobal Combat\nSupport System\n\nGlobal Counterterrorism Force\n\nGeneral Defense\nIntelligence Program\n\ngross domestic product\ngeosynchronous Earth orbit\ngeospatial intelligence\ngeneral headquarters\ngigahertz\n\nGeneral Intelligence\nDirectorate\n\nGlobal Information Grid\n\nGeneral Intelligence\nTraining System\n\nGIUK\n\nGLCM*\n\nGLOC\n\nGLONASS\n\nGMI\nGMRD\n\nGMT*\n\nGNP\nGOB\nGOCcO\n\nGosP\nGOSssIP\n\nGOTS\nGP\nGPs*\nerp\ngrt\nGRU\n\nGSE\nGSM\n\nGSOMIA\n\nGSTAR\n\nGTD\nGTMO\nGTO\nGTPP\n\nGreenland-Iceland-United\nKingdom\n\nground-launched\ncruise missile\n\nground line of\ncommunication\n\nGlobal Navigation\nSatellite System\n\ngeneral military intelligence\n\nguards motorized\nrifle division\n\nGreenwich Mean Time\n\n[see Coordinated Universal Time\n(UTC), also called Zulu in\n\nthe US. milkary]\n\ngross national product\nground order of battle\n\ngovernment-owned,\ncontractor-operated\n\ngas-oil separation plant\n\nGeotagged Open-Source\nSearch Intelligence Program\n\ngovernment off-the-shelf\ngeneral purpose\n\nGlobal Positioning System\ngroup\n\ngross registered ton(s)\n\nGeneral Staff Main Intelligence\nDirectorate [Russia]\n\nGeneral Staff\nground support equipment\n\nGlobal System for Mobile\nCommunications\n\nGeneral Security of Military\nInformation Agreement\n\nGlobal Strategic\nand Tactical Relay\n\nguards tank division\nGuantanamo Bay\ngeostationary transfer orbit\ngas turbine powerplant",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1788,
+    "total_tokens": 5115,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 280.6593017578125
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.06,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    46,
+    47,
+    48
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

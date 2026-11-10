@@ -1,0 +1,99 @@
+{
+  "pdf_page": 89,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column layout: main text on left, a light blue sidebar box on right. Header at top left, footer at bottom with page number 76 and header text. Main content includes paragraphs, numbered list, examples, and headings.",
+  "text": "UNCI ASSII\n\nCHAPTER 4\n\nIn the first example, 5 and 2 are numerals because of the 60 in the same sentence. In the second example, five and two are words because the sentence does not contain a number 10 or greater.\n\nb. Units of measurement, time, and money—which should appear as numerals—do not affect the other numbers in a sentence and are not affected by them. Those other numbers continue to follow rule 4a above.\nIn the past 11 years, only two attacks and seven casualties have occurred.\nIn the past 11 years, 2 attacks and more than 120 casualties have occurred.\nIn the past 3 years, 2 attacks and more than 120 casualties have occurred.\nIn the past 3 years, only two attacks and seven casualties have occurred.\nThe 11 years (a measure of time), though greater than 10, does not affect the form of the other numbers in either of the first two sample sentences. In the third sample, the 120 does not affect the 3 years; the numeral 3 is appropriate simply because it is for a measure of time. In the first sample, two and seven are words because each of them is less than 10 (and 11 years has no bearing on the form in which those numbers appear). In the fourth sample, 3 years has no bearing on the form for the other numbers in the sentence, which are words because both of them are less than 10. In the second and third samples, both 2 and 120 are numerals because of the 120 in each sentence.\n\nHowever, spell out a number less than 10 if it is clearly unrelated to the other numbers in a sentence.\nAt one hearing, all 15 local members of the group pressed for a 1-week delay to allow members from outside the country to arrive.\n\nOther Number Rules\nOrdinal Numbers\nOrdinals indicate order in a series: 1st, 2nd, 3rd, 4th, etc. The basic rules generally apply to ordinal as well as cardinal numbers (1, 2, 3, etc.)—except for designators for military units. However, when ordinal and cardinal numbers appear in the same sentence, the basic rules apply to each type of numeral independently: ordinals do not affect cardinals, and cardinals do not affect ordinals.\nThe third group contained two items.\nThe third group contained 12 items.\nThe 3rd and 10th groups contained three items each.\nThe 3rd and 10th groups contained 3 and 11 items, respectively.\n\nTurning Off Superscripting for Ordinal Numbers\nWord 2007’s default autocorrection settings automatically superscript the endings of ordinal numbers as you type unless you turn this feature off. To turn it off, follow these steps:\n1. Click on the “Word Options” selection at the bottom of the drop-down box that appears when you select the round Microsoft Office logo, which is in the upper-left corner of all Word ribbons.\n2. Select “Proofing” in the list at the left side of the “Word Options” drop-down box.\n3. Select “AutoCorrect Options,” near the top of the available selections.\n4. Select the “AutoFormat” tab in the drop-down box.\n5. Deselect “Ordinals (1st) with superscript” and click on “OK.”\n6. Select the “AutoFormat As You Type” tab in the drop-down box.\n7. Deselect “Ordinals (1st) with superscript” and click on “OK.”\n8. Click on “OK” in the “Word Options” box to clear it from your screen.\nThis will prevent Word from putting the endings of ordinal numbers in superscript form as you type. It will not automatically change superscripted ordinals that have been saved in a document, but it will make correcting text easier.\n\nL NCI ASSIFI\n\n76",
+  "word_count": 611,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 629,
+      "token_recall": 0.9157392686804452,
+      "token_precision": 0.9427168576104746,
+      "missing_tokens": {
+        "i": 20,
+        "0": 5,
+        "nim": 2,
+        "st": 2,
+        "20": 2,
+        "bers": 2,
+        "0th": 2,
+        "jf": 1,
+        "jcl": 1,
+        "ass": 1,
+        "ii": 1,
+        "ve": 1,
+        "feanire": 1,
+        "foffow": 1,
+        "comer": 1,
+        "ft": 1,
+        "bcx": 1,
+        "fonn": 1,
+        "super": 1,
+        "scripted": 1,
+        "docu": 1,
+        "num": 1,
+        "ment": 1,
+        "mem": 1,
+        "assfflf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 610,
+      "token_recall": 0.9524590163934427,
+      "token_precision": 0.9509001636661211,
+      "missing_tokens": {
+        "20": 5,
+        "bers": 2,
+        "ist": 2,
+        "jnclass": 1,
+        "if": 1,
+        "3": 1,
+        "lnci": 1,
+        "assifif": 1,
+        "id": 1,
+        "2": 1,
+        "num": 1,
+        "superscri": 1,
+        "neier": 1,
+        "st": 1,
+        "dick": 1,
+        "dear": 1,
+        "super": 1,
+        "scripted": 1,
+        "docu": 1,
+        "ment": 1,
+        "0": 1,
+        "mem": 1,
+        "oth": 1
+      }
+    }
+  },
+  "embedded_ocr": "Jf'JCl ASS    II  )\n\n     CHAPTER 4\n\n\n                          In the first example, 5 and 2 are numerals\n                    because of the 60 in the same sentence. In                                                                 Turning Off Superscripting for\n                     the second example, ~ve and two are words      Ordinal Numbers\n                    because the sentence does not contain a                                                   Word 2007's default autocorrection settings\n                 number I 0 or greater.                                                                            automatically superscript the endings of ordinal\n                          b. Units of measurement, time, and money-      numbers as you type unless you nim this feanire\n                   which should appear as numerals---do not          off. To nim it off, foffow these steps:\n                        affect the other numbers In a sentence                I. Click on the \"Word Options\" selection at the\n                   and are not affected by them. Those other        bottom of the drop-down box that appears\n                  numbers continue to follow rule 4a above.       when you select the round Microsoft Office\n                                                                                     logo, which is In the upper-left comer of all\n                                   In the past I I years. only two attacks                                                     Word ribbons.\n                            and seven casualties have occurred.                                                                                        2. Select \"Proofing\" in the list at the left side of\n                                  In the past I I years, 2 attacks and more                                                                           the \"Word Options\" drop-down box.\n                               than 120 casualties have occurred.                                                                                      3. Select \"AutoCorrect Options,\" near the top of\n                                  In the past 3 years, 2 attacks and more        the available selections.\n                              than 120 casualties have occurred.        4. Select the \"Autoformat\" tab Ft the drop-down bcx\n                                   In the past 3 years, only two attacks and       5. Deselect \"Ordinals (I st) with superscript\" and\n                             seven casualties have occurred.               click on \"OK.\"\n                                                                                       6. Select the \"Autoformat As You Type\" tab In                 The  / / years (a measure of time), though\n                                                                           the drop-down box.                     greater than  I 0, does not affect the form\n                                                                                       7. Deselect \"Ordinals (1st) with superscript\" and                    of the other numbers in either of the first\n                                                                                             click on \"OK.\"                 two sample sentences. In the third sample,\n                                                                                      8. Click on \"OK\" in the \"Word Options\" box to                     the  / 20 does not affect the 3 years; the\n                                                                                  clear it from your screen.                   numeral 3 is appropriate simply because it\n                                                                          This will prevent Word from putting the endings                                  is for a measure of time. In the first sample,\n                                                                    of ordinal numbers in superscript fonn as you                    two and seven are words because each of\n                                                                              type. It will not automatically change super-                  them is less than I 0 (and  / / years has no\n                                                                             scripted ordinals that have been saved in a docu-                     bearing on the form in which those num-\n                                                                    ment, but it will make correcting text easier.\n                     bers appear). In the fourth sample, 3 years\n                     has no bearing on the form for the other\n                  numbers in the sentence, which are words because both of them are less than  I 0. In the second and\n                        third samples, both 2 and  I 20 are numerals because of the 120 in each sentence.\n                  However, spell out a number less than I 0 if it is clearly unrelated to the other numbers in a sentence.\n                       At one hearing, all 15 local members of the group pressed for a  I -week delay to allow mem-\n                          bers from outside the country to arrive.\n\n           Other Number Rules\n               Ordinal Numbers\n                 Ordinals indicate order in a series:  I st, 2nd, 3rd, 4th, etc. The basic rules generally apply to ordinal\n                   as well as cardinal numbers (I , 2, 3, etc.)-except for designators for military units. However. when\n                  ordinal and cardinal numbers appear in the same sentence, the basic rules apply to each type of\n                numeral independently: ordinals do not affect cardinals, and cardinals do not affect ordinals.\n                 The third group contained two items.\n                 The third group contained 12 items.\n                 The 3rd and  I 0th groups contained three items each.\n                 The 3rd and  I 0th groups contained 3 and  I I items, respectively.\n\n\n\n\nl NCI ASSfflf I)                                          76",
+  "tesseract_ocr": "JNCLASS If 3\n\nCHAPTER 4\n\nLNCI ASSIFIF ID\n\nIn the first example, 5 and 2 are numerals\nbecause of the 60 in the same sentence. In\nthe second example, five and two are words\nbecause the sentence does not contain a\nnumber 10 or greater.\n\nb. Units of measurement, time, and money—\nwhich should appear as numerals—do not\naffect the other numbers in a sentence\nand are not affected by them. Those other\nnumbers continue to follow rule 4a above.\n\nIn the past || years, only two attacks\nand seven casualties have occurred,\nIn the past || years, 2 attacks and more\nthan | 20 casualties have occurred.\nIn the past 3 years, 2 attacks and more\nthan |20 casualties have occurred.\nIn the past 3 years, only two attacks and\nseven casualties have occurred.\n\nThe |! years (a measure of time), though\ngreater than 10, does not affect the form\nof the other numbers in either of the first\ntwo sample sentences. In the third sample,\nthe !20 does not affect the 3 years; the\nnumeral 3 is appropriate simply because it\nis for a measure of time. In the first sample,\ntwo and seven are words because each of\nthem is less than 10 (and | / years has no\nbearing on the form in which those num-\nbers appear). In the fourth sample, 3 years\nhas no bearing on the form for the other\n\nTurning Off Superscri for\n\nOrdinal Neier =\n\nWord 2007's default autocorrection settings\n\nautomatically superscript the endings of ordinal\n\nnumbers as you type unless you turn this feature\noff. To turn it off, follow these steps:\n\n1. Click on the “Word Options” selection at the\nbottom of the drop-down box that appears\nwhen you select the round Microsoft Office\nlogo, which is in the upper-left corner of all\nWord ribbons.\n\n2. Select “Proofing” in the list at the left side of\nthe “Word Options” drop-down box.\n\n3. Select “AutoCorrect Options,” near the top of\nthe available selections.\n\n4. Select the “AutoFormat” tab in the drop-down box.\n\n5. Deselect “Ordinals (| st) with superscript” and\ndick on “OK.”\n\n6. Select the “AutoFormat As You Type” tab in\nthe drop-down box.\n\n7. Deselect “Ordinals (Ist) with superscript” and\nclick on “OK.”\n\n8. Click on “OK” in the “Word Options” box to\ndear it from your screen.\n\nThis will prevent Word from putting the endings\nof ordinal numbers in superscript form as you\ntype. It will not automatically change super-\nscripted ordinals that have been saved in a docu-\nment, but it will make correcting text easier.\n\nnumbers in the sentence, which are words because both of them are less than 10. In the second and\nthird samples, both 2 and /20 are numerals because of the /20 in each sentence.\n\nHowever, spell out a number less than [0 if it is clearly unrelated to the other numbers in a sentence.\n\nAt one hearing, all 15 local members of the group pressed for a |-week delay to allow mem-\n\nbers from outside the country to arrive.\n\nOther Number Rules\nOrdinal Numbers\n\nOrdinals indicate order in a series: Ist, 2nd, 3rd, 4th, etc. The basic rules generally apply to ordinal\nas well as cardinal numbers (1, 2, 3, etc.)—except for designators for military units. However, when\nordinal and cardinal numbers appear in the same sentence, the basic rules apply to each type of\nnumeral independently: ordinals do not affect cardinals, and cardinals do not affect ordinals.\n\nThe third group contained two items.\nThe third group contained |2 items.\n\nThe 3rd and |Oth groups contained three items each.\nThe 3rd and 10th groups contained 3 and || items, respectively.\n\n76",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2467,
+    "total_tokens": 5794,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 354.73199462890625
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 26.81,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    88,
+    89,
+    90
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

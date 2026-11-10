@@ -1,0 +1,89 @@
+{
+  "pdf_page": 143,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "single column with two sidebars; header and footer",
+  "text": "UNC ASSIFI D\nCHAPTER 6\n\nWatch for Dangling Modifiers\nWhen a sentence includes a modifying phrase or clause but lacks a word the modifier can reasonably modify, the modifier \"dangles.\"\n• The most common dangling modifier occurs at the beginning of a sentence. Readers expect a modifier at the start of a sentence to modify the sentence's subject. When that relationship is not reasonable, the modifier dangles.\nConsider the following:\nArriving at the forward operating base after the attack had begun, the perimeter was quickly secured by the company.\nThis sentence literally says that the perimeter arrived at the forward operating base after the attack had begun. Because that is nonsensical, the opening long modifying phrase dangles. One way to repair the sentence is to put the appropriate term in the subject position:\nArriving at the forward operating base after the attack had begun, the company quickly secured the perimeter.\nBe particularly careful with sentences beginning with Based on . . ., especially when such a sentence opening is paired with a passive voice construction, like this one:\nBased on the sequence of operations just prior to the failure, the system design is considered to have caused the failure.\nThis sentence says that the system design based something \"on the sequence of operations just prior to the failure.\" We cannot tell from this sentence who assessed the failure on the basis of the sequence of operations, but we know it was not the system design itself. The sentence needs to be rewritten.\n\nHaving been ordered to prepare to disable the bridge, the platoon attached explosive charges to the bridge supports.\n• To set off a nonrestrictive word, phrase, or clause. Restrictive material is essential for the definition of whatever it modifies and is not set off from it. Nonrestrictive material is not essential for definition of whatever it modifies, interrupts the flow of the sentence, and is separated from the thing modified with a comma or set of commas.\nShe briefed on three topics that were of high interest.\nShe briefed on three topics, which were of high interest.\nThe first of those sentences implies that more than three topics existed and says that three of them were high-interest topics. Because that were of high interest restricts the definition of three topics, the modifier is essential to the meaning and is not set off with a comma. The second sentence says three topics existed; no more definition is required, though the sentence adds the nonrestrictive information that the three topics were highly interesting. If the nonrestrictive material had come in the middle of the sentence, it would have needed commas on both sides.\nThe supervisor, who was dismissed in 1972, was rehired the next year.\n\nMarking Interruptions\nThree types of punctuation marks can set off interrupters: commas, parentheses, and em-dashes. Choosing among them depends on the amount of emphasis you want to give to the interrupter:\n• Commas set off the interrupting material, marking it as nonrestrictive, without affecting the emphasis on the interruption. That is, commas provide standard emphasis.\n• Parentheses take emphasis away, making the words set off like a whispered aside.\n• Em-dashes add emphasis to the words they set off.\n\nUNC ASSIFI D\n130",
+  "word_count": 534,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 539,
+      "token_recall": 0.9499072356215214,
+      "token_precision": 0.9588014981273408,
+      "missing_tokens": {
+        "ing": 2,
+        "uncl": 1,
+        "ass": 1,
+        "if": 1,
+        "modlfler": 1,
+        "senr": 1,
+        "ence": 1,
+        "s": 1,
+        "mngles": 1,
+        "secu": 1,
+        "sentenee": 1,
+        "open": 1,
+        "pal": 1,
+        "syscem": 1,
+        "mart": 1,
+        "interrupten": 1,
+        "intemipter": 1,
+        "maric": 1,
+        "uke": 1,
+        "malclng": 1,
+        "whispe": 1,
+        "soys": 1,
+        "informa": 1,
+        "tion": 1,
+        "unci": 1,
+        "assifll": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 525,
+      "token_recall": 0.9752380952380952,
+      "token_precision": 0.9588014981273408,
+      "missing_tokens": {
+        "ing": 2,
+        "unclassi": 1,
+        "11d": 1,
+        "unclassified": 1,
+        "open": 1,
+        "fallure": 1,
+        "h": 1,
+        "ch": 1,
+        "sive": 1,
+        "mark": 1,
+        "informa": 1,
+        "tion": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCL ASS!  If D\n\n      CHAPTER 6\n\n\n\n\n                Watch for Dangling Modifiers\n              When a sentence includes a modifying phrase or clause but lacks a word the modifier can reasonably\n                       modify, the modlfler \"dangles.\"\n                         • The most common dangling modifier occurs at the beginning of a sentence. Readers expect a modifier\n                          at the start of a senr.ence to modify the sentence's subject When that relationship is not reasonable,\n                      the modifier mngles.\n                   Consider the following:\n                        Arriving at the forward operating base after the attack had begun. the perimeter was quickly secu~\n                     by the company.\n                     This sentenee literally says that the perimeter arrived at the forward operating base after the attack had\n                     begun. Because that Is nonsensical, the opening long modifying phrase dangles. One way to repair the\n                     sentence is to put the appropriate term in the subject position:\n                        Arriving at the forward operating base after the attack had begun, the company quickly\n                      secured the perimeter.\n                 Be particularly careful with sentences beginning with Based on .... especially when such a sentence open-\n                       ing is pal~ with a passive voice construction, like this one:\n                     Based on the sequence of operations just prior to the failure, the system design is considered to\n                      have caused the failure.\n                      This sentence says that the syscem design based something •on the sequence of operations just prior to\n                      the failure.• We cannot tell from this sentence who assessed the failure on the basis of the sequence of\n                       operations. but we know it was not the system design itself. The sentence needs to be rewritten.\n\n\n                   Having been ordered to prepare to disable\n                     the bridge, the platoon attached explosive                                                              Marking Interruptions\n                     charges to the bridge supports.                                                                 Three types of punctuation mart<S can set off'\n                      • To set off a nonrestrictive word, phrase,            interrupten: commas. parentheses. and em-dashes.\n                 or clause. Restrictive material is essential for        Choosing among them depends on the amount of\n                   the definition of whatever It modifies and          emphasis you want to give to the intemipter:\n                              is not set off from it. Nonrestrictive material            • Commas set off' the interrupting material, maric.-\n                              is not essential for definition of whatever it            ing it as nonrestrictive, without affecting the\n                     modifies. interrupts the flow of the sentence.        emphasis on the interruption. That is. commas\n                 and is separated from the thing modified with        provide standard emphasis.\n                                                                                    • Parentheses uke emphasis away, malclng the                   a comma or set of commas.\n                                                               words set off like a whispe~ aside.\n                  She briefed on three topics that were               • Em-dashes add emphasis to the words they set off.\n                       of high interest.\n                  She briefed on three topics, which were\n                       of high interest.\n                The first of those sentences implies that more than three topics existed and says that three of them\n                were high-interest topics. Because that were of high interest restricts the definition of ~ topics. the\n                   modifier is essential to the meaning and is not set off with a comma. The second sentence soys three\n                    topics existed; no more definition is required, though the sentence adds the nonrestrictive informa-\n                      tion that the three topics were highly interesting. If the nonrestrictive material had come in the middle\n                  of the sentence. it would have needed commas on both sides.\n                 The supervisor. who was dismissed in 1972, was rehired the next year.\n\n\n\n\nUNCI ASSIFll D                                         130",
+  "tesseract_ocr": "UNCLASSI 11D\n\nCHAPTER 6\n\nUNCLASSIFIED\n\nWatch for Dangling Modifiers\n\nWhen a sentence includes a modifying phrase or clause but lacks a word the modifier can reasonably\n\nmodify, the modifier “dangles.”\n\n* The most common dangling modifier occurs at the beginning of a sentence. Readers expect a modifier\nat the start of a sentence to modify the sentence's subject. When that relationship is not reasonable,\nthe modifier dangles.\n\nConsider the following:\n\nArriving at the forward operating base after the attack had begun, the perimeter was quickly secured\nby the company.\n\nThis sentence literally says that the perimeter arrived at the forward operating base after the attack had\n\nbegun. Because that is nonsensical, the opening long modifying phrase dangles. One way to repair the\n\nsentence is to put the appropriate term in the subject position:\nArriving at the forward operating base after the attack had begun, the company quickly\nsecured the perimeter.\n\nBe particularly careful with sentences beginning with Based on .... especially when such a sentence open-\ning is paired with a passive voice construction, like this one:\nBased on the sequence of operations just prior to the failure, the system design is considered to\nhave caused the fallure.\nThis sentence says that the system design based something “on the sequence of operations just prior to\nthe failure.” We cannot tell from this sentence who assessed the failure on the basis of the sequence of\nOperations, but we know it was not the system design itself, The sentence needs to be rewritten.\n\nHaving been ordered to prepare to disable\n\nthe h ch sive\nThree types of punctuation marks can set off\n* To set off a nonrestrictive word, phrase, interrupters: commas, parentheses, and em-dashes.\nor clause. Restrictive material is essential for Choosing among them depends on the amount of\nthe definition of whatever it modifies and emphasis you want to give to the interrupter:\nis not set off from it. Nonrestrictive material « Commas set off the interrupting material, mark-\nis not essential for definition of whatever it ing it as nonrestrictive, without affecting the\nmodifies, interrupts the flow of the sentence, emphasis on the interruption. That is, commas\nand is separated from the thing modified with provide standard emphasis.\na comma or set of commas. + Parentheses take emphasis away, making the\nwords set off like a whispered aside.\nShe briefed on three topics that were * Em-dashes add emphasis to the words they set off.\nof high interest.\nShe briefed on three topics, which were\nof high interest.\n\nThe first of those sentences implies that more than three topics existed and says that three of them\nwere high-interest topics. Because that were of high interest restricts the definition of three topics, the\nmodifier is essential to the meaning and is not set off with a comma. The second sentence says three\ntopics existed; no more definition is required, though the sentence adds the nonrestrictive informa-\ntion that the three topics were highly interesting. If the nonrestrictive material had come in the middle\nof the sentence, it would have needed commas on both sides.\n\nThe supervisor, who was dismissed in 1972, was rehired the next year.\n\n130",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2237,
+    "total_tokens": 5564,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 329.64111328125
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.71,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    142,
+    143,
+    144
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

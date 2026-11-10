@@ -1,0 +1,114 @@
+{
+  "pdf_page": 51,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Ordered layout map:\n\n1. Top-left header: \"UNCLASSIFIED\"\n2. Centered chapter heading: \"CHAPTER 2\"\n3. Two-column glossary body:\n   - Left column: entries from \"ITSO\" through \"JEWC\"\n   - Right column: entries from \"JFCC-ISR\" through \"JSOW\"\n4. Bottom-left footer: \"UNCLASSIFIED\"\n5. Bottom-center page number: \"38\"",
+  "text": "UNCLASSIFIED\n\nCHAPTER 2\n\nITSO\tInternational Telecommunications Satellite Organization\nITWA\tinitial threat warning assessment\nIVO\tin the vicinity of; in view of\nIW\tinformation warfare\nI&W\tindications and warning\nIWG\tinteragency working group; intelligence working group\nIX\tunclassified miscellaneous unit [naval]\n\nJ\nJAC\tjoint analysis center\nJAEIC\tJoint Atomic Energy Intelligence Committee\nJAG\tjudge advocate general\nJAK\tJund al-Khilafah\nJASSM\tjoint air-to-surface standoff missile\nJAT\tJemaah Anshorut Tauhid\nJCOFA\tjoint country force assessment\nJCS*\tJoint Chiefs of Staff\njct\tjunction\nJCTD\tjoint capabilities technology demonstration\nJDA\tjoint duty assignment\nJDAM\tJoint Direct-Attack Munition\nJDEC A\tJoint Document Exploitation Center–Afghanistan\nJEM\tJustice and Equality Movement; Jaish-e-Mohammad\nJEWC\tJoint Electronic Warfare Center\n\nJFCC-ISR\tJoint Functional Component Command for Intelligence, Surveillance, and Reconnaissance\nJFCC-NW\tJoint Functional Component Command for Network Warfare\nJI\tJemaah Islamiyah\nJIACTF\tJoint Interagency Cyber Task Force\nJIATF South\tJoint Interagency Task Force South\nJIC\tjoint intelligence center\nJIDA\tJoint Improvised-Threat Defeat Agency [formerly JIEDDO]\nJIEDDO\t[former] Joint Improvised Explosive Device Defeat Organization [now JIDA]\nJIOC\tjoint intelligence operations center\nJIOC-A\tJoint Intelligence Operations Center–Afghanistan\nJIOWC\tJoint Information Operations Warfare Command\nJIPOE\tJoint Intelligence Preparation of the Operational Environment\nJMITC\tJoint Military Intelligence Training Center\nJOC\tjoint operations center\nJOIIS\tJoint Operational Intelligence Information System\nJP\tjet petroleum\nJRTN\tJaysh Rijal al-Tariq al-Naqshabandiyah (Army of the Naqshabandiyah Order)\nJS\tJoint Staff\nJSDF\tJapan Self-Defense Force\nJSF\tJoint Strike Fighter\nJSOW\tJoint Standoff Weapon\n\nUNCLASSIFIED\n38",
+  "word_count": 250,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 255,
+      "token_recall": 0.9411764705882353,
+      "token_precision": 0.96,
+      "missing_tokens": {
+        "lnteragency": 2,
+        "u": 1,
+        "cl": 1,
+        "ass": 1,
+        "ii": 1,
+        "lslamiyah": 1,
+        "l": 1,
+        "nava": 1,
+        "jolls": 1,
+        "joa": 1,
+        "jsof": 1,
+        "unci": 1,
+        "asslfll": 1,
+        "1": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 249,
+      "token_recall": 0.9357429718875502,
+      "token_precision": 0.932,
+      "missing_tokens": {
+        "urclass": 1,
+        "it": 1,
+        "l": 1,
+        "ics": 1,
+        "jet": 1,
+        "unc": 1,
+        "assifie1d": 1,
+        "il": 1,
+        "actf": 1,
+        "jloc": 1,
+        "jowc": 1,
+        "jous": 1,
+        "jsof": 1,
+        "jsoow": 1,
+        "jeddo": 1,
+        "nagshabandiyah": 1
+      }
+    }
+  },
+  "embedded_ocr": "U~· Cl ASS    II  )\n\n      CHAPTER 2\n\n\n              ITSO              International                  JFCC ISR         Joint Functional\n                                 Telecommunications                          Component Command for\n                                           Satellite Organization                                      Intelligence, Surveillance,\n            ITWA                 initial threat                                     and Reconnaissance\n                                 warning assessment           JFCC-NW        joint Functional\n              IVO                 in the vicinity of; in view of                     Component Command for\n                                                                      Network Warfare\n           IW              information warfare\n                                                                                                          JI              Jemaah lslamiyah\n            l&W               indications and warning\n                                                          JIACTF           Joint lnteragency\n           IWG             interagency working group:                                                                          Cyber Task Force\n                                         intelligence working group\n                                                                 JIATF South      Joint lnteragency\n               IX                 unclassified miscellaneous                                                                                Task Force South\n                                      unit [nava~\n                                                                    JIC                 joint intelligence center\n                                                           JIDA              Joint Improvised-Threat\n                                                                                Defeat Agency [formerly            I                                                                                JIEDDO]\n             JAC                joint analysis center\n                                                    JIEDDO           [former] Joint Improvised\n               JAEIC             Joint Atomic Energy                                                                                         Explosive Device Defeat\n                                        Intelligence Committee                                                                                      Organization (now JIDA)\n             JAG             judge advocate general                                                         JIOC               joint intelligence\n              JAK            Jund al-Khilafah                                      operations center\n             JASSM             joint air-to-surface              JIOC-A           Joint Intelligence Operations\n                                    standoff missile                                     Center-Afghanistan\n              JAT            Jemaah Anshorut Tauhid        JIOWC           Joint Information Operations\n                                                                             Warfare Command            JCOFA            joint country\n                                    force assessment                JIPOE             Joint Intelligence Preparation of\n                                                                                          the Operational Environment               JCS•              Joint Chiefs of Staff\n                                                        JMITC            joint Military Intelligence                      jct                junction\n                                                                                            Training Center\n            JCTD              joint capabilities\n                                                JOC               joint operations center                                 technology demonstration\n                                                                     JOllS              joint Operational Intelligence             JOA                joint duty assignment\n                                                                                       Information System\n            JDAM             Joint Direct-Attack Munition\n                                                                      JP                  jet petroleum\n                                                    JRTN            Jaysh Rijal al-Tariq\n             JDEC A           Joint Document Exploitation\n                                                                                   al-Naqshabandiyah (Army of\n                                  Center-Afghanistan\n                                                                                      the Naqshabandiyah Order)\n              JEM                justice and Equality                                                                          JS                 joint Staff                             Movement; Jaish-e-\n                         Mohammad                    JSOF            Japan Self-Defense Force\n            JEWC            Joint Electronic                     JSF                Joint Strike Fighter\n                               Warfare Center             JSOW            joint Standoff Weapon\n\n\n\n\n\nUNCI ASSlfll 1)                                        38",
+  "tesseract_ocr": "URCLASS It >\n\nCHAPTER 2\n\nITWA\n\nIvO\nIw\nl&w\nIWG\n\nIx\n\nJAC\nJAEIC\n\nJAK\nJASSM\n\nJAT\nJCOFA\n\nics\"\njet\n\njCTD\n\nJDA\nJDAM\n\nJDEC A\n\njem\n\nJEWC\n\nUNC! ASSIFIE1D\n\nInternational\nTelecommunications\nSatellite Organization\n\ninitial threat\nwarning assessment\n\nin the vicinity of; in view of\ninformation warfare\nindications and warning\n\ninteragency working group;\nintelligence working group\n\nunclassified miscellaneous\nunit [naval]\n\njoint analysis center\n\nJoint Atomic Energy\nIntelligence Committee\n\njudge advocate general\nJund al-Khilafah\n\njoint air-to-surface\nstandoff missile\n\nJemaah Anshorut Tauhid\n\njoint country\nforce assessment\n\nJoint Chiefs of Staff\njunction\n\njoint capabilities\ntechnology demonstration\n\njoint duty assignment\nJoint Direct-Attack Munition\n\nJoint Document Exploitation\nCenter—Afghanistan\n\nJustice and Equality\nMovement; Jaish-e-\nMohammad\n\nJoint Electronic\nWarfare Center\n\n38\n\nJFCC-ISR\n\nJFCC-NW\n\nIl\n\nACTF\n\nJIATF South\n\njic\n\nJIDA\n\nJIEDDO\n\njlOC\n\nJIOC-A\n\nJOwc\n\nJIPOE\n\njmitc\n\njoc\njous\n\njP\nJRTN\n\nJs\nJSOF\nJSF\njsOow\n\nJoint Functional\nComponent Command for\nIntelligence, Surveillance,\nand Reconnaissance\n\nJoint Functional\nComponent Command for\nNetwork Warfare\n\nJemaah Islamiyah\n\nJoint Interagency\nCyber Task Force\n\nJoint Interagency\nTask Force South\n\njoint intelligence center\n\nJoint Improvised-Threat\nDefeat Agency [formerly\nJEDDO}]\n\n[former] Joint Improvised\nExplosive Device Defeat\nOrganization [now JIDA]\n\njoint intelligence\noperations center\n\nJoint Intelligence Operations\nCenter—Afghanistan\n\nJoint Information Operations\nWarfare Command\n\nJoint Intelligence Preparation of\nthe Operational Environment\n\nJoint Military Intelligence\nTraining Center\n\njoint operations center\n\nJoint Operational intelligence\nInformation System\n\njet petroleum\n\nJaysh Rijal al-Tariq\nal-Naqshabandiyah (Army of\nthe Nagshabandiyah Order)\n\nJoint Staff\n\nJapan Self-Defense Force\nJoint Strike Fighter\n\nJoint Standoff Weapon",
+  "layout_usage": {
+    "prompt_tokens": 1103,
+    "completion_tokens": 93,
+    "total_tokens": 1196,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "neurons": 40.227272033691406
+  },
+  "transcription_usage": {
+    "prompt_tokens": 1339,
+    "completion_tokens": 476,
+    "total_tokens": 1815,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 83.3138198852539
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 10.24,
+  "original_vision_text": "UNCLASSIFIED\n\nCHAPTER 2\n\nITSO\tInternational Telecommunications Satellite Organization\nITWA\tinitial threat warning assessment\nIVO\tin the vicinity of; in view of\nIW\tinformation warfare\nI&W\tindications and warning\nIWG\tinteragency working group; intelligence working group\nIX\tunclassified miscellaneous unit [naval]\n\nJ\nJAC\tjoint analysis center\nJAEIC\tJoint Atomic Energy Intelligence Committee\nJAG\tjudge advocate general\nJAK\tJund al-Khilafah\nJASSM\tjoint air-to-surface standoff missile\nJAT\tJemaah Anshorut Tauhid\nJCOFA\tjoint country force assessment\nJCS*\tJoint Chiefs of Staff\njct\tjunction\nJCTD\tjoint capabilities technology demonstration\nJDA\tjoint duty assignment\nJDAM\tJoint Direct-Attack Munition\nJDEC A\tJoint Document Exploitation Center–Afghanistan\nJEM\tJustice and Equality Movement; Jaish-e-Mohammad\nJEWC\tJoint Electronic Warfare Center\n\nJFCC-ISR\tJoint Functional Component Command for Intelligence, Surveillance, and Reconnaissance\nJFCC-NW\tJoint Functional Component Command for Network Warfare\nJI\tJemaah Islamiyah\nJIACTP\tJoint Interagency Cyber Task Force\nJIATF South\tJoint Interagency Task Force South\nJIC\tjoint intelligence center\nJIDA\tJoint Improvised-Threat Defeat Agency [formerly JIEDDO]\nJIEDDO\t[former] Joint Improvised Explosive Device Defeat Organization [now JIDA]\nJIOC\tjoint intelligence operations center\nJIOC-A\tJoint Intelligence Operations Center–Afghanistan\nJIOWC\tJoint Information Operations Warfare Command\nJIPOE\tJoint Intelligence Preparation of the Operational Environment\nJMITC\tJoint Military Intelligence Training Center\nJOC\tjoint operations center\nJOIIS\tJoint Operational Intelligence Information System\nJP\tjet petroleum\nJRTN\tJaysh Rijal al-Tariq al-Naqshabandiyah (Army of the Naqshabandiyah Order)\nJS\tJoint Staff\nJSDF\tJapan Self-Defense Force\nJSF\tJoint Strike Fighter\nJSOW\tJoint Standoff Weapon\n\nUNCLASSIFIED\n38",
+  "visual_corrections": [
+    {
+      "before": "JIACTP\t",
+      "after": "JIACTF\t",
+      "basis": "Direct inspection of source PDF page 51 rendered at 144 DPI"
+    }
+  ],
+  "spot_checked": true,
+  "ocr_consensus_missing_tokens": {
+    "emohammad": 1,
+    "jsof": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 6557,
+      "completion_tokens": 174,
+      "total_tokens": 6731,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "neurons": 197.80911254882812
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 288,
+    "human_verified": false
+  }
+}

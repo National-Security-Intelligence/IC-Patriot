@@ -1,0 +1,52 @@
+{
+  "pdf_page": 4,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "1. Top-left circular seal: \"DEFENSE INTELLIGENCE AGENCY / UNITED STATES OF AMERICA\"\n2. Top-center header: \"DEFENSE INTELLIGENCE AGENCY\"\n3. Top-right corner: \"UNCLASSIFIED\"\n4. Center graphic: stylized \"A\", \"B\", \"#\", quotation marks, asterisk, and colon\n5. Lower-right title block: \"DIA Style Manual\" / \"for Intelligence Production\"\n6. Lower-right year: \"2016\"\n7. Bottom-left document codes: \"ICOD: 11 December 2015\" / \"DIA-01 1309-510\"\n8. Bottom-right corner: \"UNCLASSIFIED\"",
+  "text": "DEFENSE INTELLIGENCE AGENCY\nUNITED STATES OF AMERICA\nDEFENSE INTELLIGENCE AGENCY\nUNCLASSIFIED\nA\n¶\n*\n\"\n#\nB\n:\nDIA Style Manual\nfor Intelligence Production\n2016\nICOD: 11 December 2015\nDIA-01 1309-510\nUNCLASSIFIED",
+  "word_count": 29,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 0,
+      "token_recall": null,
+      "token_precision": 0.0,
+      "missing_tokens": {}
+    },
+    "tesseract": {
+      "word_count": 7,
+      "token_recall": 0.8571428571428571,
+      "token_precision": 0.20689655172413793,
+      "missing_tokens": {
+        "intell": 1
+      }
+    }
+  },
+  "embedded_ocr": "",
+  "tesseract_ocr": "DEFENSE INTELLIGENCE AGENCY\n\nDIA Style Manual\nIntell",
+  "layout_usage": {
+    "prompt_tokens": 1103,
+    "completion_tokens": 148,
+    "total_tokens": 1251,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "neurons": 46.227272033691406
+  },
+  "transcription_usage": {
+    "prompt_tokens": 1394,
+    "completion_tokens": 78,
+    "total_tokens": 1472,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "neurons": 46.52727508544922
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 6.02,
+  "ocr_consensus_missing_tokens": {}
+}

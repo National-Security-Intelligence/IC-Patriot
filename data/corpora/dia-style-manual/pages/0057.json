@@ -1,0 +1,79 @@
+{
+  "pdf_page": 57,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation-definition list with header and footer.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 2\n\nNCPC\tNational Counterproliferation\n\tCenter\nNCR\tNational Capital Region\nNCS\tNational Clandestine Service\nNCTC\tNational Counterterrorism\n\tCenter\nNCW\tnetwork-centric warfare\nNDP\tnational disclosure policy\nNEO\tnoncombatant evacuation\n\toperation\nNF*\tno further information\nNFIB\tNational Foreign\n\tIntelligence Board\nNFZ\tnuclear-free zone\nNGA\tNational Geospatial-\n\tIntelligence Agency [formerly\n\tDMA (Defense Mapping Agency)\n\tand later NIMA (National\n\tImagery and Mapping Agency)]\nNGIC\tNational Ground\n\tIntelligence Center\nNGL\tnatural gas liquids\nNGO*\tnongovernmental organization\nNIC\tNational Intelligence Council\nNICB\tNational Intelligence\n\tCollection Board\nNIC C\tNational Intelligence\n\tCoordination Center\nNIE\tnational intelligence estimate\nNIO\tnational intelligence officer\nNIP\tNational Intelligence Program\nNIPF\tNational Intelligence\n\tPriorities Framework\nNIPRNET*\tNonsecure Internet Protocol\n\tRouter Network\nNIR\tnear-infrared\nNIST\tNational Intelligence\n\tSupport Team; National\n\tInstitute of Standards and\n\tTechnology\nNIT\tnational intelligence topic\n\nNIU\tNational Intelligence\n\tUniversity\nNJOIC\tNational Joint Operations\n\tIntelligence Center\nNLL\tNorthern Limit Line [Koreas]\nnm\tnanometer(s)\nNM*\tnautical mile(s)\nNMD\tnational missile defense\nNMEC\tNational Media\n\tExploitation Center\nNMI*\tno middle initial\nNMIC\tNational Maritime\n\tIntelligence Center\nNMN*\tno middle name\nno.*\tnumber\nNOB\tnaval order of battle\nNORAD\tNorth American Aerospace\n\tDefense Command\nNPA\tNew People’s Army\nNPT\tNonproliferation Treaty\nNR\tsubmersible research vehicle\n\t(self-propelled)\nNRO\tNational Reconnaissance Office\nNRT\tnear-real-time\nns\tnanosecond(s)\nNSA*\tNational Security Agency\nNSA/CSS\tNational Security Agency/\n\tCentral Security Service\nNSC\tNational Security Council\nNSG\tNuclear Suppliers Group\nN-SILC\tnonsubmersible infiltration\n\tlanding craft [small speedboat]\nNSIP\tNATO Security\n\tInvestment Program\nNSW RHIB\tnaval special warfare\n\trigid-hull inflatable boat\nNTM\tnational technical means\nNTM-A\tNATO Training\n\tMission–Afghanistan\n\nUNCLASSIFIED\t44",
+  "word_count": 266,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 273,
+      "token_recall": 0.9340659340659341,
+      "token_precision": 0.9586466165413534,
+      "missing_tokens": {
+        "i": 2,
+        "u": 1,
+        "k": 1,
+        "l": 1,
+        "ass": 1,
+        "ii": 1,
+        "korea": 1,
+        "s": 1,
+        "nop": 1,
+        "nmo": 1,
+        "na": 1,
+        "nmt": 1,
+        "nab": 1,
+        "nswrhib": 1,
+        "tearn": 1,
+        "unci": 1,
+        "assifll": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 267,
+      "token_recall": 0.9588014981273408,
+      "token_precision": 0.9624060150375939,
+      "missing_tokens": {
+        "unciass": 1,
+        "if": 1,
+        "nop": 1,
+        "nfan": 1,
+        "nfb": 1,
+        "unc": 1,
+        "assifit": 1,
+        "1d": 1,
+        "nationa": 1,
+        "am": 1,
+        "nt": 1
+      }
+    }
+  },
+  "embedded_ocr": "U~K l ASS   II )\n\n      CHAPTER 2\n\n\n           NCPC            National Counterproliferation      NIU              National Intelligence\n                               Center                                                University\n           NCR             National Capital Region          NJOIC           National Joint Operations\n            NCS             National Clandestine Service                              Intelligence Center\n           NCTC           National Counterterrorism       NLL            Northern Limit Line [Korea.s]\n                               Center                   nm              nanometer(s)\n         NCW           network-centric warfare        NM•               nautical mile(s)\n           NOP              national disclosure policy      NMO             national missile defense\n           NEO           noncombatant evacuation       NMEC           National Media\n                                  operation                                               Exploitation Center\n            NA•           no further information           NMt•           no middle initial\n           NAB             National Foreign             NMIC            National Maritime\n                                        Intelligence Board                                         Intelligence Center\n            NFZ              nuclear-free zone            NMN*         no middle name\n          NGA             National Geospatial-                  no.•           number\n                                           Intelligence Agency [formerly                                         NOB             naval order of battle\n                       DMA (Defense Mapping Agency)\n                                         NORAD        North American Aerospace                                   and later NIMA (National\n                                                                              Defense Command                                     Imagery and Mapping Agency)]\n                                              NPA        New People's Army            NGIC            National Ground\n                                        Intelligence Center            NPT             Nonproliferation Treaty\n           NGL              natural gas liquids           NR              submersible research vehicle\n                                                                                                 (self-propelled)           NGO•           nongovernmental organization\n                                         NRO              National Reconnaissance Office             NIC              National Intelligence Council\n                                              NRT              near-real-time             NICB            National Intelligence\n                                    Collection Board                   ns               nanosecond(s)\n             NIC C           National Intelligence            NSA\"            National Security Agency\n                                 Coordination Center                                                    NSA/CSS        National Security Agency I\n              NIE               national intelligence estimate                         Central Security Service\n            NIO              national intelligence officer       NSC             National Security Council\n              NIP              National Intelligence Program     NSG            Nuclear Suppliers Group\n               NIPF             National Intelligence              N-SILC          nonsubmersible infiltration\n                                         Priorities Framework                                   landing craft [small speedboat)\n             NIPRNET\"      Nonsecure Internet Protocol       NSIP        NATO Security\n                               Router Network                                   Investment Program\n              NIR               near-infrared               NSWRHIB       naval special warfare\n                                                                                                              rigid-hull inflatable boat              NIST             National Intelligence\n                               Support Tearn; National       NTM             national technical means\n                                         Institute of Standards and                                              NTM-A      NATO Training\n                                Technology                                                                                       Mission-Afghanistan\n              NIT               national intelligence topic\n\n\n\n\nUNCI ASSIFll I)                                     44",
+  "tesseract_ocr": "UNCIASS IF >\n\nCHAPTER 2\n\nNCR\nNCS\nNCTC\n\nNCW\nNoP\nNEO\n\nNFAn\nNFB\n\nNFZ\nNGA\n\nNGIC\n\nNGL\nNGO*\nNIC\nNICB\n\nNIC C\n\nNIE\nNIO\nNIP\nNIPF\n\nNIPRNET°\n\nNIR\nNIST\n\nNIT\n\nUNC ASSIFIT 1D\n\nNational Counterproliferation\nCenter\n\nNational Capital Region\nNational Clandestine Service\n\nNational Counterterrorism\nCenter\n\nnetwork-centric warfare\nnational disclosure policy\n\nnoncombatant evacuation\nOperation\n\nno further information\n\nNational Foreign\nIntelligence Board\n\nnuclear-free zone\nNational Geospatial-\nIntelligence Agency [formerly\n\nDMA (Defense Mapping Agency)\nand later NIMA (National\n\nImagery and Mapping Agency)]\n\nNationa! Ground\nIntelligence Center\n\nnatural gas liquids\nnongovernmental organization\nNational Intelligence Council\n\nNational Intelligence\nCollection Board\n\nNational Intelligence\nCoordination Center\n\nnational intelligence estimate\nnational intelligence officer\nNational Intelligence Program\n\nNational Intelligence\nPriorities Framework\n\nNonsecure Internet Protocol\nRouter Network\n\nnear-infrared\n\nNational Intelligence\nSupport Team; National\nInstitute of Standards and\nTechnology\n\nnational intelligence topic\n\n44\n\nNiU\n\nNJOIC\n\nNLL\nam\nNM*\nNMD\nNMEC\n\nNMI\nNMIC\n\nNMN*\n\nNOB\nNORAD\n\nNPA\nNPT\nNR\n\nNRO\nNRT\n\nns\n\nNSA*\nNSA/CSS\n\nNsc\nNSG\nN-SILC\n\nNSIP\n\nNSW RHIB\n\nNT™\nNTM-A\n\nNational Intelligence\nUniversity\n\nNational joint Operations\nIntelligence Center\n\nNorthern Limit Line [Koreas]\nnanometer(s)\n\nnautical mile(s)\n\nnational missile defense\n\nNational Media\nExploitation Center\n\nno middle initial\nNational Maritime\nintelligence Center\nno middle name\nnumber\n\nnaval order of battle\n\nNorth American Aerospace\nDefense Command\n\nNew People's Army\nNonproliferation Treaty\n\nsubmersible research vehicle\n(self-propelled)\n\nNational Reconnaissance Office\nnear-real-time\nnanosecond(s)\n\nNational Security Agency\n\nNational Security Agency/\nCentral Security Service\n\nNational Security Council\nNuclear Suppliers Group\n\nnonsubmersible infiltration\nlanding craft [small speedboat]\n\nNATO Security\nInvestment Program\n\nnaval special warfare\nrigid-hull inflatable boat\n\nnational technical means\n\nNATO Training\nMission—Afghanistan",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1948,
+    "total_tokens": 5275,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 298.11383056640625
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 21.33,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    55,
+    56,
+    57
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

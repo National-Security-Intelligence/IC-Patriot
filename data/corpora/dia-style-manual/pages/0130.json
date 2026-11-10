@@ -1,0 +1,59 @@
+{
+  "pdf_page": 130,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column word-substitution table (For / Try) with a vertical sidebar tab on the right; header and footer markings.",
+  "text": "UNCLASSIFIED\n\nFor\tTry\nreduce down\treduce\nrepeat again\trepeat\nresume again\tresume\nretain his position\tremain\nrevert back\trevert\nrise up\trise\nseparate out\tseparate\nserious crisis\tcrisis\nserve(s) as\tis, are\nSIGINT reports [or other INT]\tSIGINT [or other named INT]\nskirt around\tskirt\nsmall in size\tsmall\nstill remains\tremains\nsubsequent to\tafter, since\nsubstantial portion\tmuch, large part\nsucceeded in defeating\tdefeated\nsucceeded in ending\tended\nsworn affidavit\taffidavit\ntake action on\tact on\ntemporary reprieve\treprieve\ntrue facts\tfacts\nunder active consideration\tbeing considered\nuntil such time as\tuntil\nusual customs\tcustoms\nviolent explosion\texplosion\nwhen and if\tif\nwhether or not\twhether\nwith reference to\ton, about, concerning\nwith regard to\tregarding, on, about, concerning\nwith the exception of\texcept, except for\nwith the result that\tso\nworst ever famine\tworst famine\n\nCurrent Usage\n\n117\nUNCLASSIFIED",
+  "word_count": 142,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 143,
+      "token_recall": 0.951048951048951,
+      "token_precision": 0.9577464788732394,
+      "missing_tokens": {
+        "1": 2,
+        "inl": 2,
+        "nc": 1,
+        "sc": 1,
+        "11": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 141,
+      "token_recall": 0.9787234042553191,
+      "token_precision": 0.971830985915493,
+      "missing_tokens": {
+        "unc": 1,
+        "assifi": 1,
+        "assifit": 1
+      }
+    }
+  },
+  "embedded_ocr": "1.. NC  .~SC., 11     1   )\n\n\n\nfor                                 Try\nreduce down                              reduce\nrepeat again                                 repeat\nresume again                            resume\nretain his position                          remain\nrevert back                                   revert\nrise up                                                rise\nseparate out                                separate\nserious crisis                                           crisis\nserve(s) as                                                             is, are\nSIGINT reports (or other INl]              SIGINT [or other named INl]\nskirt around                                        skirt\nsmall in size                                    small\nstill remains                                 remains\nsubsequent to                                         after. since\nsubstantial portion                        much, large part\nsucceeded in defeating                       defeated\nsucceeded in ending                      ended\nsworn affidavit                                     affidavit\ntake action on                                  act on\ntemporary reprieve                           reprieve\ntrue facts                                          facts\nunder active consideration                   being considered\nuntil such time as                                     until\nusual customs                            customs\nviolent explosion                            explosion\nwhen and if                                                            if\nwhether or not                          whether\nwith reference to                              on. about. concerning\nwith regard to                                  regarding. on, about, concerning\nwith the exception of                         except. except for\nwith the result that                        so\nworst ever famine                         worst famine\n\n\n\n\n\n                                      117",
+  "tesseract_ocr": "For\n\nreduce down\n\nrepeat again\n\nresume again\n\nretain his position\nrevert back\n\nrise up\n\nseparate out\n\nserious crisis\n\nserve(s) as\n\nSIGINT reports [or other INT]\nskirt around\n\nsmall in size\n\nstill remains\nsubsequent to\nsubstantial portion\nsucceeded in defeating\nsucceeded in ending\nsworn affidavit\n\ntake action on\ntemporary reprieve\ntrue facts\n\nunder active consideration\nuntil such time as\nusual customs\n\nviolent explosion\nwhen and if\n\nwhether or not\n\nwith reference to\nwith regard to\n\nwith the exception of\nwith the result that\nworst ever famine\n\nTry\n\nreduce\n\nrepeat\n\nresume\n\nremain\n\nrevert\n\nrise\n\nseparate\n\ncrisis\n\nis, are\n\nSIGINT [or other named INT]\nskirt\n\nsmall\n\nremains\n\nafter, since\n\nmuch, large part\ndefeated\n\nended\n\naffidavit\n\nact on\n\nreprieve\n\nfacts\n\nbeing considered\nuntil\n\ncustoms\nexplosion\n\nif\n\nwhether\n\non, about, concerning\nregarding, on, about, concerning\nexcept, except for\nso\n\nworst famine\n\n117\n\nUNC\n\nASSIFI\n\nASSIFIt",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 987,
+    "total_tokens": 4314,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 193.27745056152344
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 19.05,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    130,
+    131,
+    132
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

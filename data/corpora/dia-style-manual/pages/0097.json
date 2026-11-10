@@ -1,0 +1,99 @@
+{
+  "pdf_page": 97,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with header, section headings, body text, and indented examples; footer with page number.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 4\n\nCommas With Numbers\nUse commas to separate numerals in the thousands, millions, and so on—except for years, military unit designators, clock time, most serial numbers, fractional portions of decimal numbers, page num-bers, and radiofrequencies in the thousands of kilohertz.\n\nThere were 1,087,143 casualties.\tA force of 20,000 was needed.\n\nbut\nduring 2009\tthe 1028th Brigade\n1400 hours\tjob number 518225/10\n3.1416\t3,732.14592\npages 3614 and 3617\t1812 kHz [but 15,117 kHz and 1,832 MHz]\n\nNumbers With x To Stand for by\nWhen you use x to stand for by in commonly used numerical expressions, such as equipment desig-nators, run the numerals and the lowercase x together without intervening spaces.\n\n4x4\t8x8\n\nPossessive Case With Numbers\nNumerical expressions including possession require an apostrophe but not an en-dash or hyphen. (Do not be concerned with the argument that inanimate nouns cannot possess things. The form being used is the genitive case, which came to be called the possessive case in the 18th century, and does not involve possession.)\n\nAfter 5 years' planning, the project was scrapped.\nThe new regime bought several million dollars' worth of equipment. [but \"$10 million worth of equipment\"]\n\nDecimals\nUse numerals for numbers requiring a decimal point. For numbers less than 1.0, precede the decimal point with 0 (except for designations of gun bore or ammunition). Omit zeros from the end of a decimal number unless you are showing an exact measurement.\n\n0.25 centimeter\t1.25 centimeters\nsilver 0.900 fine [exact measurement]\ta .22-caliber cartridge\n\nIn the samples above, notice that when the numeral for a unit of measure is equal to or less than 1.0, the word for the units—when written out—is singular (0.25 centimeter), but it is plural when the numeral is greater than 1.0 (1.25 centimeters). The same is not true for abbreviated units, however; they appear only in the singular form: 0.25 cm, 1.25 cm, 10.25 cm.\n\nFractions\nConvert fractions to decimals whenever reasonable. Otherwise, write out fractions, with a hyphen in both noun and adjective forms.\n\n0.75 kilometer [preferred over \"three-quarters of a kilometer\"]\none-half year\na two-thirds majority; a majority of two-thirds\nfirst quarter FY 2009 [note no hyphen in \"first quarter\"]\n\nUNCLASSIFIED\t84",
+  "word_count": 396,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 403,
+      "token_recall": 0.9553349875930521,
+      "token_precision": 0.9722222222222222,
+      "missing_tokens": {
+        "i": 3,
+        "uncl": 1,
+        "assi": 1,
+        "if": 1,
+        "i43": 1,
+        "028th": 1,
+        "14": 1,
+        "00": 1,
+        "0": 1,
+        "is": 1,
+        "equlpment1": 1,
+        "i0": 1,
+        "quaner1": 1,
+        "unci": 1,
+        "assifie": 1,
+        "d": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 395,
+      "token_recall": 0.9772151898734177,
+      "token_precision": 0.9747474747474747,
+      "missing_tokens": {
+        "unclassi": 1,
+        "if": 1,
+        "uncli": 1,
+        "assifie": 1,
+        "id": 1,
+        "commes": 1,
+        "kez": 1,
+        "8th": 1,
+        "0": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSI IF )\n\n      CHAPTER 4\n\n\n            Commas With Numbers\n              Use commas to separate numerals in the thousands. millions, and so on--except for years. military\n                   unit designators, clock time, most serial numbers, fractional portions of decimal numbers, page num-\n                   bers, and radiofrequencies In the thousands of kilohertz.\n                   There were 1,087, I43 casualties.        A force of 20,000 was needed.\n                       but\n                      during 2009                                the I 028th Brigade\n                        14-00 hours                                 job number 518225/ I 0\n                    3.1416                                   3,732.14592\n                     pages 3614 and 3617                      1812 kHz (but IS, 117 kHz and 1.832 MHz]\n\n             Numbers With x To Stand for by\n            When you use x to stand for by in commonly used numerical expressions, such as equipment desig-\n                   nators, run the numerals and the lowercase x together without intervening spaces.\n                   4x4                                    8x8\n\n                 Possessive Case With Numbers\n                Numerical expressions including possession require an apostrophe but not an en-dash or hyphen.\n              (Do not be concerned with the argument that inanimate nouns cannot possess things. The form\n                 being used is the genitive case, which came to be called the possessive case in the 18th century, and\n               does not involve possession.)\n                     After 5 years' planning, the project was scrapped.\n                 The new regime bought several million dollars' worth of equipment. [but \"$10 million\n                         worth of equlpment1\n\n              Decimals\n              Use numerals for numbers requiring a decimal point. For numbers less than 1.0, precede the decimal\n                 point with 0 (except for designations of gun bore or ammunition). Omit zeros from the end of a\n                 decimal number unless you are showing an exact measurement.\n                     0.25 centimeter                               1.25 centimeters\n                          silver 0.900 fine (exact measurement]           a .22-caliber cartridge\n                    In the samples above. notice that when the numeral for a unit of measure is equal to or less than I .0,\n                 the word for the units- when written out-is singular (0.25 centimeter), but it is plural when the\n                numeral is greater than 1.0 ( 1.25 centimeters). The same is not true for abbreviated units, however;\n                 they appear only in the singular form: 0.25 cm, 1.25 cm, I0.25 cm.\n\n                 Fractions\n               Convert fractions to decimals whenever reasonable. Otherwise, write out fractions, with a hyphen in\n                both noun and adjective forms.\n                       0. 75 kilometer (preferred over \"three-quarters of a kilometer\"]\n                     one-half year\n                     a two-thirds majority; a majority of two-thirds\n                              first quarter FY 2009 [note no hyphen in \"first quaner1\n\n\n\n\n\nUNCI ASSIFIE D                                       84",
+  "tesseract_ocr": "UNCLASSI IF)\n\nCHAPTER 4\n\nUNCLI ASSIFIE ID\n\nCommes With Numbers\n\nUse commas to separate numerals in the thousands, millions, and so on—except for years, military\nunit designators, clock time, most serial numbers, fractional portions of decimal numbers, page num-\nbers, and radiofrequencies in the thousands of kilohertz.\n\nThere were |,087,143 casualties. A force of 20,000 was needed.\n\nbut\n\nduring 2009 the 1028th Brigade\n\n1400 hours job number 518225/10\n\n3.1416 3,732.14592\n\npages 3614 and 3617 1812 kHz (but 15,117 kez and 1,832 MHz]\n\nNumbers With x To Stand for by\n\nWhen you use x to stand for by in commonly used numerical expressions, such as equipment desig-\nnators, run the numerals and the lowercase x together without intervening spaces.\n\n4x4 8x8\n\nPossessive Case With Numbers\n\nNumerical expressions including possession require an apostrophe but not an en-dash or hyphen.\n(Do not be concerned with the argument that inanimate nouns cannot possess things. The form\nbeing used is the genitive case, which came to be called the possessive case in the | 8th century, and\ndoes not involve possession.)\n\nAfter 5 years’ planning, the project was scrapped.\nThe new regime bought several million dollars’ worth of equipment. [but “$10 million\nworth of equipment]\n\nDecimals\n\nUse numerals for numbers requiring a decimal point. For numbers less than |.0, precede the decimal\npoint with 0 (except for designations of gun bore or ammunition). Omit zeros from the end of a\ndecimal number unless you are showing an exact measurement.\n\n0.25 centimeter 1.25 centimeters\nsilver 0.900 fine [exact measurement] a .22-caliber cartridge\n\nIn the samples above, notice that when the numeral for a unit of measure is equal to or less than !.0,\nthe word for the units—when written out—is singular (0.25 centimeter), but it is plural when the\nnumeral is greater than |.0 (1.25 centimeters). The same is not true for abbreviated units, however;\nthey appear only in the singular form: 0.25 cm, 1.25 cm, [0.25 cm,\n\nFractions\nConvert fractions to decimals whenever reasonable. Otherwise, write out fractions, with a hyphen in\nboth noun and adjective forms.\n\n0.75 kilometer [preferred over “three-quarters of a kilometer”]\none-half year\n\na two-thirds majority; a majority of two-thirds\n\nfirst quarter FY 2009 [note no hyphen in \"first quarter”]\n\n84",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1671,
+    "total_tokens": 4998,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 266.18511962890625
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 20.34,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    97,
+    98,
+    99
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "numbers": 1,
+    "designators": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 7154,
+      "completion_tokens": 57,
+      "total_tokens": 7211,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 196.19564819335938
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

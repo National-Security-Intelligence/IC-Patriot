@@ -1,0 +1,93 @@
+{
+  "pdf_page": 205,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header and footer; left column first, then middle, then right.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 7\n\nmoratorium,\n    moratoriums\nmoreover\nMorse code\nmortise\nmost-favored-nation (um)\nmost-sought-after (um)\nmothball(ed)\nmoth-eaten (um)\nmother-in-law\nmotherland\nmother ship\nmoto (cf)\n    all one word\nmotorbike\nmotorboat\nmotorbus\nmotorcade\nmotorcoach\nmotorcycle\nmotor-driven (um)\nmotordrome\nmotor pool\nmotorship\nmotor torpedo boat\nmountain-high (um)\nmountainside\nmountaintop\nmouthful\nmouthpiece\nmovable\nmoviegoer\nmoviemaking\nmuch-needed (um)\nmuckrake (v)\nmuckraker (n)\nmudbank\nmud-colored (um)\nmudflat\nmudflow\nmudguard\nmudhole\nmudslinging\nmuezzin\nmujahid, mujahideen\n    but follow source's\n    spelling if part of\n    a group name\nmullah\n\nmulti (cf)\n    multifiber\n    multifamily\n    multi-ply (several plies)\n    multipurpose\n    multistory\n    multiton\n    all one word\nmultiple-launch rocket system\nmultiple-purpose (adj)\nmultiple rocket launcher\nmusclebound\nmusico (cf)\n    all one word\nmusic teacher\nmustache\nmyria (cf)\n    all one word\nmytho (cf)\n    all one word\n\nN\nnailhead\nnail-studded (um)\nnaive\nnaivete\nname-calling (um)\nname-dropping (um)\nnameplate\nnamesake\nnano (cf)\n    nanotechnology\n    all one word\nnarco (cf)\n    narcotrafficker\n    narcotrafficking\n    all one word\nnarrow-band (adj)\nnarrow-beam (adj)\nnarrow-body (adj, n)\nnarrow gauge (adj, n)\nnarrowminded\nnation-state\nnationwide\nnative-born (um)\nnatural gas (adj, n)\nnatural gas field\nnavy-blue (um)\nnearby\nnear-Earth orbit\n\nNear East (n)\n    Near Eastern (um)\nnear-infrared (um)\nnear miss\nnear-real time (n)\nnear-real-time (um)\nnearsighted\nnear success\nnear-term (um)\nneckband\nneckbone\nneck-deep (um)\nneck-high (um)\nnecktie\nneedlepoint\nneedle-sharp (um)\nneed to know (n)\nneed-to-know (adj)\nne'er-do-well\nneo (cf)\n    neofascist\n    neo-Greek (etc)\n    neo-Nazi (etc)\n    rest one word\nneon light\nnerve-racked (um)\nnerve-racking\nnet-centric (adj)\nnettlesome\nnetwork\nnet worth\nneuro (cf)\n    all one word\nnever-ending (um)\nnevermore\nnevertheless\nnewborn\nnewcomer\nnew-fashioned (um)\nnewfound\nnew-made (um)\nnewscast\nnewscaster\nnewsclip\nnews editor\nnews feed\nnewsletter\nnewsmagazine\nnewsmaking\nnewspaper\nnewspeople\n\nUNCLASSIFIED\n\n192",
+  "word_count": 305,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 310,
+      "token_recall": 0.9258064516129032,
+      "token_precision": 0.940983606557377,
+      "missing_tokens": {
+        "a": 4,
+        "lone": 4,
+        "uncl": 2,
+        "d": 2,
+        "assif": 1,
+        "if": 1,
+        "multiflber": 1,
+        "auone": 1,
+        "al": 1,
+        "nail": 1,
+        "head": 1,
+        "narcotrafflcker": 1,
+        "narcotrafflcking": 1,
+        "port": 1,
+        "assifi": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 304,
+      "token_recall": 0.9967105263157895,
+      "token_precision": 0.9934426229508196,
+      "missing_tokens": {
+        "call": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCL ASSIF If D\n\n      CHAPTER 7\n\n\n                moratorium,                       multi (cf)                    Near East (n)\n                 moratoriums                       multiflber                   Near Eastern (um)\n               moreover                            multifamily                      near-infrared (um)\n               Morse code                          multi-ply (several plies)         near miss\n                 mortise                           multipurpose                    near-real time (n)\n                 most-favored-nation (um)           multistory                       near-real-time (um)\n                 most-sought-after (um)             multiton                        nearsighted\n                 mothball(ed)                     aUone word                    near success\n                moth-eaten (um)                  multiple-launch rocket system     near-term (um)\n                 mother-in-law                    multiple-purpose (adj)           neckband\n                motherland                        multiple rocket launcher         neckbone\n               mother ship                    musclebound                   neck-deep (um)\n              moto (cf)                      musico (cf)                       neck-high (um)\n                     al/one word                         a/lone word                      necktie\n                motorbike                      music teacher                    needlepoint\n               motorboat                     mustache                       needle-sharp (um)\n               motorbus                       myria (cf)                     need to know (n)\n               motorcade                           a/lone word                   need-to-know (adj)\n               motorcoach                  mytho (cf)                        ne'er-do-well\n                motorcycle                          a/lone word                  neo (cf)\n                motor-driven (um)                                                      neofascist\n              motordrome                                                neo-Greek (etc)\n               motor pool       N                             neo-Nazi (etc)\n                motorship                               nail head                                  rest one word\n              motor torpedo boat               nail-studded (um)              neon light\n                 mountain-high (um)                naive                           nerve-racked (um)\n                 mountainside                      naivete                          nerve-racking\n                mountaintop                      name-calling (um)                  net-centric (adj)\n                mouthful                       name-dropping (um)             nettlesome\n                mouthpiece                     nameplate                    network\n               movable                      namesake                       net worth\n                moviegoer                    nano (cf)                      neuro (cf)\n               moviemaking                     nanotechnology                    a/lone word\n               much-needed (um)                         all one word                     never-ending (um)\n               muckrake (v)                    narco (cf)                     nevermore\n               muckraker (n)                        narcotrafflcker                  nevertheless\n              mudbank                             narcotrafflcking              newborn\n                mud-colored (um)                          all one word                 newcomer\n                 mudflat                        narrow-band (adj)                new-fashioned (um)\n               mudflow                      narrow-beam (adj)             newfound\n               mudguard                     narrow-body (adj, n)           new-made (um)\n               mudhole                      narrow gauge (adj, n)            newscast\n                 mudslinging                   narrowminded                  newscaster\n                muezzin                            nation-state                      newsclip\n                  mujahid, mujahideen              nationwide                   news editor\n                   but follow source's                native-born (um)              news feed\n                        spelling if port of                  natural gas (adj, n)                newsletter\n                a group name                     natural gas field                 newsmagazine\n                 mullah                           navy-blue (um)                 newsmaking\n                                                nearby                       newspaper\n                                                  near-Earth orbit                newspeople\n\n\n\n\nUNCl ASSIFI D                                         192",
+  "tesseract_ocr": "UNCLASSIFIED\n\nCHAPTER 7\n\nUNCLASSIFIED\n\nmoratorium,\nmoratoriums\nmoreover\nMorse code\nmortise\nmost-favored-nation (um)\nmost-sought-after (um)\nmothball(ed)\nmoth-eaten (um)\nmother-in-law\nmotherland\nmother ship\nmoto (cf)\nall one word\nmotorbike\nmotorboat\nmotorbus\nmotorcade\nmotorcoach\nmotorcycle\nmotor-driven (um)\nmotordrome\nmotor pool\nmotorship\nmotor torpedo boat\nmountain-high (um)\nmountainside\nmountaintop\nmouthful\nmouthpiece\nmovable\nmoviegoer\nmoviemaking\nmuch-needed (um)\nmuckrake (v)\nmuckraker (n)\nmudbank\nmud-colored (um)\nmudflat\nmudflow\nmudguard\nmudhole\nmudslinging\nmuezzin\nmujahid, mujahideen\nbut follow source’s\nspelling if part of\n@ group name\nmullah\n\nmulti (cf)\nmultifiber\n\nmultifamily\nmulti-ply (several plies)\nmultipurpose\nmultistory\nmultiton\nall one word\nmultiple-launch rocket system\nmultiple-purpose (adj)\nmultiple rocket launcher\nmusclebound\nmusico (cf)\nall one word\nmusic teacher\nmustache\nmyria (cf)\nall one word\n\nmytho (cf)\nall one word\n\nN\n\nnailhead\nnail-studded (um)\nnaive\nnaivete\nname-calling (um)\nname-dropping (um)\nnameplate\nnamesake\nnano (cf)\nnanotechnology\nall one word\nnarco (cf)\nnarcotrafficker\nnarcotrafficking\nall one word\nnarrow-band (adj)\nnarrow-beam (adj)\nnarrow-body (adj, n)\nnarrow gauge (adj, n)\nnarrowminded\nnation-state\nnationwide\nnative-born (um)\nnatural gas (adj, n)\nnatural gas field\nnavy-blue (um)\nnearby\nnear-Earth orbit\n\n192\n\nNear East (n)\nNear Eastern (um)\nnear-infrared (um)\nnear miss\nnear-real time (n)\nnear-real-time (um)\nnearsighted\nnear success\nnear-term (um)\nneckband\nneckbone\nneck-deep (um)\nneck-high (um)\nnecktie\nneedlepoint\nneedle-sharp (um)\nneed to know (n)\nneed-to-know (adj)\nne’er-do-well\nneo (cf)\nneofascist\nneo-Greek (etc)\nneo-Nazi (etc)\nrest one word\nneon light\nnerve-racked (um)\nnerve-racking\nnet-centric (adj)\nnettlesome\nnetwork\nnet worth\nneuro (cf)\ncall one word\nnever-ending (um)\nnevermore\nnevertheless\nnewborn\nnewcomer\nnew-fashioned (um)\nnewfound\nnew-made (um)\nnewscast\nnewscaster\nnewsclip\nnews editor\nnews feed\nnewsletter\nnewsmagazine\nnewsmaking\nnewspaper\nnewspeople",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2448,
+    "total_tokens": 5775,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 350.94873046875
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 19.22,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    205,
+    206,
+    207
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNCLASSIFIED\n\nCHAPTER 7\n\nmoratorium,\n    moratoriums\nmoreover\nMorse code\nmortise\nmost-favored-nation (um)\nmost-sought-after (um)\nmothball(ed)\nmoth-eaten (um)\nmother-in-law\nmotherland\nmother ship\nmoto (cf)\n    all one word\nmotorbike\nmotorboat\nmotorbus\nmotorcade\nmotorcoach\nmotorcycle\nmotor-driven (um)\nmotordrome\nmotor pool\nmotorship\nmotor torpedo boat\nmountain-high (um)\nmountainside\nmountaintop\nmouthful\nmouthpiece\nmovable\nmoviegoer\nmoviemaking\nmuch-needed (um)\nmuckrake (v)\nmuckraker (n)\nmudbank\nmud-colored (um)\nmudflat\nmudflow\nmudguard\nmudhole\nmudslinging\nmuezzin\nmujahid, mujahideen\n    but follow source's\n    spelling if part of\n    a group name\nmullah\n\nmulti (cf)\n    multifiber\n    multifamily\n    multi-ply (several plies)\n    multipurpose\n    multistory\n    multiton\n    all one word\nmultiple-launch rocket system\nmultiple-purpose (adj)\nmultiple rocket launcher\nmusclebound\nmusico (cf)\n    all one word\nmusic teacher\nmustache\nmyria (cf)\n    all one word\nmytho (cf)\n    all one word\n\nN\nnailhead\nnail-studded (um)\nnaive\nnaivete\nname-calling (um)\nname-dropping (um)\nnameplate\nnamesake\nnano (cf)\n    nanotechnology\n    all one word\nnarco (cf)\n    narcotrafficker\n    narcotrafficking\n    all one word\nnarrow-band (adj)\nnarrow-beam (adj)\nnarrow-body (adj, n)\nnarrow gauge (adj, n)\nnarrowminded\nnation-state\nnationwide\nnative-born (um)\nnatural gas (adj, n)\nnatural gas field\nnavy-blue (um)\nnearby\nnear-Earth orbit\n\nNear East (n)\n    Near Eastern (um)\nnear-infrared (um)\nnear miss\nnear-real time (n)\nnear-real-time (um)\nnearsighted\nnear success\nnear-term (um)\nneckband\nneckbone\nneck-deep (um)\nneck-high (um)\nneckie\nneedlepoint\nneedle-sharp (um)\nneed to know (n)\nneed-to-know (adj)\nne'er-do-well\nneo (cf)\n    neofascist\n    neo-Greek (etc)\n    neo-Nazi (etc)\n    rest one word\nneon light\nnerve-racked (um)\nnerve-racking\nnet-centric (adj)\nnettlesome\nnetwork\nnet worth\nneuro (cf)\n    all one word\nnever-ending (um)\nnevermore\nnevertheless\nnewborn\nnewcomer\nnew-fashioned (um)\nnewfound\nnew-made (um)\nnewscast\nnewscaster\nnewsclip\nnews editor\nnews feed\nnewsletter\nnewsmagazine\nnewsmaking\nnewspaper\nnewspeople\n\nUNCLASSIFIED\n\n192",
+  "before_proofread_text": "UNCLASSIFIED\n\nCHAPTER 7\n\nmoratorium,\n    moratoriums\nmoreover\nMorse code\nmortise\nmost-favored-nation (um)\nmost-sought-after (um)\nmothball(ed)\nmoth-eaten (um)\nmother-in-law\nmotherland\nmother ship\nmoto (cf)\n    all one word\nmotorbike\nmotorboat\nmotorbus\nmotorcade\nmotorcoach\nmotorcycle\nmotor-driven (um)\nmotordrome\nmotor pool\nmotorship\nmotor torpedo boat\nmountain-high (um)\nmountainside\nmountaintop\nmouthful\nmouthpiece\nmovable\nmoviegoer\nmoviemaking\nmuch-needed (um)\nmuckrake (v)\nmuckraker (n)\nmudbank\nmud-colored (um)\nmudflat\nmudflow\nmudguard\nmudhole\nmudslinging\nmuezzin\nmujahid, mujahideen\n    but follow source's\n    spelling if part of\n    a group name\nmullah\n\nmulti (cf)\n    multifiber\n    multifamily\n    multi-ply (several plies)\n    multipurpose\n    multistory\n    multiton\n    all one word\nmultiple-launch rocket system\nmultiple-purpose (adj)\nmultiple rocket launcher\nmusclebound\nmusico (cf)\n    all one word\nmusic teacher\nmustache\nmyria (cf)\n    all one word\nmytho (cf)\n    all one word\n\nN\nnailhead\nnail-studded (um)\nnaive\nnaivete\nname-calling (um)\nname-dropping (um)\nnameplate\nnamesake\nnano (cf)\n    nanotechnology\n    all one word\nnarco (cf)\n    narcotrafficker\n    narcotrafficking\n    all one word\nnarrow-band (adj)\nnarrow-beam (adj)\nnarrow-body (adj, n)\nnarrow gauge (adj, n)\nnarrowminded\nnation-state\nnationwide\nnative-born (um)\nnatural gas (adj, n)\nnatural gas field\nnavy-blue (um)\nnearby\nnear-Earth orbit\n\nNear East (n)\n    Near Eastern (um)\nnear-infrared (um)\nnear miss\nnear-real time (n)\nnear-real-time (um)\nnearsighted\nnear success\nnear-term (um)\nneckband\nneckbone\nneck-deep (um)\nneck-high (um)\nneckie\nneedlepoint\nneedle-sharp (um)\nneed to know (n)\nneed-to-know (adj)\nne'er-do-well\nneo (cf)\n    neofascist\n    neo-Greek (etc)\n    neo-Nazi (etc)\n    rest one word\nneon light\nnerve-racked (um)\nnerve-racking\nnet-centric (adj)\nnettlesome\nnetwork\nnet worth\nneuro (cf)\n    all one word\nnever-ending (um)\nnevermore\nnevertheless\nnewborn\nnewcomer\nnew-fashioned (um)\nnewfound\nnew-made (um)\nnewscast\nnewscaster\nnewsclip\nnews editor\nnews feed\nnewsletter\nnewsmagazine\nnewsmaking\nnewspaper\nnewspeople\n\nUNCLASSIFIED\n\n192",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "neckie",
+        "new": "necktie",
+        "reason": "Image shows 'necktie'"
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8044,
+      "completion_tokens": 196,
+      "total_tokens": 8240,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "neurons": 233.9214630126953
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

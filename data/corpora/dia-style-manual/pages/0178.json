@@ -1,0 +1,153 @@
+{
+  "pdf_page": 178,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Header; left column top to bottom; middle column top to bottom; right column top to bottom; side tab and footer.",
+  "text": "UNC ASSIFI[O]\n\nbirthrate\nbirthright\nbitmap\nbitstock\nbitstream\nbittersweet\nblackball (nonliteral)\nblack-eyed (um)\nblackface\nblackguard\nblackjack\nblacklist\nblackmail\nblack market (adj, n)\nblack-market (v)\nblack-marketeer\nblackout (adj, n)\nblacktop\nblase\nblasthole\nblastmark\nblastproof\nbleary-eyed (um)\nblight-resistant (um)\nblind-bomb (v)\nblind-flying (um)\nblindfold\nblindspot\nblitzkrieg\nbloc (group)\n  block (grants)\nblockbuster\nblog\nblood-alcohol (um)\nbloodbath\nbloodborne\nbloodcurdling\nblood-drenched (um)\nblood-giving (um)\nbloodhound\nbloodletting\nblood pressure\nblood-red (um)\nbloodshed\nbloodshot\nbloodstain\nbloodstock\nbloodstream\nbloodsucker\nbloodthirsty\nbloody-nosed (um)\n\nblowback (adj, n)\nblowby (adj, n)\nblowdown (adj, n)\nblowgun\nblowhard (adj, n)\nblowhole\nblowoff (adj, n)\nblowout (adj, n)\nblow out (v)\nblowpipe\nblowtorch\nblowup (adj, n)\nblow up (v)\nblueblood\nbluecoat (n)\nblue-collar (nonliteral) (adj)\nblue-eyed (um)\nbluegrass\nblue-gray (um)\nblue-green (um)\nbluejacket\nbluenose\nblue-pencil (adj, v)\nblueprint\nblue-ribbon (nonliteral)(adj)\nbluestreak (nonliteral)\nbluewater\nblunderbuss\nblunt-edged (um)\nblunt-spoken (um)\nboardwalk\nboatbuilder\nboatcrew\nboathook\nboathouse\nboatload\nboatswain\nboatwright\nboatyard\nbobcat\nbobsled\nbodybuilder\nbodyguard\nbohemian\nboildown (adj, n)\nboil down (v)\nboilerplate\nboldface\nboltcutter\nbolthead\nbolthole\n\nbomb bay\nbomb blast\nbombdrop\nbombload\nbombmaker\nbombmaking\nbombproof\nbombshell\nbombsight (device)\n  bomb site (location)\nbombthrower\nbomb-throwing (um)\nbona fides (n, singular and plural)\nbone-dry (um)\nbone-hard (um)\nbonemeal\nbone-white (um)\nboobytrap, -ped, -ping\nbookbinder\nbookcase\nbookkeeping\nbook-lined (um)\nbooklist\nbooklover\nbookmark\nbookmobile\nbookseller\nbookshelf\nbookstall\nbookstand\nbookstore\nbook-taught (adj)\nboomtown\nboondoggle\nbootblack\nboot camp\nbootlace\nbootleg\nbootstrap\nborder-crossing (um)\nborderland\nborderline\nborehole\nboresafe\nboresight\nborn (birth)\n  borne (carried)\nborn-again (n, um)\nbottle-fed (um)\nbottleneck\nbottle-nosed (um)\n\nSpelling and\nCompounding\n\n165\nUNC ASSIFI[O]",
+  "word_count": 274,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 277,
+      "token_recall": 0.9422382671480144,
+      "token_precision": 0.9525547445255474,
+      "missing_tokens": {
+        "bomb": 3,
+        "book": 2,
+        "asslf": 1,
+        "1": 1,
+        "drop": 1,
+        "bits": 1,
+        "tock": 1,
+        "load": 1,
+        "making": 1,
+        "lover": 1,
+        "stand": 1,
+        "bore": 1,
+        "sight": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 279,
+      "token_recall": 0.9605734767025089,
+      "token_precision": 0.9781021897810219,
+      "missing_tokens": {
+        "ce": 2,
+        "assif": 1,
+        "2": 1,
+        "ia": 1,
+        "9": 1,
+        "3": 1,
+        "i": 1,
+        "a": 1,
+        "pue": 1,
+        "zuijads": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSlf 1    )\n\n\n\nbirthrate                       blowback (adj, n)             bomb bay\nbirthright                      blowby (adj, n)              bomb blast\nbitmap                      blowdown (adj, n)            bomb drop\nbits tock                       blowgun                   bomb load\nbitstream                      blowhard (adj, n)              bombmaker\nbittersweet                     blowhole                  bomb making\nblackball (nonliteral)              blowoff (adj. n)                bombproof\nblack-eyed (um)                 blowout (adj, n)                  bombshell\nblackface                      blow out (v)                    bombsight (device)\nblackguard                      blowpipe                   bomb site (location)\nblackjack                       blowtorch                   bombthrower\nblacklist                      blowup (adj, n)                 bomb-throwing (um)\nblackmail                      blow up (v)                    bona fides (n, singular and plural)\nblack market (adj, n)              blueblood                      bone-dry (um)\nblack-market (v)                  bluecoat (n)                    bone-hard (um)\nblack-marketeer                    blue-collar (nonliteral) (adj)       bonemeal\nblackout (adj, n)                  blue-eyed (um)                  bone-white (um)\nblacktop                          bluegrass                       boobytrap, -ped, -ping\nblase                              blue-gray (um)                  bookbinder\nblasthole                         blue-green (um)                bookcase\nblastmark                          bluejacket                     bookkeeping\nblastproof                       bluenose                         book-lined (um)\nbleary-eyed (um)                   blue-pencil (adj, v)                 booklist\nblight-resistant (um)                blueprint                    book lover\nblind-bomb (v)                    blue-ribbon (nonliteral)(adj)      bookmark\nblind-flying (um)                   bluestreak (nonliteral)           bookmobile\nblindfold                        bluewater                        bookseller\nblindspot                        blunderbuss                     bookshelf\nblitzkrieg                         blunt-edged (um)                  bookstall\nbloc (group)                      blunt-spoken (um)             book stand\n  block (grants)                 boardwalk                     bookstore\nblockbuster                       boatbuilder                     book-taught (adj)\nblog                           boatcrew                   boomtown\nblood-alcohol (um)              boathook                      boondoggle\nbloodbath                      boathouse                      bootblack\nbloodborne                      boatload                      boot camp\nbloodcurdling                    boatswain                       bootlace\nblood-drenched (um)             boatwright                      bootleg\nblood-giving (um)                boatyard                        bootstrap\nbloodhound                    bobcat                           border-crossing (um)\nbloodletting                     bobsled                         borderland\nblood pressure                   bodybuilder                      borderline\nblood-red (um)                 bodyguard                      borehole\nbloodshed                     bohemian                        boresafe\nbloodshot                      boildown (adj, n)                bore sight\nbloodstain                             boil down (v)                   born (birth)\nbloodstock                         boilerplate                      borne (carried)\nbloodstream                      boldface                         born-again (n, um)\nbloodsucker                       boltcutter                          bottle-fed (um)\nbloodthirsty                      bolthead                         bottleneck\nbloody-nosed (um)                bolthole                         bottle-nosed (um)\n\n\n\n\n                                         165                               UNC ASSIFI   )",
+  "tesseract_ocr": "birthrate\nbirthright\nbitmap\nbitstock\nbitstream\nbittersweet\nblackball (nonliteral)\nblack-eyed (um)\nblackface\nblackguard\nblackjack\nblacklist\nblackmail\nblack market (adj, n)\nblack-market (v)\nblack-marketeer\nblackout (adj, n)\nblacktop\nblase\nblasthole\nblastmark\nblastproof\nbleary-eyed (um)\nblight-resistant (um)\nblind-bomb (v)\nblind-flying (um)\nblindfold\nblindspot\nblitzkrieg\nbloc (group)\n\nblock (grants)\nblockbuster\nblog\nblood-alcohol (um)\nbloodbath\nbloodborne\nbloodcurdling\nblood-drenched (um)\nblood-giving (um)\nbloodhound\nbloodletting\nblood pressure\nblood-red (um)\nbloodshed\nbloodshot\nbloodstain\nbloodstock\nbloodstream\nbloodsucker\nbloodthirsty\nbloody-nosed (um)\n\nblowback (adj, n)\nblowby (adj, n)\nblowdown (adj, n)\nblowgun\nblowhard (adj, n)\nblowhole\nblowoff (adj, n)\nblowout (adj, n)\nblow out (v)\nblowpipe\nblowtorch\nblowup (adj, n)\nblow up (v)\nblueblood\nbluecoat (n)\nblue-collar (nonliteral) (adj)\nblue-eyed (um)\nbluegrass\nblue-gray (um)\nblue-green (um)\nbluejacket\nbluenose\nblue-pencil (adj, v)\nblueprint\nblue-ribbon (nonliteral)(adj)\nbluestreak (nonliteral)\nbluewater\nblunderbuss\nblunt-edged (um)\nblunt-spoken (um)\nboardwalk\nboatbuilder\nboatcrew\nboathook\nboathouse\nboatload\nboatswain\nboatwright\nboatyard\n\nbobcat\n\nbobsled\nbodybuilder\nbodyguard\nbohemian\nboildown (adj, n)\nboil down (v)\nboilerplate\nboldface\nboltcutter\nbolthead\nbolthole\n\n165\n\nbomb bay\nbomb blast\nbombdrop\nbombload\nbombmaker\nbombmaking\nbombproof\nbombshell\nbombsight (device)\n\nbomb site (location)\nbombthrower\nbomb-throwing (um)\nbona fides (n, singular and plural)\nbone-dry (um)\nbone-hard (um)\nbonemeal\nbone-white (um)\nboobytrap, -ped, -ping\nbookbinder\nbookcase\nbookkeeping\nbook-lined (um)\nbooklist\nbooklover\nbookmark\nbookmobile\nbookseller\nbookshelf\nbookstall\nbookstand\nbookstore\nbook-taught (adj)\nboomtown\nboondoggle\nbootblack\nboot camp\nbootlace\nbootleg\nbootstrap\nborder-crossing (um)\nborderland\nborderline\nborehole\nboresafe\nboresight\nborn (birth)\n\nborne (carried)\nborn-again (n, um)\nbottle-fed (um)\nbottleneck\nbottle-nosed (um)\n\nUNC ASSIF)) >\n\nUNC ASSIFi 2\n\nia)\n9\n=|\n|\n°\nce\n3\nI\na\nCe)\n\npue Zuijads",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2485,
+    "total_tokens": 5812,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 356.6956481933594
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.22,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    178,
+    179,
+    180
+  ],
+  "usage_shared_across_batch": true,
+  "original_vision_text": "UNC ASSIFI[O]\n\nbirthrate\tblowback (adj, n)\tbomb bay\nbirthright\tblowby (adj, n)\tbomb blast\nbitmap\tblowdown (adj, n)\tbombdrop\nbitstock\tblowgun\tbombload\nbitstream\tblowhard (adj, n)\tbombmaker\nbittersweet\tblowhole\tbombmaking\nblackball (nonliteral)\tblowoff (adj, n)\tbombproof\nblack-eyed (um)\tblowout (adj, n)\tbombshell\nblackface\tblow out (v)\tbombsight (device)\nblackguard\tblowpipe\tbomb site (location)\nblackjack\tblowtorch\tbombthrower\nblacklist\tblowup (adj, n)\tbomb-throwing (um)\nblackmail\tblow up (v)\tbona fides (n, singular and plural)\nblack market (adj, n)\tblueblood\tbone-dry (um)\nblack-market (v)\tbluecoat (n)\tbone-hard (um)\nblack-marketeer\tblue-collar (nonliteral) (adj)\tbonemeal\nblackout (adj, n)\tblue-eyed (um)\tbone-white (um)\nblacktop\tbluegrass\tboobytrap, -ped, -ping\nblase\tblue-gray (um)\tbookbinder\nblasthole\tblue-green (um)\tbookcase\nblastmark\tbluejacket\tbookkeeping\nblastproof\tbluenose\tbook-lined (um)\nbleary-eyed (um)\tblue-pencil (adj, v)\tbooklist\nblight-resistant (um)\tblueprint\tbooklover\nblind-bomb (v)\tblue-ribbon (nonliteral)(adj)\tbookmark\nblind-flying (um)\tbluestreak (nonliteral)\tbookmobile\nblindfold\tbluewater\tbookseller\nblindspot\tblunderbuss\tbookshelf\nblitzkrieg\tblunt-edged (um)\tbookstall\nbloc (group)\tblunt-spoken (um)\tbookstand\n   block (grants)\tboardwalk\tbookstore\nblockbuster\tboatbuilder\tbook-taught (adj)\nblog\tboatcrew\tboomtown\nblood-alcohol (um)\tboathook\tboondoggle\nbloodbath\tboathouse\tbootblack\nbloodborne\tboatload\tboot camp\nbloodcurdling\tboatsawin\tbootlace\nblood-drenched (um)\tboatwright\tbootleg\nblood-giving (um)\tboatyard\tbootstrap\nbloodhound\tbobcat\tborder-crossing (um)\nbloodletting\tbobsled\tborderland\nblood pressure\tbodybuilder\tborderline\nblood-red (um)\tbodyguard\tborehole\nbloodshed\tbohemian\tboresafe\nbloodshot\tboildown (adj, n)\tboresight\nbloodstain\tboil down (v)\tborn (birth)\nbloodstock\tboilerplate\t   borne (carried)\nbloodstream\tboldface\tborn-again (n, um)\nbloodsucker\tbolt cutter\tbottle-fed (um)\nbloodthirsty\tbolthead\tbottleneck\nbloody-nosed (um)\tbolthole\tbottle-nosed (um)\n\nSpelling and\nCompounding\n\n165\nUNC ASSIFI[O]",
+  "before_column_repair_text": "UNC ASSIFI[O]\n\nbirthrate\tblowback (adj, n)\tbomb bay\nbirthright\tblowby (adj, n)\tbomb blast\nbitmap\tblowdown (adj, n)\tbombdrop\nbitstock\tblowgun\tbombload\nbitstream\tblowhard (adj, n)\tbombmaker\nbittersweet\tblowhole\tbombmaking\nblackball (nonliteral)\tblowoff (adj, n)\tbombproof\nblack-eyed (um)\tblowout (adj, n)\tbombshell\nblackface\tblow out (v)\tbombsight (device)\nblackguard\tblowpipe\tbomb site (location)\nblackjack\tblowtorch\tbombthrower\nblacklist\tblowup (adj, n)\tbomb-throwing (um)\nblackmail\tblow up (v)\tbona fides (n, singular and plural)\nblack market (adj, n)\tblueblood\tbone-dry (um)\nblack-market (v)\tbluecoat (n)\tbone-hard (um)\nblack-marketeer\tblue-collar (nonliteral) (adj)\tbonemeal\nblackout (adj, n)\tblue-eyed (um)\tbone-white (um)\nblacktop\tbluegrass\tboobytrap, -ped, -ping\nblase\tblue-gray (um)\tbookbinder\nblasthole\tblue-green (um)\tbookcase\nblastmark\tbluejacket\tbookkeeping\nblastproof\tbluenose\tbook-lined (um)\nbleary-eyed (um)\tblue-pencil (adj, v)\tbooklist\nblight-resistant (um)\tblueprint\tbooklover\nblind-bomb (v)\tblue-ribbon (nonliteral)(adj)\tbookmark\nblind-flying (um)\tbluestreak (nonliteral)\tbookmobile\nblindfold\tbluewater\tbookseller\nblindspot\tblunderbuss\tbookshelf\nblitzkrieg\tblunt-edged (um)\tbookstall\nbloc (group)\tblunt-spoken (um)\tbookstand\n   block (grants)\tboardwalk\tbookstore\nblockbuster\tboatbuilder\tbook-taught (adj)\nblog\tboatcrew\tboomtown\nblood-alcohol (um)\tboathook\tboondoggle\nbloodbath\tboathouse\tbootblack\nbloodborne\tboatload\tboot camp\nbloodcurdling\tboatsawin\tbootlace\nblood-drenched (um)\tboatwright\tbootleg\nblood-giving (um)\tboatyard\tbootstrap\nbloodhound\tbobcat\tborder-crossing (um)\nbloodletting\tbobsled\tborderland\nblood pressure\tbodybuilder\tborderline\nblood-red (um)\tbodyguard\tborehole\nbloodshed\tbohemian\tboresafe\nbloodshot\tboildown (adj, n)\tboresight\nbloodstain\tboil down (v)\tborn (birth)\nbloodstock\tboilerplate\t   borne (carried)\nbloodstream\tboldface\tborn-again (n, um)\nbloodsucker\tbolt cutter\tbottle-fed (um)\nbloodthirsty\tbolthead\tbottleneck\nbloody-nosed (um)\tbolthole\tbottle-nosed (um)\n\nSpelling and\nCompounding\n\n165\nUNC ASSIFI[O]",
+  "column_repair": {
+    "method": "three_independent_image_crops",
+    "columns": [
+      {
+        "column": 1,
+        "text": "birthrate\nbirthright\nbitmap\nbitstock\nbitstream\nbittersweet\nblackball (nonliteral)\nblack-eyed (um)\nblackface\nblackguard\nblackjack\nblacklist\nblackmail\nblack market (adj, n)\nblack-market (v)\nblack-marketeer\nblackout (adj, n)\nblacktop\nblase\nblasthole\nblastmark\nblastproof\nbleary-eyed (um)\nbright-resistant (um)\nblind-bomb (v)\nblind-flying (um)\nblindfold\nblindspot\nblitzkrieg\nbloc (group)\n  block (grants)\nblockbuster\nblog\nblood-alcohol (um)\nbloodbath\nbloodborne\nbloodcurdling\nblood-drenched (um)\nblood-giving (um)\nbloodhound\nbloodletting\nblood pressure\nblood-red (um)\nbloodshed\nbloodshot\nbloodstain\nbloodstock\nbloodstream\nbloodsucker\nbloodthirsty\nbloody-nosed (um)"
+      },
+      {
+        "column": 2,
+        "text": "blowback (adj, n)\nblowby (adj, n)\nblowdown (adj, n)\nblowgun\nblowhard (adj, n)\nblowhole\nblowoff (adj, n)\nblowout (adj, n)\nblow out (v)\nblowpipe\nblowtorch\nblowup (adj, n)\nblow up (v)\nblueblood\nbluecoat (n)\nblue-collar (nonliteral) (adj)\nblue-eyed (um)\nbluegrass\nblue-gray (um)\nblue-green (um)\nbluejacket\nbluenose\nblue-pencil (adj, v)\nblueprint\nblue-ribbon (nonliteral)(adj)\nbluestreak (nonliteral)\nbluewater\nblunderbuss\nblunt-edged (um)\nblunt-spoken (um)\nboardwalk\nboatbuilder\nboatcrew\nboathook\nboathouse\nboatload\nboatslain\nboatwright\nboatyard\nbobcat\nbobsled\nbodybuilder\nbodyguard\nbohemian\nboildown (adj, n)\nboil down (v)\nboilerplate\nboldface\nboltcutter\nbolthead\nbolthole"
+      },
+      {
+        "column": 3,
+        "text": "bomb bay\nbomb blast\nbombdrop\nbombload\nbombmaker\nbombmaking\nbombproof\nbombshell\nbombsight (device)\n  bomb site (location)\nbombthrower\nbomb-throwing (um)\nbona fides (n, singular and plural)\nbone-dry (um)\nbone-hard (um)\nbonemeal\nbone-white (um)\nboobytrap, -ped, -ping\nbookbinder\nbookcase\nbookkeeping\nbook-lined (um)\nbooklist\nbooklover\nbookmark\nbookmobile\nbookseller\nbookshelf\nbookstall\nbookstand\nbookstore\nbook-taught (adj)\nboomtown\nboondoggle\nbootblack\nboot camp\nbootlace\nbootleg\nbootstrap\nborder-crossing (um)\nborderland\nborderline\nborehole\nboresafe\nboresight\nborn (birth)\n  borne (carried)\nborn-again (n, um)\nbottle-fed (um)\nbottleneck\nbottle-nosed (um)"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2809,
+      "completion_tokens": 770,
+      "total_tokens": 3579,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "neurons": 160.60910034179688
+    },
+    "finish_reason": "stop",
+    "crop_boxes": [
+      [
+        108,
+        85,
+        248,
+        700
+      ],
+      [
+        248,
+        85,
+        378,
+        700
+      ],
+      [
+        378,
+        85,
+        562,
+        700
+      ]
+    ]
+  },
+  "ocr_consensus_missing_tokens": {},
+  "before_proofread_text": "UNC ASSIFI[O]\n\nbirthrate\nbirthright\nbitmap\nbitstock\nbitstream\nbittersweet\nblackball (nonliteral)\nblack-eyed (um)\nblackface\nblackguard\nblackjack\nblacklist\nblackmail\nblack market (adj, n)\nblack-market (v)\nblack-marketeer\nblackout (adj, n)\nblacktop\nblase\nblasthole\nblastmark\nblastproof\nbleary-eyed (um)\nbright-resistant (um)\nblind-bomb (v)\nblind-flying (um)\nblindfold\nblindspot\nblitzkrieg\nbloc (group)\n  block (grants)\nblockbuster\nblog\nblood-alcohol (um)\nbloodbath\nbloodborne\nbloodcurdling\nblood-drenched (um)\nblood-giving (um)\nbloodhound\nbloodletting\nblood pressure\nblood-red (um)\nbloodshed\nbloodshot\nbloodstain\nbloodstock\nbloodstream\nbloodsucker\nbloodthirsty\nbloody-nosed (um)\n\nblowback (adj, n)\nblowby (adj, n)\nblowdown (adj, n)\nblowgun\nblowhard (adj, n)\nblowhole\nblowoff (adj, n)\nblowout (adj, n)\nblow out (v)\nblowpipe\nblowtorch\nblowup (adj, n)\nblow up (v)\nblueblood\nbluecoat (n)\nblue-collar (nonliteral) (adj)\nblue-eyed (um)\nbluegrass\nblue-gray (um)\nblue-green (um)\nbluejacket\nbluenose\nblue-pencil (adj, v)\nblueprint\nblue-ribbon (nonliteral)(adj)\nbluestreak (nonliteral)\nbluewater\nblunderbuss\nblunt-edged (um)\nblunt-spoken (um)\nboardwalk\nboatbuilder\nboatcrew\nboathook\nboathouse\nboatload\nboatslain\nboatwright\nboatyard\nbobcat\nbobsled\nbodybuilder\nbodyguard\nbohemian\nboildown (adj, n)\nboil down (v)\nboilerplate\nboldface\nboltcutter\nbolthead\nbolthole\n\nbomb bay\nbomb blast\nbombdrop\nbombload\nbombmaker\nbombmaking\nbombproof\nbombshell\nbombsight (device)\n  bomb site (location)\nbombthrower\nbomb-throwing (um)\nbona fides (n, singular and plural)\nbone-dry (um)\nbone-hard (um)\nbonemeal\nbone-white (um)\nboobytrap, -ped, -ping\nbookbinder\nbookcase\nbookkeeping\nbook-lined (um)\nbooklist\nbooklover\nbookmark\nbookmobile\nbookseller\nbookshelf\nbookstall\nbookstand\nbookstore\nbook-taught (adj)\nboomtown\nboondoggle\nbootblack\nboot camp\nbootlace\nbootleg\nbootstrap\nborder-crossing (um)\nborderland\nborderline\nborehole\nboresafe\nboresight\nborn (birth)\n  borne (carried)\nborn-again (n, um)\nbottle-fed (um)\nbottleneck\nbottle-nosed (um)\n\nSpelling and\nCompounding\n\n165\nUNC ASSIFI[O]",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "bright-resistant (um)",
+        "new": "blight-resistant (um)",
+        "reason": "Image shows 'blight-resistant'."
+      },
+      {
+        "old": "boatslain",
+        "new": "boatswain",
+        "reason": "Image shows 'boatswain'."
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 7756,
+      "completion_tokens": 162,
+      "total_tokens": 7918,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 224.06837463378906
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

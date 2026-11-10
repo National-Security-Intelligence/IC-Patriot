@@ -1,0 +1,28 @@
+{
+  "id": "jm-9-70000-harboring-offenses",
+  "title": "9-70.000 - Harboring Offenses",
+  "source_url": "https://www.justice.gov/jm/jm-9-70000-harboring-offenses",
+  "retrieved_at_utc": "2026-11-10T00:54:35.679160+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "3b0b65875dfec7816f2fd8b1ab1cd7b70cc2d3b7839c169cca1ce5ad3469d2e4",
+  "raw_file": "raw/jm-9-70000-harboring-offenses.html",
+  "http_last_modified": "Mon, 09 Nov 2026 01:53:01 GMT",
+  "sections": [
+    {
+      "heading": "9-70.000 - Harboring Offenses",
+      "section_id": "9-70.000",
+      "source_url": "https://www.justice.gov/jm/jm-9-70000-harboring-offenses",
+      "blocks": [
+        "The Violent Crime and Racketeering Section of the Criminal Division has supervisory jurisdiction over 18 U.S.C. § 1071 (concealing a person from arrest) and 18 U.S.C. § 1072 (concealing an escaped prisoner).  Violations of the statutes are investigated by the Federal Bureau of Investigation.",
+        "[updated January 2020]"
+      ],
+      "parent_section_heading": "9-70.000 - Harboring Offenses",
+      "source_update_notes": [
+        "[updated January 2020]"
+      ]
+    }
+  ],
+  "outgoing_references": [],
+  "text": "9-70.000 - Harboring Offenses\n\nThe Violent Crime and Racketeering Section of the Criminal Division has supervisory jurisdiction over 18 U.S.C. § 1071 (concealing a person from arrest) and 18 U.S.C. § 1072 (concealing an escaped prisoner).  Violations of the statutes are investigated by the Federal Bureau of Investigation.\n\n[updated January 2020]"
+}

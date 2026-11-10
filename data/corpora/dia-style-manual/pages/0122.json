@@ -1,0 +1,142 @@
+{
+  "pdf_page": 122,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single main text column with a boxed sidebar on the right and a vertical tab on the far right; header at top, footer with page number at bottom.",
+  "text": "UNC ASSIFI D\n\nquestion as to whether. See as to.\n\nquote, quotation. Except in informal usage, quote is a verb; quotation is the noun. Quote should not be used as a noun to replace quotation in general writing.\n\nrange, vary. In the elements of their meanings for which range and vary are similar, range refers to changing or differing within limits, whereas vary refers to changing in succession. \"Elevations range between 500 and 1,500 meters above sea level.\" \"Temperatures vary from season to season.\"\n\nrare, scarce. Both mean \"infrequently occurring\" or \"uncommon.\" Rare connotes high value. Scarce connotes that supplies are insufficient.\n\nrather than. See instead of, rather than, vice, versus.\n\nreal. See actual, real, virtual.\n\nrebut, refute. Though these terms are somewhat synonymous, rebut means \"to offer opposing arguments,\" whereas refute connotes success in winning an argument.\n\nrecurrence, reoccurrence. Recurrence has the sense of happening repeatedly or periodically, whereas reoccurrence suggests simply happening again.\n\nregards. In regards to is substandard. Use in regard to, with regard to, regarding, about, or on.\n\nrein, reign. A rein is a strap attached to a bridle, used to control a horse—hence the expressions \"take the reins\" and \"rein in.\" Do not confuse it with reign, which refers to a monarch's rule.\n\nrelatively. See comparatively, relatively.\n\nreluctant, reticent. Reluctant means \"unwilling to act.\" Reticent means \"uncommunicative\" or \"reserved.\"\n\nremains. See continues, remains.\n\nreportedly. See allegedly, reportedly, reputedly and qualifiers.\n\nrepresent. [See tone box.]\n\nreputedly. See allegedly, reportedly, reputedly and qualifiers.\n\nrespectively. Respectively means \"one at a time, in the order indicated.\" It is particularly useful for matching sets of data, as in this example: \"Terrorists attacked markets in Baghdad and Basrah with a vehicle-borne improvised explosive device and rocket-propelled gre-\n\nOmitting That\nSome writers routinely eliminate that when it is a relative pronoun introducing a dependent clause. Leaving out that generally works well when the dependent clause simply modifies another word in the sentence. For example, in \"The building that the team was watching was unoccupied,\" omitting that causes no problem for readers: \"The building the team was watching was unoccupied.\" We might even argue that the sentence is easier to read without that. However, when the dependent clause is the direct object of a sentence's verb, omitting that may cause momentary problems for some readers. Consider the following versions of the same thought:\nModerate Muslim clerics emphasize Islam does not condone terrorism.\nModerate Muslim clerics emphasize that Islam does not condone terrorism.\nOmitting that from the first version of the sentence causes many readers to initially read \"Moderate Muslim clerics emphasize Islam.\" Because the sentence continues and because that initial thought is simplistic (as Muslim clerics of course \"emphasize Islam\"), those readers quickly reread the beginning of the sentence to look for a clause that clarifies the thought. This momentary disruption does not occur with the second version of the sentence because the relative pronoun that is a marker readers have learned to recognize; it alerts readers to look for the clause that follows. Using that—rather than leaving it out—provides the marker readers are accustomed to seeing and alerts them to the structure of the sentence.\n\nCurrent Usage\n\n109\n\nUNC ASSIFI D",
+  "word_count": 537,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 538,
+      "token_recall": 0.9200743494423792,
+      "token_precision": 0.9217877094972067,
+      "missing_tokens": {
+        "dause": 3,
+        "ycjr": 2,
+        "e": 2,
+        "derics": 2,
+        "af": 1,
+        "mthet": 1,
+        "refi": 1,
+        "tte": 1,
+        "relatr": 1,
+        "intnxb": 1,
+        "ing": 1,
+        "wofb": 1,
+        "peri": 1,
+        "odically": 1,
+        "omittinghappening": 1,
+        "dauserein": 1,
+        "rel1n": 1,
+        "senten": 1,
+        "tt1e": 1,
+        "islamreluctant": 1,
+        "unwiuing": 1,
+        "c": 1,
+        "ontinues": 1,
+        "thatreportedly": 1,
+        "reput": 1,
+        "slmpllstlc": 1,
+        "mustim": 1,
+        "edly": 1,
+        "clariftes": 1,
+        "quali": 1,
+        "rers": 1,
+        "mariter": 1,
+        "panicularly": 1,
+        "exam": 1,
+        "martcer": 1,
+        "ple": 1,
+        "maritets": 1,
+        "bome": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 535,
+      "token_recall": 0.9663551401869159,
+      "token_precision": 0.962756052141527,
+      "missing_tokens": {
+        "dause": 3,
+        "peri": 1,
+        "odically": 1,
+        "reput": 1,
+        "edly": 1,
+        "exam": 1,
+        "ple": 1,
+        "eliminave": 1,
+        "thot": 1,
+        "itis": 1,
+        "thet": 1,
+        "ts": 1,
+        "mustim": 1,
+        "derics": 1,
+        "musilm": 1,
+        "0": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFI  )\n\n\n\n\nquestion as to whether. See as to.\nquote, quotation. Except in informal usage. quote is a verb; quotation is the noun. Quote should not\nbe used as a noun to replace quotation in general writing.\nrange, vary. In the elements of their meanings for which range and YCJr}' are similar, range refers to\nchanging or differing within limits, whereas YCJr}' refers to changing In succession. \"Elevations range\nbetween 500 and 1.500 meters above sea level.\" \"Temperatures vary from season to season.\"\nrare, scarce. Both mean \"infrequently occurring\" or \"uncommon.\" Rare connotes high value. Scarce\nconnotes that supplies are insufficient.\nrather than. See instead af. mthet- than. vice, versus.\nreal. See actual, real, virtual.\nrebut, refute. Though these terms are\nsomewhat synonymous, rebut means \"to offer                                              Omitting That\nopposing arguments,\" whereas refi.tte connotes                                         Some writers routinely eliminate that when it is a\nsuccess in winning an argument.                                                                         relatr.<e pronoun intnxb:ing a dependent dause.\nrecurrence, reoccurrence. Recurrence has        leaving out that generally WOfb well when the\nthe sense of happening repeatedly or peri-         dependent clause simply modifies another word\nodically, whereas reoccurrence suggests simply         in the sentence. For example. in \"The building that\n                                                     the team was watching was unoccupied.• omittinghappening again.\n                                                               that causes no problem for readers: \"The building\nregards. In regards to is substandard. Use in          the team was watching was unoccupied.• We\nregard to, with regard to, regarding, about. or on.         might even argue that the sentence is easier to read\n                                                    without that. However, when the dependent dauserein, rel1n. A rein is a strap attached to a                                                                                is the direct object of a senten<:e's verb, omitting\nbridle, used to control a horse-hence the                                                                that may cause momentary problems for some\nexpressions \"take the reins\" and \"rein in.·                                                          readers. Consider the following versions of tt1e\nDo not confuse it with reign, which refers to a      same thought:\nmonarch's rule.                                                Moderate Muslim clerics emphasize Islam does\nrelatively. See comparatively, relatively.               not condone terrorism.\n                                                Moderate Muslim derics emphasize that Islamreluctant, reticent. Reluctant means \"unwiUing                                                does not condone terrorism.\nto act.\" Reticent means \"uncommunicative\" or\n                                                    Omitting that from the first version of the\"reserved.\"\n                                                    sentence causes many readers to initially read\nremains. See c.ontinues. remains.                   \"Moderate Muslim clerics emphasize Islam.\"\n                                                  Because the sentence continues and because thatreportedly. See allegedly, reportedly. reput-\n                                                                               initial thought is slmpllstlc (as Mustim derics of\nedly and qualifiers.                                                   course \"emphasize Islam•), those readers quickly\nrepresent. [See tone box.]                           reread the beginning of the sentence to look for a\n                                               dause that clariftes the thought. This momentary\nreputedly. See allegedly. reportedly. reputedly                                                         disruption does not occur with the second version\nand quali(rers.                                                   of the sentence because the relative pronoun that\nrespectively. Respectively means \"one at a              is a mariter readers have learned to recognize; it\ntime. In the order indicated.\" It is panicularly           alerts readers to look for the dause that follows.\n                                                   Using that-rather than leaving it out-provides useful for matching sets of data, as in this exam-\n                                                      the martcer readers are accustomed to seeing and ple: \"Terrorists attacked maritets in Baghdad\n                                                               alerts them to the structure of the sentence.and Basrah with a vehicle-bome improvised\nexplosive device and rocket-propelled gre-\n\n\n\n\n                                         109                              UNC ASSIFI   )",
+  "tesseract_ocr": "question as to whether. See as to.\n\nquote, quotation. Except in informal usage, quote is a verb; quotation is the noun. Quote should not\nbe used as a noun to replace quotation in general writing.\n\nrange, vary. In the elements of their meanings for which range and vary are similar, range refers to\nchanging or differing within limits, whereas vary refers to changing In succession. “Elevations range\nbetween 500 and |,500 meters above sea level.” “Temperatures vary from season to season.”\n\nrare, scarce. Both mean “infrequently occurring” or “uncommon.” Rare connotes high value. Scarce\n\nconnotes that supplies are insufficient.\n\nrather than. See instead of, rather than, vice, versus.\n\nreal. See actual, real, virtual.\n\nrebut, refute. Though these terms are\nsomewhat synonymous, rebut means “to offer\nopposing arguments,” whereas refute connotes\nsuccess in winning an argument.\n\nrecurrence, reoccurrence. Recurrence has\nthe sense of happening repeatedly or peri-\nodically, whereas reoccurrence suggests simply\nhappening again.\n\nregards. in regards to is substandard. Use in\nregard to, with regard to, regarding, about, or on.\n\nrein, reign. A rein is a strap attached to a\nbridle, used to control a horse—hence the\nexpressions “take the reins” and “rein in.”\nDo not confuse it with reign, which refers to a\nmonarch's rule.\n\nrelatively. See comparatively, relatively.\n\nreluctant, reticent. Reluctant means “unwilling\nto act.” Reticent means “uncommunicative” or\n“reserved.”\n\nremains. See continues, remains.\n\nreportedly. See allegedly, reportedly, reput-\nedly and qualifiers.\n\nrepresent. [See tone box.)\n\nreputedly. See allegedly, reportedly, reputedly\nand qualifiers.\n\nrespectively. Respectively means “one at a\ntime, in the order indicated.” It is particularly\nuseful for matching sets of data, as in this exam-\nple: “Terrorists attacked markets in Baghdad\nand Basrah with a vehicle-borne improvised\nexplosive device and rocket-propelled gre-\n\nOmitting That\nSome writers routinely eliminave thot when itis a\nrelative pronoun introducing a dependent clause.\nLeaving out that generally works well when the\ndependent dause simply modifies another word\nin the sentence. For example. in “The building that\nthe team was watching was unoccupied,” omitting\nthet causes no problem for readers: “The building\nthe team was watching was unoccupied.” We\nmight even argue that the sentence is easier to read\nwithout that. However, when the dependent clause\nts the direct object of a sentence’s verb, omitting\nthat may cause momentary problems for some\nreaders. Consider the following versions of the\nsame thought:\nModerate Mustim clerics emphasize Islam does\nnot condone terrorism.\n\nModerate Muslim derics emphasize that Islam\ndoes not condone terrorism.\n\nOmitting that from the first version of the\nsentence causes many readers to initially read\n“Moderate Musilm clerics emphasize Islam.”\nBecause the sentence continues and because that\ninitial thought is simplistic (as Muslim clerics of\ncourse “emphasize Islam”), those readers quickly\nreread the beginning of the sentence to look for a\ndause that clarifies the thought. This momentary\ndisruption does not occur with the second version\nof the sentence because the relative pronoun that\nis a marker readers have learned to recognize; it\nalerts readers to look for the dause that follows.\nUsing that—rather than leaving it out—provides\nthe marker readers are accustomed to seeing and\nalerts them to the structure of the sentence.\n\n109\n\nUNC ASSIFI 0\n\nUNC ASSIFI >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2326,
+    "total_tokens": 5653,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 339.3501892089844
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.94,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    121,
+    122,
+    123
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "dause": 3,
+    "derics": 1,
+    "mustim": 1
+  },
+  "original_vision_text": "UNCLASSIFIED\n\nquestion as to whether. See as to.\n\nquote, quotation. Except in informal usage, quote is a verb; quotation is the noun. Quote should not be used as a noun to replace quotation in general writing.\n\nrange, vary. In the elements of their meanings for which range and vary are similar, range refers to changing or differing within limits, whereas vary refers to changing in succession. \"Elevations range between 500 and 1,500 meters above sea level.\" \"Temperatures vary from season to season.\"\n\nrare, scarce. Both mean \"infrequently occurring\" or \"uncommon.\" Rare connotes high value. Scarce connotes that supplies are insufficient.\n\nrather than. See instead of, rather than, vice, versus.\n\nreal. See actual, real, virtual.\n\nrebut, refute. Though these terms are somewhat synonymous, rebut means \"to offer opposing arguments,\" whereas refute connotes success in winning an argument.\n\nrecurrence, reoccurrence. Recurrence has the sense of happening repeatedly or periodically, whereas reoccurrence suggests simply happening again.\n\nregards. In regards to is substandard. Use in regard to, with regard to, regarding, about, or on.\n\nrein, reign. A rein is a strap attached to a bridle, used to control a horse—hence the expressions \"take the reins\" and \"rein in.\" Do not confuse it with reign, which refers to a monarch's rule.\n\nrelatively. See comparatively, relatively.\n\nreluctant, reticent. Reluctant means \"unwilling to act.\" Reticent means \"uncommunicative\" or \"reserved.\"\n\nremains. See continues, remains.\n\nreportedly. See allegedly, reportedly, reputedly and qualifiers.\n\nrepresent. [See tone box.]\n\nreputedly. See allegedly, reportedly, reputedly and qualifiers.\n\nrespectively. Respectively means \"one at a time, in the order indicated.\" It is particularly useful for matching sets of data, as in this example: \"Terrorists attacked markets in Baghdad and Basrah with a vehicle-borne improvised explosive device and rocket-propelled gre-\n\nOmitting That\nSome writers routinely eliminate that when it is a relative pronoun introducing a dependent clause. Leaving out that generally works well when the dependent clause simply modifies another word in the sentence. For example, in \"The building that the team was watching was unoccupied,\" omitting that causes no problem for readers: \"The building the team was watching was unoccupied.\" We might even argue that the sentence is easier to read without that. However, when the dependent clause is the direct object of a sentence's verb, omitting that may cause momentary problems for some readers. Consider the following versions of the same thought:\nModerate Muslim clerics emphasize Islam does not condone terrorism.\nModerate Muslim clerics emphasize that Islam does not condone terrorism.\nOmitting that from the first version of the sentence causes many readers to initially read \"Moderate Muslim clerics emphasize Islam.\" Because the sentence continues and because that initial thought is simplistic (as Muslim clerics of course \"emphasize Islam\"), those readers quickly reread the beginning of the sentence to look for a clause that clarifies the thought. This momentary disruption does not occur with the second version of the sentence because the relative pronoun that is a marker readers have learned to recognize; it alerts readers to look for the clause that follows. Using that—rather than leaving it out—provides the marker readers are accustomed to seeing and alerts them to the structure of the sentence.\n\nCurrent Usage\n\n109\n\nUNCLASSIFIED",
+  "before_proofread_text": "UNCLASSIFIED\n\nquestion as to whether. See as to.\n\nquote, quotation. Except in informal usage, quote is a verb; quotation is the noun. Quote should not be used as a noun to replace quotation in general writing.\n\nrange, vary. In the elements of their meanings for which range and vary are similar, range refers to changing or differing within limits, whereas vary refers to changing in succession. \"Elevations range between 500 and 1,500 meters above sea level.\" \"Temperatures vary from season to season.\"\n\nrare, scarce. Both mean \"infrequently occurring\" or \"uncommon.\" Rare connotes high value. Scarce connotes that supplies are insufficient.\n\nrather than. See instead of, rather than, vice, versus.\n\nreal. See actual, real, virtual.\n\nrebut, refute. Though these terms are somewhat synonymous, rebut means \"to offer opposing arguments,\" whereas refute connotes success in winning an argument.\n\nrecurrence, reoccurrence. Recurrence has the sense of happening repeatedly or periodically, whereas reoccurrence suggests simply happening again.\n\nregards. In regards to is substandard. Use in regard to, with regard to, regarding, about, or on.\n\nrein, reign. A rein is a strap attached to a bridle, used to control a horse—hence the expressions \"take the reins\" and \"rein in.\" Do not confuse it with reign, which refers to a monarch's rule.\n\nrelatively. See comparatively, relatively.\n\nreluctant, reticent. Reluctant means \"unwilling to act.\" Reticent means \"uncommunicative\" or \"reserved.\"\n\nremains. See continues, remains.\n\nreportedly. See allegedly, reportedly, reputedly and qualifiers.\n\nrepresent. [See tone box.]\n\nreputedly. See allegedly, reportedly, reputedly and qualifiers.\n\nrespectively. Respectively means \"one at a time, in the order indicated.\" It is particularly useful for matching sets of data, as in this example: \"Terrorists attacked markets in Baghdad and Basrah with a vehicle-borne improvised explosive device and rocket-propelled gre-\n\nOmitting That\nSome writers routinely eliminate that when it is a relative pronoun introducing a dependent clause. Leaving out that generally works well when the dependent clause simply modifies another word in the sentence. For example, in \"The building that the team was watching was unoccupied,\" omitting that causes no problem for readers: \"The building the team was watching was unoccupied.\" We might even argue that the sentence is easier to read without that. However, when the dependent clause is the direct object of a sentence's verb, omitting that may cause momentary problems for some readers. Consider the following versions of the same thought:\nModerate Muslim clerics emphasize Islam does not condone terrorism.\nModerate Muslim clerics emphasize that Islam does not condone terrorism.\nOmitting that from the first version of the sentence causes many readers to initially read \"Moderate Muslim clerics emphasize Islam.\" Because the sentence continues and because that initial thought is simplistic (as Muslim clerics of course \"emphasize Islam\"), those readers quickly reread the beginning of the sentence to look for a clause that clarifies the thought. This momentary disruption does not occur with the second version of the sentence because the relative pronoun that is a marker readers have learned to recognize; it alerts readers to look for the clause that follows. Using that—rather than leaving it out—provides the marker readers are accustomed to seeing and alerts them to the structure of the sentence.\n\nCurrent Usage\n\n109\n\nUNCLASSIFIED",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "UNCLASSIFIED\n\nquestion as to whether.",
+        "new": "UNC ASSIFI D\n\nquestion as to whether.",
+        "reason": "Header reads UNC ASSIFI D, not UNCLASSIFIED."
+      },
+      {
+        "old": "UNCLASSIFIED",
+        "new": "UNC ASSIFI D",
+        "reason": "Footer reads UNC ASSIFI D."
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 7579,
+      "completion_tokens": 272,
+      "total_tokens": 7851,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 231.24110412597656
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

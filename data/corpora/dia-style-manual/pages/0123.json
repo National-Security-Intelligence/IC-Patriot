@@ -1,0 +1,81 @@
+{
+  "pdf_page": 123,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single main text column; header at top, footer with page number at bottom.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 5\n\nnades, respectively.\" Here respectively tells readers that the vehicle-borne improvised explosive device attack was against the market in Baghdad, while the rocket-propelled grenade attack was against the market in Basrah. Respectively serves little useful purpose if used at the end of a single set of data—\"Terrorists attacked markets in Baghdad and Basrah, respectively\"—and usually should be deleted.\n\nreticent. See reluctant, reticent.\n\nreveal. See disclose, divulge, expose, reveal.\n\nrotary-wing aircraft. See helicopter.\n\nroughly. See approximately, about, roughly, some.\n\nSahara desert. Because Sahara is Arabic for \"desert,\" use simply Sahara or the Sahara.\n\nsanction. Sanction has meanings that are almost in opposition: from approval and encouragement to penalty or coercion. Therefore, use sanction only if context will make its meaning clear.\n\nscarce. See rare, scarce.\n\nscarcely. See only.\n\nsecond. See first, second, third, and so on.\n\nseemingly. See qualifiers.\n\n-shape, -shaped. Use -shaped, rather than -shape, in a unit modifier: \"an H-shaped administration building,\" \"an L-shaped lot.\" Do not combine either -shape or -shaped with a modifier that already names a shape; for example, change \"a square-shaped structure\" to \"a square structure.\" In addition, use \"irregularly shaped\" rather than \"irregular-shaped.\"\n\nship. See boat, ship.\n\nshort term. See long term, short term.\n\nshould. In intelligence writing, limit should to cases that carry a sense of obligation or duty. Use if to express a condition. Instead of \"Should the outer defenses fail, guards will respond,\" write \"If the outer defenses fail, guards will respond.\"\n\nsight. See cite, sight, site.\n\nsignificant, significantly. These words suffer from overuse in intelligence writing, especially when applied to ordinary activities or momentary changes. The alternative is to state the facts and let their significance speak for itself.\n\nsince. See as, because, for, since.\n\nsite. See cite, sight, site.\n\nsituation. Authors frequently use situation in connection with another descriptive term when the other term, or a form of it, can stand by itself. For example, use \"emergency\" by itself rather than \"emergency situation\" and \"deteriorating security\" rather than \"deteriorating security situation.\"\n\n-size, -sized. Use -sized in a phrase such as \"medium-sized barrel.\"\n\nsome. See all, any, half (and other fractions), more, most, none, part, percent, percentage, some; approximately, about, roughly, some; and certain, some.\n\nstalemate. This term may mislead some people because in chess, a stalemate is permanent and cannot be broken. When referring to a predicament that might be resolved eventually, try impasse instead.\n\nstart. See begin, commence, start, initiate.\n\nUNCLASSIFIED\n\n110",
+  "word_count": 416,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 423,
+      "token_recall": 0.9432624113475178,
+      "token_precision": 0.9591346153846154,
+      "missing_tokens": {
+        "m": 2,
+        "uncl": 1,
+        "assll": 1,
+        "if": 1,
+        "marlcet": 1,
+        "saharo": 1,
+        "orly": 1,
+        "fhird": 1,
+        "l": 1,
+        "slgnlflcantly": 1,
+        "signifi": 1,
+        "cance": 1,
+        "becaust": 1,
+        "dte": 1,
+        "tenn": 1,
+        "froctions": 1,
+        "percenttjge": 1,
+        "certoin": 1,
+        "st": 1,
+        "art": 1,
+        "nci": 1,
+        "assiflf": 1,
+        "d": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 418,
+      "token_recall": 0.9832535885167464,
+      "token_precision": 0.9879807692307693,
+      "missing_tokens": {
+        "unclassii": 1,
+        "if": 1,
+        "fot": 1,
+        "irreguiar": 1,
+        "signifi": 1,
+        "cance": 1,
+        "port": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSll  If  )\n\n      CHAPTER 5\n\n\n                  nades, respectively.\" Here respectively tells readers that the vehicle-borne improvised explosive device\n                   attack was against the market In Baghdad, while the rocket-propelled grenade attack was against the\n                   marlcet in Basrah. Respectively serves little useful purpose if used at the end of a single set of data-\n                   \"Terrorists attacked markets In Baghdad and Basrah, respectively\"-and usually should be deleted.\n                 reticent. See reluctant. reticent\n                 reveal. See disclose, divulge, expose, reveal.\n               rotary-wing aircraft. See helicopter.\n                roughly. See approximately. about, roughly. some.\n             Sahara desert. Because Saharo is Arabic for \"desert,\" use simply Sahara or the Sahara.\n                sanction. Sanction has meanings that are almost in opposition: from approval and encouragement to\n                  penalty or coercion. Therefore, use sanction only if context will make its meaning clear.\n                scarce. See rare, scarce.\n                 scarcely. See orly.\n               second. See ~m. second, fhird, and so on.\n               seemingly. See qualifiers.\n               -shape, -shaped. Use -shaped. rather than -shape. in a unit modifier: \"an H-shaped administration\n                     building,\" \"an l-shaped lot.\" Do not combine either -shape or -shaped with a modifier that already names a\n                  shape; for example, change \"a square-shaped structure\" to \"a square structure.\" In addition, use \"irregularly\n                shaped\" rather than \"irregular-shaped.\"\n                 ship. See boat. ship.\n               short term. See long term, short term.\n               should. In intelligence writing, limit should to cases that carry a sense of obligation or duty. Use if to\n                  express a condition. Instead of \"Should the outer defenses fail, guards will respond,\" write \"If the outer\n                  defenses fail, guards will respond.\"\n                 sight. See cite. sight, site.\n                  significant, slgnlflcantly. These words suffer from overuse in intelligence writing. especially when\n                   applied to ordinary activities or momentary changes. The alternative is to state the facts and let their signifi-\n                 cance speak for itself.\n                 since. See as, becaust!, for. since.\n                   site. See dte, sight, site.\n                 situation. Authors frequently use situation in connection with another descriptive term when the\n                other tenn, or a form of it, can stand by itself. For example, use \"emergency\" by itself rather than\n               \"emergency situation\" and \"deteriorating security\" rather than \"deteriorating security situation.\"\n                   -size, -sized. Use -sized in a phrase such as \"medium-sized barrel.\"\n              some. See all, any. half (and other froctions), m~. most, none, part. percent, percenttJge. some; approximately.\n                    about, roughly. some; and certoin, some.\n               stalemate. This term may mislead some people because in chess, a stalemate is permanent and cannot\n               be broken. When referring to a predicament that might be resolved eventually, try impasse instead.\n                 start. See begin. commence, st.art. initiate.\n\n\n\n\n\n l NCI ASSIFlf D                                         110",
+  "tesseract_ocr": "UNCLASSII IF >\n\nCHAPTER 5\n\nUNCLASSIFIED\n\nnades, respectively.” Here respectively tells readers that the vehicle-borne improvised explosive device\nattack was against the market in Baghdad, while the rocket-propelled grenade attack was against the\nmarket in Basrah. Respectively serves little useful purpose if used at the end of a single set of data—\n“Terrorists attacked markets in Baghdad and Basrah, respectively\"—and usually should be deleted.\n\nreticent. See reluctant, reticent.\n\nreveal. See disclose, divulge, expose, reveal.\n\nrotary-wing aircraft. See helicopter.\n\nroughly. See approximately, about, roughly, some.\n\nSahara desert. Because Sahara is Arabic for “desert,” use simply Sahara or the Sahara.\n\nsanction. Sanction has meanings that are almost in opposition: from approval and encouragement to\npenalty or coercion. Therefore, use sanction only if context will make its meaning clear.\n\nscarce. See rare, scarce.\n\nscarcely. See only.\n\nsecond. See first, second, third, and so on.\n\nseemingly. See qualifiers.\n\n-shape, -shaped. Use -shaped, rather than -shape, in a unit modifier: “an H-shaped administration\nbuilding,” “an L-shaped fot.” Do not combine either -shape or -shaped with a modifier that already names a\nshape; for example, change “a square-shaped structure” to “a square structure.” In addition, use “irregularly\nshaped” rather than “irreguiar-shaped.”\n\nship. See boat, ship.\n\nshort term. See long term, short term.\n\nshould. In intelligence writing, limit should to cases that carry a sense of obligation or duty. Use if to\nexpress a condition. Instead of “Should the outer defenses fail, guards will respond,” write “If the outer\ndefenses fail, guards will respond.”\n\nsight. See cite, sight, site.\n\nsignificant, significantly. These words suffer from overuse in intelligence writing, especially when\n\napplied to ordinary activities or momentary changes. The alternative is to state the facts and let their signifi-\ncance speak for itself.\n\nsince. See as, because, for, since.\nsite. See cite, sight, site.\n\nsituation. Authors frequently use situation in connection with another descriptive term when the\nother term, or a form of it, can stand by itself. For example, use “emergency” by itself rather than\n“emergency situation” and “deteriorating security” rather than “deteriorating security situation.”\n\nsize, -sized. Use -sized in a phrase such as “medium-sized barrel.”\n\nsome. See all, any, half (and other fractions), more, most, none, port, percent, percentage, some; approximately,\nabout, roughly, some; and certain, some.\n\nstalemate. This term may mislead some people because in chess, a stalemate is permanent and cannot\nbe broken. When referring to a predicament that might be resolved eventually, try impasse instead.\n\nstart. See begin, commence, start, initiate.\n\n110",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2326,
+    "total_tokens": 5653,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 339.3501892089844
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.94,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    121,
+    122,
+    123
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

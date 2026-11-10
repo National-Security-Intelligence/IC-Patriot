@@ -1,0 +1,66 @@
+{
+  "pdf_page": 196,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list; header top right; footer bottom center and bottom right; vertical sidebar on right edge.",
+  "text": "UNC ASSIFIED\n\nhand-tailored (um)\nhandtool\nhand-tooled (um)\nhandwoven\nhand-wringing\nhandwrite (v)\nhandwritten\nhangdog\nhang glider\nhangnail\nhangout (adj, n)\nhangup (adj, n)\nhappy-go-lucky\nhara-kiri\nharass\nharbormaster\nharborside\nhard-and-fast\nhard-baked (um)\nhard-bitten (um)\nhard-boiled (um)\nhardcase\nhard-charging\nhardcopy\nhardcore\nhardcover\nhard currency (adj, n)\nhard drive (n)\nhard-driving (um)\nhardhat\nhardheaded\nhard-hit (um)\nhard-hitting (um)\nhard line (n)\nhardline (adj)\nhardliner (n)\nhardnose\nhardpan\nhard-pressed (um)\nhard-set (um)\nhardship\nhardstand\nhard-surface (um)\nhardtack\nhard-target (adj)\nhardtop (auto)\nhard up\nhardware\nhardwired\nhard-won (um)\nhard work\n\nhard-working (um)\nhas-been (n)\nhashmark\nhashtag\nhatband\nhatpin\nhatrack\nhaulback (n)\nhave-not (adj, n)\nhaversack\nhawkbill\nhawk-nosed (um)\nhawsepipe\nhayloft\nhaymarket\nhaystack\nhaywire\nH-bar\nH-beam\nH-bomb\nheadache\nheadachy\nheadband\nheadcloth\nheadcount\nheaddress\nheadfirst\nheadgear\nheadhunter\nheadlamp\nheadlight\nheadline\nheadlock\nheadlong\nhead of state\nhead-on (adj, adv)\nheadphone\nheadquarters\nheadrest\nheadroom\nheadscarf\nheadset\nheadspace\nheadspring\nheadstand\nheadstart\nheadstock\nheadstream\nheadstrong\nheads-up (adj, n)\nheadwaiter\n\nheadwaters\nheadway\nheadwind\nhealth care (adj, n)\nhealthful (producing health)\n  healthy (in good health)\nheartache\nheartbeat\nheartbreak\nheartburn\nheartfelt\nheartland\nheartsick\nheartstring\nheartthrob\nheat-resistant (um)\nheat-sensitive (um)\nheatstroke\nheat-treating (um)\nheavy-duty (um)\nheavyhanded\nheavy-lift (adj)\nheavyset\nheavy water (n)\nheavy-water (adj)\nheavy-water-moderated\nheavyweight (adj, n)\nhecto (cf)\n  all one word\nhedgehog\nhedgehop\nheight-finding (adj)\nheir apparent\nhelicopter-borne (um)\nhelio (cf)\n  all one word\nhelix, helices\nhelpmate\nhelp page\nhelter-skelter\nhema (cf)\n  all one word\nhemi (pref)\n  all one word\nhemo (cf)\n  all one word\nhempseed\nhenceforth\nhenceforward\nhepato (cf)\n  all one word\n\nSpelling and\nCompounding\n\n183\nUNC ASSIFIED",
+  "word_count": 285,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 287,
+      "token_recall": 0.9337979094076655,
+      "token_precision": 0.9403508771929825,
+      "missing_tokens": {
+        "al": 3,
+        "hash": 2,
+        "a": 2,
+        "lone": 2,
+        "assiflf": 1,
+        "d": 1,
+        "hard": 1,
+        "mark": 1,
+        "tag": 1,
+        "hatpln": 1,
+        "copy": 1,
+        "head": 1,
+        "tream": 1,
+        "assifie": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 282,
+      "token_recall": 0.9964539007092199,
+      "token_precision": 0.9859649122807017,
+      "missing_tokens": {
+        "assifie": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFlf D\n\n\n\nhand-tailored (um)               hard-working (um)               headwaters\nhandtool                        has-been (n)                   headway\nhand-tooled (um)                 hash mark                      headwind\nhandwoven                      hash tag                            health care (adj, n)\nhand-wringing                   hatband                             healthful (producing health)\nhandwrite (v)                      hatpln                               healthy (in good health)\nhandwritten                      hatrack                         heartache\nhangdog                         haulback (n)                      heartbeat\nhang glider                       have-not (adj, n)                 heartbreak\nhangnail                         haversack                       heartburn\nhangout (adj, n)                    hawkbill                            heartfelt\nhangup (adj, n)                  hawk-nosed (um)                 heartland\nhappy-go-lucky                 hawsepipe                         heartsick\nhara-kiri                            hayloft                             heartstring\nharass                         haymarket                       heartthrob\nharbormaster                    haystack                            heat-resistant (um)\nharborside                      haywire                            heat-sensitive (um)\nhard-and-fast                   H-bar                            heatstroke\nhard-baked (um)              H-beam                            heat-treating (um)\nhard-bitten (um)              H-bomb                        heavy-duty (um)\nhard-boiled (um)                headache                      heavyhanded\nhardcase                       headachy                             heavy-lift (adj)\nhard-charging                  headband                        heavyset\nhard copy                        headcloth                      heavy water (n)\nhardcore                       headcount                      heavy-water (adj)\nhardcover                       headdress                      heavy-water-moderated\nhard currency (adj, n)               headfirst                       heavyweight (adj, n)\nhard drive (n)                    headgear                       hecto (cf)\nhard-driving (um)                headhunter                           al/one word\nhardhat                        headlamp                      hedgehog\nhardheaded                        headlight                      hedgehop\nhard-hit (um)                      headline                             height-finding (adj)\nhard-hitting (um)                 headlock                           heir apparent\nhard line (n)                     headlong                         helicopter-borne (um)\nhardline (adj)                   head of state                        helio (cf)\nhardliner (n)                    head-on (adj, adv)                    a/lone word\nhardnose                     headphone                            helix, helices\nhardpan                         headquarters                   helpmate\nhard-pressed (um)                headrest                          help page\nhard-set (um)                 headroom                          helter-skelter\nhardship                         headscarf                   hema (cf)\nhardstand                       headset                              al/one word\nhard-surface (um)                headspace                     hemi (pref)\nhardtack                         headspring                           a/lone word\nhard-target (adj}                 headstand                  hemo (cf)\nhardtop (auto)                    headstart                            al/one word\nhard up                         headstock                    hempseed\nhardware                      head~tream                      henceforth\nhardwired                       headstrong                     henceforward\nhard-won (um)                  heads-up (adj, n)                 hepato (cf)\nhard work                      headwaiter                                     all one word\n\n\n\n\n                                          183                              UNC ASSIFIE  )",
+  "tesseract_ocr": "hand-tailored (um)\nhandtool\nhand-tooled (um)\nhandwoven\nhand-wringing\nhandwrite (v)\nhandwritten\nhangdog\n\nhang glider\nhangnail\n\nhangout (adj, n)\nhangup (adj, n)\nhappy-go-lucky\nhara-kiri\n\nharass\nharbormaster\nharborside\nhard-and-fast\nhard-baked (um)\nhard-bitten (um)\nhard-boiled (um)\nhardcase\nhard-charging\nhardcopy\nhardcore\nhardcover\n\nhard currency (adj, n)\nhard drive (n)\nhard-driving (um)\nhardhat\nhardheaded\nhard-hit (um)\nhard-hitting (um)\nhard line (n)\nhardline (adj)\nhardliner (n)\nhardnose\nhardpan\nhard-pressed (um)\nhard-set (um)\nhardship\nhardstand\nhard-surface (um)\nhardtack\nhard-target (adj)\nhardtop (auto)\nhard up\nhardware\nhardwired\nhard-won (um)\nhard work\n\nhard-working (um)\nhas-been (n)\nhashmark\nhashtag\nhatband\nhatpin\nhatrack\nhaulback (n)\nhave-not (adj, n)\nhaversack\nhawkbill\nhawk-nosed (um)\nhawsepipe\nhayloft\nhaymarket\nhaystack\nhaywire\nH-bar\nH-beam\nH-bomb\nheadache\nheadachy\nheadband\nheadcloth\nheadcount\nheaddress\nheadfirst\nheadgear\nheadhunter\nheadlamp\nheadlight\nheadline\nheadlock\nheadlong\nhead of state\nhead-on (adj, adv)\nheadphone\nheadquarters\nheadrest\nheadroom\nheadscarf\nheadset\nheadspace\nheadspring\nheadstand\nheadstart\nheadstock\nheadstream\nheadstrong\nheads-up (adj, n)\nheadwaiter\n\n183\n\nheadwaters\nheadway\nheadwind\nhealth care (adj, n)\nhealthful (producing health)\nhealthy (in good health)\nheartache\nheartbeat\nheartbreak\nheartburn\nheartfelt\nheartland\nheartsick\nheartstring\nheartthrob\nheat-resistant (um)\nheat-sensitive (um)\nheatstroke\nheat-treating (um)\nheavy-duty (um)\nheavyhanded\nheavy-lift (adj)\nheavyset\nheavy water (n)\nheavy-water (adj)\nheavy-water-moderated\nheavyweight (adj, n)\nhecto (cf)\nall one word\nhedgehog\nhedgehop\nheight-finding (adj)\nheir apparent\nhelicopter-borne (um)\nhelio (cf)\nall one word\nhelix, helices\nhelpmate\n\nhelp page\nhelter-skelter\n\nhema (cf)\nall one word\n\nhemi (pref)\n\nall one word\nhemo (cf)\n\nall one word\nhempseed\nhenceforth\nhenceforward\nhepato (cf)\n\nall one word\n\nUNC ASSIFIED\n\nUNC ASSIFIE >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2294,
+    "total_tokens": 5621,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 334.14874267578125
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.14,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    196,
+    197,
+    198
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

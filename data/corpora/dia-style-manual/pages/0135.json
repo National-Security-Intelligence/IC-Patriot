@@ -1,0 +1,53 @@
+{
+  "pdf_page": 135,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column; header at top-left, centered block quotation with attribution, footer at bottom-left.",
+  "text": "UNCLASSIFIED\n\nWhat the semicolon's anxious supporters fret\nabout is the tendency of contemporary writers\nto use a dash instead of a semicolon and thus\nprecipitate the end of the world. The main reason\npeople use the dash is that they know you can't use\nit wrongly—which, for a punctuation mark, is an\nuncommon virtue.\n\n—Lynn Truss, Eats, Shoots & Leaves\n\n[ILLEGIBLE]",
+  "word_count": 63,
+  "review_required": true,
+  "review_flags": [
+    "illegible_text"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 61,
+      "token_recall": 1.0,
+      "token_precision": 0.9682539682539683,
+      "missing_tokens": {}
+    },
+    "tesseract": {
+      "word_count": 62,
+      "token_recall": 0.9838709677419355,
+      "token_precision": 0.9682539682539683,
+      "missing_tokens": {
+        "assifie": 1
+      }
+    }
+  },
+  "embedded_ocr": "What the semicolon,s anxious supporters fret\nabout is the tendency of contemporary writers\nto use a dash instead of a semicolon and thus\nprecipitate the end of the world. The main reason\npeople use the dash is that they know you can't use\nit wrongly-which, for a punctuation mark, is an\nuncommon virtue.\n\n                     -Lynn Truss, Eats, Shoots & Leaves",
+  "tesseract_ocr": "ASSIFIE\n\nWhat the semicolon’s anxious supporters fret\nabout is the tendency of contemporary writers\n\nto use a dash instead of a semicolon and thus\nprecipitate the end of the world. The main reason\npeople use the dash is that they know you can't use\nit wrongly—which, for a punctuation mark, is an\nuncommon virtue.\n\n—Lynn Truss, Eats, Shoots & Leaves",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 230,
+    "total_tokens": 3557,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 108.98509979248047
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 11.11,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    133,
+    134,
+    135
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

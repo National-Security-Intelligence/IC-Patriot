@@ -1,0 +1,80 @@
+{
+  "pdf_page": 34,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single main text column with a right-margin sidebar; header and footer; two-column abbreviation tables at bottom.",
+  "text": "UNC ASSIFI O\n\nAbbreviations\n\na 50-km road segment\na section of road that stretched 50 kilometers\na 500-NM range\na 3-cm-diameter pipe\n\nBecause of the risk of ambiguity, avoid single-letter abbreviations (g, h, m, L, t, V, W).\n\nChange: a segment of 300 m on Route A\nTo: a 300-meter segment on Route A\nOr: a Route A segment of 300 meters\n\nSome offices have preferred to use mt or MT for metric ton(s). These abbreviations, however, present problems.\n\n• As a prefix, m equates to “milli,” and t is the symbol for metric ton(s), making mt equate to “milli-metric ton(s),” which is somewhat nonsensical.\n• In addition, using mt or MT invites confusion with Mt, which equates to “megaton(s).”\n\nFor these reasons, we need to use the international symbol of t for metric ton(s), even though this abbreviation has only a single character. Of course, using the words metric ton or metric tons avoids the abbreviation issue.\n\nPercent and Other Symbols\nDo not abbreviate or use the symbol for percent except to save space in tables or graphics, where the symbol % may be used if required. However, even in these cases do not abbreviate unless the term will not fit. Similarly, do not use symbols such as ~ (about or roughly), < (less than), or > (greater than) unless the spelled-out term will not fit. In tables where symbols are appropriate, minimize clutter by putting symbols in column headings if possible, rather than in individual cells.\n\nMonths and Days\nDo not abbreviate the names of months and days except to save space in tables and graphics. However, even in these cases do not abbreviate unless the full terms will not fit.\n\nUse the following abbreviations if they are required:\n\nDays\tMonths\nSunday\tSun\tJanuary\tJan\nMonday\tMon\tFebruary\tFeb\nTuesday\tTue\tMarch\tMar\nWednesday\tWed\tApril\tApr\nThursday\tThu\tMay\tMay\nFriday\tFri\tJune\tJun\nSaturday\tSat\tJuly\tJul\n\t\tAugust\tAug\n\t\tSeptember\tSep\n\t\tOctober\tOct\n\t\tNovember\tNov\n\t\tDecember\tDec\n\n21\nUNC ASSIFI O",
+  "word_count": 342,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 340,
+      "token_recall": 0.9558823529411765,
+      "token_precision": 0.9502923976608187,
+      "missing_tokens": {
+        "so": 2,
+        "asslf": 1,
+        "i": 1,
+        "petmit": 1,
+        "tenn": 1,
+        "inter": 1,
+        "wim": 1,
+        "national": 1,
+        "oft": 1,
+        "flt": 1,
+        "char": 1,
+        "dutter": 1,
+        "acter": 1,
+        "assffl": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 342,
+      "token_recall": 0.9824561403508771,
+      "token_precision": 0.9824561403508771,
+      "missing_tokens": {
+        "3": 1,
+        "inter": 1,
+        "national": 1,
+        "char": 1,
+        "acter": 1,
+        "2": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSlf I  )\n\n\n\n\n   a SO-km road segment\n   a section of road that stretched SO kilometers\n   a 500-NM range\n   a 3-cm-diameter pipe\nBecause of the risk of ambiguity. avoid single-letter abbreviations (g. h, m, L,  t, V, W).\n    Change:   a segment of 300 m on Route A\n      To:        a 300-meter segment on Route A\n    Or:       a Route A segment of 300 meters\nSome offices have preferred to use mt or MT for metric ton(s). These abbreviations, however,\npresent problems.\n• As a prefix, m equates to \"milli,\" and t is         Percent and Other Symbols\n  the symbol for metric ton(s), making mt       Do not abbreviate or use the symbol for petmit\n  equate to \"milli-metric ton(s),\" which is          except to save space In tables or graphics. where\n  somewhat nonsensical.                           the symbol % may be used If required. However,\n• In addition, using mt or MT invites confusion       even In these cases do not abbreviate unless the\n                                                tenn will not fit. Similarly, do not use symbols  with Mt. which equates to \"megaton{s).\"\n                                                    such as - (about or roughly), < (less than), or>\nFor these reasons, we need to use the inter-     ~than) unless the spelled-out term wiM\nnational symbol oft for metric ton(s), even           not flt. In tables where symbols are appropriate,\nthough this abbreviation has only a single char-       minimize dutter by putting symbols in column\nacter. Of course, using the words metric ton or        headings If possible, rather than In individual cells.\nmetric tons avoids the abbreviation issue.\n\nMonths and Days\nDo not abbreviate the names of months and days except to save space in tables and graphics.\nHowever, even in these cases do not abbreviate unless the full terms will not fit.\nUse the following abbreviations if they are required:\n\n                   Days                Months\n                      Sunday      Sun               January         Jan\n                   Monday     Mon              February       Feb\n                     Tuesday      Tue              March       Mar\n                  Wednesday   Wed                 April       Apr\n                     Thursday     Thu             May        May\n                           Friday           Fri                 June          Jun\n                       Saturday       Sat                   July            Jul\n                                                    August       Aug\n                                                September      Sep\n                                                October      Oct\n                                            November     Nov\n                                         December    Dec\n\n\n\n\n\n                                             21                               UNC ASSffl   )",
+  "tesseract_ocr": "UNC ASSIFI 3\n\na 50-km road segment\na section of road that stretched 50 kilometers\na 500-NM range\n\na 3-cm-diameter pipe\n\nBecause of the risk of ambiguity, avoid single-letter abbreviations (g, h, m, L, t, V, W).\n\nChange: a segment of 300 m on Route A\nTo: a 300-meter segment on Route A\nOr: a Route A segment of 300 meters\n\nSome offices have preferred to use mt or MT for metric ton(s). These abbreviations, however,\n\npresent problems.\n\n* As a prefix, m equates to “milli,” and t is\nthe symbol for metric ton(s), making mt\nequate to “milli-metric ton(s),” which is\nsomewhat nonsensical.\n\n* In addition, using mt or MT invites confusion\nwith Mt, which equates to “megaton(s).”\n\nFor these reasons, we need to use the inter-\nnational symbol of t for metric ton(s), even\nthough this abbreviation has only a single char-\nacter, Of course, using the words metric ton or\nmetric tons avoids the abbreviation issue.\n\nMonths and Days\n\nPercent and Other Symbols\n\nDo not abbreviate or use the symbol for percent\nexcept to save space In tables or graphics, where\nthe symbol % may be used if required. However,\neven in these cases do not abbreviate unless the\nterm will not fit. Similarly, do not use symbols\nsuch as ~ (about or roughly), < (less than), or >\n(greater than) unless the spelled-out term will\nnot fit. in tables where symbols are appropriate,\nminimize clutter by putting symbols in column\n\nheadings if possible, rather than in individual cells.\n\nDo not abbreviate the names of months and days except to save space in tables and graphics.\nHowever, even in these cases do not abbreviate unless the full terms will not fit.\n\nUse the following abbreviations if they are required:\n\nDays Months\nSunday Sun January Jan\nMonday Mon February Feb\nTuesday Tue March Mar\n\nWednesday Wed April Apr\n\nThursday Thu May May\nFriday Fri June Jun\nSaturday Sat July Jul\n\nAugust Aug\n\nSeptember Sep\n\nOctober Oct\n\nNovember Nov\n\nDecember Dec\n\n2\n\nUNC ASSIFi >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1871,
+    "total_tokens": 5198,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 289.7138366699219
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 28.47,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    34,
+    35,
+    36
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNC ASSIFI O\n\nAbbreviations\n\na 50-km road segment\na section of road that stretched 50 kilometers\na 500-NM range\na 3-cm-diameter pipe\n\nBecause of the risk of ambiguity, avoid single-letter abbreviations (g, h, m, L, t, V, W).\n\nChange: a segment of 300 m on Route A\nTo: a 300-meter segment on Route A\nOr: a Route A segment of 300 meters\n\nSome offices have preferred to use mt or MT for metric ton(s). These abbreviations, however, present problems.\n\n• As a prefix, m equals to “milli,” and t is the symbol for metric ton(s), making mt equate to “milli-metric ton(s),” which is somewhat nonsensical.\n• In addition, using mt or MT invites confusion with Mt, which equates to “megaton(s).”\n\nFor these reasons, we need to use the international symbol of t for metric ton(s), even though this abbreviation has only a single character. Of course, using the words metric ton or metric tons avoids the abbreviation issue.\n\nPercent and Other Symbols\nDo not abbreviate or use the symbol for percent except to save space in tables or graphics, where the symbol % may be used if required. However, even in these cases do not abbreviate unless the term will not fit. Similarly, do not use symbols such as ~ (about or roughly), < (less than), or > (greater than) unless the spelled-out term will not fit. In tables where symbols are appropriate, minimize clutter by putting symbols in column headings if possible, rather than in individual cells.\n\nMonths and Days\nDo not abbreviate the names of months and days except to save space in tables and graphics. However, even in these cases do not abbreviate unless the full terms will not fit.\n\nUse the following abbreviations if they are required:\n\nDays\tMonths\nSunday\tSun\tJanuary\tJan\nMonday\tMon\tFebruary\tFeb\nTuesday\tTue\tMarch\tMar\nWednesday\tWed\tApril\tApr\nThursday\tThu\tMay\tMay\nFriday\tFri\tJune\tJun\nSaturday\tSat\tJuly\tJul\n\t\tAugust\tAug\n\t\tSeptember\tSep\n\t\tOctober\tOct\n\t\tNovember\tNov\n\t\tDecember\tDec\n\n21\nUNC ASSIFI O",
+  "visual_corrections": [
+    {
+      "before": "m equals to",
+      "after": "m equates to",
+      "basis": "Direct inspection of PDF page 34 at 129.6 DPI"
+    }
+  ],
+  "spot_checked": true
+}

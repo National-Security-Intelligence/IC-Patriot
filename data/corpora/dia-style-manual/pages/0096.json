@@ -1,0 +1,121 @@
+{
+  "pdf_page": 96,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with a right-side vertical sidebar tab labeled 'Numbers' and a light blue sidebar box titled 'Approximation' placed to the right of the first paragraph. Header at top right, footer at bottom center and bottom right.",
+  "text": "UNC ASSIFI D\n\nIndefinite and Nonliteral Numbers\nDo not apply the basic rules to indefinite or nonliteral numbers; instead, spell them out.\n    a tenfold increase\n    The project will cost tens of millions.\n    She addressed several thousand people.\n    She is famous for eleventh-hour decisions.\n    He is the number-two man in the regime.\nTerms such as nearly, about, around, and approx-\nimately do not by themselves reflect indefinite\nexpressions. Normally such terms indicate rounding, but a rounded number remains more definite\nthan an indefinite or nonliteral number.\n\nApproximation\nDo not use about, around, approximately, or\nany other word of approximation with exact\nnumbers—\"approximately 5,600\" but not\n\"approximately 5,613.\"\n\nMillions, Billions, and So Forth\nRound numbers greater than 999,999 unless an exact number is necessary. Spell out million, billion, and\nso forth and precede the word with a numeral rounded usually to no more than two decimal places.\n    The population is about 240 million.\n    More than 12.35 million Americans served in World War II.\n    The program calls for funding of $5.2 billion.\n\nRanges\nSee page 80 under \"Years\" for en-dashes with ranges of years. Take particular care in joining range\nnumerals (other than years and page references) so readers cannot be confused by the figures\nshown. En-dashes may be used (though not required) in ranges in the millions and multimillions—\nbut note particularly the placement within money figures in the second sample below.\n    The march covered 10–15 kilometers. [or \"10 to 15 kilometers\"]\n    The program will cost $12 million to $14 million. [or \"$12–14 million,\" but not\n        \"$12 to $14 million,\" which implies \"12 dollars to 14 million dollars\"]\n    Gas reserves are estimated at 10–15 billion cubic meters. [or \"10 to 15 billion cubic meters\"]\nDo not combine from and between with numbers joined by an en-dash (use to, through, or and\ninstead of the en-dash).\n    Estimates range from 10 to 30. [not \"from 10–30\"]\n    Bids fell between $10 million and $14 million. [not \"between $10–14 million\"]\nFor ranges in temperature, show the degree sign and the type of temperature scale only once if the\nparts of the range appear together, but repeat the sign and scale if other text separates the parts of\nthe range. Note in the following examples that a space should appear between the number for the\ntemperature and the indication of the temperature scale.\n    average in the high 20 °Celsius (80 °Fahrenheit)\n    drop to 8 to 12 °Celsius (upper 40 to lower 50 °Fahrenheit)\n    around 5 °C (low 40 °F)\n    exceed 30 °C (upper 80 to 90 °F)\n    rise to near 10 °C (upper 40 °F) in April and reach a high of 20 °C (80 °F) in June\nFor ranges of inclusive page numbers, show all numbers up to 100 (3–4; 4–12; 54–55). Thereafter,\nreduce the second number of a set to two digits (253–54; 601–09, 1901–02, 2614–15) unless the\nhundred or thousand changes (499–501; 2998–3002).\n\n83\nUNC ASSIFI D\n\nNumbers",
+  "word_count": 510,
+  "review_required": true,
+  "review_flags": [
+    "proofread_uncertainty",
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 512,
+      "token_recall": 0.939453125,
+      "token_precision": 0.9431372549019608,
+      "missing_tokens": {
+        "i": 4,
+        "0": 3,
+        "i0": 2,
+        "asslflf": 1,
+        "lndeflni": 1,
+        "nonuteral": 1,
+        "awxl": 1,
+        "man": 1,
+        "s": 1,
+        "opprc": 1,
+        "c": 1,
+        "minion": 1,
+        "ranees": 1,
+        "h": 1,
+        "ioto": 1,
+        "15kiometers": 1,
+        "1": 1,
+        "dolm1": 1,
+        "i5": 1,
+        "14mllllon1": 1,
+        "50": 1,
+        "i00": 1,
+        "j": 1,
+        "4": 1,
+        "assifif": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 502,
+      "token_recall": 0.9561752988047809,
+      "token_precision": 0.9411764705882353,
+      "missing_tokens": {
+        "a": 3,
+        "nontiteral": 1,
+        "nath": 1,
+        "he": 1,
+        "s": 1,
+        "id": 1,
+        "we": 1,
+        "pate": 1,
+        "itn": 1,
+        "ppt": 1,
+        "boomin": 1,
+        "me": 1,
+        "r": 1,
+        "miltions": 1,
+        "bition": 1,
+        "il": 1,
+        "2": 1,
+        "cuble": 1,
+        "assifie": 1,
+        "assifif": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSlflf  )\n\n\n\nlndeflni~ and NonUteral Numbers\nDo not apply the basic rules to indefinite or nonliteral numbers; Instead. spell them out.\n\n   a tenfold increase\n   The project will cost tens of millions.                                             Approximation\n   She addressed several thousand people.\n                                   Do not use about. awxl, approximately. or\n   She is famous for eleventh-hour decisions.                                                any other word of approximation with exact\n   He is the number-two man in the regime.       numbers-\"approximately S,600\" but not\n                                                     \"approximately 5,613.\"Terms such as nearly. about, around, and opprc»c-\nimately do not by themselves reflect indefinite\nexpressions. Normally such terms indicate rounding. but a rounded number remains more definite\nthan an indefinite or nonliteral number.\n\nMillions, Billions, and So Forth\nRound numbers greater than 999,999 unless an exact number Is necessary. Spell out minion. billion, and\nso forth and precede the word with a numeral rounded usually to no more than two decimal places.\n   The population is about 240 million.\n   More than 12.35 million Americans served in World War II.\n   The program calls for funding of $5.2 billion.\n\nRanees\nSee page 80 under \"Years\" for en-dashes with ranges of years. Take particular care in joining range\nnumerals (other than years and page references) so readers cannot be confused by the figures\nshown. En-dashes may be used (though not required) in ranges in the millions and multimillions-\nbut note particularly the placement within money figures in the second sample below.\n   The man::h covered 10-15 kilometers. [or\"IOto 15kiometers'1\n   The program will cost $ 12 million to $14 million. [or\"$12-14 million.\" but not\n        \"$12 to $14 million,\" which implies \" 12 dollars to 14 million dolM1\n   Gas reserves are estimated at I0-15 billion cubic meters. [or\" I0 to I5 billion cubic meters']\nDo not combine from and between with numbers joined by an en-dash (use to, through, or and\ninstead of the en-dash).\n    Estimates range from I 0 to 30. [not \"from I 0-30\")\n    Bids fell between $10 million and $14 million. (not \"between$10-14mllllon1\n\nFor ranges in temperature, show the degree sign and the type of temperature scale only once if the\nparts of the range appear together, but repeat the sign and scale if other text separates the parts of\nthe range. Note in the following examples that a space should appear between the number for the\ntemperature and the indication of the temperature scale.\n\n    average in the high 20 \"Celsius (80 \"Fahrenheit)\n   drop to 8 to 12 \"Celsius (upper 40 to lower 50 °Fahrenheit)\n   around 5 °C (low 40 °F)\n   exceed 30 °C (upper 80 to 90 °F)\n    rise to near I 0 •c (upper 40 \"F) in April and reach a high of 20 °C (80 \"F) in June\nFor ranges of inclusive page numbers, show all numbers up to I00 (J-4; 4-12; 5'4- 55). Thereafter,\nreduce the second number of a set to two digits (253- 54; 601-09, 1901-02, 2614-15) unless the\nhundred or thousand changes (499- 50 I; 2998-3002).\n\n\n\n\n                                       83                              UNC ASSIFIF  )",
+  "tesseract_ocr": "Indefinite and Nonliteral Numbers\nDo not apply the basic rules to indefinite or nontiteral numbers; instead, spell them out.\n\na tenfold increase\n\nThe project will cost tens of millions. A nath\n\nhe addressed s id .\n— ‘ we pate a itn ppt a boomin Me\nr any other word of approximation with exact\n\nHe is the number-two man in the regime. numbers—“approximately 5,600” but not\nTerms such as nearly, about, around, and approx- “approximately 5,613.”\nimately do not by themselves reflect indefinite\nexpressions. Normally such terms indicate rounding, but a rounded number remains more definite\nthan an indefinite or nonliteral number.\n\nMiltions, Billions, and So Forth\n\nRound numbers greater than 999,999 unless an exact number is necessary. Spell out million, bition, and\nso forth and precede the word with a numeral rounded usually to no more than two decimal places.\n\nThe population is about 240 million.\nMore than 12.35 million Americans served in World War Il.\nThe program calls for funding of $5.2 billion.\n\nRanges\n\nSee page 80 under “Years” for en-dashes with ranges of years. Take particular care in joining range\nnumerals (other than years and page references) so readers cannot be confused by the figures\nshown. En-dashes may be used (though not required) in ranges in the millions and multimillions—\nbut note particularly the placement within money figures in the second sample below.\n\nThe march covered 10-15 kilometers. [or “10 to 15 kilometers”)\nThe program will cost $12 million to $14 million. [or “$12-14 million,” but not\n\"$12 to $14 million,” which implies “12 dollars to 14 million dollars”)\nGas reserves are estimated at 10-15 billion cubic meters. [or “10 to 15 billion cuble meters”)\n\nDo not combine from and between with numbers joined by an en-dash (use to, through, or and\ninstead of the en-dash).\n\nEstimates range from 10 to 30. [not “from 10-30\"]\nBids fell between $10 million and $14 million. [not \"between $10-14 million”)\n\nFor ranges in temperature, show the degree sign and the type of temperature scale only once if the\nparts of the range appear together, but repeat the sign and scale if other text separates the parts of\nthe range. Note in the following examples that a space should appear between the number for the\ntemperature and the indication of the temperature scale.\n\naverage in the high 20 °Celsius (80 °Fahrenheit)\n\ndrop to 8 to |2 °Celsius (upper 40 to lower 50 °Fahrenheit)\n\naround 5 °C (low 40 °F)\n\nexceed 30 °C (upper 80 to 90 °F)\n\nrise to near 10 °C (upper 40 °F) in April and reach a high of 20 °C (80 °F) in June\n\nFor ranges of inclusive page numbers, show all numbers up to 100 (3-4; 4-12; 54-55). Thereafter,\nreduce the second number of a set to two digits (253-54; 601-09, 1901-02, 2614-15) unless the\nhundred or thousand changes (499-501; 2998-3002).\n\n83\n\nUNC ASSIFIE >\n\nUNC ASSIFIF >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2066,
+    "total_tokens": 5393,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 309.2760314941406
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 27.21,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    94,
+    95,
+    96
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "assifif": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [
+      "Header/footer classification marking is partially illegible; not reconstructed."
+    ],
+    "usage": {
+      "prompt_tokens": 7470,
+      "completion_tokens": 99,
+      "total_tokens": 7569,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 209.39564514160156
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

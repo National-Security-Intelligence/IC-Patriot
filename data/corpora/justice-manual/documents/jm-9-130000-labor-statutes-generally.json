@@ -1,0 +1,90 @@
+{
+  "id": "jm-9-130000-labor-statutes-generally",
+  "title": "9-130.000 - Labor Statutes Generally",
+  "source_url": "https://www.justice.gov/jm/jm-9-130000-labor-statutes-generally",
+  "retrieved_at_utc": "2026-11-10T00:54:22.937377+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "eb182af404fdef1ca4706a66210d3d1950d7dd7a74c55fc8c4925a80332f085d",
+  "raw_file": "raw/jm-9-130000-labor-statutes-generally.html",
+  "http_last_modified": "Mon, 09 Nov 2026 01:54:20 GMT",
+  "sections": [
+    {
+      "heading": "9-130.000 - Labor Statutes Generally",
+      "section_id": "9-130.000",
+      "source_url": "https://www.justice.gov/jm/jm-9-130000-labor-statutes-generally",
+      "blocks": [
+        "9-130.200\tSupervisory Jurisdiction\n9-130.300\tConsultation Requirements Contained in JM 9-131.000 to 9-139.000\n"
+      ],
+      "parent_section_heading": "9-130.000 - Labor Statutes Generally",
+      "source_update_notes": []
+    },
+    {
+      "heading": "9-130.200 - Supervisory Jurisdiction",
+      "section_id": "9-130.200",
+      "source_url": "https://www.justice.gov/jm/jm-9-130000-labor-statutes-generally",
+      "blocks": [
+        "Questions concerning the labor statutes included in Chapters 130-139 should be referred to the Labor-Management Unit of the Violent Crime and Racketeering Section of the Criminal Division with the following exceptions:",
+        "1. Public Integrity Section, Criminal Division, supervises violations of 18 U.S.C. § 1951 involving extortion under color of official right or extortion by a public official through misuse of his/her office;\n2. Counterterrorism Section of the National Security Division, supervises violations of the following statutes when the violations do not involve labor-management disputes or organized crime: 18 U.S.C. § 33—Destruction of Motor Vehicles. See JM 9-63.241 ; 49 U.S.C. § 80501—Damage to Property Being Transported In Interstate Commerce (formerly 15 §§ 1281 and 1282 transferred to Title 49 effective July 5, 1994).",
+        "[updated May 2012] [cited in JM 9-63.010 ; JM 9-63.241 ]"
+      ],
+      "parent_section_heading": "9-130.200 - Supervisory Jurisdiction",
+      "source_update_notes": [
+        "[updated May 2012]"
+      ]
+    },
+    {
+      "heading": "9-130.300 - Consultation Requirements Contained in JM 9-131.000 to 9-139.000",
+      "section_id": "9-130.300",
+      "source_url": "https://www.justice.gov/jm/jm-9-130000-labor-statutes-generally",
+      "blocks": [
+        "Consultation with the Criminal Division through the Violent Crime and Racketeering Section's Labor-Management Unit is required prior to initiating criminal prosecution in the following matters:",
+        "1. 18 U.S.C. § 1951—Extortion arising out of labor disputes. See JM 9-131.030 .\n2. 29 U.S.C. § 504—Prohibited Service with Labor Unions and Employer Associations. See JM 9-138.030 .\n3. 29 U.S.C. § 1111—Prohibited Service with Employee Benefit Plans. See JM 9-138.030 .\n4. 45 U.S.C. § 152, Tenth and Sec. 180—Labor-Management Disputes in the Railway and Airline Industries. See JM 9-139.103 .",
+        "[updated May 2011]"
+      ],
+      "parent_section_heading": "9-130.300 - Consultation Requirements Contained in JM 9-131.000 to 9-139.000",
+      "source_update_notes": [
+        "[updated May 2011]"
+      ]
+    }
+  ],
+  "outgoing_references": [
+    {
+      "text": "9-130.200",
+      "url": "https://www.justice.gov/jm/jm-9-130000-labor-statutes-generally#9-130.200"
+    },
+    {
+      "text": "9-130.300",
+      "url": "https://www.justice.gov/jm/jm-9-130000-labor-statutes-generally#9-130.300"
+    },
+    {
+      "text": "JM 9-63.241",
+      "url": "https://www.justice.gov/jm/jm-9-63000-protection-public-order#9-63.241#9-63.241"
+    },
+    {
+      "text": "JM 9-63.010",
+      "url": "https://www.justice.gov/jm/jm-9-63000-protection-public-order#9-63.010#9-63.010"
+    },
+    {
+      "text": "JM 9-63.241",
+      "url": "https://www.justice.gov/jm/jm-9-63000-protection-public-order#9-63.241#9-63.241"
+    },
+    {
+      "text": "JM 9-131.030",
+      "url": "https://www.justice.gov/jm/jm-9-131000-hobbs-act-18-usc-1951#9-131.030#9-131.030"
+    },
+    {
+      "text": "JM 9-138.030",
+      "url": "https://www.justice.gov/jm/jm-9-138000-prohibition-against-certain-persons-holding-office-and-employment#9-138.030#9-138.030"
+    },
+    {
+      "text": "JM 9-138.030",
+      "url": "https://www.justice.gov/jm/jm-9-138000-prohibition-against-certain-persons-holding-office-and-employment#9-138.030#9-138.030"
+    },
+    {
+      "text": "JM 9-139.103",
+      "url": "https://www.justice.gov/jm/jm-9-139000-miscellaneous-labor-statutes#9-139.103#9-139.103"
+    }
+  ],
+  "text": "9-130.000 - Labor Statutes Generally\n\n9-130.200\tSupervisory Jurisdiction\n9-130.300\tConsultation Requirements Contained in JM 9-131.000 to 9-139.000\n\n\n9-130.200 - Supervisory Jurisdiction\n\nQuestions concerning the labor statutes included in Chapters 130-139 should be referred to the Labor-Management Unit of the Violent Crime and Racketeering Section of the Criminal Division with the following exceptions:\n\n1. Public Integrity Section, Criminal Division, supervises violations of 18 U.S.C. § 1951 involving extortion under color of official right or extortion by a public official through misuse of his/her office;\n2. Counterterrorism Section of the National Security Division, supervises violations of the following statutes when the violations do not involve labor-management disputes or organized crime: 18 U.S.C. § 33—Destruction of Motor Vehicles. See JM 9-63.241 ; 49 U.S.C. § 80501—Damage to Property Being Transported In Interstate Commerce (formerly 15 §§ 1281 and 1282 transferred to Title 49 effective July 5, 1994).\n\n[updated May 2012] [cited in JM 9-63.010 ; JM 9-63.241 ]\n\n9-130.300 - Consultation Requirements Contained in JM 9-131.000 to 9-139.000\n\nConsultation with the Criminal Division through the Violent Crime and Racketeering Section's Labor-Management Unit is required prior to initiating criminal prosecution in the following matters:\n\n1. 18 U.S.C. § 1951—Extortion arising out of labor disputes. See JM 9-131.030 .\n2. 29 U.S.C. § 504—Prohibited Service with Labor Unions and Employer Associations. See JM 9-138.030 .\n3. 29 U.S.C. § 1111—Prohibited Service with Employee Benefit Plans. See JM 9-138.030 .\n4. 45 U.S.C. § 152, Tenth and Sec. 180—Labor-Management Disputes in the Railway and Airline Industries. See JM 9-139.103 .\n\n[updated May 2011]"
+}

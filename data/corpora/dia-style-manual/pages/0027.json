@@ -1,0 +1,73 @@
+{
+  "pdf_page": 27,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "1. Top-left header: \"UNCLASSIFIED\"\n2. Chapter heading: \"CHAPTER 2\"\n3. Main body paragraph beginning \"Furthermore, even though an abbreviation...\"\n4. Indented example lines: \"Not:\" / \"But:\"\n5. Main body paragraph beginning \"When the abbreviation is used instead as a modifier...\"\n6. Indented example line: \"The CCP members decided...\"\n7. Main body paragraph beginning \"Because of what they stand for...\"\n8. Section heading: \"Possessives and Abbreviations\"\n9. Main body paragraph beginning \"As with the terms they represent...\"\n10. Indented example lines: \"Singular possessive:\" / \"Plural possessive:\"\n11. Main body paragraph beginning \"Generally the adjective form...\"\n12. Indented example line: \"Adjective form:\"\n13. Main body paragraph beginning \"When you introduce an abbreviation...\"\n14. Indented example lines: \"Avoid:\" / \"Use:\" / \"Or:\"\n15. Section heading: \"Prefixes and Suffixes With Abbreviations\"\n16. Main body paragraph beginning \"You can join a prefix or suffix...\"\n17. Two-column example block: left \"anti-NATO stance\" / \"pro-UN position\"; right \"CFE-mandated reductions\" / \"START-related reforms\"\n18. Main body paragraph beginning \"However, the participial and negative forms...\"\n19. Indented example lines: \"a MIRVed ICBM\" / \"an unMIRVed version of the ICBM\" / \"deploying nonMIRVed missiles\"\n20. Bottom-left footer: \"UNCLASSIFIED\"\n21. Bottom-center page number: \"14\"",
+  "text": "UNCLASSIFIED\nCHAPTER 2\n\nFurthermore, even though an abbreviation may stand for an entity that we know to consist of many peo-\nple, references to the abbreviation cannot be the pronouns they or their. This problem occurs frequently in\nintelligence writing in discussion of a political party or organization (which obviously is a group of people):\nNot: The CCP decided to implement their decisions after.…\nBut: The CCP decided to implement its decisions after.…\n\nWhen the abbreviation is used instead as a modifier for a plural noun—for example, in CCP mem-\nbers—the abbreviation no longer determines the number, so a plural pronoun reference is appropri-\nate to refer to the plural noun:\nThe CCP members decided to implement their decisions after.…\n\nBecause of what they stand for, a few abbreviations are only plural. When it stands for \"tactics,\ntechniques, and procedures,\" TTP is one of these. Because TTP in this sense is plural, we cannot write\n\"A new TTP proved successful.\" Instead, we would need to write \"A new tactic [or technique, or proce-\ndure] proved successful.\"\n\nPossessives and Abbreviations\n\nAs with the terms they represent, most abbreviations can be used in the possessive form.\nIf the abbreviation is being used as a singular possessive, add an apostrophe and a lowercase s.\nIf the application requires a plural possessive, add the apostrophe after the lowercase s that forms\nthe plural of the abbreviation.\nSingular possessive: The MRD's leaders.…\nPlural possessive: The MRDs' leaders.…\n\nGenerally the adjective form of the abbreviation is preferable; it can be substituted for both the\nsingular and plural possessive forms:\nAdjective form: The MRD leaders.…\n\nWhen you introduce an abbreviation, avoid establishing it in its possessive form. Usually you can\navoid that situation by using the abbreviation as an adjective, or you can put the abbreviation in a\nprepositional phrase. However, if you do establish an abbreviation when the words for it are in the\npossessive form, the abbreviation also needs to appear in the possessive form.\nAvoid: The Royal Air Force's (RAF's) aircraft.…\nUse: The Royal Air Force (RAF) aircraft.…\nOr: The aircraft of the Royal Air Force (RAF).…\n\nPrefixes and Suffixes With Abbreviations\n\nYou can join a prefix or suffix to an abbreviation with a hyphen. Do not capitalize the prefix or suffix\nunless it indicates a proper noun form.\nanti-NATO stance CFE-mandated reductions\npro-UN position START-related reforms\n\nHowever, the participial and negative forms of MIRV are formed without hyphens:\na MIRVed ICBM\nan unMIRVed version of the ICBM\ndeploying nonMIRVed missiles\n\nUNCLASSIFIED\n14",
+  "word_count": 428,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 433,
+      "token_recall": 0.9607390300230947,
+      "token_precision": 0.9719626168224299,
+      "missing_tokens": {
+        "ass": 2,
+        "ii": 2,
+        "itp": 2,
+        "d": 1,
+        "c": 1,
+        "i": 1,
+        "be": 1,
+        "hut": 1,
+        "nouo": 1,
+        "tip": 1,
+        "ortechnique": 1,
+        "du": 1,
+        "mjrv": 1,
+        "nci": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 431,
+      "token_recall": 0.9837587006960556,
+      "token_precision": 0.9906542056074766,
+      "missing_tokens": {
+        "je": 1,
+        "class": 1,
+        "il": 1,
+        "9": 1,
+        "nciass": 1,
+        "flt": 1,
+        "ttpis": 1
+      }
+    }
+  },
+  "embedded_ocr": "d~ C I ASS    II   )\n\n      CHAPTER 2\n\n\n                 Furthermore, even though an abbreviation may stand for an entity that we know to consist of many peo-\n                      ple, references to the abbreviation cannot be the pronouns they or their. This problem occurs frequently in\n                     intelligence writing in discussion of a political party or organization (which obviously is a group of people):\n                       Not:      The CCP decided to implement their decisions after.. ..\n                        Hut:      The CCP decided to implement its decisions after.. ..\n\n           When the abbreviation is used instead as a modifier for a plural nouo-for example, in CCP mem-\n            be~the abbreviation no longer determines the number, so a plural pronoun reference is appropri-\n                 ate to refer to the plural noun:\n\n                 The CCP members decided to implement their decisions after....\n\n               Because of what they stand for, a few abbreviations are only plural. When it stands for \"tactics,\n                  techniques, and procedures,\" ITP is one of these. Because ITP in this sense is plural, we cannot write\n              \"A new TIP proved successful.\" Instead, we would need to write \"A new tactic [ortechnique, or proce-\n                du~] proved successful.\"\n\n                 Possessives and Abbreviations\n\n             As with the terms they represent. most abbreviations can be used in the possessive form.\n                         If the abbreviation is being used as a singular possessive. add an apostrophe and a lowercase s.\n                        If the application requires a plural possessive, add the apostrophe after the lowercase s that forms\n                 the plural of the abbreviation.\n                      Singular possessive:  The MRD's leaders .. ..\n                        Plural possessive:   The MRDs' leaders ... .\n\n                 Generally the adjective form of the abbreviation is preferable; it can be substituted for both the\n                   singular and plural possessive forms:\n                       Adjective form:     The MRD leaders ....\n\n            When you introduce an abbreviation. avoid establishing it in its possessive form. Usually you can\n                 avoid that situation by using the abbreviation as an adjective, or you can put the abbreviation in a\n                  prepositional phrase. However. if you do establish an abbreviation when the words for it are in the\n                 possessive form, the abbreviation also needs to appear in the possessive form.\n\n                       Avoid:    The Royal Air Force's (RAF's) aircraft ....\n                         Use:      The Royal Air Force (RAF) aircraft ....\n                      Or:      The aircraft of the Royal Air Force (RAF) ....\n                 Prefixes and Suffixes With Abbreviations\n              You can join a prefix or suffix to an abbreviation with a hyphen. Do not capitalize the prefix or suffix\n                  unless it indicates a proper noun form.\n                  anti-NATO stance                       CFE-mandated reductions\n                 pro-UN position                           START-related reforms\n               However, the participial and negative forms of MJRV are formed without hyphens:\n\n                  a MIRVed ICBM\n                    an unMIRVed version of the ICBM\n                     deploying nonMIRVed missiles\n\n\n\n\n\n  NCI ASS •II  )                                              14",
+  "tesseract_ocr": "JE CLASS il 9\n\nCHAPTER 2\n\nNCIASS Flt >\n\nFurthermore, even though an abbreviation may stand for an entity that we know to consist of many peo-\nple, references to the abbreviation cannot be the pronouns they or their. This problem occurs frequently in\nintelligence writing in discussion of a political party or organization (which obviously is a group of people):\nNot: The CCP decided to implement their decisions after...\nBut: The CCP decided to implement its decisions after...\n\nWhen the abbreviation is used instead as a modifier for a plural noun—for example, in CCP mem\nbers—the abbreviation no longer determines the number, so a plural pronoun reference is appropri-\nate to refer to the plural noun:\n\nThe CCP members decided to implement their decisions after...\n\nBecause of what they stand for, a few abbreviations are only plural. When it stands for “tactics,\ntechniques, and procedures,” TTPis one of these. Because TTP in this sense is plural, we cannot write\n“A new TTP proved successful.” Instead, we would need to write “A new tactic [or technique, or proce-\ndure] proved successful.”\n\nPossessives and Abbreviations\n\nAs with the terms they represent, most abbreviations can be used in the possessive form.\nIf the abbreviation is being used as a singular possessive, add an apostrophe and a lowercase s.\nIf the application requires a plural possessive, add the apostrophe after the lowercase s that forms\nthe plural of the abbreviation.\nSingular possessive: The MRD's leaders....\nPlural possessive: | The MRDs' leaders....\n\nGenerally the adjective form of the abbreviation is preferable; it can be substituted for both the\nsingular and plural possessive forms:\n\nAdjective form: The MRD leaders....\n\nWhen you introduce an abbreviation, avoid establishing it in its possessive form. Usually you can\navoid that situation by using the abbreviation as an adjective, or you can put the abbreviation in a\nprepositional phrase. However, if you do establish an abbreviation when the words for it are in the\npossessive form, the abbreviation also needs to appear in the possessive form.\n\nAvoid: The Royal Air Force's (RAF's) aircraft...\nUse: The Royal Air Force (RAF) aircraft...\nOr: The aircraft of the Royal Air Force (RAF)...\n\nPrefixes and Suffixes With Abbreviations\n\nYou can join a prefix or suffix to an abbreviation with a hyphen. Do not capitalize the prefix or suffix\nunless it indicates a proper noun form.\n\nanti-NATO stance CFE-mandated reductions\npro-UN position START-related reforms\n\nHowever, the participial and negative forms of MIRV are formed without hyphens:\n\na MIRVed ICBM\nan unMIRVed version of the ICBM\ndeploying nonMIRVed missiles\n\n14",
+  "layout_usage": {
+    "prompt_tokens": 1103,
+    "completion_tokens": 343,
+    "total_tokens": 1446,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "neurons": 67.5
+  },
+  "transcription_usage": {
+    "prompt_tokens": 1589,
+    "completion_tokens": 579,
+    "total_tokens": 2168,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 99.65782165527344
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 15.8,
+  "ocr_consensus_missing_tokens": {}
+}

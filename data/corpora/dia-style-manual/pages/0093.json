@@ -1,0 +1,76 @@
+{
+  "pdf_page": 93,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with a sidebar on the right side of the upper half. Header at top left, footer at bottom left and page number at bottom center.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 4\n\nTime\nUse numerals for units of time: seconds, minutes, hours, days, weeks, months, and years. However, if the expression of time is nonliteral or indefinite, use words instead.\n\nThe work usually requires 2 hours of labor.\nShe worked for the company for 7 months and 2 days.\nbut lasted more than four decades in a day or two finish by the eleventh hour\n\nFrom, Between, and Dashes\nDo not combine from or between with years joined by an en-dash (use to, through, or and instead of the en-dash).\nHe visited the embassy twice between 2008 and 2009. [not “between 2008–09”]\nHe visited the embassy twice from 2008 to 2009. [not “from 2008–09”]\n\nYears\nExcept in indefinite or nonliteral expressions, use numerals for years.\n\nPilot candidates study general sciences for 1 year, followed by 2 years of flight training.\nbut Data for any one year will show that the plan was ineffective.\n\nAlso use numerals for fiscal years.\n\nfiscal year 2010\nFY 2010\n\nFY 2010–12\nfrom FY 2010 to 2011\n\nFor numerals designating a continuous period of 2 or more years, use an en-dash to mean “to and including” or “through.” Never use an en-dash to join separate years not representing a continuous period; to indicate 2 years without indicating a continuous period, use and instead.\n\nHe worked at the embassy during 2004–06.\nHe worked at the embassy during 2006 and 2007.\nThe first two submarines were launched in 1990 and 1991. [not “1990–91”]\n\nUse a slash (or virgule) to show a period occurring partially in one year and partially in another.\n\nproduction in FY 2010/11\nHe flew three illegal flights in 2008/09.\n\nNotice that the numerals and slash are run together without spaces around the slash.\n\nDecades/Centuries\nFor decades, use the numerals of the initial year followed by an s (1980s). You can show centuries the same way (1800s), but ordinal numbers are more common (19th century).\n\nThis estimate covers the mid-to-late 1980s.\n\nHowever, if you are discussing decades or centuries in a general or nonliteral sense, use words instead of numerals.\n\nduring three decades\nfrom one century to the next\n\nUNCLASSIFIED\n80",
+  "word_count": 370,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 382,
+      "token_recall": 0.9319371727748691,
+      "token_precision": 0.9621621621621622,
+      "missing_tokens": {
+        "i": 4,
+        "uncl": 2,
+        "e": 2,
+        "091": 2,
+        "20": 2,
+        "ass": 1,
+        "if": 1,
+        "pression": 1,
+        "lash": 1,
+        "thtough": 1,
+        "f": 1,
+        "n": 1,
+        "m": 1,
+        "cept": 1,
+        "0": 1,
+        "io": 1,
+        "decodes": 1,
+        "assifie": 1,
+        "d": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 370,
+      "token_recall": 0.9837837837837838,
+      "token_precision": 0.9837837837837838,
+      "missing_tokens": {
+        "uncliass": 1,
+        "if": 1,
+        "9": 1,
+        "t": 1,
+        "seats": 1,
+        "noe": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCL ASS!  If  )\n\n      CHAPTER 4\n\n\n              Time\n             Use numerals for units of time: seconds,\n                 minutes, hours, days, weeks, months, and                                                            From, Between, and Dashes\n                  years. However, if the e)(pression of time is                                               Do not combine from or between with years\n                   nonliteral or indefinite, use words instead.                                                                           joined by an en-<lash (use to, thtough, or and\n                 The work usually requires 2 hours of labor.         instead of the en-dash).\n                   She worked for the company for 7 months      He visited the embassy twice between 2008\n                      and 2 days.                                 and 2009. (not \"between 2008-091\n                      but  lasted more than four decades           He visited the embassy twice from 2008 to\n                              in a day or two                                2009. [not \"f'n:>m 2008-091\n                                finish by the eleventh hour\n\n                Years\n                   E)(cept in indefinite or nonliteral expressions, use numerals for years.\n\n                        Pilot candidates study general sciences for I year, followed by 2 years of flight training.\n                     but Data for any one year will show that the plan was ineffective.\n\n                Also use numerals for fiscal years.\n\n                             fiscal year 20 I 0                        FY 2010-12\n                 FY 2010                                from FY 2010 to 2011\n\n               For numerals designating a continuous period of 2 or more years, use an en-dash to mean \"to and\n                  including\" or \"through.\" Never use an en-dash to join separate years not representing a continuous\n                  period; to indicate 2 years without indicating a continuous period, use and instead.\n               He worked at the embassy during 2004-06.\n               He worked at the embassy during 2006 and 2007.\n                 The first two submarines were launched in 1990 and 1991. [not\" 1990--91 \"]\n\n             Use a slash (or virgule) to show a period occurring partially in one year and partially in another.\n\n                    production in FY 20 IO/ I I\n               He flew three illegal flights In 2008/09.\n\n                Notice that the numerals and slash are run together without spaces around the slash.\n\n               Decodes/Centuries\n               For decades, use the numerals of the initial year followed by an s ( 1980s). You can show centuries\n                the same way (1800s), but ordinal numbers are more common (19th century).\n                     This estimate covers the mid-to-late 1980s.\n\n               However. if you are discussing decades or centuries in a general or nonliteral sense. use words\n                  instead of numerals.\n\n                     during three decades                     from one century to the next\n\n\n\n\n\nUNCl ASSIFIE D                                       80",
+  "tesseract_ocr": "UNCLIASS! IF 9\n\nCHAPTER 4\n\nUNCLASSIFIED\n\nTime\nUse numerals for units of time: seconds,\n\nminutes, hours, days, weeks, months, and From, Between, and Dashes\nyears. However, if the expression of time is Do not combine from or t seats\n\nnonliteral or indefinite, use words instead. joined by an en-dash (use to, through, or and\nThe work usually requires 2 hours of labor. instead of the en-dash).\nShe worked for the company for 7 months He visited the embassy twice between 2008\nand 2 days. and 2009. [not “between 2008-09\")\nbut lasted more than four decades He visited the embassy twice from 2008 to\nin a day or two 2009. [noe “from 2008-09\")\nfinish by the eleventh hour\nYears\n\nExcept in indefinite or nonliteral expressions, use numerals for years.\n\nPilot candidates study general sciences for | year, followed by 2 years of flight training.\nbut Data for any one year will show that the plan was ineffective.\n\nAlso use numerals for fiscal years.\n\nfiscal year 2010 FY 2010-12\nFY 2010 from FY 2010 to 2011\n\nFor numerals designating a continuous period of 2 or more years, use an en-dash to mean “to and\nincluding” or “through.” Never use an en-dash to join separate years not representing a continuous\nperiod; to indicate 2 years without indicating a continuous period, use and instead.\n\nHe worked at the embassy during 2004-06.\nHe worked at the embassy during 2006 and 2007.\nThe first two submarines were launched in 1990 and 1991. [not “1990-91\")\n\nUse a slash (or virgule) to show a period occurring partially in one year and partially in another.\n\nproduction in FY 2010/11\nHe flew three illegal flights in 2008/09.\n\nNotice that the numerals and slash are run together without spaces around the slash.\n\nDecades/Centuries\nFor decades, use the numerals of the initial year followed by an s (1980s). You can show centuries\nthe same way (1800s), but ordinal numbers are more common (19th century).\n\nThis estimate covers the mid-to-late 1980s.\n\nHowever, if you are discussing decades or centuries in a general or nonliteral sense, use words\ninstead of numerals.\n\nduring three decades from one century to the next\n\n80",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2196,
+    "total_tokens": 5523,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 325.16839599609375
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 19.05,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    91,
+    92,
+    93
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

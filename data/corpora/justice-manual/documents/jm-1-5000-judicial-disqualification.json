@@ -1,0 +1,32 @@
+{
+  "id": "jm-1-5000-judicial-disqualification",
+  "title": "1-5.000 - Judicial Disqualification",
+  "source_url": "https://www.justice.gov/jm/jm-1-5000-judicial-disqualification",
+  "retrieved_at_utc": "2026-11-10T00:54:02.909246+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "eda30c23271e148a2f5be12aa2b9902804cd7ca753a3fc3f711d7e8f03c013ce",
+  "raw_file": "raw/jm-1-5000-judicial-disqualification.html",
+  "http_last_modified": "Sun, 08 Nov 2026 02:33:02 GMT",
+  "sections": [
+    {
+      "heading": "1-5.000 - Judicial Disqualification",
+      "section_id": "1-5.000",
+      "source_url": "https://www.justice.gov/jm/jm-1-5000-judicial-disqualification",
+      "blocks": [
+        "28 U.S.C. Sec. 455 deals with the disqualification of district court judges and it states in part:",
+        "Any justice, judge, or magistrate, of the United States shall disqualify himself/herself in any proceeding in which his/her impartiality might reasonably be questioned.",
+        "See also 28 U.S.C. Sec. 144; Code of Judicial Conduct, Canon 3.C(1)(a).",
+        "28 C.F.R. Sec. 50.19 establishes procedures to be followed by all government attorneys prior to filing a motion to recuse or disqualify a judge. The regulations require the written approval of the Assistant Attorney General of the appropriate division prior to filing or supporting a motion to recuse or disqualify the judge, justice or magistrate. In cases handled by a United States Attorney's Office, the views and recommendations of the client agency should be submitted with the request for approval.",
+        "Approval or denial of such requests will be in writing. Oral authorization will be given, and should only be sought, if the litigation does not allow sufficient time to seek prior written approval. In such cases the attorney in charge of the case is required subsequently to prepare and submit to the Assistant Attorney General a written record fully reflecting that authorization.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "1-5.000 - Judicial Disqualification",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    }
+  ],
+  "outgoing_references": [],
+  "text": "1-5.000 - Judicial Disqualification\n\n28 U.S.C. Sec. 455 deals with the disqualification of district court judges and it states in part:\n\nAny justice, judge, or magistrate, of the United States shall disqualify himself/herself in any proceeding in which his/her impartiality might reasonably be questioned.\n\nSee also 28 U.S.C. Sec. 144; Code of Judicial Conduct, Canon 3.C(1)(a).\n\n28 C.F.R. Sec. 50.19 establishes procedures to be followed by all government attorneys prior to filing a motion to recuse or disqualify a judge. The regulations require the written approval of the Assistant Attorney General of the appropriate division prior to filing or supporting a motion to recuse or disqualify the judge, justice or magistrate. In cases handled by a United States Attorney's Office, the views and recommendations of the client agency should be submitted with the request for approval.\n\nApproval or denial of such requests will be in writing. Oral authorization will be given, and should only be sought, if the litigation does not allow sufficient time to seek prior written approval. In such cases the attorney in charge of the case is required subsequently to prepare and submit to the Assistant Attorney General a written record fully reflecting that authorization.\n\n[updated April 2018]"
+}

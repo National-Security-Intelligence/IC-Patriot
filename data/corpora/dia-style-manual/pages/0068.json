@@ -1,0 +1,84 @@
+{
+  "pdf_page": 68,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation list with W, X, Y, Z section headings; right margin vertical tab labeled Abbreviations; page header/footer.",
+  "text": "UNCLASSIFIED\n\nW\nW prefix for\nship designators\t[Adding an initial W to an abbreviation for a naval ship or craft indicates a coast guard ship or craft;\nthus, a WLCU is an LCU (utility\nlanding craft) assigned to a coast\nguard or coast-guard-like force.]\nW*\twatt(s)\nWAN\twide-area network\nWARM\twartime reserve mode\nWB\twideband\nWFP\tWorld Food Program\nWh\twatt-hour(s)\nWHO\tWorld Health Organization\nWHQ\twar headquarters\nWIA*\twounded in action\nWIG\twing-in-ground effect\nWLL\twireless local loop\nWMD*\tweapons of\nmass destruction\nWRM\twar reserve materiel\nWRMS\twar reserve materiel stock\nWSSIC\tWeapon and Space Systems\nIntelligence Committee\nWTO\tWorld Trade Organization\nWUNM\tweapons-usable\nnuclear material\nWWW\tWorld Wide Web\n\nX\nXA\texecutive assistant\nxmtr\ttransmitter\nXO\texecutive officer\n\nY\nyd*\tyard(s)\nyd2*\tsquare yard(s)\nyd3*\tcubic yard(s)\nyr*\tyear(s)\n\nZ\nZ*\tZulu [see Coordinated Universal\nTime (UTC); also known as\nGreenwich Mean Time]\nZIB\tZiyad al-Jarrah Battalions\n\nAbbreviations\n\n55\nUNCLASSIFIED",
+  "word_count": 167,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 167,
+      "token_recall": 0.8802395209580839,
+      "token_precision": 0.8802395209580839,
+      "missing_tokens": {
+        "1": 2,
+        "unc": 1,
+        "assll": 1,
+        "yw": 1,
+        "wprefix": 1,
+        "abbre": 1,
+        "yet": 1,
+        "viation": 1,
+        "indi": 1,
+        "cates": 1,
+        "yell": 1,
+        "ttu": 1,
+        "univenalwarm": 1,
+        "utq": 1,
+        "11mtr": 1,
+        "ss": 1,
+        "l": 1,
+        "jnc": 1,
+        "assih": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 162,
+      "token_recall": 0.9012345679012346,
+      "token_precision": 0.874251497005988,
+      "missing_tokens": {
+        "2": 2,
+        "unc": 2,
+        "wias": 1,
+        "will": 1,
+        "wwrm": 1,
+        "abbre": 1,
+        "viation": 1,
+        "indi": 1,
+        "cates": 1,
+        "lke": 1,
+        "e": 1,
+        "1884": 1,
+        "assifie": 1,
+        "assifi": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSll  1, 1\n\n\n                           yw\nWprefix for      [Adding an Initial W to an abbre-           yet•               yard(s)\nship designators   viation for a naval ship or craft indi-                                                  yd2•             square yard(s)\n                      cates a coast guard ship or craft;\n                                                              yell•             cubic yard(s)                   ttu. a WLCU is an LCU (utility\n                       landing craft) ~ to a coast   ~                year(s)\n                    guard or coast-guard-like force.]\n~               watt(s)WAN           wide-area network.      z\n                                                                                   Coordinated UnivenalWARM         wartime reserve mode           z•               Zulu [see\n                                                                  Time (UTq; also known as\nWB            wideband\n                                                                     Greenwich Mean Time]\nWFP          World Food Program                                               ZIB             Ziyad al-Jarrah Battalions\nWh              watt-hour(s)\nWHO         World Health Organization\nWHQ         war headquarters\nWIA•          wounded in action\nWIG             wing-in-ground effect\nWll             wireless local loop\nWMD•         weapons of\n               mass destruction\nWRM          war reserve materiel\nWRMS         war reserve materiel stock\nWSSIC        Weapon and Space Systems\n                    Intelligence Committee\nWTO         World Trade Organization\nWUNM         weapons-usable\n                  nuclear material\nWWW        World Wide Web\nx\nXA              executive assistant\n:11mtr             transmitter\nXO              executive officer\n\n\n\n\n\n                                        SS                                                   l.JNC ASSIH   )",
+  "tesseract_ocr": "W prefix for\nship designators\n\nWAN\nWARM\nWB\n\nWh\nWHO\nWHQ\nWIAs\nWIG\nWILL\nWMD*\n\nWwRM\nWRMS\nWSSIC\n\nWUNM\n\nwww\n\nXA\nxmtr\n\nxO\n\n[Adding an initial W to an abbre-\nviation for a naval ship or craft indi-\ncates a coast guard ship or craft,\nthus, a WLCU is an LCU (utility\nlanding craft) assigned to a coast\n\nguard or coast-guard-lke force.)\nwatt(s)\n\nwide-area network\nwartime reserve mode 2\n\ne\n\n+\n\n1884 ~\n\nwideband\n\nWorld Food Program\nwatt-hour(s)\n\nWorld Health Organization\n\nZIB\n\nwar headquarters\nwounded in action\nwing-in-ground effect\nwireless local loop\n\nweapons of\nmass destruction\n\nwar reserve materiel\nwar reserve materiel stock\n\nWeapon and Space Systems\nIntelligence Committee\n\nWorld Trade Organization\n\nweapons-usable\nnuclear material\n\nWorld Wide Web\n\nexecutive assistant\ntransmitter\n\nexecutive officer\n\n55\n\nyard(s)\nsquare yard(s)\ncubic yard(s)\nyear(s)\n\nZulu [see Coordinated Universal\nTime (UTC); also known as\nGreenwich Mean Time]\n\nZiyad al-Jarrah Battalions\n\nUNC ASSIFIE 2\n\nUNC ASSIFI >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1018,
+    "total_tokens": 4345,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 194.94873046875
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 13.74,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    67,
+    68,
+    69
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

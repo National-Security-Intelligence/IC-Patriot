@@ -1,0 +1,79 @@
+{
+  "pdf_page": 77,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column; header at top left, footer at bottom.",
+  "text": "UNCLASSIF [ILLEGIBLE]\n\nCHAPTER 3\n\nFor the United Kingdom and the Commonwealth of Independent States, capitalize Commonwealth as part of the proper name and standing alone as a substitute for the full name.\n\n     the British Commonwealth; the Commonwealth; Commonwealth negotiations\n     the Commonwealth of Independent States; the Commonwealth; Commonwealth military issues\n\nFor subnational governmental bodies, capitalize only the full proper name; avoid shortened forms that might be confused with shortened forms of national equivalents.\n\n     the Commonwealth of Virginia; the commonwealth\n     the Maryland House of Delegates; the state legislature\n     the Quebec Parliament; the provincial parliament\n     the Jerusalem Municipal Council; the municipal council\n     the Karbala Provincial Council; the council\n\nMilitary Forces\nThe names of a nation's military and police forces or services depend on how the nation's forces are structured. Do not assume that a nation's force names mirror those of the United States.\n\nFor the United States, capitalize Armed Forces when the term appears with the nation's name, but use lowercase if the name is separated from it.\n\n     the U.S. Armed Forces; the Armed Forces of the United States; the capabilities of the\n          U.S. Armed Forces\n     but   The capabilities of the armed forces have improved.\n\nFor the rest of the world, use lowercase for armed forces, unless armed forces is part of the proper name.\n\n     the Argentine armed forces; the armed forces of Argentina; the armed forces\n     the Lebanese Armed Forces; the armed forces\n\nNote: This guidance also applies when an acronym is being established for use in subsequent references to the military:\n\n     The structure of the Argentine armed forces (AAF)....\n\nCapitalize the full proper name of a military force, military service, or national police force as well as a shortened form of the proper name. Use lowercase for generic terms related to force names and for names of forces that are being considered but that have not yet been developed. Terms such as army, navy, air force, and marines will be generic labels if a nation's proper names for its forces use other terms or if a nation's military structure is too small to include a developed army, navy, and so on.\n\n     the U.S. Army; the Army; Army fighting vehicles [controlled by the U.S. Army]\n     the U.S. Navy; the Navy; Navy surface ships [controlled by the U.S. Navy]\n          but   naval; naval weapons [generic reference]; naval vessels [generic reference]\n     the U.S. Marine Corps; the U.S. Marines; the Marines; a Marine; a Marine landing craft [controlled\n          by the U.S. Marines]; a marine amphibious craft [generic reference to a vessel type]; development of\n          marine tactics [generic reference]\n     the U.S. Air Force; the Air Force; Air Force fixed-wing aircraft and helicopters [controlled by the U.S. Air Force]\n     the U.S. Coast Guard; the Coast Guard; a Coast Guard rescue vessel [controlled by the U.S. Coast Guard]\n     the Egyptian Army; the Army; the Egyptian ground forces; army equipment [generic reference to an\n          equipment type]; army, division, or regiment level\n     the People's Liberation Army; the PLA; the Chinese Army; the Army; Chinese ground forces; the\n          People's Liberation Army Air Force; the Air Force\n     the French Navy; the Navy; naval units [generic reference]; naval combatants [generic reference]\n\nUNCLASSIF [ILLEGIBLE]          64",
+  "word_count": 542,
+  "review_required": true,
+  "review_flags": [
+    "illegible_text"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 556,
+      "token_recall": 0.935251798561151,
+      "token_precision": 0.959409594095941,
+      "missing_tokens": {
+        "fon": 10,
+        "es": 10,
+        "jr": 3,
+        "unci": 2,
+        "ass": 1,
+        "if": 1,
+        "forc": 1,
+        "e5": 1,
+        "bur": 1,
+        "orres": 1,
+        "genenc": 1,
+        "alr": 1,
+        "assl": 1,
+        "lf": 1,
+        "f": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 541,
+      "token_recall": 0.977818853974122,
+      "token_precision": 0.9760147601476015,
+      "missing_tokens": {
+        "controtied": 2,
+        "unclass": 1,
+        "if": 1,
+        "unc": 1,
+        "assifif": 1,
+        "id": 1,
+        "provincia": 1,
+        "partiament": 1,
+        "uss": 1,
+        "foed": 1,
+        "us": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCI ASS   If  )\n\n      CHAPTER 3\n\n\n                For the United Kingdom and the Commonwealth of Independent States, capitalize Commonwealth\n                  as part of the proper name and standing alone as a substitute for the full name.\n                     the British Commonwealth; the Commonwealth: Commonwealth negotiations\n                     the Commonwealth of Independent States: the Commonwealth: Commonwealth military issues\n               For subnational governmental bodies, capitalize only the full proper name; avoid shortened forms that\n                might be confused with shortened forms of national equivalents.\n                     the Commonwealth of Virginia; the commonwealth\n                     the Maryland House of Delegates: the state legislature\n                     the Quebec Parliament: the provincial parliament\n                     the Jerusalem Municipal Council; the municipal council\n                     the Karbala Provincial Council; the council\n                 Military Forc.e5\n             The names of a nation's military and police fon::es or services depend on how the nation's forces are\n                  structured. Do not assume that a nation's force names mirror those of the United States.\n               For the United States, capitalize Armed Forces when the term appears with the nation's name. but use\n                lowercase if the name Is separated from It.\n                     the U.S. Armed Fon::es: the Armed fon::es of the United States; the capabilities of the\n                          U.S. Armed Fon::es\n                      bur The capabilities of the armed forces have improved.\n                 For the rest of the world, use lowercase for armed forces, unless armed (orres is part of the proper name.\n                    the Argentine armed fon::es: the armed fon::es of Argentina: the armed fon::es\n                    the Lebanese Armed Forces: the armed fon::es\n                   Note: This guidance also applies when an acronym is being established for use in subsequent references to\n                 the military:\n                 The structure of the Argentine armed forces (AAF) ....\n                  Capitalize the full proper name of a military force, military service, or national police force as well as\n                a shortened form of the proper name. Use lowercase for generic terms related to force names and\n                 for names of fon::es that are being considered but that have not yet been developed. Terms such as\n                   army, navy. air force, and marines will be generic labels if a nation's proper names for its forces use other\n               terms or If a nation's military structure Is too small to include a developed army, navy, and so on.\n                     the U.S. Army; the Army; Army fighting vehicles [controlled by the U.S. Army]\n                     the U.S. Navy: the Navy: Navy surface ships [controlled by the U.S. Navy]\n                         but  naval; naval weapons [generic reference); naval vessels [genenc reference)\n                     the U.S. Marine Corps: the U.S. Marines; the Marines: a Marine; a Marine landing craft [controlled\n                         by the U.S. Marines]: a marine amphibious craft [generic reference to a vessel type); development of\n                       marine tactics [generic reference)\n                      the U.S. />Jr Force: the />Jr Force; />Jr Force fixed-wing aircraft and helicopters [controlled by the U.S. Alr Force)\n                      the U.S. Coast Guard; the Coast Guard; a Coast Guard rescue vessel [controlled by the U.S. Coast Guard]\n                     the Egyptian Army; the Army: the Egyptian ground fon::es; army equipment [generic reference to an\n                         equipment type); army, division. or regiment level\n                     the People's Liberation Army; the PLA; the Chinese Army; the Army; Chinese ground forces; the\n                           People's Liberation Army Air Force: the Air Force\n                     the French Navy; the Navy; naval units [generic reference); naval combatants [generic reference]\n\n\n\n\nUNCI ASSl~lf f)                                         64",
+  "tesseract_ocr": "UNCLASS IF >\n\nCHAPTER 3\n\nUNC! ASSIFIF ID\n\nFor the United Kingdom and the Commonwealth of Independent States, capitalize Commonwealth\nas part of the proper name and standing alone as a substitute for the full name.\n\nthe British Commonwealth; the Commonwealth; Commonwealth negotiations\nthe Commonwealth of Independent States; the Commonwealth: Commonwealth military issues\n\nFor subnational governmental bodies, capitalize only the full proper name; avoid shortened forms that\nmight be confused with shortened forms of national equivalents.\n\nthe Commonwealth of Virginia; the commonwealth\nthe Maryland House of Delegates; the state legislature\nthe Quebec Parliament: the provincia! partiament\n\nthe Jerusalem Municipal Council; the municipal council\nthe Karbala Provincial Council; the council\n\nMilitary Forces\nThe names of a nation’s military and police forces or services depend on how the nation’s forces are\nstructured. Do not assume that a nation's force names mirror those of the United States.\n\nFor the United States, capitalize Armed Forces when the term appears with the nation’s name, but use\nlowercase if the name is separated from it.\n\nthe U.S. Armed Forces; the Armed Forces of the United States; the capabilities of the\nU.S. Armed Forces\n\nbut The capabilities of the armed forces have improved.\nFor the rest of the world, use lowercase for armed forces, unless armed forces is part of the proper name.\n\nthe Argentine armed forces; the armed forces of Argentina; the armed forces\nthe Lebanese Armed Forces; the armed forces\n\nNote: This guidance also applies when an acronym is being established for use in subsequent references to\nthe military:\n\nThe structure of the Argentine armed forces (AAF)....\n\nCapitalize the full proper name of a military force, military service, or national police force as well as\na shortened form of the proper name. Use lowercase for generic terms related to force names and\nfor names of forces that are being considered but that have not yet been developed. Terms such as\narmy, navy, air force, and marines will be generic labels if a nation’s proper names for its forces use other\nterms or if a nation’s military structure is too small to include a developed army, navy, and so on.\n\nthe U.S. Army; the Army; Army fighting vehicles [controtied by the U.S. Army}\n\nthe U.S. Navy; the Navy; Navy surface ships [controtied by the U.S, Navy]\nbut naval; naval weapons [generic reference]; naval vessels [generic reference]\n\nthe U.S. Marine Corps; the U.S. Marines; the Marines; a Marine; a Marine landing craft [controlled\nby the U.S. Marines]; a marine amphibious craft [generic reference to a vessel type]; development of\nmarine tactics [generic reference]\n\nthe USS. Air Force; the Air Force; Air Force foed-wing aircraft and helicopters [controlled by the US. Air Force]\n\nthe U.S. Coast Guard; the Coast Guard; a Coast Guard rescue vessel [controlled by the U.S. Coast Guard]\n\nthe Egyptian Army; the Army; the Egyptian ground forces; army equipment [generic reference to an\nequipment type]; army, division, or regiment level\n\nthe People's Liberation Army; the PLA; the Chinese Army; the Army; Chinese ground forces; the\nPeople's Liberation Army Air Force: the Air Force\n\nthe French Navy; the Navy; naval units [generic reference]; naval combatants [generic reference]\n\n64",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2142,
+    "total_tokens": 5469,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 317.5669250488281
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 21.49,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    76,
+    77,
+    78
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

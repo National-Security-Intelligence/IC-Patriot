@@ -1,0 +1,66 @@
+{
+  "pdf_page": 53,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation list. Header at top left and top center, footer with page number at bottom center and header text at bottom left.",
+  "text": "UNC ASSESS\nCHAPTER 2\n\nLCM\tmechanized landing craft [U.S. Navy definition]; medium landing craft [definition commonly used with navies of other countries]\nLCMA\tair-cushion medium landing craft\nLCP\tpersonnel landing craft\nLCPA\tair-cushion personnel landing craft\nLCS\tlittoral combat ship\nLCU\tutility landing craft\nLCUA\tair-cushion utility landing craft\nLCVP\tlanding craft, vehicle, personnel\nLDS\tlaunch-detection satellite\nLEA\tlaw enforcement agency\nLEF\tlaw enforcement force; Law Enforcement Forces [Iran]\nLEO\tlow Earth orbit\nLEU\tlow-enriched uranium\nLF*\tlow frequency\nlg\tlarge\nLGB\tlaser-guided bomb\nLGM\tlaser-guided munition\nLGW\tlaser-guided weapon\nLHA\tamphibious assault ship\nLHD\tamphibious assault dock\nLHW\tlower high water\nLIC\tlow-intensity conflict\nLIDAR\tlight detection and ranging\nLIFG\tLibyan Islamic Fighting Group\nLKA\tamphibious cargo ship\nLLW\tlower low water\nLNG\tliquefied natural gas\nLNI\tLibrary of National Intelligence\nLNO\tliaison officer\n\nLNU*\tlast name unknown\nLO\tlow-observable\nLOC\tline of communication; Line of Control\nLOCE\tLinked Operations Intelligence Centers Europe\nLORAN\tlong-range aid to navigation\nLOS\tline of sight\nLOTS\tlogistics over the shore\nLOX\tliquid oxygen\nLPA\tamphibious transport\nLPAR\tlarge phased-array radar\nLPD\tamphibious transport dock\nLPG\tliquefied petroleum gas\nLPH\tamphibious assault ship (helicopter)\nLPV\tlow-profile vehicle\nLRA\tLong-Range Aviation [Russia]; Lord's Resistance Army\nLRAAM\tlong-range air-to-air missile\nLRCM\tlong-range cruise missile\nLSD\tdock landing ship\nLSDV\tswimmer delivery vehicle\nLSM\tmedium landing ship\nLSSC\tlight SEAL/swimmer support craft\nLST\ttank landing ship\nLT\tLashkar-e-Tayyiba\nLTBT\tLimited Test Ban Treaty\nLtd*\tLimited [as part of a firm's proper name]\nLTD\tlaser target designator\nLTTE\tLiberation Tigers of Tamil Eelam\nLWIR\tlong-wavelength infrared\nLZ\tlanding zone\n\nUNC ASSESS\n40",
+  "word_count": 290,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 292,
+      "token_recall": 0.9657534246575342,
+      "token_precision": 0.9724137931034482,
+      "missing_tokens": {
+        "dnci": 1,
+        "ass": 1,
+        "ii": 1,
+        "los": 1,
+        "lpo": 1,
+        "uc": 1,
+        "unci": 1,
+        "assl": 1,
+        "l": 1,
+        "f": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 289,
+      "token_recall": 0.9826989619377162,
+      "token_precision": 0.9793103448275862,
+      "missing_tokens": {
+        "unci": 1,
+        "ass": 1,
+        "i": 1,
+        "unclassified": 1,
+        "cine": 1
+      }
+    }
+  },
+  "embedded_ocr": "dNCI ASS!   II   )\n\n      CHAPTER 2\n\n\n            LCM            mechanized landing craft [U.S.      LNU*               last name unknown\n                                  Navy definition); medium landing                                                 LO              low-observable\n                                           craft (definition commonly used\n                                              LOC                line of communication;                                        with navies of other countries)\n                                                                                            Line of Control\n           LCMA            air-cushion medium\n                                                  LOCE            Linked Operations                                     landing craft\n                                                                                                    Intelligence Centers Europe\n             LCP             personnel landing craft\n                                             LORAN          long-range aid to navigation\n             LCPA             air-cushion personnel\n                                                    LOS                 line of sight                                     landing craft\n                                                    LOTS               logistics over the shore              LCS                  littoral combat ship\n                                               LOX                liquid oxygen            LCU                  utility landing craft\n                                                       LPA             amphibious transport            LCUA             air-cushion utility\n                                     landing craft                  LPAR              large phased-array radar\n             LCVP             landing craft.                 LPO            amphibious transport dock\n                                        vehicle, personnel                                                    LPG               liquefied petroleum gas\n             LOS              launch-detection satellite                                                     LPH             amphibious assault\n             LEA             law enforcement agency                                 ship (helicopter)\n               LEF             law enforcement force; Law       LPV               low-profile vehicle\n                                Enforcement Forces (Iran)                                                   LRA            Long-Range Aviation (Russia);\n             LEO            low Earth orbit                                        Lord's Resistance Army\n             LEU             low-enriched uranium          LRAAM          long-range air-to-air missile\n                 LF*            low frequency               LRCM            long-range cruise missile\n                      ,,                  large                       LSD           dock landing ship\n             LGB              laser-guided bomb             LSDV          swimmer delivery vehicle\n           LGM              laser-guided munition           LSM           medium landing ship\n          LGW             laser-guided weapon             LSSC                light SEAL/ swimmer\n                                                                                  support craft            LHA            amphibious assault ship\n                                                         LST             tank landing ship           LHD            amphibious assault dock\n                                                                LT               Lashkar-e-Tayyiba          LHW           lower high water\n                                                        LTBT             Limited Test Ban Treaty          UC               low-intensity conflict\n                                                                              Ltd'              Limited (as part of a firm's             LIDAR              light detection and ranging\n                                                                                           proper name]\n                LIFG             Libyan Islamic Fighting Group\n                                                    LTD               laser target designator\n            LKA            amphibious cargo ship\n                                                        LTTE             Liberation Tigers of\n            LLW            lower low water                                                                                        Tamil Eelam\n           LNG               liquefied natural gas                                                    LWIR            long-wavelength infrared\n               LNI                Library of National Intelligence                                                     LZ                landing zone\n           LNO               liaison officer\n\n\n\n\n\nUNCI ASSl~ l f  )                                        40",
+  "tesseract_ocr": "UNCI ASS I)\n\nCHAPTER 2\n\nUNCLASSIFIED\n\nLCM\n\nLCMA\n\nLCP\nLCPA\n\nLcs\nLCU\nLCUA\n\nLCVP\n\nLDS\nLEA\nLEF\n\nLEO\nLEU\nLF*\n\nLGB\nLGM\nLGW\nLHA\nLHD\nLHW\nLIC\nLIDAR\nLIFG\nLKA\nLLW\nLNG\nLNI\nLNO\n\nmechanized landing craft [U.S.\nNavy definition}; medium landing\ncraft [definition commonly used\n\nwith navies of other countries]\n\nair-cushion medium\nlanding craft\n\npersonnel landing craft\n\nair-cushion personnel\nlanding craft\n\nlittoral combat ship\nutility landing craft\n\nair-cushion utility\nlanding craft\n\nlanding craft,\nvehicle, personnel\n\nlaunch-detection satellite\nlaw enforcement agency\n\nlaw enforcement force; Law\nEnforcement Forces [Iran]\n\nlow Earth orbit\n\nlow-enriched uranium\n\nlow frequency\n\nlarge\n\nlaser-guided bomb\nlaser-guided munition\nlaser-guided weapon\namphibious assault ship\namphibious assault dock\nlower high water\nlow-intensity conflict\n\nlight detection and ranging\nLibyan Islamic Fighting Group\namphibious cargo ship\n\nlower low water\n\nliquefied natural gas\n\nLibrary of National Intelligence\n\nliaison officer\n\nLNU*\nLO\nLoc\n\nLOCE\n\nLORAN\nLOS\nLOTS\nLOX\nLPA\nLPAR\nLPD\nLPG\nLPH\n\nLPV\nLRA\n\nLRAAM\nLRCM\nLsD\nLSDV\nLSM\nLSSC\n\nLST\nLT\nLTBT\nLtd*\n\nLTD\nCINE\n\nLWIR\nLZ\n\n40\n\nlast name unknown\nlow-observable\n\nline of communication;\nLine of Control\n\nLinked Operations\nIntelligence Centers Europe\n\nlong-range aid to navigation\nline of sight\n\nlogistics over the shore\nliquid oxygen\n\namphibious transport\n\nlarge phased-array radar\namphibious transport dock\nliquefied petroleum gas\n\namphibious assault\nship (helicopter)\n\nlow-profile vehicle\n\nLong-Range Aviation [Russia];\nLord’s Resistance Army\n\nlong-range air-to-air missile\nlong-range cruise missile\ndock landing ship\n\nswimmer delivery vehicle\nmedium landing ship\n\nlight SEAL/swimmer\nsupport craft\n\ntank landing ship\nLashkar-e-Tayyiba\nLimited Test Ban Treaty\n\nLimited [as part of a firm's\nproper name}\n\nlaser target designator\n\nLiberation Tigers of\nTamil Eelam\n\nlong-wavelength infrared\n\nlanding zone",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1786,
+    "total_tokens": 5113,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 280.44110107421875
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 17.57,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    52,
+    53,
+    54
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

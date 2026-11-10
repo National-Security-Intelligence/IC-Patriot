@@ -1,0 +1,94 @@
+{
+  "pdf_page": 174,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column list with header, footer, and a vertical sidebar on the right. Left column starts with Numerical Terms and A entries; middle and right columns continue alphabetical entries.",
+  "text": "UNC ASSIFI D\n\nSpelling and Compounding List\n\nNumerical Terms\n24/7\n3-D\n3G, 4G\n9/11\n\nA\naberration\nable-bodied (um)\nable-minded (um)\nA-bomb\nabout-face\nabove-average (um)\naboveboard\nabove-cited (um)\nabovedeck\naboveground (adj)\nabove-mentioned (um)\nabove-named (um)\nabove-water (um)\nabove-written (um)\nabridgment\nabsentminded\naccessory\naccommodate\naccursed\nacross-the-board (um)\nacknowledgment\nacoustic\nacre-foot\nactive-duty (um)\nadapter\naddendum, addenda\nadd-on (adj, n)\naddress book\nad hoc\nadjuster\nad-lib (adj, n, v),\n    -bed, -bing\nadviser\n    advisor (law)\naegis\naerial refueling (adj, n)\naero (cf)\n    all one word\nafoot\nafore (cf)\n    all one word\nA-frame\n\nAfrican-American\nafter (cf)\n    afterward\n    all one word\nafter-action (um)\nageless\nagenda, agendas\nage-old (adj)\naging\nagreed-upon (um)\nagro (cf)\n    agroindustrial\n    all one word\naid (n, v)\naide (assistant)\naide-de-camp,\n    aides-de-camp\naimpoint\nairbag\nairbase\nairblast\nair-blasted (um)\nairborne\n    airborne warning and\n        control system aircraft\nairbrake\nair-breathing\nairbrush\nairburst\naircargo\nair-conditioner\nair-conditioning\nair-cool (v)\nair-cooled (um)\nair cover\naircraft\nair crash\naircrew\nair-cushion (um, v)\nair defense (adj, n)\nair-deliver (v)\nair-delivered (um)\nair-dried (um)\nair-driven (um)\nairdrome\ndrop (adj, n, v)\nairdroppable\nair-dry (v)\nairfare\nairfield\n\nairflow\nairfoil\nair-formed (um)\nairframe\nairfreight\nairgap\nairhammer\nairhole\nairhose\nair intercept (adj, n)\nairlanding\nairlane\nair-launch (v)\nair-launched (um)\nairlift\nairline\nairliner\nairlink\nairlocked\nairmail\nairman\nairmass\nairmobile\nairmobility\nairpark\nairpath\nair policing (adj, n)\nairport (all meanings)\nair-portable (um)\nairpower\n    but naval and air power\nair raid\nair-refueling (um)\nairscoop\nairship (n)\nair-ship (v)\nair show\nairsick\nairspace\nairspeed\nair station\nairstream\nairstrike\n    but naval and air strikes\nairstrip\nair surveillance\nairtight\nairtime\nair war\nairwave\n\nSpelling and\nCompounding\n\n161    UNC ASSIFI D",
+  "word_count": 303,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 294,
+      "token_recall": 0.9421768707482994,
+      "token_precision": 0.9141914191419142,
+      "missing_tokens": {
+        "a": 3,
+        "lone": 2,
+        "2417": 1,
+        "0": 1,
+        "agingage": 1,
+        "airholeairhose": 1,
+        "oneword": 1,
+        "ainnail": 1,
+        "ainnan": 1,
+        "ainnass": 1,
+        "ainnobile": 1,
+        "ainnobility": 1,
+        "airdrop": 1,
+        "at": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 298,
+      "token_recall": 0.9899328859060402,
+      "token_precision": 0.9735973597359736,
+      "missing_tokens": {
+        "3": 1,
+        "oi": 1,
+        "airdrop": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFI  :>\n\n\nSpelling and Compounding List\n\n                                African-American                 airflow\nNumerical Terms             after (cf)                                 airfoil\n2417                              afterward                      air-formed (um)\n3-0                                 a/lone word                     airframe\n3G,4G                             after-action (um)                    airfreight\n9/11                               ageless                            airgap\n                                 agenda, agendas               airhammer\nA                                agingage-old (adj)                       airholeairhose\naberration                              agreed-upon (um)                   air intercept (adj, n)\nable-bodied (um)                                agro (cf)                            airlanding\nable-minded (um)                                      agroindustrial                    airlane\nA-bomb                               a\"oneword                       air-launch (v)about-face                                      aid (n, v)                          air-launched (um)\nabove-average (um)                                  aide (assistant)                            airlift\naboveboard                                aide-de-camp,                        airline\nabove-cited (um)                                 aides-de-camp                     airliner\nabovedeck                                aimpoint                              airlink\naboveground (adj)                                   airbag                            airlocked\nabove-mentioned (um)                                   airbase                              ainnail\nabove-named (um)                                      airblast                         ainnan\nabove-water (um)                                     air-blasted (um)                  ainnass\nabove-written (um)                                 airborne                         ainnobile\nabridgment                                 airborne warning and              ainnobility\nabsentminded                                    control system aircraft          airpark\naccessory                                  airbrake                           airpath\naccommodate                                    air-breathing                         air policing (adj, n)\naccursed                                  airbrush                          airport (all meanings)\nacross-the-board (um)                                    airburst                           air-portable (um)\nacknowledgment                                   aircargo                       airpower\nacoustic                                   air-conditioner                      but naval and air power\nacre-foot                                    air-conditioning                      air raid\nactive-duty (um)                                     air-cool (v)                          air-refueling (um)\nadapter                                   air-cooled (um)                  airscoop\naddendum. addenda                                         air cover                            airship (n)\nadd-on (adj, n)                                       aircraft                              air-ship (v)\naddress book                                         air crash                              air show\nad hoc                                 aircrew                              airsick\nadjuster                                   air-cushion (um, v)                airspace\nad-lib (adj, n, v),                                        air defense (adj, n)                airspeed\n  -bed, -bing                                      air-deliver (v)                       air station\nadviser                                     air-delivered (um)                airstream\n  advisor (law)                                     air-dried (um)                       airstrike\naegis                                     air-driven (um)                      but naval and air strikes\naerial refueling (adj, n)                              airdrome                             airstrip\naero (cf)                                 airdrop (adj, n, v)                    air surveillance\n  a/lone word                                 airdroppable                         airtight\nafoot                                    air-dry (v)                         airtime\nafore (cf}                                      airfare                                  air war\n  at/one word                                         airfield                         airwave\nA-frame\n\n\n\n                                            161                              UNC ASSIFI   )",
+  "tesseract_ocr": "Spelling and Compounding List\n\nNumerical Terms\n24/7\n\n3-D\n\n3G, 4G\n\noI\n\nA\n\naberration\nable-bodied (um)\nable-minded (um)\nA-bomb\nabout-face\nabove-average (um)\naboveboard\nabove-cited (um)\nabovedeck\naboveground (adj)\nabove-mentioned (um)\nabove-named (um)\nabove-water (um)\nabove-written (um)\nabridgment\nabsentminded\naccessory\naccommodate\naccursed\nacross-the-board (um)\nacknowledgment\nacoustic\nacre-foot\nactive-duty (um)\nadapter\naddendum, addenda\nadd-on (adj, n)\naddress book\nad hoc\nadjuster\nad-lib (adj, n, v),\n\n-bed, -bing\nadviser\n\nadvisor (law)\naegis\naerial refueling (adj, n)\naero (cf)\n\nall one word\nafoot\nafore (cf)\n\nall one word\nA-frame\n\nAfrican-American\n\nafter (cf)\nafterward\nall one word\n\nafter-action (um)\n\nageless\n\nagenda, agendas\n\nage-old (adj)\n\naging\n\nagreed-upon (um)\n\nagro (cf)\nagroindustrial\nall one word\n\naid (n, v)\n\naide (assistant)\n\naide-de-camp,\naides-de-camp\n\naimpoint\n\nairbag\n\nairbase\n\nairblast\n\nair-blasted (um)\n\nairborne\n\nairborne warning and\ncontrol system aircraft\n\nairbrake\n\nair-breathing\n\nairbrush\n\nairburst\n\naircargo\n\nair-conditioner\n\nair-conditioning\n\nair-cool (v)\n\nair-cooled (um)\n\nair cover\n\naircraft\n\nair crash\n\naircrew\n\nair-cushion (um, v)\n\nair defense (adj, n)\n\nair-deliver (v)\n\nair-delivered (um)\n\nair-dried (um)\n\nair-driven (um)\n\nairdrome\n\nairdrop (adj, n, v)\n\nairdroppable\n\nair-dry (v)\n\nairfare\n\nairfield\n\n161\n\nairflow\nairfoil\nair-formed (um)\nairframe\nairfreight\nairgap\nairhammer\nairhole\nairhose\nair intercept (adj, n)\nairlanding\nairlane\nair-launch (v)\nair-launched (um)\nairlift\nairline\nairliner\nairlink\nairlocked\nairmail\nairman\nairmass\nairmobile\nairmobility\nairpark\nairpath\nair policing (adj, n)\nairport (all meanings)\nair-portable (um)\nairpower\n\nbut naval and air power\nair raid\nair-refueling (um)\nairscoop\nairship (n)\nair-ship (v)\nair show\nairsick\nairspace\nairspeed\nair station\nairstream\nairstrike\n\nbut naval and air strikes\nairstrip\nair surveillance\nairtight\nairtime\nair war\nairwave\n\nUNC ASSIFI 3\n\nUNC ASSIFI >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1720,
+    "total_tokens": 5047,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 271.53057861328125
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.45,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    172,
+    173,
+    174
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNC ASSIFI D\n\nSpelling and Compounding List\n\nNumerical Terms\n24/7\n3-D\n3G, 4G\n9/11\n\nA\naberration\nable-bodied (um)\nable-minded (um)\nA-bomb\nabout-face\nabove-average (um)\naboveboard\nabove-cited (um)\nabovedeck\naboveground (adj)\nabove-mentioned (um)\nabove-named (um)\nabove-water (um)\nabove-written (um)\nabridgment\nabsentminded\naccessory\naccommodate\naccursed\nacross-the-board (um)\nacknowledgment\nacoustic\nacre-foot\nactive-duty (um)\nadapter\naddendum, addenda\nadd-on (adj, n)\naddress book\nad hoc\nadjuster\nad-lib (adj, n, v),\n    -bed, -bing\nadviser\n    advisor (law)\naegis\naerial refueling (adj, n)\naero (cf)\n    all one word\nafoot\nafore (cf)\n    all one word\nA-frame\n\nAfrican-American\nafter (cf)\n    afterward\n    all one word\nafter-action (um)\nageless\nagenda, agendas\nage-old (adj)\naging\nagreed-upon (um)\nagro (cf)\n    agroindustrial\n    all one word\naid (n, v)\naide (assistant)\naide-de-camp,\n    aides-de-camp\naimpoint\nairbag\nairbase\nairblast\nair-blasted (um)\nairborne\n    airborne warning and\n        control system aircraft\nairbrake\nair-breathing\nairbrush\nairburst\naircargo\nair-conditioner\nair-conditioning\nair-cool (v)\nair-cooled (um)\nair cover\naircraft\nair crash\naircrew\nair-cushion (um, v)\nair defense (adj, n)\nair-deliver (v)\nair-delivered (um)\nair-dried (um)\nair-driven (um)\nairdrome\ndrop (adj, n, v)\nairdroppable\nair-dry (v)\nairfare\nairfield\n\nairflow\nairfoil\nair-formed (um)\nairframe\nairfreight\nairgap\nairhammer\nairhole\nairhose\nair intercept (adj, n)\nairlanding\nairlane\nair-launch (v)\nair-launched (um)\nairlift\nairline\nairliner\nairlink\nairlocked\nairmail\nairman\nairmass\nairmobile\nairmobility\nairpark\nairpath\nair policing (adj, n)\nairport (all meanings)\nair-portable (um)\nairpower\n    but naval and air power\nair raid\nair-refueling (um)\nairscoop\nairship (n)\nair-ship (v)\nair show\nairsick\nairspace\nairspeed\nair station\nairstream\nairstrike\n    but naval and air strikes\nair strip\nair surveillance\nairtight\nairtime\nair war\nairwave\n\nSpelling and\nCompounding\n\n161    UNC ASSIFI D",
+  "before_proofread_text": "UNC ASSIFI D\n\nSpelling and Compounding List\n\nNumerical Terms\n24/7\n3-D\n3G, 4G\n9/11\n\nA\naberration\nable-bodied (um)\nable-minded (um)\nA-bomb\nabout-face\nabove-average (um)\naboveboard\nabove-cited (um)\nabovedeck\naboveground (adj)\nabove-mentioned (um)\nabove-named (um)\nabove-water (um)\nabove-written (um)\nabridgment\nabsentminded\naccessory\naccommodate\naccursed\nacross-the-board (um)\nacknowledgment\nacoustic\nacre-foot\nactive-duty (um)\nadapter\naddendum, addenda\nadd-on (adj, n)\naddress book\nad hoc\nadjuster\nad-lib (adj, n, v),\n    -bed, -bing\nadviser\n    advisor (law)\naegis\naerial refueling (adj, n)\naero (cf)\n    all one word\nafoot\nafore (cf)\n    all one word\nA-frame\n\nAfrican-American\nafter (cf)\n    afterward\n    all one word\nafter-action (um)\nageless\nagenda, agendas\nage-old (adj)\naging\nagreed-upon (um)\nagro (cf)\n    agroindustrial\n    all one word\naid (n, v)\naide (assistant)\naide-de-camp,\n    aides-de-camp\naimpoint\nairbag\nairbase\nairblast\nair-blasted (um)\nairborne\n    airborne warning and\n        control system aircraft\nairbrake\nair-breathing\nairbrush\nairburst\naircargo\nair-conditioner\nair-conditioning\nair-cool (v)\nair-cooled (um)\nair cover\naircraft\nair crash\naircrew\nair-cushion (um, v)\nair defense (adj, n)\nair-deliver (v)\nair-delivered (um)\nair-dried (um)\nair-driven (um)\nairdrome\ndrop (adj, n, v)\nairdroppable\nair-dry (v)\nairfare\nairfield\n\nairflow\nairfoil\nair-formed (um)\nairframe\nairfreight\nairgap\nairhammer\nairhole\nairhose\nair intercept (adj, n)\nairlanding\nairlane\nair-launch (v)\nair-launched (um)\nairlift\nairline\nairliner\nairlink\nairlocked\nairmail\nairman\nairmass\nairmobile\nairmobility\nairpark\nairpath\nair policing (adj, n)\nairport (all meanings)\nair-portable (um)\nairpower\n    but naval and air power\nair raid\nair-refueling (um)\nairscoop\nairship (n)\nair-ship (v)\nair show\nairsick\nairspace\nairspeed\nair station\nairstream\nairstrike\n    but naval and air strikes\nair strip\nair surveillance\nairtight\nairtime\nair war\nairwave\n\nSpelling and\nCompounding\n\n161    UNC ASSIFI D",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "air strip",
+        "new": "airstrip",
+        "reason": "The image shows 'airstrip' as a single solid word."
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 7460,
+      "completion_tokens": 136,
+      "total_tokens": 7596,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 213.15928649902344
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

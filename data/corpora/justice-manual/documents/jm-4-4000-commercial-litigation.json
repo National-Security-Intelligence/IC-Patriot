@@ -1,0 +1,559 @@
+{
+  "id": "jm-4-4000-commercial-litigation",
+  "title": "4-4.000 - Commercial Litigation",
+  "source_url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation",
+  "retrieved_at_utc": "2026-11-10T00:54:09.057424+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "7d1251bf0247ec9f815ce911741b0ea3658e73a387dbe0284fb3c165b2bb4721",
+  "raw_file": "raw/jm-4-4000-commercial-litigation.html",
+  "http_last_modified": "Sat, 07 Nov 2026 20:17:50 GMT",
+  "sections": [
+    {
+      "heading": "4-4.000 - Commercial Litigation",
+      "section_id": "4-4.000",
+      "source_url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation",
+      "blocks": [
+        "4-4.110\tCivil Fraud Litigation\n4-4.111\tDOJ Dismissal of a Civil Qui Tam Action\n4-4.112\tGuidelines for Taking Disclosure, Cooperation, and Remediation into Account in False Claims Act Matters\n4-4.120\tCivil Penalties And Civil Monetary Forfeitures\n4-4.210\tCourt of Federal Claims\n4-4.220\tCourt of International Trade\n4-4.230\tFederal Circuit and Appeals from the Merit Systems Protection Board\n4-4.300\tIntellectual Property\n4-4.310\tIntellectual Property—Copyright Suits\n4-4.320\tPatent Suits\n4-4.330\tSuits Involving Trademarks, Trade Secrets, or Technical Data\n4-4.410\tBankruptcy Proceedings; Claims in Bankruptcy\n4-4.413\tPlans of Reorganization as Compromises\n4-4.414\tAppellate Procedures in Bankruptcy\n4-4.420\tContracts\n4-4.430\tCollections\n4-4.540\tDefense of Foreclosure, Quiet Title, and Partition Actions—28 U.S.C. § 2410\n4-4.541\tActions Not Within 28 U.S.C. § 2410\n4-4.542\tScreening New Actions Under 28 U.S.C. § 2410\n4-4.543\tRemoval of Actions Brought in State Courts\n4-4.544\tResponsive Pleadings\n4-4.550\tForeclosure of Government-Held Mortgages\n4-4.600\tAssistance on Questions of Foreign Law\n4-4.620\tExtraterritorial Service\n4-4.630\tObtaining Testimony and Documents Abroad"
+      ],
+      "parent_section_heading": "4-4.000 - Commercial Litigation",
+      "source_update_notes": []
+    },
+    {
+      "heading": "4-4.110 - Civil Fraud Litigation",
+      "section_id": "4-4.110",
+      "source_url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation",
+      "blocks": [
+        "The Department has various civil tools to pursue fraud.  Civil statutory remedies for fraud against the government include the False Claims Act, as amended, 31 U.S.C. § 3729 et seq ., the Anti-Kickback Enforcement Act, as amended , 41 U.S.C. §§ 51 to 58, 42 U.S.C. § 5157 (misapplication of disaster relief funds), 12 U.S.C. § 1715z-4a(a) to (e) (violation of HUD Multifamily regulatory Agreement), and section 5 of the Contract Disputes Act, 41 U.S.C. § 604. Common law actions for fraud, money paid under mistake, unjust enrichment, conversion, and/or breach of contract also may be available.",
+        "The Fraud Section of the Commercial Litigation Branch has expertise in civil fraud litigation and maintains internal guidance on the government’s use of civil fraud remedies.  The USAOs’ authority with respect to issuing civil investigative demands and compromising or closing qui tam cases is set forth in 28 C.F.R. Part 0, Subpart Y and Appendix.",
+        "The False Claims Act allows private parties to file complaints on behalf of the United States. These are referred to as “qui tam” or “whistleblower” suits. The Act requires that the qui tam complaint be served on the Attorney General and the United States Attorney for the district in which the complaint has been filed. Immediately after a qui tam complaint is received, attorneys from the USAO and the Fraud Section should confer to ensure that both offices have received the complaint and to decide how the case will be handled.  Attorneys from the USAO and the Fraud Section also should confer immediately about any appeal in a False Claims Act case, even where the United States has not intervened in the case.",
+        "In any False Claims Act matter, the USAO or Fraud Section attorneys will confer with the relevant agency during the investigative, litigation, and settlement phases of the matter.  The Department’s attorneys will solicit the agency’s views on the False Claims Act matter, including, for example, on the falsity and materiality aspects of any alleged violations of the relevant agency requirements, in order to assist the Department in determining whether the elements of the False Claims Act can be established.  In a qui tam action, if the agency does not support the whistleblower’s pursuit of the matter, the agency may recommend that the Department seek dismissal of the case.  See Department of Justice Manual, § 4-4.111.  While the decision whether to seek dismissal remains the exclusive authority of the Department, the Department will consult with the agency in making such a decision.  These principles apply to all False Claims Act matters. [1]",
+        "The Department also has the authority to pursue civil remedies for fraud in the importation process, under 19 U.S.C. § 1592.  That provision allows the United States to seek civil remedies in the Court of International Trade against anyone who fraudulently enters or attempts to enter merchandise into the commerce of the United States.  The National Courts Section of the Commercial Litigation Branch has expertise in and responsibility for remedying fraud under this statute, and should be consulted with respect to any fraud matter that may involve international trade to determine whether this civil remedy is available.",
+        "Civil remedies against fraud should be vigorously enforced. Expeditious enforcement of civil remedies should be undertaken to make the government whole, if possible, and to provide a strong deterrent to fraudulent conduct in similar circumstances. Such enforcement is important to the promotion of the highest ethical standards among those who have dealings with the government or who are employed by it. Flagrant frauds, justifying the initiation of suits for multiple damages and penalties generally, should not be compromised for less than multiple damages. Criminal and civil fraud investigations by the FBI and other investigative agencies should be carried out concurrently, including investigations as to the extent of the government's damage. Criminal, civil, regulatory and administrative proceedings involving fraud should be coordinated to the fullest extent possible in accordance with JM 1-12.000 , with care taken to utilize grand jury materials only as permitted by law.",
+        "[1] In the context of False Claims Act enforcement pertaining to Federal Housing Administration single-family mortgage insurance programs, the Department of Justice and the Department of Housing and Urban Development have a Memorandum of Understanding dated [October 21, 2019] (“MOU”) that reflects the coordination principles above, but also contains significant administrative provisions specific to FHA programs.",
+        "[updated December 2019]"
+      ],
+      "parent_section_heading": "4-4.110 - Civil Fraud Litigation",
+      "source_update_notes": [
+        "[updated December 2019]"
+      ]
+    },
+    {
+      "heading": "4-4.111 - DOJ Dismissal of a Civil Qui Tam Action",
+      "section_id": "4-4.111",
+      "source_url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation",
+      "blocks": [
+        "When evaluating a recommendation to decline intervention in a qui tam action, attorneys will in each case assess whether the government's interests are served by seeking dismissal pursuant to 31 U.S.C. § 3730(c)(2)(A). Dismissal will not be warranted in every declined case, because to maximize its resources the government often will investigate a qui tam action only to the point where it concludes a declination is warranted, which may not equate to the conclusion that a qui tam is meritless. For cases in which the Department concludes at the time of declination that dismissal pursuant to § 3730 (c)(2)(A) is not warranted, the Department may re-evaluate whether dismissal becomes appropriate as the litigation progresses. While it is important to be judicious in utilizing § 3730(c)(2)(A), such dismissals also provide an important tool to advance the government's interests, preserve limited resources, and avoid adverse precedent.",
+        "When determining whether to seek dismissal, the Department should evaluate the following non-exhaustive list of factors that can serve as a basis for dismissal:",
+        "1. Curbing meritless qui tams\n2. Preventing parasitic or opportunistic qui tam actions that duplicate a pre-existing government investigation and add no useful information to the investigation\n3. Preventing interference with an agency's policies or the administration of its programs\n4. Controlling litigation brought on behalf of the United States, in order.to protect the Department's litigation prerogatives\n5. Safeguarding classified information and national security interests\n6. Preserving government resources, particularly where the government's costs (including the opportunity costs of expending resources on other matters) are likely to exceed any expected gain\n7. Addressing egregious procedural errors that could frustrate the government's efforts to conduct a proper investigation",
+        "If the Department finds one or more of these factors present, a motion to dismiss the action pursuant to § 3730(c)(2)(A) may be warranted.",
+        "Attorneys should identify in any motion that is filed reasons supporting dismissal of the action. Sometimes, it may be appropriate to seek only partial dismissal of some defendants or claims under § 3730(c)(2)(A). Attorneys may also cite alternative grounds for seeking dismissal other than § 3730(c)(2)(A), such as the first to file bar, the public disclosure bar, the tax bar, or Federal Rule of Civil Procedure 9(b).",
+        "In jointly handled and monitored cases, the prior approval of the Assistant Attorney General is required for a motion to dismiss a qui tam action, including under section 3730(c)(2)(A). In delegated cases, the authority for dismissing a qui tam complaint will generally be vested in the U.S. Attorney unless dismissal would present a novel issue of law or policy, or for any other reason raises issues that should receive the personal attention of the Assistant Attorney General. See Civil Division Directive 1-15, Subpart l(e). U.S. Attorneys' Offices should provide notice to the assigned Fraud Section attorney at least 10 days prior to filing any motion to dismiss in a delegated matter.",
+        "If Department attorneys believe that dismissal may be warranted, they should consult closely with the affected agency. The agency's recommendation should be obtained in advance of the filing of any request to dismiss. Prior to seeking dismissal, Department attorneys should consider advising relators of perceived deficiencies in their case so that relators may consider dismissing the action, thus alleviating the need for a Department filing. If the Department has an ongoing criminal investigation or prosecution relating to the underlying conduct, before filing a motion to dismiss a qui tam action, Department attorneys should consult with the lead attorney for that investigation or prosecution.",
+        "[updated September 2026]"
+      ],
+      "parent_section_heading": "4-4.111 - DOJ Dismissal of a Civil Qui Tam Action",
+      "source_update_notes": [
+        "[updated September 2026]"
+      ]
+    },
+    {
+      "heading": "4-4.112 - Guidelines for Taking Disclosure, Cooperation, and Remediation into Account in False Claims Act Matters",
+      "section_id": "4-4.112",
+      "source_url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation",
+      "blocks": [
+        "Introduction",
+        "These guidelines identify factors that will be considered and the credit that will be provided by Department of Justice attorneys when entities or individuals voluntarily self-disclose misconduct that could serve as the basis for False Claims Act (FCA) liability and/or administrative remedies, take other steps to cooperate with FCA investigations and settlements, or take adequate and effective remedial measures.",
+        "In addition to the factors discussed below, the Department of Justice, in its discretion, takes into account many considerations when evaluating the appropriate resolution of FCA matters, including the nature and seriousness of the violation, the scope of the violation, the extent of any damages, the defendant’s history of recidivism, the harm or risk of harm from the violation, whether the United States’ interests will be adequately served by a compromise, the ability of a wrongdoer to satisfy an eventual judgment, and litigation risks presented if the matter proceeds to trial. Some of these considerations may reduce the credit available to an entity or individual, or in egregious circumstances, may render the entity or individual ineligible for any credit. The discussion in these guidelines does not limit Department attorneys’ discretion to consider all appropriate factors in determining whether and on what basis to resolve an FCA matter.",
+        "Disclosure, Cooperation, and Remedial Action",
+        "Voluntary Disclosure . The Department has a strong interest in incentivizing companies and individuals that discover false claims to voluntarily disclose them to the government. Voluntary self-disclosure of such misconduct benefits the government by revealing, and enabling the government to make itself whole from, previously unknown false claims and fraud, and may also enable the government to preserve and gather evidence that would otherwise be lost. Entities or individuals that make proactive, timely, and voluntary self-disclosure to the Department about misconduct will receive credit during the resolution of a FCA case. During the course of an internal investigation into the government’s concerns, moreover, entities may discover additional misconduct going beyond the scope of the known concerns, and the voluntary self-disclosure of such additional misconduct will qualify the entity for credit.",
+        "Other Forms of Cooperation .  In addition to voluntarily self-disclosing misconduct, an individual or entity can earn credit by taking steps to cooperate with an ongoing government investigation. A comprehensive list of activities that constitute such cooperation is not feasible because of the diverse factual and legal circumstances involved in FCA investigations. However, the following measures illustrate the type of activities by entities or individuals under investigation that will be taken into account. These measures are not mandatory and an entity or individual does not have to satisfy all of them to qualify for some cooperation credit.",
+        "1. Identifying individuals substantially involved in or responsible for the misconduct;\n2. Disclosing relevant facts and identifying opportunities for the government to obtain evidence relevant to the government’s investigation that is not in the possession of the entity or individual or not otherwise known to the government;\n3. Preserving, collecting, and disclosing relevant documents and information relating to their provenance beyond existing business practices or legal requirements;\n4. Identifying individuals who are aware of relevant information or conduct, including an entity’s operations, policies, and procedures;\n5. Making available for meetings, interviews, examinations, or depositions  an entity’s officers and employees who possess relevant information;\n6. Disclosing facts relevant to the government’s investigation gathered during the entity’s independent investigation (not to include information subject to attorney-client privilege or work product protection), including attribution of facts to specific sources rather than a general narrative of facts, and providing timely updates on the organization’s internal investigation into the government’s concerns, including rolling disclosures of relevant information;\n7. Providing facts relevant to potential misconduct by third-party entities and third-party individuals;\n8. Providing information in native format, and facilitating review and evaluation of that information if it requires special or proprietary technologies so that the information can be evaluated;\n9. Admitting liability or accepting responsibility for the wrongdoing or relevant conduct; and\n10. Assisting in the determination or recovery of the losses caused by the organization’s misconduct.",
+        "In considering the value of any voluntary disclosure or additional cooperation, government counsel will consider the following factors: (1) the timeliness and voluntariness of the assistance; (2) the truthfulness, completeness, and reliability of any information or testimony provided; (3) the nature and extent of the assistance; and (4) the significance and usefulness of the cooperation to the government.",
+        "Remedial Measures . Department attorneys will also consider whether an entity has taken appropriate remedial actions in response to the FCA violation. Such remedial actions may include:",
+        "1. demonstrating a thorough analysis of the cause of the underlying conduct and, where appropriate, remediation to address the root cause;\n2. implementing or improving an effective compliance program designed to ensure the misconduct or similar problem does not occur again; 1\n3. appropriately disciplining or replacing those identified by the entity as responsible for the misconduct either through direct participation or failure in oversight, as well as those with supervisory authority over the area where the misconduct occurred; and\n4. any additional steps demonstrating recognition of the seriousness of the entity’s misconduct, acceptance of responsibility for it, and the implementation of measures to reduce the risk of repetition of such misconduct, including measures to identify future risks.",
+        "Credit for Disclosure, Cooperation, and Remediation",
+        "An entity or individual that seeks to earn maximum credit in a False Claims Act matter generally should undertake a timely self-disclosure that includes identifying all individuals substantially involved in or responsible for the misconduct, provide full cooperation with the government’s investigation, and take remedial steps designed to prevent and detect similar wrongdoing in the future. However, even if an entity or individual does not qualify for maximum credit, they may receive partial credit if they have meaningfully assisted the government’s investigation by engaging in conduct qualifying for cooperation credit. See Department of Justice Manual, § 4-3.100(3).",
+        "Where the conduct of the entity or individual warrants credit, the Department has discretion in FCA cases to reward such credit. Most often, this discretion will be exercised by reducing the penalties or damages multiple sought by the Department.",
+        "The maximum credit that a defendant may earn may not exceed an amount that would result in the government receiving less than full compensation for the losses caused by the defendant’s misconduct (including the government’s damages, lost interest, costs of investigation, and relator share).",
+        "The Department may consider, in appropriate circumstances, additional avenues that would permit an entity or individual to claim credit in FCA cases, including:",
+        "- Notifying a relevant agency about an entity’s or individual’s disclosure, other cooperation, or remediation, so that the agency in its discretion may consider such factors in evaluating its administrative options, such as suspension, debarment, exclusion, or civil monetary penalty decisions;\n- Publicly acknowledging the entity’s or individual’s disclosure, other cooperation, or  remediation; and\n- Assisting the entity or individual in resolving qui tam litigation with a relator or relators.",
+        "The foregoing options are ways in which the Department may in its discretion credit disclosure, other cooperation, or remediation; they are not entitlements that arise whenever these factors are present. As noted above, the value of credit awarded to an entity or individual will vary depending on the facts and circumstances of each case.",
+        "Other Considerations",
+        "Nothing in these guidelines changes any preexisting obligation an entity or individual has under the law to report to or cooperate with the federal government. 2",
+        "Cooperation does not include disclosure of information required by law, or merely responding to a subpoena, investigative demand, or other compulsory process for information.  However, cooperation credit may be awarded where an entity or individual meaningfully assists the government’s investigation by, for example, disclosing additional relevant documents or information, or otherwise proactively aiding the government in understanding the context or significance of the documents or information produced.  Cooperation also does not include the disclosure of information that is under an imminent threat of discovery or investigation.",
+        "The Department will not award any credit to an entity or individual that conceals involvement in the misconduct by members of senior management or the board of directors, or to an entity or individual that otherwise demonstrates a lack of good faith to the government during the course of its investigation. See Department of Justice Manual, § 4-3.100(3).",
+        "Entities and individuals are entitled to assert their legal rights and, unless required by law, do not have to cooperate with a government investigation. Nothing about the guidelines herein changes those rights. Entities and individuals remain free to reject these options and forgo any potential credit consistent with the law.",
+        "Eligibility for credit for voluntary disclosure or other forms of cooperation is not predicated on waiver of the attorney-client privilege or work product protection, and none of the guidelines herein require such a waiver.",
+        "The measures set forth in these guidelines are intended solely to guide attorneys for the government in accordance with their statutory responsibilities and federal law. They are not intended to, do not, and may not be relied upon to create a right or benefit, substantive or procedural, enforceable at law by any party.",
+        "[1] In addition to considering a company’s decision to implement or improve a compliance program after an alleged violation, the Department may take into account the prior existence of a compliance program in evaluating a defendant’s liability under the False Claims Act. For example, the Department may consider the nature and effectiveness of such a compliance program in evaluating whether any violation of law was committed knowingly. In making such an evaluation, the criteria to be considered may include those set forth in the Department of Justice Manual at § 9-28.800 .",
+        "[2] For example, the Federal Acquisition Regulation requires contractors to self-disclose credible evidence of certain violations of law and significant overpayments in connection with the award or performance of a federal contract or subcontract. Contractor Business Ethics Compliance Program and Disclosure Requirements, 48 C.F.R. pts. 2, 3, 9, 42 and 52.",
+        "[new May 2019]"
+      ],
+      "parent_section_heading": "4-4.112 - Guidelines for Taking Disclosure, Cooperation, and Remediation into Account in False Claims Act Matters",
+      "source_update_notes": []
+    },
+    {
+      "heading": "4-4.120 - Civil Penalties And Civil Monetary Forfeitures",
+      "section_id": "4-4.120",
+      "source_url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation",
+      "blocks": [
+        "Congress has provided by statute for a myriad of civil penalties and civil monetary forfeitures. Responsibility as to particular types of penalties and forfeitures is ordinarily assigned to one of the Department’s Divisions. See, e.g. , 28 C.F.R. § 0.55(d) (listing civil penalty and forfeiture matters supervised by the Criminal Division), § 0.65 (matters supervised by the Environment and Natural Resources Division).  If a particular type of civil penalty or civil forfeiture matter is not specially assigned to a particular division, it is generally assigned to the Civil Division’s Commercial Litigation Branch, although it alternatively may be assigned to the Federal Programs, Consumer Protection, or Torts Branches.  Where there is doubt about which Division or Branch will handle or supervise the civil penalty or forfeiture matter, USAOs should consult with the Commercial Litigation Branch.",
+        "Care should be taken to examine the statute under which the penalty or forfeiture is assessed to ascertain whether enforcement requires a trial de novo and whether any other special conditions attach.",
+        "Courts may limit the imposition of statutory civil penalties as a violation of a defendant's constitutional rights, such as where the civil penalty violates the Excessive Fines Clause of the Eighth Amendment. In seeking civil monetary penalties or forfeitures, consideration should be given to potential constitutional challenges.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "4-4.120 - Civil Penalties And Civil Monetary Forfeitures",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "4-4.210 - Court of Federal Claims",
+      "section_id": "4-4.210",
+      "source_url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation",
+      "blocks": [
+        "The National Courts Section of the Commercial Litigation Branch has expertise in a range of cases that are properly brought in the Court of Federal Claims, including cases related to procurement, breach of contract, federal labor law, and illegal exactions.",
+        "The National Courts Section and the Environment and Natural Resources Division (ENRD) also litigate takings claims arising under the Fifth Amendment.  Takings claims where the government does not intend to acquire private property and may dispute that it has done so, commonly referred to as inverse condemnation claims, are heard by the Court of Federal Claims.  These claims are typically handled by ENRD attorneys where a real property interest is allegedly taken and by National Courts Section attorneys where the alleged taking concerns personal or intangible property.  In contrast, federal district courts hear direct condemnation cases, where the federal government has indicated an intent to acquire private property for public use and the court is determining just compensation.  Those cases are generally handled or monitored by the Environment and Natural Resources Division.  USAOs that receive such claims should contact the National Courts Section or ENRD, as appropriate.",
+        "Commercial Litigation Branch attorneys handle most non-tax cases in the United States Court of Federal Claims.  United States Attorneys should be vigilant in moving to dismiss or transfer cases brought in district court over which the Court of Federal Claims has exclusive jurisdiction. The Court of Federal Claims possesses exclusive jurisdiction for all cases, not sounding in tort, where money damages of more than $10,000 is sought from the federal government under any contract, executive order, statute, or regulatory provision that mandates compensation by the federal government. Concurrent jurisdiction lies with the district courts for claims seeking less than $10,000, except when the claim is raised under the Contract Disputes Act, because any claim raised under the Contract Disputes Act is within the exclusive jurisdiction of the Court of Federal Claims.  Further, the Court of Federal Claims possesses exclusive jurisdiction to entertain challenges to contract awards, to include issuing injunctive relief.  When moving to dismiss or transfer cases over which the Court of Federal Claims has exclusive jurisdiction, the USAO should refer to internal guidance maintained by the Civil Division and should contact the National Courts Section to ensure that that any positions taken do not conflict with positions National Courts Section attorneys routinely assert before the Court of Federal Claims.",
+        "Cases asserting implied warranties or indemnities arising out of contracts for government purchase of products made in conformity with Government specifications where those products' alleged toxicity caused personal injuries should be referred to the Environmental Torts staff of the Torts Branch. In addition, cases where government contractors seek to invoke indemnity provisions to be held harmless from environmental regulatory claims and tort claims should be referred to the same staff. See JM 4-5.500 .",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "4-4.210 - Court of Federal Claims",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "4-4.220 -Court of International Trade",
+      "section_id": "4-4.220",
+      "source_url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation",
+      "blocks": [
+        "Commercial Litigation Branch attorneys handle virtually all cases in the United States Court of International Trade.  The National Courts Section has expertise in the broad range of trade and customs cases that are brought in the Court of International Trade.  These include cases related to the classification and valuation of, or duties levied upon, merchandise entered into the United States, as well as the anti-dumping and countervailing duty determinations of the United States Department of Commerce.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "4-4.220 -Court of International Trade",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "4-4.230 - Federal Circuit and Appeals from the Merit Systems Protection Board",
+      "section_id": "4-4.230",
+      "source_url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation",
+      "blocks": [
+        "Commercial Litigation Branch attorneys handle the majority of cases in the United States Court of Appeals for the Federal Circuit where the United States is a party.  Commercial Litigation Branch attorneys also represent the United States and its agencies in appeals to the Federal Circuit from decisions of the boards of contract appeals, the Court of Federal Claims, the Merit Systems Protection Board, and the Court of International Trade.",
+        "National Courts Section attorneys are available to consult or directly handle appeals in other circuit courts from the Merit Systems Protection Board pursuant to the Whistleblower Protection Enhancement Act of 2012.",
+        "[new April 2018]"
+      ],
+      "parent_section_heading": "4-4.230 - Federal Circuit and Appeals from the Merit Systems Protection Board",
+      "source_update_notes": []
+    },
+    {
+      "heading": "4-4.300 - Intellectual Property",
+      "section_id": "4-4.300",
+      "source_url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation",
+      "blocks": [
+        "The Commercial Litigation Branch’s Intellectual Property Staff has expertise in civil matters involving intellectual property.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "4-4.300 - Intellectual Property",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "4-4.310 - Intellectual Property—Copyright Suits",
+      "section_id": "4-4.310",
+      "source_url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation",
+      "blocks": [
+        "The exclusive remedy of the owner of material protected by statutory copyright (17 U.S.C. § 101, et seq. ) against unauthorized use by the government or its contractors is by suit against the United States in the Court of Federal Claims. 28 U.S.C. § 1498(b). The use by the contractor must have been with the authorization or consent of the government.",
+        "Any suit for copyright infringement brought against the government in a district court should be brought to the attention of the Commercial Litigation Branch. Such a suit will be handled or monitored by that Branch.  Suits for copyright infringement against the United States Postal Service may be brought in the district courts. See 39 U.S.C. § 409(a). Such suits are defended by the Department of Justice on behalf of the Postal Service. S ee 39 U.S.C. § 409(d).",
+        "A suit for infringement of an unregistered copyright may be brought against a private party provided the Register of Copyrights is also named as a party defendant. See 17 U.S.C. § 411(b). Any such complaint should be immediately brought to the attention of the Commercial Litigation Branch and the General Counsel, Copyright Office, Washington, D.C. 20540. If the Register of Copyrights decides to appear and defend such suit, the suit will be handled by the Commercial Litigation Branch or under its supervision.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "4-4.310 - Intellectual Property—Copyright Suits",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "4-4.320 - Patent Suits",
+      "section_id": "4-4.320",
+      "source_url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation",
+      "blocks": [
+        "The exclusive remedy of the owner of a patented invention used or manufactured by or for the government without the permission of the owner is by suit against the United States in the Court of Federal Claims. See 28 U.S.C. § 1498(a). Such use or manufacture by a contractor for the United States must be with the authorization and consent of the United States. An authorization and consent clause is usually included in contracts issued by Department of Defense agencies.",
+        "The district courts have concurrent jurisdiction with the Court of Federal Claims when the use or manufacture by or for the United States arises out of the furnishing of equipment to foreign governments in connection with mutual security agreements (22 U.S.C. § 2356) or as the result of the imposition of an order requiring the invention to be kept secret for national security reasons. See 35 U.S.C. § 183.",
+        "Any suit for patent infringement brought against the government in a district court should be brought to the attention of the Commercial Litigation Branch. Such a suit will be handled or monitored by that Branch.  By 39 U.S.C. § 409(a), the district courts are given original but not exclusive jurisdiction over all suits involving the United States Postal Service. Suits for patent infringement against the Postal Service are defended by the Department of Justice. See 39 U.S.C. § 409(d).",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "4-4.320 - Patent Suits",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "4-4.330 - Suits Involving Trademarks, Trade Secrets, or Technical Data",
+      "section_id": "4-4.330",
+      "source_url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation",
+      "blocks": [
+        "Suits may be brought from time to time charging the government with infringement of a trademark or with misappropriation of trade secrets or technical data. There is no express jurisdictional statute for such suits, and they may be brought in the district courts as either contract or tort actions. The district courts have, under 39 U.S.C. § 409(a), original jurisdiction of such suits involving the United States Postal Service; the Department of Justice litigates these cases. See 39 U.S.C. § 409(d).",
+        "Any suit brought against the government, involving trademarks, trade secrets, or technical data, should be brought to the attention of the Commercial Litigation Branch. Such suits will be handled or monitored by that Branch.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "4-4.330 - Suits Involving Trademarks, Trade Secrets, or Technical Data",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "4-4.410 - Bankruptcy Proceedings; Claims in Bankruptcy",
+      "section_id": "4-4.410",
+      "source_url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation",
+      "blocks": [
+        "The United States is frequently a creditor in bankruptcy proceedings. Because the Federal Rules of Bankruptcy Procedure provide short deadlines for certain actions to be taken and for appeals, Department attorneys and USAOs should take special care to see that no rights of the United States are lost by default in bankruptcy proceedings.  The USAOs’ authority with respect to litigating, compromising, and closing bankruptcy cases is set forth in 28 C.F.R. Part 0, Subpart Y, and Appendix.",
+        "The Corporate/Financial Litigation Section of the Commercial Litigation Branch has expertise in bankruptcy litigation and maintains internal guidance.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "4-4.410 - Bankruptcy Proceedings; Claims in Bankruptcy",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "4-4.413 - Plans of Reorganization as Compromises",
+      "section_id": "4-4.413",
+      "source_url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation",
+      "blocks": [
+        "The purpose of \"chapter proceedings\" is to work out a compromise or extension of indebtedness. Thus, a proposed plan under Chapters 11, 12, or 13 amounts to a compromise offer or request for extension, as the case may be. If the plan proposes payment of the government's claim over a longer period of time than was originally called for, but there will be no reduction in the amount of the government's claim, and no release of security is required, no compromise is deemed involved. In some instances, plans provide for a cash deposit to pay the government's claims in full. Such proposals do not require the Civil Division's approval as a compromise of the government's claims.",
+        "Proposed plans that call for the government to accept less than the full amount due it, or for the release or substitution of security, amount to compromise proposals, and should be processed as any other compromise offer. If the offeror insists on an answer before necessary financial data, proper recommendations, and clearances can be obtained, the United States Attorney should object to the plan. The amount that would be realized by the government in the event of liquidation is a relevant consideration in judging the adequacy of an offer of compromise by way of a plan. Plans that call for the government to accept stock in a debtor or successor corporation in payment or partial payment of its claims, or that call for the government to accept a percentage of net profits, should be avoided.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "4-4.413 - Plans of Reorganization as Compromises",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "4-4.414 - Appellate Procedures in Bankruptcy",
+      "section_id": "4-4.414",
+      "source_url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation",
+      "blocks": [
+        "Appeals from all final judgments, orders and decrees of a bankruptcy court, as well as discretionary interlocutory appeals, are heard in the district court, 28 U.S.C. § 158(a), or before a bankruptcy appellate panel, 28 U.S.C. § 158(b), except for direct certified appeals, 28 U.S.C. Section 158(d)(2).",
+        "In bankruptcy cases delegated to USAOs, Solicitor General approval is not required for appeals to the district court or a bankruptcy appellate panel.  The USAO has authority to appeal adverse decisions of the bankruptcy court in delegated cases to a district court or bankruptcy appellate panel where the issues are routine, subject to the limitations set forth in 28 C.F.R. Part 0, Subpart Y, Appendix (Civil Division §§ 1(c), 1(e), 4(a), & 6).  The USAO should consult with the Commercial Litigation Branch’s Corporate/Financial Litigation Section whenever an appeal to the district court or a bankruptcy appellate panel raises significant issues or constitutional questions.  Appeals of bankruptcy cases to circuit courts of appeals are subject to the notice and approval requirements set forth in Title 2 of this Manual.",
+        "Generally, in an appeal from the bankruptcy court, the district court sits as an appellate court. 28 U.S.C. § 1334(b). The district court may affirm, reverse, or modify the bankruptcy court's ruling or remand the case for further proceedings. Fed. R. Bankr. P. 8013.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "4-4.414 - Appellate Procedures in Bankruptcy",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "4-4.420 - Contracts",
+      "section_id": "4-4.420",
+      "source_url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation",
+      "blocks": [
+        "Affirmative government claims arising out of a contract subject to the Contract Disputes Act of 1978 (CDA), 41 U.S.C. § 601 et seq., must be the subject of a contracting officer's decision. If no appeal of the contracting officer's decision is taken by the contractor either to an appropriate Board of Contract Appeals within 90 days, or to the United States Court of Federal Claims within one year, that decision is final and not subject to further review. In such circumstances, an affirmative CDA suit may be filed in a district court to reduce the decision to an enforceable judgment. The Commercial Litigation Branch’s Corporate/Financial Litigation Section should be contacted prior to a suit being filed, and internal guidance on such claims should be consulted. Defensive contract litigation is discussed at JM 4-4.210 .  The USAO’s authority with respect to litigating, compromising, and closing contract cases is set forth in 28 C.F.R. Part 0, Subpart Y, and Appendix.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "4-4.420 - Contracts",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "4-4.430 - Collections",
+      "section_id": "4-4.430",
+      "source_url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation",
+      "blocks": [
+        "A major responsibility of the Attorney General, the Civil Division, and the United States Attorneys is recovering sums owed the United States. Prompt action should be taken to collect such debts, including the filing of suits, obtaining judgments, and enforcing judgments. Prompt and effective action is necessary if debtors are to respect the government's ability and will to collect these debts and if the public is to have confidence in the institutions of government. Prompt and effective action is also important to avoid a statute of limitations barring a claim. See 28 C.F.R. § 0.171. It is important that agency referrals be screened to ensure compliance with the Federal Claims Collection Standards, the joint regulations promulgated to implement the Debt Collection Improvement Act. 31 U.S.C. §§ 3701 et seq ., and the Federal Claims Collection Standards, 31 C.F.R. Parts 900-904.  In particular, for money claims which come within the USAOs' delegated authority, see 28 C.F.R. Part 0, Subpart Y, Appendix, referrals of such claims should be made through the National Central Intake Facility. Referrals of other claims should be made to the Commercial Litigation Branch.",
+        "An appropriate supersedeas bond, or other action to protect the government’s interest, should be required in every appeal by a defendant in a collection case. In no case should there be an assignment of any interest of the government in any money judgment, lien, or chose in action involved in any case or matter within the general jurisdiction of the Civil Division, without express approval from the Civil Division. Appropriate action should be taken to perfect judgment liens and to renew such liens before their expiration.",
+        "The Commercial Litigation Branch should be consulted with respect to the collection of judgments against states and other governmental bodies. In such instance, pre-filing notice to the appropriate official is usually required as a matter of comity.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "4-4.430 - Collections",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "4-4.540 - Defense of Foreclosure, Quiet Title, and Partition Actions—28 U.S.C. § 2410",
+      "section_id": "4-4.540",
+      "source_url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation",
+      "blocks": [
+        "Section 2410 of Title 28 waives the government's immunity from suit in five types of action as to real and personal property on which the United States has a lien. The nature of the lien determines which unit of the Department may be looked to by the United States Attorney for support, coordination and supervision.",
+        "If the government's lien is for federal taxes, the Tax Division will supervise the case. If the government's lien is for a criminal fine or bond forfeiture, the Criminal Division supervises. If the government holds a non-tax, non-criminal lien, such as a mortgage, judgment lien, or other lien, the Civil Division’s Commercial Litigation Branch, Corporate/Financial Litigation Section supervises. The Environment and Natural Resources Division, Natural Resources Section, supervises the defense in any 2410 action involving eminent domain, partition, or property that the government owns or leases.",
+        "28 U.S.C. § 2410 requires that the interest of the United States be set forth in the complaint \"with particularity.\"  If the nature of the government's lien is not disclosed by the complaint, its nature should be ascertained by an informal inquiry to the plaintiff's attorney. If that fails, formal discovery should be used.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "4-4.540 - Defense of Foreclosure, Quiet Title, and Partition Actions—28 U.S.C. § 2410",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "4-4.541 - Actions Not Within 28 U.S.C. § 2410",
+      "section_id": "4-4.541",
+      "source_url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation",
+      "blocks": [
+        "Section 2410 of title 28 does not apply if the plaintiff seeks an injunction or a money judgment. Such relief must be sought, if at all, under other statutes which waive the government's sovereign immunity. If the relief sought is foreclosure, 28 U.S.C. § 2410 requires that the plaintiff ask for a judicial sale. Such a sale is not required in the other four types of action permitted by 28 U.S.C. § 2410. If the interest of the United States is not a lien but rather a fee title or a leasehold, 28 U.S.C. § 2410 does not apply, but the plaintiff may be able to invoke 28 U.S.C. §§ 2409 or 2409a.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "4-4.541 - Actions Not Within 28 U.S.C. § 2410",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "4-4.542 - Screening New Actions Under 28 U.S.C. § 2410",
+      "section_id": "4-4.542",
+      "source_url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation",
+      "blocks": [
+        "The following items should be checked before filing a responsive pleading in an action brought under 28 U.S.C. § 2410.",
+        "1. Has the United States Attorney been served?\n2. Has the Attorney General been served by certified or registered mail?\n3. Does the summons allow 60 days to file a response?\n4. Does the complaint set forth the interest of the United States with particularity?\n5. If the action is a foreclosure, does the complaint seek a judicial sale?",
+        "All these are required by 28 U.S.C. § 2410. The United States Attorney should determine which agency’s interest is involved so that agency can be promptly contacted.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "4-4.542 - Screening New Actions Under 28 U.S.C. § 2410",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "4-4.543 - Removal of Actions Brought in State Courts",
+      "section_id": "4-4.543",
+      "source_url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation",
+      "blocks": [
+        "Usually the Commercial Litigation Branch will leave the decision as to removal of actions brought under 28 U.S.C. § 2410 to the United States Attorney.",
+        "Removal of actions brought in state courts under 28 U.S.C. § 2410 is authorized by 28 U.S.C. § 1444. Removal should be accomplished within thirty days of receipt of a copy of the initial pleading, whether by service of process or otherwise.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "4-4.543 - Removal of Actions Brought in State Courts",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "4-4.544 - Responsive Pleadings",
+      "section_id": "4-4.544",
+      "source_url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation",
+      "blocks": [
+        "Informal requests to opposing counsel to correct deficiencies, such as those cited in JM 4-4.542 , will often obviate filing a preliminary motion. Answers should assert the interests of the United States and claim priority in accordance with the federal rule of \"first in time, first in right.\" See JM 4-4.545 . If the government holds a first lien position and the client agency does not wish foreclosure of that lien, the answer should pray that the sale on plaintiff's lien foreclosure should be \"subject to\" the prior lien of the government. If the client agency desires a sale free and clear, the prayer in the answer should so state.",
+        "In some instances, the client agency may advise that it can find no identifiable interest in the property described in the complaint. Any disclaimer filed on this account should be carefully limited to the particular property and government agency described in the complaint. No disclaimer should be filed merely because the government's lien interest is subordinate to that of the plaintiff.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "4-4.544 - Responsive Pleadings",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "4-4.550 - Foreclosure of Government-Held Mortgages",
+      "section_id": "4-4.550",
+      "source_url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation",
+      "blocks": [
+        "Agencies that can safely foreclose security instruments nonjudicially under appropriate federal or state law, or pursuant to a power of sale in a deed of trust, should do so without referring such matters to the Department of Justice or the United States Attorneys for handling.",
+        "The Department of Housing and Urban Development (HUD) may also foreclose nonjudicially pursuant to the Multi-Family Foreclosure Act of 1981. See 12 U.S.C. § 3701 et seq.",
+        "If judicial foreclosure is required, suit should be brought in the name of the United States and filed in the United States district court, unless, for exceptional reasons, the Civil Division has authorized utilization of the state courts. An officer or agency of the United States should not be joined as a defendant. Rather, the respective claims and liens of the federal agencies affected should be set forth as claims of the United States. If difficulty is encountered in obtaining the prompt agreement of another agency to have its lien foreclosed in the same proceeding as that requested by the referring agency, contact the Commercial Litigation Branch’s Corporate/Financial Litigation Section.",
+        "Judicial foreclosure should be given priority attention. Client agencies face a substantial dollar loss for each month of delay in completing foreclosure through the delivery of the Marshal's deed. Suit should be filed immediately, without making further demand on the mortgagor, unless additional notice is otherwise required under the mortgage or applicable statute or regulation. If the agency desires an order placing it in possession of the mortgaged property as \"mortgagee in possession,\" or the appointment of a receiver, prompt action should be taken. Motions for summary judgment should be utilized when appropriate to expedite the entry of foreclosure decrees. In HUD multi-family foreclosures no compromise should be entered into with the mortgagor prior to liquidation of the security property without the express approval of the Civil Division, and internal guidance should be consulted.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "4-4.550 - Foreclosure of Government-Held Mortgages",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "4-4.600 - Assistance on Questions of Foreign Law",
+      "section_id": "4-4.600",
+      "source_url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation",
+      "blocks": [
+        "The Civil Division’s Office of Foreign Litigation represents the United States in all matters (civil, criminal, affirmative, and defensive) arising in foreign courts.  The Office of Foreign Litigation also is often able to provide advice concerning questions of international or foreign law that may arise in connection with the trial in this country of civil cases. Such assistance should be requested as far in advance of trial as possible.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "4-4.600 - Assistance on Questions of Foreign Law",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "4-4.620 - Extraterritorial Service",
+      "section_id": "4-4.620",
+      "source_url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation",
+      "blocks": [
+        "Guidance may be obtained from the Office of Foreign Litigation concerning the procedures to be followed in effecting service of judicial documents abroad, whether through a treaty or letters rogatory.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "4-4.620 - Extraterritorial Service",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    },
+    {
+      "heading": "4-4.630 - Obtaining Testimony and Documents Abroad",
+      "section_id": "4-4.630",
+      "source_url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation",
+      "blocks": [
+        "Guidance in obtaining testimony and documents from abroad, whether through a treaty or letters rogatory, may be obtained from the Office of Foreign Litigation.  The Office of Foreign Litigation also provides guidance to Department attorneys traveling abroad to take depositions.",
+        "The Office of Foreign Litigation may be able to enforce judgments abroad or provide collateral assistance to United States Attorneys by instituting suits in foreign courts to collect debts owed to the United States.  If enforcement of a judgment abroad is contemplated, contact the Office of Foreign Litigation in advance.",
+        "[updated April 2018]"
+      ],
+      "parent_section_heading": "4-4.630 - Obtaining Testimony and Documents Abroad",
+      "source_update_notes": [
+        "[updated April 2018]"
+      ]
+    }
+  ],
+  "outgoing_references": [
+    {
+      "text": "4-4.110",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4-4.110"
+    },
+    {
+      "text": "4-4.111",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4-4.111"
+    },
+    {
+      "text": "4-4.112",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4-4.112"
+    },
+    {
+      "text": "4-4.120",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4-4.120"
+    },
+    {
+      "text": "4-4.210",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4-4.210"
+    },
+    {
+      "text": "4-4.220",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4-4.220"
+    },
+    {
+      "text": "4-4.230",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4-4.230"
+    },
+    {
+      "text": "4-4.300",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4-4.300"
+    },
+    {
+      "text": "4-4.310",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4-4.310"
+    },
+    {
+      "text": "4-4.320",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4-4.320"
+    },
+    {
+      "text": "4-4.330",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4-4.330"
+    },
+    {
+      "text": "4-4.410",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4-4.410"
+    },
+    {
+      "text": "4-4.413",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4-4.413"
+    },
+    {
+      "text": "4-4.414",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4-4.414"
+    },
+    {
+      "text": "4-4.420",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4-4.420"
+    },
+    {
+      "text": "4-4.430",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4-4.430"
+    },
+    {
+      "text": "4-4.540",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4-4.540"
+    },
+    {
+      "text": "4-4.541",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4-4.541"
+    },
+    {
+      "text": "4-4.542",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4-4.542"
+    },
+    {
+      "text": "4-4.543",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4-4.543"
+    },
+    {
+      "text": "4-4.544",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4-4.544"
+    },
+    {
+      "text": "4-4.550",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4-4.550"
+    },
+    {
+      "text": "4-4.600",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4-4.600"
+    },
+    {
+      "text": "4-4.620",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4-4.620"
+    },
+    {
+      "text": "4-4.630",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4-4.630"
+    },
+    {
+      "text": "[1]",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#_ftn1"
+    },
+    {
+      "text": "JM 1-12.000",
+      "url": "https://www.justice.gov/jm/jm-1-12000-coordination-parallel-criminal-civil-regulatory-and-administrative-proceedings"
+    },
+    {
+      "text": "[1]",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#_ftnref1"
+    },
+    {
+      "text": "1",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4112A"
+    },
+    {
+      "text": "4-3.100(3).",
+      "url": "https://www.justice.gov/jm/jm-4-3000-compromising-and-closing"
+    },
+    {
+      "text": "2",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4112B"
+    },
+    {
+      "text": "4-3.100(3).",
+      "url": "https://www.justice.gov/jm/jm-4-3000-compromising-and-closing"
+    },
+    {
+      "text": "9-28.800",
+      "url": "https://www.justice.gov/jm/jm-9-28000-principles-federal-prosecution-business-organizations#9-28.800"
+    },
+    {
+      "text": "JM 4-5.500",
+      "url": "https://www.justice.gov/jm/jm-4-5000-tort-litigation#4-5.500"
+    },
+    {
+      "text": "JM 4-4.210",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4-4.210"
+    },
+    {
+      "text": "JM 4-4.542",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4-4.542"
+    },
+    {
+      "text": "JM 4-4.545",
+      "url": "https://www.justice.gov/jm/jm-4-4000-commercial-litigation#4-4.545"
+    }
+  ],
+  "text": "4-4.000 - Commercial Litigation\n\n4-4.110\tCivil Fraud Litigation\n4-4.111\tDOJ Dismissal of a Civil Qui Tam Action\n4-4.112\tGuidelines for Taking Disclosure, Cooperation, and Remediation into Account in False Claims Act Matters\n4-4.120\tCivil Penalties And Civil Monetary Forfeitures\n4-4.210\tCourt of Federal Claims\n4-4.220\tCourt of International Trade\n4-4.230\tFederal Circuit and Appeals from the Merit Systems Protection Board\n4-4.300\tIntellectual Property\n4-4.310\tIntellectual Property—Copyright Suits\n4-4.320\tPatent Suits\n4-4.330\tSuits Involving Trademarks, Trade Secrets, or Technical Data\n4-4.410\tBankruptcy Proceedings; Claims in Bankruptcy\n4-4.413\tPlans of Reorganization as Compromises\n4-4.414\tAppellate Procedures in Bankruptcy\n4-4.420\tContracts\n4-4.430\tCollections\n4-4.540\tDefense of Foreclosure, Quiet Title, and Partition Actions—28 U.S.C. § 2410\n4-4.541\tActions Not Within 28 U.S.C. § 2410\n4-4.542\tScreening New Actions Under 28 U.S.C. § 2410\n4-4.543\tRemoval of Actions Brought in State Courts\n4-4.544\tResponsive Pleadings\n4-4.550\tForeclosure of Government-Held Mortgages\n4-4.600\tAssistance on Questions of Foreign Law\n4-4.620\tExtraterritorial Service\n4-4.630\tObtaining Testimony and Documents Abroad\n\n4-4.110 - Civil Fraud Litigation\n\nThe Department has various civil tools to pursue fraud.  Civil statutory remedies for fraud against the government include the False Claims Act, as amended, 31 U.S.C. § 3729 et seq ., the Anti-Kickback Enforcement Act, as amended , 41 U.S.C. §§ 51 to 58, 42 U.S.C. § 5157 (misapplication of disaster relief funds), 12 U.S.C. § 1715z-4a(a) to (e) (violation of HUD Multifamily regulatory Agreement), and section 5 of the Contract Disputes Act, 41 U.S.C. § 604. Common law actions for fraud, money paid under mistake, unjust enrichment, conversion, and/or breach of contract also may be available.\n\nThe Fraud Section of the Commercial Litigation Branch has expertise in civil fraud litigation and maintains internal guidance on the government’s use of civil fraud remedies.  The USAOs’ authority with respect to issuing civil investigative demands and compromising or closing qui tam cases is set forth in 28 C.F.R. Part 0, Subpart Y and Appendix.\n\nThe False Claims Act allows private parties to file complaints on behalf of the United States. These are referred to as “qui tam” or “whistleblower” suits. The Act requires that the qui tam complaint be served on the Attorney General and the United States Attorney for the district in which the complaint has been filed. Immediately after a qui tam complaint is received, attorneys from the USAO and the Fraud Section should confer to ensure that both offices have received the complaint and to decide how the case will be handled.  Attorneys from the USAO and the Fraud Section also should confer immediately about any appeal in a False Claims Act case, even where the United States has not intervened in the case.\n\nIn any False Claims Act matter, the USAO or Fraud Section attorneys will confer with the relevant agency during the investigative, litigation, and settlement phases of the matter.  The Department’s attorneys will solicit the agency’s views on the False Claims Act matter, including, for example, on the falsity and materiality aspects of any alleged violations of the relevant agency requirements, in order to assist the Department in determining whether the elements of the False Claims Act can be established.  In a qui tam action, if the agency does not support the whistleblower’s pursuit of the matter, the agency may recommend that the Department seek dismissal of the case.  See Department of Justice Manual, § 4-4.111.  While the decision whether to seek dismissal remains the exclusive authority of the Department, the Department will consult with the agency in making such a decision.  These principles apply to all False Claims Act matters. [1]\n\nThe Department also has the authority to pursue civil remedies for fraud in the importation process, under 19 U.S.C. § 1592.  That provision allows the United States to seek civil remedies in the Court of International Trade against anyone who fraudulently enters or attempts to enter merchandise into the commerce of the United States.  The National Courts Section of the Commercial Litigation Branch has expertise in and responsibility for remedying fraud under this statute, and should be consulted with respect to any fraud matter that may involve international trade to determine whether this civil remedy is available.\n\nCivil remedies against fraud should be vigorously enforced. Expeditious enforcement of civil remedies should be undertaken to make the government whole, if possible, and to provide a strong deterrent to fraudulent conduct in similar circumstances. Such enforcement is important to the promotion of the highest ethical standards among those who have dealings with the government or who are employed by it. Flagrant frauds, justifying the initiation of suits for multiple damages and penalties generally, should not be compromised for less than multiple damages. Criminal and civil fraud investigations by the FBI and other investigative agencies should be carried out concurrently, including investigations as to the extent of the government's damage. Criminal, civil, regulatory and administrative proceedings involving fraud should be coordinated to the fullest extent possible in accordance with JM 1-12.000 , with care taken to utilize grand jury materials only as permitted by law.\n\n[1] In the context of False Claims Act enforcement pertaining to Federal Housing Administration single-family mortgage insurance programs, the Department of Justice and the Department of Housing and Urban Development have a Memorandum of Understanding dated [October 21, 2019] (“MOU”) that reflects the coordination principles above, but also contains significant administrative provisions specific to FHA programs.\n\n[updated December 2019]\n\n4-4.111 - DOJ Dismissal of a Civil Qui Tam Action\n\nWhen evaluating a recommendation to decline intervention in a qui tam action, attorneys will in each case assess whether the government's interests are served by seeking dismissal pursuant to 31 U.S.C. § 3730(c)(2)(A). Dismissal will not be warranted in every declined case, because to maximize its resources the government often will investigate a qui tam action only to the point where it concludes a declination is warranted, which may not equate to the conclusion that a qui tam is meritless. For cases in which the Department concludes at the time of declination that dismissal pursuant to § 3730 (c)(2)(A) is not warranted, the Department may re-evaluate whether dismissal becomes appropriate as the litigation progresses. While it is important to be judicious in utilizing § 3730(c)(2)(A), such dismissals also provide an important tool to advance the government's interests, preserve limited resources, and avoid adverse precedent.\n\nWhen determining whether to seek dismissal, the Department should evaluate the following non-exhaustive list of factors that can serve as a basis for dismissal:\n\n1. Curbing meritless qui tams\n2. Preventing parasitic or opportunistic qui tam actions that duplicate a pre-existing government investigation and add no useful information to the investigation\n3. Preventing interference with an agency's policies or the administration of its programs\n4. Controlling litigation brought on behalf of the United States, in order.to protect the Department's litigation prerogatives\n5. Safeguarding classified information and national security interests\n6. Preserving government resources, particularly where the government's costs (including the opportunity costs of expending resources on other matters) are likely to exceed any expected gain\n7. Addressing egregious procedural errors that could frustrate the government's efforts to conduct a proper investigation\n\nIf the Department finds one or more of these factors present, a motion to dismiss the action pursuant to § 3730(c)(2)(A) may be warranted.\n\nAttorneys should identify in any motion that is filed reasons supporting dismissal of the action. Sometimes, it may be appropriate to seek only partial dismissal of some defendants or claims under § 3730(c)(2)(A). Attorneys may also cite alternative grounds for seeking dismissal other than § 3730(c)(2)(A), such as the first to file bar, the public disclosure bar, the tax bar, or Federal Rule of Civil Procedure 9(b).\n\nIn jointly handled and monitored cases, the prior approval of the Assistant Attorney General is required for a motion to dismiss a qui tam action, including under section 3730(c)(2)(A). In delegated cases, the authority for dismissing a qui tam complaint will generally be vested in the U.S. Attorney unless dismissal would present a novel issue of law or policy, or for any other reason raises issues that should receive the personal attention of the Assistant Attorney General. See Civil Division Directive 1-15, Subpart l(e). U.S. Attorneys' Offices should provide notice to the assigned Fraud Section attorney at least 10 days prior to filing any motion to dismiss in a delegated matter.\n\nIf Department attorneys believe that dismissal may be warranted, they should consult closely with the affected agency. The agency's recommendation should be obtained in advance of the filing of any request to dismiss. Prior to seeking dismissal, Department attorneys should consider advising relators of perceived deficiencies in their case so that relators may consider dismissing the action, thus alleviating the need for a Department filing. If the Department has an ongoing criminal investigation or prosecution relating to the underlying conduct, before filing a motion to dismiss a qui tam action, Department attorneys should consult with the lead attorney for that investigation or prosecution.\n\n[updated September 2026]\n\n4-4.112 - Guidelines for Taking Disclosure, Cooperation, and Remediation into Account in False Claims Act Matters\n\nIntroduction\n\nThese guidelines identify factors that will be considered and the credit that will be provided by Department of Justice attorneys when entities or individuals voluntarily self-disclose misconduct that could serve as the basis for False Claims Act (FCA) liability and/or administrative remedies, take other steps to cooperate with FCA investigations and settlements, or take adequate and effective remedial measures.\n\nIn addition to the factors discussed below, the Department of Justice, in its discretion, takes into account many considerations when evaluating the appropriate resolution of FCA matters, including the nature and seriousness of the violation, the scope of the violation, the extent of any damages, the defendant’s history of recidivism, the harm or risk of harm from the violation, whether the United States’ interests will be adequately served by a compromise, the ability of a wrongdoer to satisfy an eventual judgment, and litigation risks presented if the matter proceeds to trial. Some of these considerations may reduce the credit available to an entity or individual, or in egregious circumstances, may render the entity or individual ineligible for any credit. The discussion in these guidelines does not limit Department attorneys’ discretion to consider all appropriate factors in determining whether and on what basis to resolve an FCA matter.\n\nDisclosure, Cooperation, and Remedial Action\n\nVoluntary Disclosure . The Department has a strong interest in incentivizing companies and individuals that discover false claims to voluntarily disclose them to the government. Voluntary self-disclosure of such misconduct benefits the government by revealing, and enabling the government to make itself whole from, previously unknown false claims and fraud, and may also enable the government to preserve and gather evidence that would otherwise be lost. Entities or individuals that make proactive, timely, and voluntary self-disclosure to the Department about misconduct will receive credit during the resolution of a FCA case. During the course of an internal investigation into the government’s concerns, moreover, entities may discover additional misconduct going beyond the scope of the known concerns, and the voluntary self-disclosure of such additional misconduct will qualify the entity for credit.\n\nOther Forms of Cooperation .  In addition to voluntarily self-disclosing misconduct, an individual or entity can earn credit by taking steps to cooperate with an ongoing government investigation. A comprehensive list of activities that constitute such cooperation is not feasible because of the diverse factual and legal circumstances involved in FCA investigations. However, the following measures illustrate the type of activities by entities or individuals under investigation that will be taken into account. These measures are not mandatory and an entity or individual does not have to satisfy all of them to qualify for some cooperation credit.\n\n1. Identifying individuals substantially involved in or responsible for the misconduct;\n2. Disclosing relevant facts and identifying opportunities for the government to obtain evidence relevant to the government’s investigation that is not in the possession of the entity or individual or not otherwise known to the government;\n3. Preserving, collecting, and disclosing relevant documents and information relating to their provenance beyond existing business practices or legal requirements;\n4. Identifying individuals who are aware of relevant information or conduct, including an entity’s operations, policies, and procedures;\n5. Making available for meetings, interviews, examinations, or depositions  an entity’s officers and employees who possess relevant information;\n6. Disclosing facts relevant to the government’s investigation gathered during the entity’s independent investigation (not to include information subject to attorney-client privilege or work product protection), including attribution of facts to specific sources rather than a general narrative of facts, and providing timely updates on the organization’s internal investigation into the government’s concerns, including rolling disclosures of relevant information;\n7. Providing facts relevant to potential misconduct by third-party entities and third-party individuals;\n8. Providing information in native format, and facilitating review and evaluation of that information if it requires special or proprietary technologies so that the information can be evaluated;\n9. Admitting liability or accepting responsibility for the wrongdoing or relevant conduct; and\n10. Assisting in the determination or recovery of the losses caused by the organization’s misconduct.\n\nIn considering the value of any voluntary disclosure or additional cooperation, government counsel will consider the following factors: (1) the timeliness and voluntariness of the assistance; (2) the truthfulness, completeness, and reliability of any information or testimony provided; (3) the nature and extent of the assistance; and (4) the significance and usefulness of the cooperation to the government.\n\nRemedial Measures . Department attorneys will also consider whether an entity has taken appropriate remedial actions in response to the FCA violation. Such remedial actions may include:\n\n1. demonstrating a thorough analysis of the cause of the underlying conduct and, where appropriate, remediation to address the root cause;\n2. implementing or improving an effective compliance program designed to ensure the misconduct or similar problem does not occur again; 1\n3. appropriately disciplining or replacing those identified by the entity as responsible for the misconduct either through direct participation or failure in oversight, as well as those with supervisory authority over the area where the misconduct occurred; and\n4. any additional steps demonstrating recognition of the seriousness of the entity’s misconduct, acceptance of responsibility for it, and the implementation of measures to reduce the risk of repetition of such misconduct, including measures to identify future risks.\n\nCredit for Disclosure, Cooperation, and Remediation\n\nAn entity or individual that seeks to earn maximum credit in a False Claims Act matter generally should undertake a timely self-disclosure that includes identifying all individuals substantially involved in or responsible for the misconduct, provide full cooperation with the government’s investigation, and take remedial steps designed to prevent and detect similar wrongdoing in the future. However, even if an entity or individual does not qualify for maximum credit, they may receive partial credit if they have meaningfully assisted the government’s investigation by engaging in conduct qualifying for cooperation credit. See Department of Justice Manual, § 4-3.100(3).\n\nWhere the conduct of the entity or individual warrants credit, the Department has discretion in FCA cases to reward such credit. Most often, this discretion will be exercised by reducing the penalties or damages multiple sought by the Department.\n\nThe maximum credit that a defendant may earn may not exceed an amount that would result in the government receiving less than full compensation for the losses caused by the defendant’s misconduct (including the government’s damages, lost interest, costs of investigation, and relator share).\n\nThe Department may consider, in appropriate circumstances, additional avenues that would permit an entity or individual to claim credit in FCA cases, including:\n\n- Notifying a relevant agency about an entity’s or individual’s disclosure, other cooperation, or remediation, so that the agency in its discretion may consider such factors in evaluating its administrative options, such as suspension, debarment, exclusion, or civil monetary penalty decisions;\n- Publicly acknowledging the entity’s or individual’s disclosure, other cooperation, or  remediation; and\n- Assisting the entity or individual in resolving qui tam litigation with a relator or relators.\n\nThe foregoing options are ways in which the Department may in its discretion credit disclosure, other cooperation, or remediation; they are not entitlements that arise whenever these factors are present. As noted above, the value of credit awarded to an entity or individual will vary depending on the facts and circumstances of each case.\n\nOther Considerations\n\nNothing in these guidelines changes any preexisting obligation an entity or individual has under the law to report to or cooperate with the federal government. 2\n\nCooperation does not include disclosure of information required by law, or merely responding to a subpoena, investigative demand, or other compulsory process for information.  However, cooperation credit may be awarded where an entity or individual meaningfully assists the government’s investigation by, for example, disclosing additional relevant documents or information, or otherwise proactively aiding the government in understanding the context or significance of the documents or information produced.  Cooperation also does not include the disclosure of information that is under an imminent threat of discovery or investigation.\n\nThe Department will not award any credit to an entity or individual that conceals involvement in the misconduct by members of senior management or the board of directors, or to an entity or individual that otherwise demonstrates a lack of good faith to the government during the course of its investigation. See Department of Justice Manual, § 4-3.100(3).\n\nEntities and individuals are entitled to assert their legal rights and, unless required by law, do not have to cooperate with a government investigation. Nothing about the guidelines herein changes those rights. Entities and individuals remain free to reject these options and forgo any potential credit consistent with the law.\n\nEligibility for credit for voluntary disclosure or other forms of cooperation is not predicated on waiver of the attorney-client privilege or work product protection, and none of the guidelines herein require such a waiver.\n\nThe measures set forth in these guidelines are intended solely to guide attorneys for the government in accordance with their statutory responsibilities and federal law. They are not intended to, do not, and may not be relied upon to create a right or benefit, substantive or procedural, enforceable at law by any party.\n\n[1] In addition to considering a company’s decision to implement or improve a compliance program after an alleged violation, the Department may take into account the prior existence of a compliance program in evaluating a defendant’s liability under the False Claims Act. For example, the Department may consider the nature and effectiveness of such a compliance program in evaluating whether any violation of law was committed knowingly. In making such an evaluation, the criteria to be considered may include those set forth in the Department of Justice Manual at § 9-28.800 .\n\n[2] For example, the Federal Acquisition Regulation requires contractors to self-disclose credible evidence of certain violations of law and significant overpayments in connection with the award or performance of a federal contract or subcontract. Contractor Business Ethics Compliance Program and Disclosure Requirements, 48 C.F.R. pts. 2, 3, 9, 42 and 52.\n\n[new May 2019]\n\n4-4.120 - Civil Penalties And Civil Monetary Forfeitures\n\nCongress has provided by statute for a myriad of civil penalties and civil monetary forfeitures. Responsibility as to particular types of penalties and forfeitures is ordinarily assigned to one of the Department’s Divisions. See, e.g. , 28 C.F.R. § 0.55(d) (listing civil penalty and forfeiture matters supervised by the Criminal Division), § 0.65 (matters supervised by the Environment and Natural Resources Division).  If a particular type of civil penalty or civil forfeiture matter is not specially assigned to a particular division, it is generally assigned to the Civil Division’s Commercial Litigation Branch, although it alternatively may be assigned to the Federal Programs, Consumer Protection, or Torts Branches.  Where there is doubt about which Division or Branch will handle or supervise the civil penalty or forfeiture matter, USAOs should consult with the Commercial Litigation Branch.\n\nCare should be taken to examine the statute under which the penalty or forfeiture is assessed to ascertain whether enforcement requires a trial de novo and whether any other special conditions attach.\n\nCourts may limit the imposition of statutory civil penalties as a violation of a defendant's constitutional rights, such as where the civil penalty violates the Excessive Fines Clause of the Eighth Amendment. In seeking civil monetary penalties or forfeitures, consideration should be given to potential constitutional challenges.\n\n[updated April 2018]\n\n4-4.210 - Court of Federal Claims\n\nThe National Courts Section of the Commercial Litigation Branch has expertise in a range of cases that are properly brought in the Court of Federal Claims, including cases related to procurement, breach of contract, federal labor law, and illegal exactions.\n\nThe National Courts Section and the Environment and Natural Resources Division (ENRD) also litigate takings claims arising under the Fifth Amendment.  Takings claims where the government does not intend to acquire private property and may dispute that it has done so, commonly referred to as inverse condemnation claims, are heard by the Court of Federal Claims.  These claims are typically handled by ENRD attorneys where a real property interest is allegedly taken and by National Courts Section attorneys where the alleged taking concerns personal or intangible property.  In contrast, federal district courts hear direct condemnation cases, where the federal government has indicated an intent to acquire private property for public use and the court is determining just compensation.  Those cases are generally handled or monitored by the Environment and Natural Resources Division.  USAOs that receive such claims should contact the National Courts Section or ENRD, as appropriate.\n\nCommercial Litigation Branch attorneys handle most non-tax cases in the United States Court of Federal Claims.  United States Attorneys should be vigilant in moving to dismiss or transfer cases brought in district court over which the Court of Federal Claims has exclusive jurisdiction. The Court of Federal Claims possesses exclusive jurisdiction for all cases, not sounding in tort, where money damages of more than $10,000 is sought from the federal government under any contract, executive order, statute, or regulatory provision that mandates compensation by the federal government. Concurrent jurisdiction lies with the district courts for claims seeking less than $10,000, except when the claim is raised under the Contract Disputes Act, because any claim raised under the Contract Disputes Act is within the exclusive jurisdiction of the Court of Federal Claims.  Further, the Court of Federal Claims possesses exclusive jurisdiction to entertain challenges to contract awards, to include issuing injunctive relief.  When moving to dismiss or transfer cases over which the Court of Federal Claims has exclusive jurisdiction, the USAO should refer to internal guidance maintained by the Civil Division and should contact the National Courts Section to ensure that that any positions taken do not conflict with positions National Courts Section attorneys routinely assert before the Court of Federal Claims.\n\nCases asserting implied warranties or indemnities arising out of contracts for government purchase of products made in conformity with Government specifications where those products' alleged toxicity caused personal injuries should be referred to the Environmental Torts staff of the Torts Branch. In addition, cases where government contractors seek to invoke indemnity provisions to be held harmless from environmental regulatory claims and tort claims should be referred to the same staff. See JM 4-5.500 .\n\n[updated April 2018]\n\n4-4.220 -Court of International Trade\n\nCommercial Litigation Branch attorneys handle virtually all cases in the United States Court of International Trade.  The National Courts Section has expertise in the broad range of trade and customs cases that are brought in the Court of International Trade.  These include cases related to the classification and valuation of, or duties levied upon, merchandise entered into the United States, as well as the anti-dumping and countervailing duty determinations of the United States Department of Commerce.\n\n[updated April 2018]\n\n4-4.230 - Federal Circuit and Appeals from the Merit Systems Protection Board\n\nCommercial Litigation Branch attorneys handle the majority of cases in the United States Court of Appeals for the Federal Circuit where the United States is a party.  Commercial Litigation Branch attorneys also represent the United States and its agencies in appeals to the Federal Circuit from decisions of the boards of contract appeals, the Court of Federal Claims, the Merit Systems Protection Board, and the Court of International Trade.\n\nNational Courts Section attorneys are available to consult or directly handle appeals in other circuit courts from the Merit Systems Protection Board pursuant to the Whistleblower Protection Enhancement Act of 2012.\n\n[new April 2018]\n\n4-4.300 - Intellectual Property\n\nThe Commercial Litigation Branch’s Intellectual Property Staff has expertise in civil matters involving intellectual property.\n\n[updated April 2018]\n\n4-4.310 - Intellectual Property—Copyright Suits\n\nThe exclusive remedy of the owner of material protected by statutory copyright (17 U.S.C. § 101, et seq. ) against unauthorized use by the government or its contractors is by suit against the United States in the Court of Federal Claims. 28 U.S.C. § 1498(b). The use by the contractor must have been with the authorization or consent of the government.\n\nAny suit for copyright infringement brought against the government in a district court should be brought to the attention of the Commercial Litigation Branch. Such a suit will be handled or monitored by that Branch.  Suits for copyright infringement against the United States Postal Service may be brought in the district courts. See 39 U.S.C. § 409(a). Such suits are defended by the Department of Justice on behalf of the Postal Service. S ee 39 U.S.C. § 409(d).\n\nA suit for infringement of an unregistered copyright may be brought against a private party provided the Register of Copyrights is also named as a party defendant. See 17 U.S.C. § 411(b). Any such complaint should be immediately brought to the attention of the Commercial Litigation Branch and the General Counsel, Copyright Office, Washington, D.C. 20540. If the Register of Copyrights decides to appear and defend such suit, the suit will be handled by the Commercial Litigation Branch or under its supervision.\n\n[updated April 2018]\n\n4-4.320 - Patent Suits\n\nThe exclusive remedy of the owner of a patented invention used or manufactured by or for the government without the permission of the owner is by suit against the United States in the Court of Federal Claims. See 28 U.S.C. § 1498(a). Such use or manufacture by a contractor for the United States must be with the authorization and consent of the United States. An authorization and consent clause is usually included in contracts issued by Department of Defense agencies.\n\nThe district courts have concurrent jurisdiction with the Court of Federal Claims when the use or manufacture by or for the United States arises out of the furnishing of equipment to foreign governments in connection with mutual security agreements (22 U.S.C. § 2356) or as the result of the imposition of an order requiring the invention to be kept secret for national security reasons. See 35 U.S.C. § 183.\n\nAny suit for patent infringement brought against the government in a district court should be brought to the attention of the Commercial Litigation Branch. Such a suit will be handled or monitored by that Branch.  By 39 U.S.C. § 409(a), the district courts are given original but not exclusive jurisdiction over all suits involving the United States Postal Service. Suits for patent infringement against the Postal Service are defended by the Department of Justice. See 39 U.S.C. § 409(d).\n\n[updated April 2018]\n\n4-4.330 - Suits Involving Trademarks, Trade Secrets, or Technical Data\n\nSuits may be brought from time to time charging the government with infringement of a trademark or with misappropriation of trade secrets or technical data. There is no express jurisdictional statute for such suits, and they may be brought in the district courts as either contract or tort actions. The district courts have, under 39 U.S.C. § 409(a), original jurisdiction of such suits involving the United States Postal Service; the Department of Justice litigates these cases. See 39 U.S.C. § 409(d).\n\nAny suit brought against the government, involving trademarks, trade secrets, or technical data, should be brought to the attention of the Commercial Litigation Branch. Such suits will be handled or monitored by that Branch.\n\n[updated April 2018]\n\n4-4.410 - Bankruptcy Proceedings; Claims in Bankruptcy\n\nThe United States is frequently a creditor in bankruptcy proceedings. Because the Federal Rules of Bankruptcy Procedure provide short deadlines for certain actions to be taken and for appeals, Department attorneys and USAOs should take special care to see that no rights of the United States are lost by default in bankruptcy proceedings.  The USAOs’ authority with respect to litigating, compromising, and closing bankruptcy cases is set forth in 28 C.F.R. Part 0, Subpart Y, and Appendix.\n\nThe Corporate/Financial Litigation Section of the Commercial Litigation Branch has expertise in bankruptcy litigation and maintains internal guidance.\n\n[updated April 2018]\n\n4-4.413 - Plans of Reorganization as Compromises\n\nThe purpose of \"chapter proceedings\" is to work out a compromise or extension of indebtedness. Thus, a proposed plan under Chapters 11, 12, or 13 amounts to a compromise offer or request for extension, as the case may be. If the plan proposes payment of the government's claim over a longer period of time than was originally called for, but there will be no reduction in the amount of the government's claim, and no release of security is required, no compromise is deemed involved. In some instances, plans provide for a cash deposit to pay the government's claims in full. Such proposals do not require the Civil Division's approval as a compromise of the government's claims.\n\nProposed plans that call for the government to accept less than the full amount due it, or for the release or substitution of security, amount to compromise proposals, and should be processed as any other compromise offer. If the offeror insists on an answer before necessary financial data, proper recommendations, and clearances can be obtained, the United States Attorney should object to the plan. The amount that would be realized by the government in the event of liquidation is a relevant consideration in judging the adequacy of an offer of compromise by way of a plan. Plans that call for the government to accept stock in a debtor or successor corporation in payment or partial payment of its claims, or that call for the government to accept a percentage of net profits, should be avoided.\n\n[updated April 2018]\n\n4-4.414 - Appellate Procedures in Bankruptcy\n\nAppeals from all final judgments, orders and decrees of a bankruptcy court, as well as discretionary interlocutory appeals, are heard in the district court, 28 U.S.C. § 158(a), or before a bankruptcy appellate panel, 28 U.S.C. § 158(b), except for direct certified appeals, 28 U.S.C. Section 158(d)(2).\n\nIn bankruptcy cases delegated to USAOs, Solicitor General approval is not required for appeals to the district court or a bankruptcy appellate panel.  The USAO has authority to appeal adverse decisions of the bankruptcy court in delegated cases to a district court or bankruptcy appellate panel where the issues are routine, subject to the limitations set forth in 28 C.F.R. Part 0, Subpart Y, Appendix (Civil Division §§ 1(c), 1(e), 4(a), & 6).  The USAO should consult with the Commercial Litigation Branch’s Corporate/Financial Litigation Section whenever an appeal to the district court or a bankruptcy appellate panel raises significant issues or constitutional questions.  Appeals of bankruptcy cases to circuit courts of appeals are subject to the notice and approval requirements set forth in Title 2 of this Manual.\n\nGenerally, in an appeal from the bankruptcy court, the district court sits as an appellate court. 28 U.S.C. § 1334(b). The district court may affirm, reverse, or modify the bankruptcy court's ruling or remand the case for further proceedings. Fed. R. Bankr. P. 8013.\n\n[updated April 2018]\n\n4-4.420 - Contracts\n\nAffirmative government claims arising out of a contract subject to the Contract Disputes Act of 1978 (CDA), 41 U.S.C. § 601 et seq., must be the subject of a contracting officer's decision. If no appeal of the contracting officer's decision is taken by the contractor either to an appropriate Board of Contract Appeals within 90 days, or to the United States Court of Federal Claims within one year, that decision is final and not subject to further review. In such circumstances, an affirmative CDA suit may be filed in a district court to reduce the decision to an enforceable judgment. The Commercial Litigation Branch’s Corporate/Financial Litigation Section should be contacted prior to a suit being filed, and internal guidance on such claims should be consulted. Defensive contract litigation is discussed at JM 4-4.210 .  The USAO’s authority with respect to litigating, compromising, and closing contract cases is set forth in 28 C.F.R. Part 0, Subpart Y, and Appendix.\n\n[updated April 2018]\n\n4-4.430 - Collections\n\nA major responsibility of the Attorney General, the Civil Division, and the United States Attorneys is recovering sums owed the United States. Prompt action should be taken to collect such debts, including the filing of suits, obtaining judgments, and enforcing judgments. Prompt and effective action is necessary if debtors are to respect the government's ability and will to collect these debts and if the public is to have confidence in the institutions of government. Prompt and effective action is also important to avoid a statute of limitations barring a claim. See 28 C.F.R. § 0.171. It is important that agency referrals be screened to ensure compliance with the Federal Claims Collection Standards, the joint regulations promulgated to implement the Debt Collection Improvement Act. 31 U.S.C. §§ 3701 et seq ., and the Federal Claims Collection Standards, 31 C.F.R. Parts 900-904.  In particular, for money claims which come within the USAOs' delegated authority, see 28 C.F.R. Part 0, Subpart Y, Appendix, referrals of such claims should be made through the National Central Intake Facility. Referrals of other claims should be made to the Commercial Litigation Branch.\n\nAn appropriate supersedeas bond, or other action to protect the government’s interest, should be required in every appeal by a defendant in a collection case. In no case should there be an assignment of any interest of the government in any money judgment, lien, or chose in action involved in any case or matter within the general jurisdiction of the Civil Division, without express approval from the Civil Division. Appropriate action should be taken to perfect judgment liens and to renew such liens before their expiration.\n\nThe Commercial Litigation Branch should be consulted with respect to the collection of judgments against states and other governmental bodies. In such instance, pre-filing notice to the appropriate official is usually required as a matter of comity.\n\n[updated April 2018]\n\n4-4.540 - Defense of Foreclosure, Quiet Title, and Partition Actions—28 U.S.C. § 2410\n\nSection 2410 of Title 28 waives the government's immunity from suit in five types of action as to real and personal property on which the United States has a lien. The nature of the lien determines which unit of the Department may be looked to by the United States Attorney for support, coordination and supervision.\n\nIf the government's lien is for federal taxes, the Tax Division will supervise the case. If the government's lien is for a criminal fine or bond forfeiture, the Criminal Division supervises. If the government holds a non-tax, non-criminal lien, such as a mortgage, judgment lien, or other lien, the Civil Division’s Commercial Litigation Branch, Corporate/Financial Litigation Section supervises. The Environment and Natural Resources Division, Natural Resources Section, supervises the defense in any 2410 action involving eminent domain, partition, or property that the government owns or leases.\n\n28 U.S.C. § 2410 requires that the interest of the United States be set forth in the complaint \"with particularity.\"  If the nature of the government's lien is not disclosed by the complaint, its nature should be ascertained by an informal inquiry to the plaintiff's attorney. If that fails, formal discovery should be used.\n\n[updated April 2018]\n\n4-4.541 - Actions Not Within 28 U.S.C. § 2410\n\nSection 2410 of title 28 does not apply if the plaintiff seeks an injunction or a money judgment. Such relief must be sought, if at all, under other statutes which waive the government's sovereign immunity. If the relief sought is foreclosure, 28 U.S.C. § 2410 requires that the plaintiff ask for a judicial sale. Such a sale is not required in the other four types of action permitted by 28 U.S.C. § 2410. If the interest of the United States is not a lien but rather a fee title or a leasehold, 28 U.S.C. § 2410 does not apply, but the plaintiff may be able to invoke 28 U.S.C. §§ 2409 or 2409a.\n\n[updated April 2018]\n\n4-4.542 - Screening New Actions Under 28 U.S.C. § 2410\n\nThe following items should be checked before filing a responsive pleading in an action brought under 28 U.S.C. § 2410.\n\n1. Has the United States Attorney been served?\n2. Has the Attorney General been served by certified or registered mail?\n3. Does the summons allow 60 days to file a response?\n4. Does the complaint set forth the interest of the United States with particularity?\n5. If the action is a foreclosure, does the complaint seek a judicial sale?\n\nAll these are required by 28 U.S.C. § 2410. The United States Attorney should determine which agency’s interest is involved so that agency can be promptly contacted.\n\n[updated April 2018]\n\n4-4.543 - Removal of Actions Brought in State Courts\n\nUsually the Commercial Litigation Branch will leave the decision as to removal of actions brought under 28 U.S.C. § 2410 to the United States Attorney.\n\nRemoval of actions brought in state courts under 28 U.S.C. § 2410 is authorized by 28 U.S.C. § 1444. Removal should be accomplished within thirty days of receipt of a copy of the initial pleading, whether by service of process or otherwise.\n\n[updated April 2018]\n\n4-4.544 - Responsive Pleadings\n\nInformal requests to opposing counsel to correct deficiencies, such as those cited in JM 4-4.542 , will often obviate filing a preliminary motion. Answers should assert the interests of the United States and claim priority in accordance with the federal rule of \"first in time, first in right.\" See JM 4-4.545 . If the government holds a first lien position and the client agency does not wish foreclosure of that lien, the answer should pray that the sale on plaintiff's lien foreclosure should be \"subject to\" the prior lien of the government. If the client agency desires a sale free and clear, the prayer in the answer should so state.\n\nIn some instances, the client agency may advise that it can find no identifiable interest in the property described in the complaint. Any disclaimer filed on this account should be carefully limited to the particular property and government agency described in the complaint. No disclaimer should be filed merely because the government's lien interest is subordinate to that of the plaintiff.\n\n[updated April 2018]\n\n4-4.550 - Foreclosure of Government-Held Mortgages\n\nAgencies that can safely foreclose security instruments nonjudicially under appropriate federal or state law, or pursuant to a power of sale in a deed of trust, should do so without referring such matters to the Department of Justice or the United States Attorneys for handling.\n\nThe Department of Housing and Urban Development (HUD) may also foreclose nonjudicially pursuant to the Multi-Family Foreclosure Act of 1981. See 12 U.S.C. § 3701 et seq.\n\nIf judicial foreclosure is required, suit should be brought in the name of the United States and filed in the United States district court, unless, for exceptional reasons, the Civil Division has authorized utilization of the state courts. An officer or agency of the United States should not be joined as a defendant. Rather, the respective claims and liens of the federal agencies affected should be set forth as claims of the United States. If difficulty is encountered in obtaining the prompt agreement of another agency to have its lien foreclosed in the same proceeding as that requested by the referring agency, contact the Commercial Litigation Branch’s Corporate/Financial Litigation Section.\n\nJudicial foreclosure should be given priority attention. Client agencies face a substantial dollar loss for each month of delay in completing foreclosure through the delivery of the Marshal's deed. Suit should be filed immediately, without making further demand on the mortgagor, unless additional notice is otherwise required under the mortgage or applicable statute or regulation. If the agency desires an order placing it in possession of the mortgaged property as \"mortgagee in possession,\" or the appointment of a receiver, prompt action should be taken. Motions for summary judgment should be utilized when appropriate to expedite the entry of foreclosure decrees. In HUD multi-family foreclosures no compromise should be entered into with the mortgagor prior to liquidation of the security property without the express approval of the Civil Division, and internal guidance should be consulted.\n\n[updated April 2018]\n\n4-4.600 - Assistance on Questions of Foreign Law\n\nThe Civil Division’s Office of Foreign Litigation represents the United States in all matters (civil, criminal, affirmative, and defensive) arising in foreign courts.  The Office of Foreign Litigation also is often able to provide advice concerning questions of international or foreign law that may arise in connection with the trial in this country of civil cases. Such assistance should be requested as far in advance of trial as possible.\n\n[updated April 2018]\n\n4-4.620 - Extraterritorial Service\n\nGuidance may be obtained from the Office of Foreign Litigation concerning the procedures to be followed in effecting service of judicial documents abroad, whether through a treaty or letters rogatory.\n\n[updated April 2018]\n\n4-4.630 - Obtaining Testimony and Documents Abroad\n\nGuidance in obtaining testimony and documents from abroad, whether through a treaty or letters rogatory, may be obtained from the Office of Foreign Litigation.  The Office of Foreign Litigation also provides guidance to Department attorneys traveling abroad to take depositions.\n\nThe Office of Foreign Litigation may be able to enforce judgments abroad or provide collateral assistance to United States Attorneys by instituting suits in foreign courts to collect debts owed to the United States.  If enforcement of a judgment abroad is contemplated, contact the Office of Foreign Litigation in advance.\n\n[updated April 2018]"
+}

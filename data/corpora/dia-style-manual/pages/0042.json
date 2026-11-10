@@ -1,0 +1,77 @@
+{
+  "pdf_page": 42,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation-definition list; right sidebar tab labeled 'Abbreviations'; header and footer markings.",
+  "text": "UNC ASSIFI [ILLEGIBLE]\n\nCSX\tcommand and staff exercise\nCTA\tcapstone threat assessment\nCTBT\tComprehensive Test Ban Treaty\nCTFI\tcounter-threat-finance intelligence\nCTOL\tconventional takeoff and landing\nCV\tmultipurpose aircraft carrier\nCVA\tattack aircraft carrier\nCVAN\tnuclear-powered attack aircraft carrier\nCVH\tV/STOL aircraft carrier\nCVL\tlight aircraft carrier\nCVN\tnuclear-powered multipurpose aircraft carrier\nCVRT\ttracked reconnaissance combat vehicle\nCW\tchemical warfare; chemical weapon; continuous wave\nCWC\tChemical Weapons Convention\nCWIED\tcommand-wired improvised explosive device\nCY*\tcalendar year\ncy*\tcopy\n\nD\nDAO*\tdefense attaché office\nDARPA\tDefense Advanced Research Projects Agency\nDATT*\tdefense attaché\ndB*\tdecibel(s)\ndBsm\tdecibel referenced to 1 square meter\nDC\tdirect current\nDCA\tDefense Cooperation Agreement\n\nDCHC\tDefense Counterintelligence and HUMINT Center [now DIA Directorate for Operations]\nDCI\tDirector of Central Intelligence [position no longer exists]\nDCIPS\tDefense Civilian Intelligence Personnel System\nDCS\tDefense Clandestine Service\nDD\tdeputy director; destroyer\nD&D\tdenial and deception\nDDG\tguided-missile destroyer\nDDH\taviation destroyer (ASW)\nDDNI/A\tDeputy Director of National Intelligence for Analysis\nDDNS\tdynamic domain name system\nDDoS\tdistributed denial of service\nDDR\tdisarmament, demobilization, and reintegration\nDDR&E\tDirectorate of Defense Research and Engineering; director, Defense Research and Engineering\nDE\tdamage expectancy; directed energy\nDEA*\tDrug Enforcement Administration\nDEFSMAC\tDefense Special Missile and Aerospace Center\ndeg\tdegree(s)\nDepSecDef\tU.S. Deputy Secretary of Defense\ndept\tdepartment\ndet\tdetachment\nDEW\tdirected-energy weapon\nDEXCOM\tIntelligence Community Deputies Executive Committee\nDF\tdirection finding\nDGZ\tdesired ground zero\n\nAbbreviations\n\n29\nUNC ASSIFI [ILLEGIBLE]",
+  "word_count": 250,
+  "review_required": true,
+  "review_flags": [
+    "illegible_text"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 248,
+      "token_recall": 0.9395161290322581,
+      "token_precision": 0.932,
+      "missing_tokens": {
+        "attache": 2,
+        "assll": 1,
+        "of": 1,
+        "dog": 1,
+        "doh": 1,
+        "ddnl": 1,
+        "dons": 1,
+        "dor": 1,
+        "demobiliza": 1,
+        "tion": 1,
+        "ewe": 1,
+        "er": 1,
+        "datp": 1,
+        "i": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 242,
+      "token_recall": 0.9586776859504132,
+      "token_precision": 0.928,
+      "missing_tokens": {
+        "cvet": 1,
+        "cr": 1,
+        "oc": 1,
+        "od": 1,
+        "doh": 1,
+        "of": 1,
+        "fonger": 1,
+        "demobiliza": 1,
+        "tion": 1,
+        "9": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSll  !.   )\n\n\n\n\nCSX          command and staff exercise     DCHC          Defense Counterintelligence\nCTA            capstone threat assessment                        and HUMINT Center [now\n                                                               DIA Directorate for Operations]\nCTBT          Comprehensive Test\n                                         DCI             Director of Central               Ban Treaty\n                                                                                  Intelligence [position no\nCTFI              counter-threat-finance                                                                                longer exists]\n                     Intelligence\n                                         DCIPS          Defense Civilian Intelligence\nCTOL            conventional takeoff                                                                     Personnel System\n                and landing\n                                    DCS            Defense Clandestine Service\nCV              multipurpose aircraft carrier\n                              DD             deputy director. destroyer\nCVA              attack aircraft carrier\n                                 D&D              denial and deception\nCVAN          nuclear-powered attack\n                               DOG             guided-missile destroyer                     aircraft carrier\n                               DOH              aviation destroyer (ASW)CVH        V/STOL aircraft carrier\nCVL                  light aircraft carrier            DDNl/A        Deputy Director of National\n                                                                                 Intelligence for Analysis\nCVN            nuclear-powered\n                 multipurpose aircraft carrier     DONS          dynamic domain name system\nCVRT            tracked reconnaissance         DDoS             distributed denial of service\n               combat vehicle             DOR            disarmament, demobiliza-\ncw             chemical warfare: chemical                                  tion, and reintegration\n               weapon; continuous wave       DDR&E          Directorate of Defense\newe           Chemical Weapons                                Research and Engineering;\n                                                                               director, Defense Research                Convention\n                                                                and Engineering\nCWIED        command-wired improvised\n                  explosive device              DE            damage expectancy;\ner              calendar year                                          directed energy\n                                         DEA•          Drug Enforcement\ncy*             copy                                                                       Administration\n                                     DEFSMAC       Defense Special Missile\nD                                                             and Aerospace Center\n                                               deg              degree(s)\nDAO•           defense attache office\n                                           DepSecDef       U.S. Deputy Secretary\nDARPA         Defense Advanced Research                        of Defense\n                   Projects Agency\n                                                 dept            department\nDATP          defense attache\n                                                  det             detachment\ndB*                decibel(s)\n                             DEW            directed-energy weapon\ndBsm             decibel referenced to\n                                DEXCOM         Intelligence Community                         I square meter\n                                                                        Deputies Executive Committee\nDC                direct current\n                                      OF                direction finding\nDCA           Defense Cooperation\n                                DGZ             desired ground zero               Agreement\n\n\n\n\n\n                                       29                               UNC ASSIFI   )",
+  "tesseract_ocr": "CSX\nCTA\nCTBT\n\nCTFI\n\nCTOL\n\ncv\nCVA\nCVAN\n\nCVH\nCVL\nCVN\n\nCveT\n\nCWIED\n\ncr\n\nDAO*\nDARPA\n\nDATT*\ndB*\ndBsm\n\noc\n\ncommand and staff exercise\ncapstone threat assessment\n\nComprehensive Test\nBan Treaty\n\ncounter-threat-finance\nintelligence\n\nconventional takeoff\nand landing\n\nmultipurpose aircraft carrier\nattack aircraft carrier\n\nnuclear-powered attack\naircraft carrier\n\nV/STOL aircraft carrier\nlight aircraft carrier\n\nnuclear-powered\nmultipurpose aircraft carrier\n\ntracked reconnaissance\ncombat vehicle\n\nchemical warfare; chemical\nweapon; continuous wave\n\nChemical Weapons\nConvention\n\ncommand-wired improvised\nexplosive device\n\ncalendar year\n\ncopy\n\ndefense attaché office\n\nDefense Advanced Research\nProjects Agency\n\ndefense attaché\n\ndecibel(s)\n\ndecibel referenced to\n| square meter\n\ndirect current\n\nDefense Cooperation\nAgreement\n\n29\n\nDCHC\n\nDCIPS\n\nDcs\nOD\nD&D\nDDG\nDOH\nDDNI/A\n\nDDNS\nDDoS\nDDR\n\nDDR&E\n\nDE\n\nDEA’\n\nDEFSMAC\n\ndeg\nDepSecDef\n\ndept\ndet\n\nDEW\nDEXCOM\n\nOF\nDGZ\n\nDefense Counterintelligence\nand HUMINT Center [now\nDIA Directorate for Operations]\n\nDirector of Central\n\nIntelligence [position no\nfonger exists]\n\nDefense Civilian Intelligence\nPersonnel System\n\nDefense Clandestine Service\ndeputy director; destroyer\ndenial and deception\nguided-missile destroyer\naviation destroyer (ASW)\n\nDeputy Director of National\nIntelligence for Analysis\n\ndynamic domain name system\ndistributed denial of service\n\ndisarmament, demobiliza-\ntion, and reintegration\n\nDirectorate of Defense\nResearch and Engineering;\ndirector, Defense Research\nand Engineering\n\ndamage expectancy;\ndirected energy\n\nDrug Enforcement\nAdministration\n\nDefense Special Missile\nand Aerospace Center\n\ndegree(s)\n\nU.S. Deputy Secretary\nof Defense\n\ndepartment\n\ndetachment\n\ndirected-energy weapon\nIntelligence Community\nDeputies Executive Committee\ndirection finding\n\ndesired ground zero\n\nUNC ASSIFI >\n\nUNC ASSIFI 9",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1643,
+    "total_tokens": 4970,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 264.8410949707031
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.95,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    40,
+    41,
+    42
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

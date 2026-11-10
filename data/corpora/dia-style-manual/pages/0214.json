@@ -1,0 +1,97 @@
+{
+  "pdf_page": 214,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header and footer; sidebar tab on right edge.",
+  "text": "UNC ASSIFI D\n\nrockfall (n)\nrockfill\nrockpile\nrockslide\nrock wool\nrod-shaped (um)\nroentgen\nroentgeno (cf)\n  all one word\nrollabout (adj, n)\nrollback (adj, n)\nrollcall\nroll-fed (v)\nrolling-stock (adj)\nroll-off (adj, n)\nroll-on (adj, n)\nroll-on/roll-off (adj, n)\nrollout (adj, n)\nrollout-to-launch (um)\nrollover (adj, n)\nrolltop\nrollup (adj, n)\nroman candle\nroman numeral\nroman type\nroofgarden\nrooftop\nroot-cutting (um)\nroothold\nrootstock\nropewalk\nroughcast (um, v)\nrough-cut (um)\nroughhewn\nroughhouse\nroughing-in (um)\nrough-legged (um)\nroughshod\nrough-sketch (v)\nroundabout (adj, n)\nround-faced (um)\nroundhead\nround-made (um)\nroundnose (tool)\nroundout (adj, n)\nroundrobin (petition)\nroundtable (panel)\nround-the-clock (um)\nround-topped\nround trip (adj, n)\nroundup (adj, n)\n\nround up (v)\nrowboat\nrubberband\nrubber-lined (um)\nrubber plant\nrubber-set (um)\nrubberstamp (nonliteral)\nrubdown (adj, n)\nruble\nrulemaking\nrule of law (n)\nrule-of-law (um)\nrule of thumb\nruling-party (adj)\nrumormonger\nrunabout (n, um)\nrunaround (adj, n)\nrunaway (adj, n)\nrunback (n, um)\nrunby (n)\nrundown (n, um)\nrun-in (adj, n)\nrun in (v)\nrunner(s)-up\nrunning mate\nrunoff (n, um)\nrun-on (adj, n)\nrunout (n, um)\nrunthrough (n, um)\nrunup (n, um)\nrun up (v)\nrunway\nrunway-penetrator (um)\nrush hour\nRusso (cf)\n  Russo-Chinese (etc)\n  rest one word\nrust-brown (um)\nrustproofing\nrust-resistant (um)\nrust-stained (um)\n\nS\nsaccharin (n)\nsaccharine (adj)\nsaccharo (cf)\n  all one word\nsackcloth\nsacro (cf)\n  all one word\nsaddlebag\n\nsaddlesore\nsafe-conduct (adj, n)\nsafecracker\nsafecracking\nsafe-deposit (adj)\nsafeguard\nsafehaven\nsafehold\nsafehouse\nsafekeeping\nsailboat\nsailcloth\nsailmaking\nsalable\nsalesclerk\nsalesmanship\nsalespeople\nsalesperson\nsales tax\nsalt-cured (um)\nsaltpan\nsaltpeter\nsaltpond\nsaltshaker\nsaltwater\nsaltworks\nsalvo(s)\nsamizdat\nsanatorium, sanatoriums\nsandaled, -ing\nsandbag\nsandbank\nsandbar\nsandblast\nsandblown\nsand-buried (um)\nsand-cast (um, v)\nsand dune\nsandglass\nsandhill\nsandlot\nsandpaper\nsandpit\nsandspit\nsandstorm\nsandtable\nsandy-bottomed (um)\nsangfroid\nsanitarium, sanitariums\nsans serif\n\nSpelling and\nCompounding\n\n201\nUNC ASSIFI D",
+  "word_count": 326,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 324,
+      "token_recall": 0.9475308641975309,
+      "token_precision": 0.941717791411043,
+      "missing_tokens": {
+        "nord": 2,
+        "a551f": 1,
+        "ii": 1,
+        "nonliteraj": 1,
+        "a": 1,
+        "lone": 1,
+        "oflaw": 1,
+        "rough": 1,
+        "hewn": 1,
+        "sand": 1,
+        "blown": 1,
+        "sandpitroundnose": 1,
+        "sands": 1,
+        "pit": 1,
+        "au": 1,
+        "an": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 322,
+      "token_recall": 0.9875776397515528,
+      "token_precision": 0.9754601226993865,
+      "missing_tokens": {
+        "rolicalt": 1,
+        "saddiebag": 1,
+        "sandiot": 1,
+        "assifie": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC A551f II )\n\n\n\n\nrockfall (n)                     round up (v)                     saddlesore\nrockfill                       rowboat                        safe-conduct (adj, n)\nrockpile                       rubberband                      safecracker\nrockslide                          rubber-lined (um)                 safecracking\nrock wool                      rubber plant                      safe-deposit (adj)\nrod-shaped (um)                 rubber-set (um)                   safeguard\nroentgen                        rubberstamp (nonliteraJ)            safehaven\nroentgeno (cf)                rubdown (adj, n)                  safehold\n  a/lone word                      ruble                           safehouse\nrollabout (adj, n)                 rulemaking                       safekeeping\nrollback (adj, n)                     rule oflaw (n)                      sailboat\nrollcall                             rule-of-law (um)                     sailcloth\nroll-fed (v)                         rule of thumb                     sailmaking\nrolling-stock (adj)                   ruling-party (adj)                   salable\nroll-off (adj, n)                rumormonger                      salesclerk\nroll-on (adj, n)                  runabout (n, um)                 salesmanship\nroll-on/roll-off (adj, n)            runaround (adj. n)                salespeople\nrollout (adj, n)                  runaway (adj, n)                  salesperson\nrollout-to-launch (um)            runback (n, um)                     sales tax\nrollover (adj, n)                  runby (n)                          salt-cured (um)\nrolltop                      rundown (n. um)                  saltpan\nrollup (adj, n)                      run-in (adj, n)                      saltpeter\nroman candle                    run in (v)                        saltpond\nroman numeral                   runner(s)-up                      saltshaker\nroman type                      running mate                     saltwater\nroofgarden                       runoff (n, um)                    saltworks\nrooftop                        run-on (adj, n)                       salvo(s)\nroot-cutting (um)                runout (n, um)                   samizdat\nroothold                        runthrough (n, um)               sanatorium, sanatoriums\nrootstock                      runup (n, um)                     sandaled, -ing\nropewalk                       run up (v)                      sandbag\nroughcast (um, v)               runway                        sandbank\nrough-cut (um)                  runway-penetrator (um)          sandbar\nrough hewn                       rush hour                        sandblast\nroughhouse                    Russo (cf)                      sand blown\nroughing-in (um)                  Russo-Chinese (etc)            sand-buried (um)\nrough-legged (um)                      rest one word                    sand-cast (um, v)\nroughshod                      rust-brown (um)                 sand dune\nrough-sketch (v)                   rustproofing                      sandglass\nroundabout (adj, n)                 rust-resistant (um)                   sandhill\nround-faced (um)                   rust-stained (um)                 sandlot\nroundhead                                                   sandpaper\nround-made (um)                                                   sandpitroundnose (tool)       s                              sands pit\nroundout (adj, n)                  saccharin (n)                   sandstorm\nroundrobin (petition)               saccharine (adj)                 sandtable\nroundtable (panel)               saccharo (cf)                   sandy-bottomed (um)\nround-the-clock (um)               au one 'NOrd                      sangfroid\nround-topped                     sackcloth                          sanitarium, sanitariums\nround trip (adj, n)                 sacro (cf)                         sans serif\nroundup (adj, n)                    an one 'NOrd\n                                saddlebag\n\n\n\n\n                                        201                              UNC ASSIFI D",
+  "tesseract_ocr": "rockfall (n)\nrockfill\nrockpile\nrockslide\nrock wool\nrod-shaped (um)\nroentgen\nroentgeno (cf)\n\nall one word\nrollabout (adj, n)\nrollback (adj, n)\nrolicalt\nroll-fed (v)\nrolling-stock (adj)\nroll-off (adj, n)\nroll-on (adj, n)\nroll-on/roll-off (adj, n)\nrollout (adj, n)\nrollout-to-launch (um)\nrollover (adj, n)\nrolltop\nrollup (adj, n)\nroman candle\nroman numeral\nroman type\nroofgarden\nrooftop\nroot-cutting (um)\nroothold\nrootstock\nropewalk\nroughcast (um, v)\nrough-cut (um)\nroughhewn\nroughhouse\nroughing-in (um)\nrough-legged (um)\nroughshod\nrough-sketch (v)\nroundabout (adj, n)\nround-faced (um)\nroundhead\nround-made (um)\nroundnose (tool)\nroundout (adj, n)\nroundrobin (petition)\nroundtable (panel)\nround-the-clock (um)\nround-topped\nround trip (adj, n)\nroundup (adj, n)\n\nround up (v)\nrowboat\nrubberband\nrubber-lined (um)\nrubber plant\nrubber-set (um)\nrubberstamp (nonliteral)\nrubdown (adj, n)\nruble\nrulemaking\nrule of law (n)\nrule-of-law (um)\nrule of thumb\nruling-party (adj)\nrumormonger\nrunabout (n, um)\nrunaround (adj, n)\nrunaway (adj, n)\nrunback (n, um)\nrunby (n)\nrundown (n, um)\nrun-in (adj, n)\nrun in (v)\nrunner(s)-up\nrunning mate\nrunoff (n, um)\nrun-on (adj, n)\nrunout (n, um)\nrunthrough (n, um)\nrunup (n, um)\nrun up (v)\nrunway\nrunway-penetrator (um)\nrush hour\nRusso (cf)\nRusso-Chinese (etc)\nrest one word\nrust-brown (um)\nrustproofing\nrust-resistant (um)\nrust-stained (um)\n\nS\n\nsaccharin (n)\nsaccharine (adj)\nsaccharo (cf)\nall one word\nsackcloth\nsacro (cf)\nall one word\nsaddiebag\n\nsaddlesore\nsafe-conduct (adj, n)\nsafecracker\nsafecracking\nsafe-deposit (adj)\nsafeguard\nsafehaven\nsafehold\nsafehouse\nsafekeeping\nsailboat\n\nsailcloth\nsailmaking\nsalable\n\nsalesclerk\nsalesmanship\nsalespeople\nsalesperson\nsales tax\nsalt-cured (um)\nsaltpan\n\nsaltpeter\nsaltpond\nsaltshaker\nsaltwater\nsaltworks\nsalvo(s)\n\nsamizdat\nSanatorium, sanatoriums\nsandaled, -ing\nsandbag\nsandbank\nsandbar\nsandblast\nsandblown\nsand-buried (um)\nsand-cast (um, v)\nsand dune\nsandglass\n\nsandhill\n\nsandiot\nsandpaper\nsandpit\n\nsandspit\nsandstorm\nsandtable\nsandy-bottomed (um)\nsangfroid\nSanitarium, sanitariums\nsans serif\n\nUNC ASSIFIE >\n\n201\n\nUNC ASSIFi! D",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2410,
+    "total_tokens": 5737,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 346.80328369140625
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 42.34,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    214,
+    215,
+    216
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNC ASSIFI D\n\nrockfall (n)\nrockfill\nrockpile\nrockslide\nrock wool\nrod-shaped (um)\nroentgen\nroentgeno (cf)\n  all one word\nrollabout (adj, n)\nrollback (adj, n)\nrollcall\nroll-fed (v)\nrolling-stock (adj)\nroll-off (adj, n)\nroll-on (adj, n)\nroll-on/roll-off (adj, n)\nrollout (adj, n)\nrollout-to-launch (um)\nrollover (adj, n)\nrolltop\nrollup (adj, n)\nroman candle\nroman numeral\nroman type\nroofgarden\nrooftop\nroot-cutting (um)\nroothold\nrootstock\nropewalk\nroughcast (um, v)\nrough-cut (um)\nroughhewn\nroughhouse\nroughing-in (um)\nrough-legged (um)\nroughshod\nrough-sketch (v)\nroundabout (adj, n)\nround-faced (um)\nroundhead\nround-made (um)\nroundnose (tool)\nroundout (adj, n)\nroundrobin (petition)\nroundtable (panel)\nround-the-clock (um)\nround-topped\nround trip (adj, n)\nroundup (adj, n)\n\nround up (v)\nrowboat\nrubberband\nrubber-lined (um)\nrubber plant\nrubber-set (um)\nrubberstamp (nonliteral)\nrubbdown (adj, n)\nruble\nrulemaking\nrule of law (n)\nrule-of-law (um)\nrule of thumb\nruling-party (adj)\nrumormonger\nrunabout (n, um)\nrunaround (adj, n)\nrunaway (adj, n)\nrunback (n, um)\nrunby (n)\nrundown (n, um)\nrun-in (adj, n)\nrun in (v)\nrunner(s)-up\nrunning mate\nrunoff (n, um)\nrun-on (adj, n)\nrunout (n, um)\nrunthrough (n, um)\nrunup (n, um)\nrun up (v)\nrunway\nrunway-penetrator (um)\nrush hour\nRusso (cf)\n  Russo-Chinese (etc)\n  rest one word\nrust-brown (um)\nrustproofing\nrust-resistant (um)\nrust-stained (um)\n\nS\nsaccharin (n)\nsaccharine (adj)\nsaccharo (cf)\n  all one word\nsackcloth\nsacro (cf)\n  all one word\nsaddlebag\n\nsaddlesore\nsafe-conduct (adj, n)\nsafecracker\nsafecracking\nsafe-deposit (adj)\nsafeguard\nsafehaven\nsafehold\nsafehouse\nsafekeeping\nsailboat\nsailcloth\nsailmaking\nsalable\nsalesclerk\nsalesmanship\nsalespeople\nsalesperson\nsales tax\nsalt-cured (um)\nsaltpan\nsaltpeter\nsaltpond\nsaltshaker\nsaltwater\nsaltworks\nsalvo(s)\nsamizdat\nsanatorium, sanatoriums\nsandaled, -ing\nsandbag\nsandbank\nsandbar\nsandblast\nsandblown\nsand-buried (um)\nsand-cast (um, v)\nsand dune\nsandglass\nsandhill\nsandlot\nsandpaper\nsandpit\nsandspit\nsandstorm\nsandtable\nsandy-bottomed (um)\nsangfroid\nsanitarium, sanitariums\nsans serif\n\nSpelling and\nCompounding\n\n201\nUNC ASSIFI D",
+  "before_proofread_text": "UNC ASSIFI D\n\nrockfall (n)\nrockfill\nrockpile\nrockslide\nrock wool\nrod-shaped (um)\nroentgen\nroentgeno (cf)\n  all one word\nrollabout (adj, n)\nrollback (adj, n)\nrollcall\nroll-fed (v)\nrolling-stock (adj)\nroll-off (adj, n)\nroll-on (adj, n)\nroll-on/roll-off (adj, n)\nrollout (adj, n)\nrollout-to-launch (um)\nrollover (adj, n)\nrolltop\nrollup (adj, n)\nroman candle\nroman numeral\nroman type\nroofgarden\nrooftop\nroot-cutting (um)\nroothold\nrootstock\nropewalk\nroughcast (um, v)\nrough-cut (um)\nroughhewn\nroughhouse\nroughing-in (um)\nrough-legged (um)\nroughshod\nrough-sketch (v)\nroundabout (adj, n)\nround-faced (um)\nroundhead\nround-made (um)\nroundnose (tool)\nroundout (adj, n)\nroundrobin (petition)\nroundtable (panel)\nround-the-clock (um)\nround-topped\nround trip (adj, n)\nroundup (adj, n)\n\nround up (v)\nrowboat\nrubberband\nrubber-lined (um)\nrubber plant\nrubber-set (um)\nrubberstamp (nonliteral)\nrubbdown (adj, n)\nruble\nrulemaking\nrule of law (n)\nrule-of-law (um)\nrule of thumb\nruling-party (adj)\nrumormonger\nrunabout (n, um)\nrunaround (adj, n)\nrunaway (adj, n)\nrunback (n, um)\nrunby (n)\nrundown (n, um)\nrun-in (adj, n)\nrun in (v)\nrunner(s)-up\nrunning mate\nrunoff (n, um)\nrun-on (adj, n)\nrunout (n, um)\nrunthrough (n, um)\nrunup (n, um)\nrun up (v)\nrunway\nrunway-penetrator (um)\nrush hour\nRusso (cf)\n  Russo-Chinese (etc)\n  rest one word\nrust-brown (um)\nrustproofing\nrust-resistant (um)\nrust-stained (um)\n\nS\nsaccharin (n)\nsaccharine (adj)\nsaccharo (cf)\n  all one word\nsackcloth\nsacro (cf)\n  all one word\nsaddlebag\n\nsaddlesore\nsafe-conduct (adj, n)\nsafecracker\nsafecracking\nsafe-deposit (adj)\nsafeguard\nsafehaven\nsafehold\nsafehouse\nsafekeeping\nsailboat\nsailcloth\nsailmaking\nsalable\nsalesclerk\nsalesmanship\nsalespeople\nsalesperson\nsales tax\nsalt-cured (um)\nsaltpan\nsaltpeter\nsaltpond\nsaltshaker\nsaltwater\nsaltworks\nsalvo(s)\nsamizdat\nsanatorium, sanatoriums\nsandaled, -ing\nsandbag\nsandbank\nsandbar\nsandblast\nsandblown\nsand-buried (um)\nsand-cast (um, v)\nsand dune\nsandglass\nsandhill\nsandlot\nsandpaper\nsandpit\nsandspit\nsandstorm\nsandtable\nsandy-bottomed (um)\nsangfroid\nsanitarium, sanitariums\nsans serif\n\nSpelling and\nCompounding\n\n201\nUNC ASSIFI D",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "rubbdown (adj, n)",
+        "new": "rubdown (adj, n)",
+        "reason": "Image shows 'rubdown' with a single b."
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8227,
+      "completion_tokens": 215,
+      "total_tokens": 8442,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "neurons": 240.985107421875
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "pdf_page": 30,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column table of military ranks: left column rank names, right column abbreviations; section headings in blue italic; right-margin vertical sidebar tab labeled 'Abbreviations'; header and footer at top and bottom right.",
+  "text": "UNC ASSIFI\n\nchief warrant officer 5 (W-5)\tCW5\nchief warrant officer 4 (W-4)\tCW4\nchief warrant officer 3 (W-3)\tCW3\nchief warrant officer 2 (W-2)\tCW2\nwarrant officer 1 (W-1)\tWO1\nU.S. Navy and Coast Guard Officers/Warrant Officers\nfleet admiral (special)\tFADM\nadmiral (O-10)\tADM\nvice admiral (O-9)\tVADM\nrear admiral, upper half (O-8)\tRADM\nrear admiral, lower half (O-7)\tRDML\ncaptain (O-6)\tCAPT\ncommander (O-5)\tCDR\nlieutenant commander (O-4)\tLCDR\nlieutenant (O-3)\tLT\nlieutenant, junior grade (O-2)\tLTJG\nensign (O-1)\tENS\nchief warrant officer (W-5)\tCWO5\nchief warrant officer (W-4)\tCWO4\nchief warrant officer (W-3)\tCWO3\nchief warrant officer (W-2)\tCWO2\nwarrant officer (W-1) [no longer used]\tWO1\nU.S. Air Force Officers\ngeneral of the Air Force (special)\tGOAF\ngeneral (O-10)\tGen\nlieutenant general (O-9)\tLt Gen\nmajor general (O-8)\tMaj Gen\nbrigadier general (O-7)\tBrig Gen\ncolonel (O-6)\tCol\nlieutenant colonel (O-5)\tLt Col\nmajor (O-4)\tMaj\ncaptain (O-3)\tCapt\nfirst lieutenant (O-2)\t1st Lt\nsecond lieutenant (O-1)\t2nd Lt\n[U.S. Air Force does not have warrant officers]\nU.S. Marine Corps Officers/Warrant Officers\ngeneral (O-10)\tGen\nlieutenant general (O-9)\tLtGen\nmajor general (O-8)\tMajGen\nbrigadier general (O-7)\tBGen\ncolonel (O-6)\tCol\nlieutenant colonel (O-5)\tLtCol\nmajor (O-4)\tMaj\ncaptain (O-3)\tCapt\nfirst lieutenant (O-2)\t1stLt\nsecond lieutenant (O-1)\t2ndLt\nchief warrant officer 5 (W-5)\tCWO5\nchief warrant officer 4 (W-4)\tCWO4\n\nAbbreviations\n\n17\nUNC ASSIFI",
+  "word_count": 275,
+  "review_required": true,
+  "review_flags": [
+    "embedded_disagreement",
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 280,
+      "token_recall": 0.7857142857142857,
+      "token_precision": 0.8,
+      "missing_tokens": {
+        "e": 30,
+        "s": 6,
+        "i": 2,
+        "wei": 2,
+        "ewes": 2,
+        "l": 1,
+        "nc": 1,
+        "a": 1,
+        "ssll": 1,
+        "cws": 1,
+        "novy": 1,
+        "faom": 1,
+        "lt": 1,
+        "cwe4": 1,
+        "cwej": 1,
+        "cwe2": 1,
+        "2nd": 1,
+        "io": 1,
+        "lstlt": 1,
+        "cw": 1,
+        "v": 1,
+        "k": 1,
+        "assl": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 274,
+      "token_recall": 0.9233576642335767,
+      "token_precision": 0.92,
+      "missing_tokens": {
+        "assif": 2,
+        "wol": 2,
+        "cwos": 2,
+        "cws": 1,
+        "i": 1,
+        "and": 1,
+        "faom": 1,
+        "roml": 1,
+        "ur": 1,
+        "g": 1,
+        "cwwo4": 1,
+        "genera": 1,
+        "ist": 1,
+        "uss": 1,
+        "lrcol": 1,
+        "isthe": 1,
+        "andlt": 1,
+        "d": 1
+      }
+    }
+  },
+  "embedded_ocr": "l .NC  .A.SSll 1      )\n\n\n\n                chief warrant officer 5 (W-S)              cws\n                chief warrant officer 4 (W-4)              CW4\n                chief warrant officer 3 (W-3)              CW3\n                 chief warrant officer 2 (W-2)              CW2\n              warrant officer I (W-1)                  Wei\nU.S. Novy and Coast Guard Officers/Warrant Officers\n                 fleet admiral (special)                     FAOM\n               admiral (e-10)                       ADM\n                 vice admiral (e-9)                      VADM\n               rear admiral, upper half (e-8)               RADM\n                rear admiral, lower half (e-7)                RDML\n                captain (e-6)                           CAPT\n            commander (e-S)                      CDR\n                lieutenant commander (e-4)                 LCDR\n                lieutenant (e-3)                                  LT\n                 lieutenant, junior grade (e-2)                      LTJG\n                ensign (e-1)                               ENS\n                chief warrant officer (W-S)               ewes\n                chief warrant officer (W-4)               CWe4\n                chief warrant officer (W-3)               CWeJ\n                chief warrant officer (W-2)               cwe2\n              warrant officer (W-1) [no longer used]          Wei\nU.S. Air Force Officers\n               general of the Air Force (special)              GOAF\n               general (e-10)                             Gen\n                lieutenant general (e-9)                                Lt Gen\n              major general (e-8)                              Maj Gen\n                brigadier general (e-7)                                Brig Gen\n                colonel (e-6)                                   Col\n                lieutenant colonel (e-5)                               Lt Col\n              major (e-4)                                      Maj\n                captain (e-3)                                  Capt\n                     first lieutenant (e-2)                                      1st Lt\n              second lieutenant (e-1)                          2nd Lt\n                   (U.S. Air Force does not have warrant officers]\nU.S. Marine Corps Officers/Warrant Officers\n               general (e-IO)                             Gen\n                lieutenant general (e-9)                          LtGen\n              major general (e-8)                           MajGen\n                brigadier general (e-7)                        BGen\n                colonel (e-6)                                   Col\n                 lieutenant colonel (e-S)                            LtCol\n              major (e-4)                                     Maj\n                captain (e-3)                                  Capt\n                    first lieutenant (e-2)                                      lstlt\n              second lieutenant (e-1)                          2nd Lt\n                 chief warrant officer S (W-S)              ewes\n                 chief warrant officer 4 (W-4)          cw~\n\n\n\n\n                                           17                                         V''K ASSl~I   )",
+  "tesseract_ocr": "UNC ASSIF! >\n\nchief warrant officer 5 (W-5) CWS\nchief warrant officer 4 (W-4) cw4\nchief warrant officer 3 (W-3) CW3\nchief warrant officer 2 (W-2) cw2\nwarrant officer | (W-I) wol\nU.S. Navy and Coast Guard Officers/Warrant Officers\nfleet admiral (special) FAOM\nadmiral (O-10) ADM\nvice admiral (O-9) VADM\nrear admiral, upper half (O-8) RADM\nrear admiral, lower half (O-7) ROML\ncaptain (O-6) CAPT\ncommander (O-5) CDR\nlieutenant commander (O-4) LCDR\nlieutenant (O-3) ur\nlieutenant, junior grade (O-2) LT]G\nensign (O-1) ENS\nchief warrant officer (W-5) Cwos\nchief warrant officer (W-4) CWwO4\nchief warrant officer (W-3) Cwo3\nchief warrant officer (W-2) Cwo2\nwarrant officer (W-1) [no longer used} wol\nU.S. Air Force Officers\ngeneral of the Air Force (special) GOAF\ngeneral (O-10) Gen\nlieutenant general (O-9) Lt Gen\nmajor genera! (O-8) Maj Gen\nbrigadier general (O-7) Brig Gen\ncolonel (O-6) Col\nlieutenant colonel (O-5) Lt Col\nmajor (O-4) Maj\ncaptain (O-3) Capt\nfirst lieutenant (O-2) Ist Lt\nsecond lieutenant (O-1) and Lt\n\n(USS. Air Force does not have warrant officers}\nU.S. Marine Corps Officers/Warrant Officers\n\ngeneral (O-10) Gen\nlieutenant general (O-9) LtGen\nmajor general (O-8) MajGen\nbrigadier general (O-7) BGen\ncolonel (O-6) Col\nlieutenant colonel (O-5) LrCol\nmajor (O-4) Maj\ncaptain (O-3) Capt\nfirst lieutenant (O-2) Isthe\nsecond lieutenant (O-1) andLt\nchief warrant officer 5 (W-5) Cwos\nchief warrant officer 4 (W-4) CWO4\n\n17 UNC ASSIF D",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 2336,
+    "completion_tokens": 1472,
+    "total_tokens": 3808,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 219.15927124023438
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 19.12,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    28,
+    30
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "faom": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 7364,
+      "completion_tokens": 57,
+      "total_tokens": 7421,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 201.9229278564453
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 288,
+    "human_verified": false
+  }
+}

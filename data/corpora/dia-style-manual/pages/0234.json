@@ -1,0 +1,55 @@
+{
+  "pdf_page": 234,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Title and explanatory note at top; two stacked tables (Length/Distance, Area) each with three columns; header top right; footer with page number bottom center, classification bottom right, and vertical sidebar tab at right edge.",
+  "text": "UNC ASSIF D\n\nAPPENDIX: Metric and English Conversion Factors\nConversion factors in boldface are exact. All others are approximate and are given to four significant figures.\n\nLength/Distance\nTo Convert\tMultiply by\tTo Obtain\nmillimeters\t0.03937\tinches\ncentimeters\t0.3937\tinches\nmeters\t3.281\tfeet\nmeters\t1.094\tyards\nkilometers\t3281\tfeet\nkilometers\t0.6214\tmiles (statute)\nkilometers\t0.5400\tmiles (nautical)\ninches\t25.4\tmillimeters\ninches\t2.54\tcentimeters\nfeet\t0.3048\tmeters\nfeet\t0.0003048\tkilometers\nyards\t0.9144\tmeters\nmiles (statute)\t1.609344\tkilometers\nmiles (nautical)\t1.852\tkilometers\nmiles (statute)\t0.8690\tmiles (nautical)\nmiles (nautical)\t1.151\tmiles (statute)\n\nArea\nTo Convert\tMultiply by\tTo Obtain\nsquare centimeters\t0.1550\tsquare inches\nsquare meters\t10.76\tsquare feet\nsquare meters\t1.196\tsquare yards\nsquare meters\t0.0002471\tacres\nsquare meters\t0.0001\thectares\nsquare inches\t6.4516\tsquare centimeters\nsquare feet\t0.09290\tsquare meters\nsquare yards\t0.8361\tsquare meters\nacres\t4047\tsquare meters\nacres\t0.4047\thectares\nhectares\t10,000\tsquare meters\nhectares\t2.471\tacres\n\n221\nUNC ASSIF D\nAppendix",
+  "word_count": 180,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 179,
+      "token_recall": 0.9888268156424581,
+      "token_precision": 0.9833333333333333,
+      "missing_tokens": {
+        "arca": 1,
+        "hecures": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 179,
+      "token_recall": 0.9888268156424581,
+      "token_precision": 0.9833333333333333,
+      "missing_tokens": {
+        "000247": 1,
+        "836": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIF  ' D\n\n\nAPPENDIX: Metric and English Conversion Factors\nConversion factors In boldface are exact. All others are approximate and are given to four\nsignificant figures.\n\n Length/Distance\n         To Convert                    Multiply by                       To Obtain\n           millimeters                     0.03937                               inches\n          centimeters                     0.3937                               Inches\n           meters                           3.281                                    feet\n           meters                          1.094                               yards\n           kilometers                       3281                                   feet\n           kilometers                      0.6214                           miles (statute)\n           kilometers                      0.5400                            miles (nautical)\n             inches                        25.4                               millimeters\n             inches                         2.54                            centimeters\n               feet                       0.3048                           meters\n               feet                    0.0003048                           kilometers\n             yards                      0.9144                           meters\n         miles (statute)                 1.609344                           kilometers\n         miles (nautical)                    1.852                             kilometers\n         miles (statute)                    0.8690                            miles (nautical)\n         miles (nautical)                         1.151                            miles (statute)\n\n Arca\n         To Convert                    Multiply by                      To Obtain\n      square centimeters                  0.1550                          square inches\n        square meters                       10.76                           square feet\n        square meters                       1.196                           square yards\n        square meters                   0.0002471                              acres\n        square meters                   0.0001                              hectares\n         square inches                   6.4516                       square centimeters\n          square feet                     0.09290                         square meters\n         square yards                    0.8361                         square meters\n             acres                       4047                          square meters\n             acres                         0.4047                              hectares\n          hecures                      10,000                         square meters\n            hectares                          2.471                                acres\n\n\n\n\n\n                                          221                               UNC ASSIF D",
+  "tesseract_ocr": "APPENDIX: Metric and English Conversion Factors\n\nConversion factors in boldface are exact. All others are approximate and are given to four\n\nsignificant figures.\nLength/Distance\nTo Convert Multiply by To Obtain\nmillimeters 0.03937 inches\ncentimeters 0.3937 inches\nmeters 3.281 feet\nmeters 1.094 yards\nkilometers 3281 feet\nkilometers 0.6214 miles (statute)\nkilometers 0.5400 miles (nautical)\ninches 25.4 millimeters\ninches 2.54 centimeters\nfeet 0.3048 meters\nfeet 0.0003048 kilometers\nyards 0.9144 meters\nmiles (statute) 1.609344 kilometers\nmiles (nautical) 1.852 kilometers\nmiles (statute) 0.8690 miles (nautical)\nmiles (nautical) 1.151 miles (statute)\nArea\nTo Convert Multiply by To Obtain\nsquare centimeters 0.1550 square inches\nsquare meters 10.76 square feet\nsquare meters 1.196 square yards\nsquare meters 0.000247! acres\nsquare meters 0.0001 hectares\nsquare inches 6.4516 square centimeters\nsquare feet 0.09290 square meters\nsquare yards 0.836) square meters\nacres 4047 square meters\nacres 0.4047 hectares\nhectares 10,000 square meters\nhectares 2.471 acres\n\n221\n\nUNC ASSIF D\n\nUNC, ASSIF | D",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 675,
+    "total_tokens": 4002,
+    "prompt_tokens_details": {
+      "cached_tokens": 3200
+    },
+    "neurons": 78.8454360961914
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 110.83,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    232,
+    233,
+    234
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

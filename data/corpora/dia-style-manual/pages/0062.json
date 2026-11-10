@@ -1,0 +1,111 @@
+{
+  "pdf_page": 62,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation-definition list; header at top, sidebar tab on right, footer at bottom.",
+  "text": "UNCLASIF [ILLEGIBLE]\n\nSATRAN\tsatellite reconnaissance advance notice\nSBIRS\tSpace-Based Infrared System\nSBL\tspace-based laser\nSBR\tspace-based radar\nSCADA\tsupervisory control and data acquisition\nSCI*\tsensitive compartmented information\nSCIF\tsensitive compartmented information facility\nSCIRI\tSupreme Council for the Islamic Revolution in Iraq [now ISCI—Islamic Supreme Council of Iraq]\nSCO\tShanghai Cooperation Organization\nSCRM\tsupply chain risk management\nscuba†\tself-contained underwater breathing apparatus\nSDIA\tsenior defense intelligence analyst\nSDR\tsource-directed requirement\nSDV\tSEAL/swimmer delivery vehicle; strategic delivery vehicle\nSEAD\tsuppression of enemy air defenses\nSEAL†\tsea/air/land\nSecDef\t[U.S.] Secretary of Defense\nSEDENA\tSecretariat of National Defense [Mexico—includes Mexico's Army and Air Force]\nSEMAR\tSecretariat of the Navy [Mexico]\nSERE\tsurvival, evasion, resistance, and escape\nSERER\tsurvival, evasion, resistance, escape, and recovery\nSES\tSenior Executive Service\n\nSF\tspecial forces\nSFOR\tStabilization Force\nSHAPE\tSupreme Headquarters Allied Powers, Europe [NATO]\nSHF\tsuperhigh frequency\nShLBM\tship-launched ballistic missile\nSHORAD\tshort-range air defense\nSI\tspecial intelligence; International System of Units [commonly called the metric system]\nSIA\tsenior intelligence analyst\nSIGINT*\tsignals intelligence\nSILC\tsemisubmersible infiltration landing craft [infiltration boat]\nSIM*\tsubscriber identity module\nSINCGARS\tsingle-channel ground and airborne radio system\nSIO\tsenior intelligence officer\nSIOP\tSingle Integrated Operational Plan\nSIPRNET*\tSecret Internet Protocol Router Network\nSITREP\tsituation report\nSL\tSendero Luminoso [or Shining Path]\nSLAM\tstandoff land-attack missile\nSLAR\tside-looking airborne radar\nSLBM*\tsubmarine-launched ballistic missile\nSLCM*\tsea-launched cruise missile\nSLEP\tservice life extension program\nSLF\tsuperlow frequency\nSLM/A\tSudanese Liberation Movement/Army\nSLOC\tsea line of communication\nSLV\tspace launch vehicle\nSLWT\tside-loadable warping tug\nsm\tsmall\n\nAbbreviations\n\n49\nUNCLASIF [ILLEGIBLE]",
+  "word_count": 277,
+  "review_required": true,
+  "review_flags": [
+    "illegible_text",
+    "proofread_uncertainty",
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 276,
+      "token_recall": 0.9166666666666666,
+      "token_precision": 0.9133574007220217,
+      "missing_tokens": {
+        "unc": 2,
+        "assll": 1,
+        "1": 1,
+        "i": 1,
+        "sca": 1,
+        "da": 1,
+        "siginp": 1,
+        "iscl": 1,
+        "lslamlc": 1,
+        "andscrm": 1,
+        "manage": 1,
+        "ment": 1,
+        "510": 1,
+        "officerscubat": 1,
+        "plansdia": 1,
+        "sor": 1,
+        "reportsdv": 1,
+        "airbome": 1,
+        "sealt": 1,
+        "seoena": 1,
+        "am": 1,
+        "assifi": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 275,
+      "token_recall": 0.9527272727272728,
+      "token_precision": 0.9458483754512635,
+      "missing_tokens": {
+        "unc": 2,
+        "scr": 1,
+        "scubat": 1,
+        "sealt": 1,
+        "manage": 1,
+        "ment": 1,
+        "us": 1,
+        "stop": 1,
+        "infittration": 1,
+        "assif": 1,
+        "assifi": 1,
+        "d": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSll 1   I\n\n\n\n\nSATRAN           satellite reconnaissance            SF                 special forces\n                advance notice                                      SFOR              Stabilization Force\nSBIRS           Space-Based Infrared System                                      SHAPE         Supreme Headquarters Allied\nSBL             space-based laser                                   Powers, Europe (NATO]\nSBR             space-based radar              SHF             superhigh frequency\nSCA DA          supervisory control and          ShLBM           ship-launched ballistic missile\n                 data acquisition                                 SHORAD        short-range air defense\nsci·               sensitive compartmented               SI                   special intelligence;\n                 information                                                                                  International System of Units\nSCIF               sensitive compartmented                            [commonly called the metric\n                 information facility                                       system]\nSCIRI          Supreme Council for the           SIA              senior intelligence analyst\n                   Islamic Revolution in Iraq                                      SIGINP           signals intelligence\n                [now ISCl-  lslamlc Supreme\n                                                SILC             semisubmersible infiltration                    Council of Iraq]\n                                                                             landing craft [infiltration boat]\nsco             Shanghai Cooperation                                              SIM•             subscriber identity module                 Organization\n                                      SINCGARS       single-channel ground andSCRM           supply chain risk manage-\n                                                                      airborne radio system\n              ment\n                                           510              senior intelligence officerscubat            self-contained underwater\n                  breathing apparatus             SIOP              Single Integrated\n                                                                    Operational PlanSDIA            senior defense intelligence\n                   analyst                       SIPRNET*        Secret Internet Protocol\n                                                                Router Network\nSOR             source-directed requirement\n                                             SITREP            situation reportSDV           SEAL/ swimmer delivery\n                    vehicle; strategic                  SL              Sendero Luminoso\n                   delivery vehicle                                             [or Shining Path]\nSEAD            suppression of enemy          SLAM            standoff land-attack missile\n                     air defenses                  SLAR             side-looking airbome radar\nSEALt            sea/air/land                  SLBM•           submarine-launched ballistic\nSecDef              (U.S.] Secretary of Defense                               missile\nSEOENA          Secretariat of National           SLCM•           sea-launched cruise missile\n                 Defense (Mexico-includes          SLEP              service life\n                    Mexico's Army and AM- Force]                           extension program\nSEMAR            Secretariat of the                 SLF             superlow frequency\n               Navy (Mexico]\n                                        SLM/A          Sudanese Liberation\nSERE               survival, evasion. resistance,                     Movement/ Army\n                and escape\n                                    SLOC            sea line of communication\nSERER             survival, evasion, resistance,\n                                             SLV             space launch vehicle                  escape, and recovery\n                                   SLWT            side-loadable warping tug\n SES              Senior Executive Service\n                                         sm                small\n\n\n\n\n                                    49                               UNC ASSIFI   )",
+  "tesseract_ocr": "SATRAN\n\nSBIRS\nSBL\nSBR\nSCADA\n\nscr\n\nSCIF\n\nSCIRI\n\nsco\n\nSCRM\n\nscubat\n\nSDIA\n\nSDR\n\nSDV\n\nSEAD\n\nSEALt\n\nSecDef\n\nSEDENA\n\nSEMAR\n\nSERE\n\nSERER\n\nSES\n\nsatellite reconnaissance\nadvance notice\n\nSpace-Based Infrared System\nspace-based laser\nspace-based radar\n\nsupervisory control and\ndata acquisition\n\nsensitive compartmented\ninformation\n\nsensitive compartmented\ninformation facility\n\nSupreme Council for the\nIslamic Revolution in Iraq\n[now ISCi—Islamic Supreme\nCouncil of Iraq]\n\nShanghai Cooperation\nOrganization\n\nsupply chain risk manage-\nment\n\nself-contained underwater\nbreathing apparatus\n\nsenior defense intelligence\nanalyst\n\nsource-directed requirement\nSEAL/swimmer delivery\n\nvehicle; strategic\ndelivery vehicle\n\nsuppression of enemy\nair defenses\n\nsea/air/land\n[US] Secretary of Defense\n\nSecretariat of National\nDefense [Mexico—includes\nMexico's Army and Air Force]\nSecretariat of the\n\nNavy [Mexico]\n\nsurvival, evasion, resistance,\nand escape\n\nsurvival, evasion, resistance,\nescape, and recovery\n\nSenior Executive Service\n\n49\n\nSF\nSFOR\nSHAPE\n\nSHF\nShLBM\nSHORAD\nsi\n\nSIA\nSIGINT™\nSILC\n\nsiM*\nSINCGARS\n\nsiO\nstop\n\nSIPRNET*\n\nSITREP\nSL\n\nSLAM\nSLAR\nSLBM*\n\nSLCM?\nSLEP\n\nSLF\nSLM/A\n\nSLOC\n\nSLV\nSLWT\n\nsm\n\nspecial forces\nStabilization Force\n\nSupreme Headquarters Allied\nPowers, Europe [NATO]\n\nsuperhigh frequency\nship-launched ballistic missile\nshort-range air defense\nInternational System of Units\n[commonly called the metric\nsystem]\n\nsenior intelligence analyst\nsignals intelligence\n\nsemisubmersible infiltration\nlanding craft [infittration boat]\n\nsubscriber identity module\n\nsingle-channel ground and\nairborne radio system\n\nsenior intelligence officer\n\nSingle Integrated\nOperational Plan\n\nSecret Internet Protocol\nRouter Network\n\nsituation report\n\nSendero Luminoso\n[or Shining Path}\n\nstandoff land-attack missile\nside-looking airborne radar\nsubmarine-launched ballistic\nmissile\n\nsea-launched cruise missile\nservice life\n\nextension program\nsuperlow frequency\n\nSudanese Liberation\nMovement/Army\n\nsea line of communication\n\nspace launch vehicle\nside-loadable warping tug\n\nsmall\n\nUNC ASSIF >\n\nUNC ASSIFI\n\nD]",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1737,
+    "total_tokens": 5064,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 273.3851013183594
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 20.47,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    61,
+    62,
+    63
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "sealt": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [
+      "Header/footer classification markings are illegible; left as [ILLEGIBLE]"
+    ],
+    "usage": {
+      "prompt_tokens": 6738,
+      "completion_tokens": 108,
+      "total_tokens": 6846,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 190.413818359375
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

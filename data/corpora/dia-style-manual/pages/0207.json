@@ -1,0 +1,74 @@
+{
+  "pdf_page": 207,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header and footer; left column first, then middle, then right.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 7\n\nO\noarlock\noasis, oases\nobkom\noblast\noccur, -red, -ring\noccurrence\noceanborne\noceangoing\noceanside\nocean-spanning (um)\noceanwide\nocher\nocto (cf)\n    all one word\noctopus, octopuses\nodd-looking (um)\nodd number\nodd-numbered (um)\noff-and-on (um)\noff-balance\noff-base (um)\noffbeat\noff-campus\noffcenter (um)\noff chance\noffcolor (adj)\noff day\noff-duty (um)\noffense\noffered, -ing\noffguard\noffhand\noff-hours\nofficeholder\nofficeseeker\noffice-seeking (um)\nofficeworker\noff-limits (um)\noffline\noffload\noffprint\noff-putting\noff-ramp\noff-road\noffscreen\noff-season\noffset\noffshoot\n\noffshore\noffside\noffsite\noffstage\noff-the-rack (um)\noff-the-record (um)\noff-the-shelf (um)\noff-track\noff-white (um)\noff year\noftentimes\nohm-ammeter\nohmmeter\noilcan\noilcloth\noil-driven (um)\noil-fed (um)\noilfield\noil-forming (um)\noil-producing (um)\noil-rich\noil sands (adj, n)\noil shale (adj, n)\noil-soaked (um)\noilspill\noil workers\noil well\nold-fashioned (um)\nold-guard (adj)\nold-line (adj)\noldstyle (printing)\noldtime\noleo (cf)\n    oleo gear\n    oleo oil\n    oleo strut\n    rest one word\nolivewood\nOlympics\n    Olympic Games, the games\n    Summer Olympics\n    Winter Olympics\nombudsman, ombudsmen\nomni (cf)\n    omni-ignorant\n    rest one word\non (cf)\n    on-again/off-again\n    on-and-off (adj, n)\nonbase (adj, n)\nonboard (adj, n)\n\non call (n)\noncall (um)\non-demand (um)\nongoing\nonhand (adj, n)\nonline (adj, n)\nonscene\nonshore\nonsite (adj, n)\nonstation (adj, n)\nonstream\n    rest one word\nonce-over\none-armed (um)\none-eyed (um)\nonefold\none-half (etc)\none-handed (um)\none-man/one-vote\none-on-one\noneness\none-piece (um)\noneself\none-sided\none-sidedness\none-striper\nonetime (former)\none-time (single instance) (um)\none-two-three\none-way\non-ramp\non-the-job (um)\nonward\nopen-air (um)\nopen-armed (um)\nopen-backed (um)\nopencut (mining)\nopen-door (um)\nopen-ended (um)\nopenhanded\nopen house\nopenminded\nopen-ocean (adj)\nopen pit (adj, n)\nopen-source (adj)\nopen source (n)\nopt-in (adj, n)\noptoelectronics\norbited, ing\norderly room\norder-of-battle (um)\n\nUNCLASSIFIED\n\n194",
+  "word_count": 336,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 341,
+      "token_recall": 0.9530791788856305,
+      "token_precision": 0.9672619047619048,
+      "missing_tokens": {
+        "uncl": 1,
+        "ass": 1,
+        "if": 1,
+        "on": 1,
+        "0": 1,
+        "onstatlon": 1,
+        "stream": 1,
+        "al": 1,
+        "fonner": 1,
+        "anned": 1,
+        "offlceworker": 1,
+        "llmlts": 1,
+        "offllne": 1,
+        "unci": 1,
+        "assifie": 1,
+        "d": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 339,
+      "token_recall": 0.9793510324483776,
+      "token_precision": 0.9880952380952381,
+      "missing_tokens": {
+        "uncl": 1,
+        "ass": 1,
+        "if": 1,
+        "ail": 1,
+        "officehoider": 1,
+        "unc": 1,
+        "assified": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCL ASS!  If  )\n\n      CHAPTER 7\n\n\n                                                                        on call (n)        0                               offshore                                                        offside                               oncall (um)                 oarlock\n                                                             offsite                        on-demand (um)                    oasis, oases\n                                                       offstage                          ongoing             obkom\n                                                       off-the-rack (um)                onhand (adj, n)                  oblast\n                                                     off-the-record (um)                 online (adj, n)                  occur, -red, -ring\n                                                         off-the-shelf (um)                 onscene                occurrence\n                                                        off-track                        onshore               oceanborne\n                                                      off-white (um)                      onsite (adj, n)                oceangoing\n                                                        off year                            onstatlon (adj, n)                oceanside\n                                                   oftentimes                     on stream                ocean-spanning (um)\n                                         ohm-ammeter                           rest one word               oceanwide\n                                        ohmmeter                     once-over                ocher\n                                                       oilcan                       one-armed (um)\n               octo (cf)                                                          oilcloth                        one-eyed (um)                     al/one word                                                        oil-driven (um)                   onefold\n                 octopus, octopuses                                                            oil-fed (um)                      one-half (etc)                odd-looking (um)                                                                oilfield                       one-handed (um)              odd number                                                      oil-forming (um)                one-man/one-vote              odd-numbered (um)\n                                                     oil-producing (um)              one-on-one                 off-and-on (um)\n                                                             oil-rich                        oneness\n                  off-balance\n                                                                     oil sands (adj, n)                  one-piece (um)\n                  off-base (um)                                                                     oil shale (adj. n)                   oneself\n                 offbeat                                                     oil-soaked (um)                  one-sided\n                off-campus\n                                                                      oilspill                          one-sidedness\n                  offcenter (um)                                                                   oil workers                       one-striper\n                   off chance                                                                   oil well                        onetime (fonner)\n                  offcolor (adj)                                                    old-fashioned (um)              one-time (single instance) (um)                  off day                                                  old-guard (adj)                  one-two-three\n                  off-duty (um)                                                         old-line (adj)                  one-way\n                 offense                                                       oldstyle (printing)              on-ramp\n                  offered, -Ing                                                 oldtime                          on-the-job (um)\n                   offguard                                                oleo (cf)                     onward\n                 offhand                                                 oleo gear                      open-air (um)\n                  off-hours                                                 oleo oil                     open-anned (um)\n                  officeholder                                                 oleo strut                    open-backed (um)\n                  officeseeker                                                                rest one word                  opencut (mining)\n                  office-seeking (um)                                              olivewood                    open-door (um)\n                 offlceworker                                             Olympics                     open-ended (um)\n                     off-llmlts (um)                                              Olympic Games, the games     openhanded\n                     offllne                                       Summer Olympics            open house\n                  offload                                             Winter Olympics             openminded\n                   offprint                                          ombudsman, ombudsmen        open-ocean (adj)\n                   off-putting                                           omni (cf)                     open pit (adj, n)\n                 off-ramp\n                                                   omni-ignorant                 open-source (adj)\n                  off-road                                                                 rest one word                 open source (n)\n                   offscreen                                         on (cf)                             opt-in (adj, n)\n                  off-season                                                        on-again/off-again               optoelectronics\n                   offset                                                   on-and-off (adj, n)               orbited, ing\n                 offshoot                                              onbase (adj, n)                  orderly room\n                                              onboard (adj, n)                 order-of-battle (um)\n\n\n\n\nUNCI ASSIFIE D                                          194",
+  "tesseract_ocr": "UNCL ASS! IF >\n\nCHAPTER 7\n\nO\n\noarlock\noasis, oases\nobkom\noblast\noccur, -red, -ring\noccurrence\noceanborne\noceangoing\noceanside\nocean-spanning (um)\noceanwide\nocher\nocto (cf)\n\nail one word\noctopus, octopuses\nodd-looking (um)\nodd number\nodd-numbered (um)\noff-and-on (um)\noff-balance\noff-base (um)\noffbeat\noff-campus\noffcenter (um)\noff chance\noffcolor (adj)\noff day\noff-duty (um)\noffense\noffered, -ing\noffguard\noffhand\noff-hours\nofficehoider\nofficeseeker\noffice-seeking (um)\nofficeworker\noff-limits (um)\noffline\noffload\noffprint\noff-putting\noff-ramp\noff-road\noffscreen\noff-season\noffset\noffshoot\n\nUNC ASSIFIED\n\noffshore\noffside\noffsite\noffstage\noff-the-rack (um)\noff-the-record (um)\noff-the-shelf (um)\noff-track\noff-white (um)\noff year\noftentimes\nohm-ammeter\nohmmeter\noilcan\noilcloth\noil-driven (um)\noil-fed (um)\noilfield\noil-forming (um)\noil-producing (um)\noil-rich\noil sands (adj, n)\noil shale (adj, n)\noil-soaked (um)\noilspill\noil workers\noil well\nold-fashioned (um)\nold-guard (adj)\nold-line (adj)\noldstyle (printing)\noldtime\noleo (cf)\noleo gear\noleo oil\noleo strut\nrest one word\nolivewood\nOlympics\nOlympic Games, the games\nSummer Olympics\nWinter Olympics\nombudsman, ombudsmen\nomni (cf)\nomni-ignorant\nrest one word\non (cf)\non-again/off-again\non-and-off (adj, n)\nonbase (adj, n)\nonboard (adj, n)\n\non call (n)\n\noncall (um)\n\non-demand (um)\n\nongoing\n\nonhand (adj, n)\n\nonline (adj, n)\n\nonscene\n\nonshore\n\nonsite (adj, n)\n\nonstation (adj, n)\n\nonstream\n\nrest one word\nonce-over\none-armed (um)\none-eyed (um)\nonefold\none-half (etc)\none-handed (um)\none-man/one-vote\none-on-one\noneness\none-piece (um)\noneself\none-sided\none-sidedness\none-striper\nonetime (former)\none-time (single instance) (um)\none-two-three\none-way\non-ramp\non-the-job (um)\nonward\nopen-air (um)\nopen-armed (um)\nopen-backed (um)\nopencut (mining)\nopen-door (um)\nopen-ended (um)\nopenhanded\nopen house\nopenminded\nopen-ocean (adj)\nopen pit (adj, n)\nopen-source (adj)\nopen source (n)\nopt-in (adj, n)\noptoelectronics\norbited, ing\norderly room\norder-of-battle (um)\n\n194",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2448,
+    "total_tokens": 5775,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 350.94873046875
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 19.22,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    205,
+    206,
+    207
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

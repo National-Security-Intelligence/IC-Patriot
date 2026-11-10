@@ -1,0 +1,81 @@
+{
+  "pdf_page": 191,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with chapter header and footer.",
+  "text": "UNC ASSIFIED\nCHAPTER 7\n\nfinger-cut (um)\nfingerprint\nfingertip\nfin-shaped (um)\nfiord (as common noun;\n    as part of name,\n    follow Board on\n    Geographic Names)\nfirearm\nfireball\nfirebase\nfirebolt\nfirebomb\nfirebrand\nfirebreak\nfire-burnt (um)\nfire-control (adj)\nfire control (n)\nfirecracker\nfiredamp\nfire drill (adj, n)\nfirefight\nfirefighter\nfireguard\nfire-hardened (um)\nfirehose\nfirepit\nfireplace\nfireplug\nfirepower\nfireproof\nfire-red (um)\nfire-resistant (um)\nfiresafe\nfireside\nfirestorm\nfire-support (adj)\nfire-tested (um)\nfiretrap\nfiretruck\nfirewall\nfirewarden\nfirewood\nfirm-footed (um)\nfirm-handed (um)\nfirm-set (um)\nfirm-up (adj, n)\nfirst aid (adj, n)\nfirst-ballot (adj)\nfirstborn\nfirst-class (um)\nfirst-come, first-served\nfirstcomer\nfirst-echelon (adj)\nfirst-ever (um)\nfirst-generation (adj)\nfirst-half (adj)\nfirsthand (adj, adv)\nfirstline (adj)\nfirst-made (um)\nfirst-named (um)\nfirst-quarter (adj)\nfirst-rate (adj)\nfirst-rater\nfirst responder\nfirst-stage (adj)\nfishbone\nfisheye\nfish-fed (um)\nfishhook\nfish-joint (v)\nfishpond\nfishtrap\nfistfight\nfit out, fitting out (v, gerund)\nfitting-out (um)\nfivefold\nfive-ply (um)\nfive-pointed (um)\nfixed-wing (um)\nflagbearer\nflagpole\nflagpost\nflag-raising (um)\nflagship\nflag-signal (v)\nflagstaff\nflak jacket\nflame-cut (v)\nflameout (n)\nflameproof\nflamethrower\nflammable\nflareback (adj, n)\nflareout (adj, n)\nflareup (adj, n)\nflashback (adj, n)\nflashbulb\nflashcard\nflashgun\nflashlamp\nflashpoint\nflatback (bookbinding)\nflatbed\nflat-bottomed (um)\nflatcar\nflatfoot\nflat-footed\nflathead\nflatiron\nflatout (n, um)\nflat-rolled (um)\nflattop\nflat-topped (um)\nflatwoods\nfleabite\nflea-bitten (um)\nfledgling\nfleet-footed (um)\nfleur-de-lis\nflexitime\nflier\nflightcrew\nflight hour\nflightline\nflightpath\nflight test (adj, n)\nflight-test, -ed, -ing\nflight time\nflip-flop\nflip-up (adj, n)\nfloodgate\nfloodlamp\nfloodlight\nfloodlighting\nflood plain\nfloodtide\nfloodwall\nfloodwater\nfloorboard\nfloorlamp\nfloor-length\nfloormat\nfloor plan\nfloorspace\nfloorwalker\nflotation\nflour mill\nfloursack\nflowchart\nflowerbed\nflowerpot\nflowmeter\n\nUNC ASSIFIED\n178",
+  "word_count": 299,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 310,
+      "token_recall": 0.9258064516129032,
+      "token_precision": 0.959866220735786,
+      "missing_tokens": {
+        "uncl": 2,
+        "d": 2,
+        "fire": 2,
+        "assi": 1,
+        "if": 1,
+        "ftrst": 1,
+        "base": 1,
+        "fish": 1,
+        "bone": 1,
+        "fl": 1,
+        "re": 1,
+        "hose": 1,
+        "pit": 1,
+        "flag": 1,
+        "post": 1,
+        "flood": 1,
+        "tide": 1,
+        "flow": 1,
+        "meter": 1,
+        "assifif": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 299,
+      "token_recall": 0.9665551839464883,
+      "token_precision": 0.9665551839464883,
+      "missing_tokens": {
+        "uncl": 1,
+        "ass": 1,
+        "ifo": 1,
+        "unclassified": 1,
+        "contro": 1,
+        "drift": 1,
+        "flrehose": 1,
+        "firstine": 1,
+        "mmade": 1,
+        "floodamp": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASSI  If D\n\n      CHAPTER 7\n\n\n                   finger-cut (um)                     first-come, first-served             flatback (bookbinding)\n                   fingerprint                        firstcomer                         flatbed\n                    fingertip                            first-echelon (adj)                flat-bottomed (um)\n                 fin-shaped (um)                     first-ever (um)                       flatcar\n                   fiord (as common noun;            first-generation (adj)                flatfoot\n                    as part of name,                    ftrSt·half (adj)                       flat-footed\n                    follow Board on                  firsthand (adj, adv)                 flathead\n                  Geographic Names)                firstline (adj)                         flatiron\n                 firearm                           first-made (um)                     flatout (n, um)\n                     fireball                           first-named (um)                     flat-rolled (um)\n                      fire base                             first-quarter (adj)                   flattop\n                    firebolt                                first-rate (adj)                     flat-topped (um)\n                firebomb                             first-rater                       flatwoods\n                  firebrand                                first responder                      fleabite\n                  firebreak                             first-stage (adj)                     flea-bitten (um)\n                   fire-burnt (um)                        fish bone                             fledgling\n                   fire-control (adj)                   fisheye                             fleet-footed (um)\n                      fire control (n)                       fish-fed (um)                         fleur-de-lis\n                  firecracker                       fishhook                           flexitime\n                firedamp                              fish-joint (v)                             flier\n                     fire drill (adj, n)                   fishpond                           flightcrew\n                     firefight                             fishtrap                                  flight hour\n                    firefighter                               fistfight                                 flightline\n                  fireguard                                      fit out, fitting out (v, gerund)       flightpath\n                 fire-hardened (um)                  fitting-out (um)                         flight test (adj, n)\n                              fl re hose                              fivefold                                 flight-test, -ed. -ing\n                      fire pit                                five-ply (um)                            flight time\n                   fireplace                           five-pointed (um)                     flip-flop\n                   fireplug                          fixed-wing (um)                     flip-up (adj, n)\n                firepower                         flagbearer                        floodgate\n                  fireproof                           flagpole                        floodlamp\n                   fire-red (um)                           flag post                             floodlight\n                    fire-resistant (um)                    flag-raising (um)                    floodlighting\n                    firesafe                              flagship                          flood plain\n                    fireside                                flag-signal (v)                      flood tide\n                  firestorm                              flagstaff                           floodwall\n                  fire-support (adj)                    flak jacket                      floodwater\n                   fire-tested (um)                  flame-cut (v)                     floorboard\n                   firetrap                         flameout (n)                     floorlamp\n                   firetruck                        flameproof                        floor-length\n                    firewall                         flamethrower                    floormat\n                 firewarden                     flammable                         floor plan\n                firewood                          flareback (adj, n)                  floorspace\n                  firm-footed (um)                   flareout (adj, n)                   floorwalker\n                firm-handed (um)                  flareup (adj, n)                      flotation\n                  firm-set (um)                      flashback (adj, n)                    flour mill\n                 firm-up (adj. n)                     flashbulb                          floursack\n                       first aid (adj, n)                     flashcard                         flowchart\n                     first-ballot (adj)                    flashgun                        flowerbed\n                   firstborn                          flashlamp                       flowerpot\n                      first-class (um)                     flashpoint                       flow meter\n\n\n\n\nUNCl ASSIFIF D                                         178",
+  "tesseract_ocr": "UNCL ASS! IFO\n\nCHAPTER 7\n\nUNCLASSIFIED\n\nfinger-cut (um)\nfingerprint\nfingertip\nfin-shaped (um)\n\nfiord (as common noun:\n\nas part of name,\nfollow Board on\nGeographic Names)\nfirearm\nfireball\nfirebase\nfirebolt\nfirebomb\nfirebrand\nfirebreak\nfire-burnt (um)\nfire-contro! (adj)\nfire control (n)\nfirecracker\nfiredamp\nfire drift (adj, n)\nfirefight\nfirefighter\nfireguard\nfire-hardened (um)\nflrehose\nfirepit\nfireplace\nfireplug\nfirepower\nfireproof\nfire-red (um)\nfire-resistant (um)\nfiresafe\nfireside\nfirestorm\nfire-support (adj)\nfire-tested (um)\nfiretrap\nfiretruck\nfirewall\nfirewarden\nfirewood\nfirm-footed (um)\nfirm-handed (um)\nfirm-set (um)\nfirm-up (adj, n)\nfirst aid (adj, n)\nfirst-ballot (adj)\nfirstborn\nfirst-class (um)\n\nfirst-come, first-served\nfirstcomer\nfirst-echelon (adj)\nfirst-ever (um)\nfirst-generation (adj)\nfirst-half (adj)\nfirsthand (adj, adv)\nfirstine (adj)\nfirst-mmade (um)\nfirst-named (um)\nfirst-quarter (adj)\nfirst-rate (adj)\nfirst-rater\n\nfirst responder\nfirst-stage (adj)\nfishbone\n\nfisheye\n\nfish-fed (um)\nfishhook\nfish-joint (v)\nfishpond\n\nfishtrap\n\nfistfight\n\nfit out, fitting out (v, gerund)\nfitting-out (um)\nfivefold\n\nfive-ply (um)\nfive-pointed (um)\nfixed-wing (um)\nflagbearer\nflagpole\n\nflagpost\nflag-raising (um)\nflagship\nflag-signal (v)\nflagstaff\n\nflak jacket\nflame-cut (v)\nflameout (n)\nflameproof\nflamethrower\nflammable\nflareback (adj, n)\nflareout (adj, n)\nflareup (adj, n)\nflashback (adj, n)\nflashbulb\nflashcard\nflashgun\nflashlamp\nflashpoint\n\n178\n\nflatback (bookbinding)\nflatbed\nflat-bottomed (um)\nflatcar\n\nflatfoot\nflat-footed\nflathead\n\nflatiron\n\nflatout (n, um)\nflat-rolled (um)\nflattop\nflat-topped (um)\nflatwoods\nfleabite\nflea-bitten (um)\nfledgling\nfleet-footed (um)\nfleur-de-lis\nflexitime\n\nflier\n\nflightcrew\n\nflight hour\nflightline\nflightpath\n\nflight test (adj, n)\nflight-test, -ed, -ing\nflight time\nflip-flop\n\nflip-up (adj, n)\nfloodgate\nfloodlamp\nfloodlight\nfloodlighting\nflood plain\nfloodtide\nfloodwall\nfloodwater\nfloorboard\nfloodamp\nfloor-length\nfloormat\n\nfloor plan\nfloorspace\nfloorwalker\nflotation\n\nflour mill\nfloursack\nflowchart\nflowerbed\nflowerpot\nflowmeter",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2391,
+    "total_tokens": 5718,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 344.7305603027344
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 20.61,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    190,
+    191,
+    192
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

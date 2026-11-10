@@ -1,0 +1,455 @@
+{
+  "id": "jm-7-3000-organization-division",
+  "title": "7-3.000 - Criminal Enforcement",
+  "source_url": "https://www.justice.gov/jm/jm-7-3000-organization-division",
+  "retrieved_at_utc": "2026-11-10T00:54:17.028419+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "dcac4e6448c68f3b48e96048a713f78ab08ba0f1b0778eb9c39adcef8f3100d7",
+  "raw_file": "raw/jm-7-3000-organization-division.html",
+  "http_last_modified": "Sun, 08 Nov 2026 04:21:45 GMT",
+  "sections": [
+    {
+      "heading": "7-3.000 - Criminal Enforcement",
+      "section_id": "7-3.000",
+      "source_url": "https://www.justice.gov/jm/jm-7-3000-organization-division",
+      "blocks": [
+        "7-3.100\tStandards for Initiating a Criminal Investigation\n7-3.200\tNotifying a Target and Pre-Indictment Meetings\n7-3.300\tAntitrust Division Leniency Policy and Procedures\n7-3.400\tCorporate Enforcement and Individual Accountability\n7-3.500\tSentencing\n7-3.600\tCriminal Antitrust Cases Handled by United States Attorney\n7-3.700\tSources of Policy, Guidance, and Resources"
+      ],
+      "parent_section_heading": "7-3.000 - Criminal Enforcement",
+      "source_update_notes": []
+    },
+    {
+      "heading": "7-3.100 - Standards for Initiating a Criminal Investigation",
+      "section_id": "7-3.100",
+      "source_url": "https://www.justice.gov/jm/jm-7-3000-organization-division",
+      "blocks": [
+        "A criminal antitrust investigation can be opened as a preliminary inquiry or as a grand jury investigation.",
+        "When presented with a request to open a preliminary inquiry, the Antitrust Division considers: (a) whether there is reason to believe that an antitrust violation may have been committed; (b) what amount of commerce is affected; (c) if the investigation will duplicate or interfere with other efforts of the Division, the Federal Trade Commission, a United States Attorney, or a state attorney general; and (d) whether allocating resources to the matter fits within the needs and priorities of the Division.  If additional evidence of an antitrust violation is gathered through the preliminary inquiry phase, then a request for grand jury authority can be made.",
+        "When presented with a request to open a grand jury investigation, the Antitrust Division considers the prior factors along with whether it is likely that if sufficient evidence confirming the alleged anticompetitive conduct is developed, the Antitrust Division would proceed (or approve proceeding) with a criminal prosecution.",
+        "When a significant amount of evidence is available at the inception of a case, a request can be made to seek grand jury authority without going through the preliminary inquiry phase.",
+        "[updated April 2022]"
+      ],
+      "parent_section_heading": "7-3.100 - Standards for Initiating a Criminal Investigation",
+      "source_update_notes": [
+        "[updated April 2022]"
+      ]
+    },
+    {
+      "heading": "7-3.200 - Notifying a Target and Pre-Indictment Meetings",
+      "section_id": "7-3.200",
+      "source_url": "https://www.justice.gov/jm/jm-7-3000-organization-division",
+      "blocks": [
+        "The Antitrust Division follows the Department’s practice of notifying targets, under certain circumstances, in a reasonable time before seeking an indictment. See JM 9-11.153 ; see also JM 9-11.151 (defining “target”) and 9-11.152 (discussing requests by targets to testify in the grand jury).  Following the Department’s practice, notifying targets in antitrust cases is not appropriate in routine clear cases or when notification would be inconsistent with the ends of justice, for example if the indictment is to be sealed or for the reasons enumerated in JM 9-11.153 .",
+        "Targets of antitrust investigations often request pre-indictment meetings between their counsel and the Antitrust Division. A target does not have a right to pre-indictment meetings.  The Division considers these requests on a case-by-case basis, assessing whether a meeting will assist the Division in efficiently evaluating a putative defendant’s evidentiary, legal, and policy arguments against prosecution.  If afforded a meeting, counsel is encouraged to present all good-faith factual, legal, and policy arguments against indictment.",
+        "A meeting with staff and their direct management will generally be afforded unless, in the staff’s assessment, the target has, through counsel, refused to engage productively with staff throughout the investigation.  A meeting would be unwarranted if, for example, the target and counsel have declined to engage with staff or it is otherwise apparent to the Division that further engagement will not be productive.",
+        "If a target’s counsel is afforded a pre-indictment meeting with staff and their direct management, counsel’s arguments will be considered when the Antitrust Division’s Front Office evaluates the case recommendation.  The Deputy Assistant Attorney General for Criminal Enforcement and the Director of Criminal Enforcement may also give counsel an opportunity to be heard before recommending an indictment to the AAG, particularly if the case raises a significant issue with policy or legal implications.  Only in very unusual circumstances is a target’s counsel granted a meeting with the AAG.  A target must request a meeting with staff and their direct management before requesting a meeting with the Antitrust Division’s Front Office, and all requests by targets to meet with the Antitrust Division’s Front Office must be made through staff.",
+        "By requiring adherence to these procedures, the Antitrust Division ensures that all putative defendants are treated equitably and that their factual, legal, and policy positions are given appropriate consideration based on neutral principles.",
+        "[updated November 2022]"
+      ],
+      "parent_section_heading": "7-3.200 - Notifying a Target and Pre-Indictment Meetings",
+      "source_update_notes": [
+        "[updated November 2022]"
+      ]
+    },
+    {
+      "heading": "7-3.300 - Antitrust Division Leniency Policy and Procedures",
+      "section_id": "7-3.300",
+      "source_url": "https://www.justice.gov/jm/jm-7-3000-organization-division",
+      "blocks": [
+        "7-3.310\tType A Corporate Leniency\n7-3.320\tType B Corporate Leniency\n7-3.330\tIndividual Leniency\n7-3.340\tApplication Process",
+        "The Antitrust Division has a policy of according leniency to organizations or individuals that self-report their participation in a criminal conspiracy in violation of Section 1 or 3(a) of the Sherman Antitrust Act, 15 U.S.C. §§ 1, 3(a) (“illegal activity”), and meet certain conditions.  As used in this policy, an organization or individual that meets the criteria for leniency will not be charged criminally for the illegal activity.",
+        "The corporate leniency policy, JM 7-3.310 to JM 7-3.320 , is the Antitrust Division’s voluntary self-disclosure policy. It incentivizes timely corporate self-reporting that facilitates prosecution of individuals responsible for the misconduct. An organization that seeks to self-report illegal activity to the Antitrust Division, but does not meet the conditions of the corporate leniency policy, will not be eligible for a declination.",
+        "Pursuant to JM 9-28.900 (A)(3)(c), when an acquiror discloses illegal activity by the acquired entity, the prosecution team should apply a presumption of declination to the acquiror only if the parties (i) satisfy all relevant requirements of the Antitrust Division’s leniency policy; (ii) voluntarily disclose the misconduct to the Antitrust Division (and the Federal Trade Commission, if the Commission is reviewing the transaction) before the merger or acquisition closes; and (iii) enter into an agreement, to the satisfaction of the Antitrust Division (and, when relevant, Federal Trade Commission), that (a) suspends any review period until a conditional leniency letter is issued or the marker lapses, and/or (b) otherwise commits to not close the merger or acquisition for a specified period of time, in the discretion of the Antitrust Division (and, when relevant Federal Trade Commission), after a conditional leniency letter is issued or the leniency marker expires. For the purposes of JM 9-28.900 (A)(3)(c), in situations where the Antitrust Division concludes that the parties have satisfied the requirements of JM 9-28.900 (A)(3)(c)(i) – (iii), the prosecution team may effectuate this “presumption of declination” by issuing a conditional leniency letter or its functional equivalent. See JM 7-3.340 (B)-(C).",
+        "Additional information and current contact information to make an application can be found in the Antitrust Division’s Leniency Program FAQs, available at: https://www.justice.gov/atr/leniency-program",
+        "Whenever used in this policy, “current directors, officers, and employees” and “timely, truthful, continuing, and complete cooperation” are defined in the model conditional leniency letters available at: https://www.justice.gov/atr/leniency-program",
+        "[updated March 2024]"
+      ],
+      "parent_section_heading": "7-3.300 - Antitrust Division Leniency Policy and Procedures",
+      "source_update_notes": [
+        "[updated March 2024]"
+      ]
+    },
+    {
+      "heading": "7-3.310 - Type A Corporate Leniency",
+      "section_id": "7-3.310",
+      "source_url": "https://www.justice.gov/jm/jm-7-3000-organization-division",
+      "blocks": [
+        "Leniency will be granted to an organization that reports its participation in illegal activity before the Antitrust Division has begun an investigation if:",
+        "1. At the time the applicant reports the illegal activity, the Antitrust Division has not received information about the illegal activity from any other source;",
+        "1. The applicant, upon its discovery of the illegal activity, promptly reports it to the Antitrust Division;",
+        "1. The applicant reports its participation in the illegal activity with candor and completeness and makes a confession of wrongdoing that is truly a corporate act, as opposed to isolated confessions of directors, officers, and employees;\n2. The applicant provides timely, truthful, continuing, and complete cooperation to the Antitrust Division throughout its investigation;\n3. The applicant uses best efforts to make restitution to injured parties, to remediate the harm caused by the illegal activity, and to improve its compliance program to mitigate the risk of engaging in future illegal activity; and\n4. The applicant did not coerce another party to participate in the illegal activity and clearly was not the leader or originator of that activity.",
+        "If Type A leniency is granted, the applicant’s current directors, officers, and employees will not be charged criminally for the illegal activity if they provide timely, truthful, continuing, and complete cooperation to the Division throughout its investigation of the illegal activity.",
+        "[updated June 2022]"
+      ],
+      "parent_section_heading": "7-3.310 - Type A Corporate Leniency",
+      "source_update_notes": [
+        "[updated June 2022]"
+      ]
+    },
+    {
+      "heading": "7-3.320 - Type B Corporate Leniency",
+      "section_id": "7-3.320",
+      "source_url": "https://www.justice.gov/jm/jm-7-3000-organization-division",
+      "blocks": [
+        "Leniency will be granted to an organization that reports its participation in illegal activity but does not meet the criteria for Type A Corporate Leniency if:",
+        "1. At the time the applicant reports the illegal activity, the Antitrust Division does not yet have evidence against the applicant that, in the Antitrust Division’s sole discretion, is likely to result in a sustainable conviction against the applicant;\n2. The applicant, upon its discovery of the illegal activity, promptly reports it to the Antitrust Division;\n3. The applicant reports its participation in the illegal activity with candor and completeness and makes a confession of wrongdoing that is truly a corporate act, as opposed to isolated confessions of directors, officers, and employees;\n4. The applicant provides timely, truthful, continuing, and complete cooperation that advances the Antitrust Division’s investigation;\n5. The applicant uses best efforts to make restitution to injured parties, to remediate the harm caused by the illegal activity, and to improve its compliance program to mitigate the risk of engaging in future illegal activity;\n6. The applicant did not coerce another party to participate in the illegal activity and clearly was not the leader or originator of that activity; and\n7. The applicant is the first to qualify for leniency for the illegal activity reported and the Antitrust Division determines that granting leniency to the applicant would not be unfair to others.",
+        "In evaluating whether granting leniency to the applicant would be unfair to others, the Antitrust Division will consider the nature of the illegal activity, the applicant’s role in it, the applicant’s criminal history, and the timing of the leniency application.",
+        "The Antitrust Division will consider including non-prosecution protection for current directors, officers, and employees of a Type B corporate leniency applicant, for the illegal activity.  Such protection is not guaranteed and is at the Antitrust Division’s sole discretion.  Individuals seeking non-prosecution protection as part of a Type B application must admit their wrongdoing with candor and completeness and provide timely, truthful, continuing, and complete cooperation that advances the Antitrust Division’s investigation.",
+        "[updated June 2022]"
+      ],
+      "parent_section_heading": "7-3.320 - Type B Corporate Leniency",
+      "source_update_notes": [
+        "[updated June 2022]"
+      ]
+    },
+    {
+      "heading": "7-3.330 - Individual Leniency",
+      "section_id": "7-3.330",
+      "source_url": "https://www.justice.gov/jm/jm-7-3000-organization-division",
+      "blocks": [
+        "Leniency will be granted to an individual reporting their participation in illegal activity before the Antitrust Division has begun an investigation if:",
+        "1. At the time the individual reports the illegal activity, the Antitrust Division has not received information about the illegal activity from any other source;",
+        "1. The individual reports the wrongdoing with candor and completeness and provides timely, truthful, continuing, and complete cooperation to the Antitrust Division throughout its investigation; and",
+        "1. The individual did not coerce another party to participate in the illegal activity and clearly was not the leader or originator of that activity.",
+        "Any individual who does not qualify for leniency under the Individual Leniency Policy will be considered for statutory or informal immunity or a non-prosecution agreement.  The Antitrust Division will make such decisions on a case-by-case basis consistent with the Principles of Federal Prosecution.",
+        "[updated June 2022]"
+      ],
+      "parent_section_heading": "7-3.330 - Individual Leniency",
+      "source_update_notes": [
+        "[updated June 2022]"
+      ]
+    },
+    {
+      "heading": "7-3.340 - Application Process",
+      "section_id": "7-3.340",
+      "source_url": "https://www.justice.gov/jm/jm-7-3000-organization-division#73340",
+      "blocks": [
+        "1. Step One: Leniency Marker",
+        "A “marker” is the confirmation the Division gives a leniency applicant to hold its place in line. While one applicant has a marker, no other applicant can obtain a marker for the same conspiracy.",
+        "Markers must be requested using the contact information available at: https://www.justice.gov/atr/leniency-program",
+        "To obtain a marker, an applicant must: (1) report that they have uncovered some information or evidence indicating that the applicant has engaged in a criminal antitrust violation and disclose the general nature of the conduct discovered; (2) identify the industry, product, or service involved in terms that are specific enough to allow the Antitrust Division to determine whether leniency is still available and to protect the marker for the applicant; and (3) identify the client.",
+        "If the Antitrust Division determines a marker is available and the applicant qualifies for one, it will inform the applicant. While the applicant holds the marker, the Antitrust Division and the applicant will take steps to confirm that the applicant meets the Leniency Policy’s requirements.",
+        "A marker is deemed “perfected” when the leniency applicant has provided sufficient information to move from the marker stage to the conditional leniency letter stage.",
+        "1. Step Two: Conditional Leniency Letter",
+        "The second stage is the conditional leniency letter.  This is the initial, conditional grant of leniency to the applicant.  An applicant will remain in this stage until it has demonstrated that it can meet the criteria to qualify for leniency, including through providing evidence of the self-disclosed violation.",
+        "The Antitrust Division’s model corporate and individual conditional leniency letters are available at: https://www.justice.gov/atr/leniency-program",
+        "1. Step Three: Final Leniency Letter",
+        "The third stage is the final leniency letter.  An applicant will receive a final leniency letter after it satisfies its obligations under the conditional leniency letter and the Division verifies the applicant’s representations regarding eligibility.  Normally, the Division issues the final leniency letter after the completion of the investigation and any resulting prosecutions.",
+        "[updated June 2022]"
+      ],
+      "parent_section_heading": "7-3.340 - Application Process",
+      "source_update_notes": [
+        "[updated June 2022]"
+      ]
+    },
+    {
+      "heading": "7-3.400 - Corporate Enforcement and Individual Accountability",
+      "section_id": "7-3.400",
+      "source_url": "https://www.justice.gov/jm/jm-7-3000-organization-division",
+      "blocks": [
+        "7-3.410\tCorporate Enforcement\n7-3.420\tIndividual Accountability\n7-3.430\tIndividual Releases of Criminal Liability in Corporate Resolutions"
+      ],
+      "parent_section_heading": "7-3.400 - Corporate Enforcement and Individual Accountability",
+      "source_update_notes": []
+    },
+    {
+      "heading": "7-3.410 - Corporate Enforcement",
+      "section_id": "7-3.410",
+      "source_url": "https://www.justice.gov/jm/jm-7-3000-organization-division#7-3.410",
+      "blocks": [
+        "The Antitrust Division considers its Leniency Policy, the Principles of Federal Prosecution, and the Principles of Federal Prosecution of Business Organizations when conducting an antitrust investigation, determining whether to bring charges, and deciding how to resolve criminal charges against an organization. JM 9-28.300 .  If a culpable organization declines to resolve pretrial in a form appropriate under departmental policy, the nature and seriousness of antitrust offenses typically warrant indictment, regardless of the organization’s pre-indictment conduct, e.g. , voluntary disclosure, cooperation, remediation or restitution. JM 9-28.400 .",
+        "[updated June 2022]"
+      ],
+      "parent_section_heading": "7-3.410 - Corporate Enforcement",
+      "source_update_notes": [
+        "[updated June 2022]"
+      ]
+    },
+    {
+      "heading": "7-3.420 - Individual Accountability",
+      "section_id": "7-3.420",
+      "source_url": "https://www.justice.gov/jm/jm-7-3000-organization-division#7-3.420",
+      "blocks": [
+        "Individual criminal sanctions, including prison sentences, are the single most effective deterrent to antitrust offenses.  The Antitrust Division therefore prioritizes holding culpable executives and employees accountable, particularly high-level corporate officers responsible for corporate misconduct. See JM 9-28.210 .  The Antitrust Division typically seeks terms of imprisonment for those convicted of antitrust crimes. See JM 7-3.500 .",
+        "[updated June 2022]"
+      ],
+      "parent_section_heading": "7-3.420 - Individual Accountability",
+      "source_update_notes": [
+        "[updated June 2022]"
+      ]
+    },
+    {
+      "heading": "7-3.430 - Individual Releases of Criminal Liability in Corporate Resolutions",
+      "section_id": "7-3.430",
+      "source_url": "https://www.justice.gov/jm/jm-7-3000-organization-division#7-3.430",
+      "blocks": [
+        "Outside of its Leniency Policy the Antitrust Division enters into corporate resolutions that include individual non-prosecution protections only in extraordinary circumstances, and any such releases must be personally approved in writing by the AAG. JM 9-28.210 , 9-28.1600 .",
+        "Outside of Type A Corporate Leniency, JM 7-3.310 , decisions to include individual releases in a corporate resolution are made on an individualized basis in accord with the Principles of Federal Prosecution, JM 9-27.000 , and under the standard for individual non-prosecution agreements, JM 9-27.600 .  Any individuals included in a corporate resolution’s non-prosecution protections shall also be included in the resolution’s cooperation requirements, and the resolution may obligate the corporate defendant to secure those individuals’ cooperation.",
+        "Consistent with JM 9-27.650 , if individuals receive non-prosecution protection as part of a corporate resolution, the attorney for the government should ensure that the case file or court record contains a written record identifying the covered individuals.  Those records should be signed or initialed by the individuals or their counsel.  The government will move to seal any such records filed with the court as appropriate.",
+        "If additional individuals cooperate after the corporate resolution is entered, the Antitrust Division may consider entering into separate cooperation and non-prosecution agreements with them.",
+        "Individual releases are considered only for individuals who might otherwise be prosecuted.  If the person reasonably is viewed only as a potential witness rather than a potential defendant, and the person is willing to cooperate, there is no need to consult JM 9-27.600 et seq.",
+        "[updated June 2022]"
+      ],
+      "parent_section_heading": "7-3.430 - Individual Releases of Criminal Liability in Corporate Resolutions",
+      "source_update_notes": [
+        "[updated June 2022]"
+      ]
+    },
+    {
+      "heading": "7-3.500 - Sentencing",
+      "section_id": "7-3.500",
+      "source_url": "https://www.justice.gov/jm/jm-7-3000-organization-division",
+      "blocks": [
+        "Sentencing recommendations in antitrust cases are based on an individualized assessment under the Principles of Federal Prosecution, JM 9-27.730 , and any other applicable Department policies.",
+        "In antitrust cases, sentencing recommendations that are consistent with the U.S. Sentencing Commission Guidelines for antitrust violations, U.S.S.G. § 2R1.1, generally reflect an appropriate balance of the factors in JM 9-27.730 , though an individualized assessment in a particular case may lead to the conclusion that a sentence above or below the advisory guidelines range would be more appropriate.  Prosecutors may make such recommendations with supervisory approval, JM 9-27.730 .",
+        "An individualized assessment usually counsels in favor of incarceration for individual defendants because of the importance of general deterrence in criminal antitrust cases and because these crimes typically cause serious economic harm.  The United States Sentencing Guidelines state that “in very few cases will the guidelines not require that some confinement be imposed,” U.S.S.G. § 2R.1.1 (background), and that “[i]t is the intent of the Commission that alternatives such as community confinement not be used to avoid imprisonment of antitrust offenders,” id. , Application Note 5.",
+        "[updated June 2022]"
+      ],
+      "parent_section_heading": "7-3.500 - Sentencing",
+      "source_update_notes": [
+        "[updated June 2022]"
+      ]
+    },
+    {
+      "heading": "7-3.600 - Criminal Antitrust Cases Handled by US Attorneys",
+      "section_id": "7-3.600",
+      "source_url": "https://www.justice.gov/jm/jm-7-3000-organization-division",
+      "blocks": [
+        "7-3.610\tStandards for Initiating a Criminal Investigation\n7-3.620\tApprovals for Case Recommendations"
+      ],
+      "parent_section_heading": "7-3.600 - Criminal Antitrust Cases Handled by US Attorneys",
+      "source_update_notes": []
+    },
+    {
+      "heading": "7-3.610 - Approvals",
+      "section_id": "7-3.610",
+      "source_url": "https://www.justice.gov/jm/jm-7-3000-organization-division#7-3.710",
+      "blocks": [
+        "When a USAO has sought and received the approval of the AAG or the AAG’s designee to independently investigate antitrust violations, see JM 7-1.400 , the United States Attorney is responsible for assessing the weight of the evidentiary support and litigation strategy in recommending charges or other final dispositions to the Antitrust Division.  The Antitrust Division’s review in that case is limited to an analysis of whether the facts presented meet the legal and policy requirements for an antitrust violation.",
+        "[updated June 2022]"
+      ],
+      "parent_section_heading": "7-3.610 - Approvals",
+      "source_update_notes": [
+        "[updated June 2022]"
+      ]
+    },
+    {
+      "heading": "7-3.620 - Appeals",
+      "section_id": "7-3.620",
+      "source_url": "https://www.justice.gov/jm/jm-7-3000-organization-division#7-3.720",
+      "blocks": [
+        "The Antitrust Division’s Appellate Section is responsible for handling all appeals in antitrust cases.  In a criminal antitrust case handled by a USAO, at the conclusion of a case that may involve an appeal, the USAO should consult with the Antitrust Division’s Appellate Section through the Deputy Assistant Attorney General for Criminal Enforcement.",
+        "[updated June 2022]"
+      ],
+      "parent_section_heading": "7-3.620 - Appeals",
+      "source_update_notes": [
+        "[updated June 2022]"
+      ]
+    },
+    {
+      "heading": "7-3.700 - Sources of Policy, Guidance, and Resources",
+      "section_id": "7-3.700",
+      "source_url": "https://www.justice.gov/jm/jm-7-3000-organization-division",
+      "blocks": [
+        "Further guidance and resource materials on the Antitrust Division’s Criminal Program are available at: https://www.justice.gov/atr/criminal-enforcement . See JM 1-1.200 (“When the Justice Manual conflicts with earlier DOJ statements, the Justice Manual controls.”).",
+        "[updated June 2022]"
+      ],
+      "parent_section_heading": "7-3.700 - Sources of Policy, Guidance, and Resources",
+      "source_update_notes": [
+        "[updated June 2022]"
+      ]
+    }
+  ],
+  "outgoing_references": [
+    {
+      "text": "7-3.100",
+      "url": "https://www.justice.gov/jm/jm-7-3000-organization-division#7-3.100"
+    },
+    {
+      "text": "7-3.200",
+      "url": "https://www.justice.gov/jm/jm-7-3000-organization-division#7-3.200"
+    },
+    {
+      "text": "7-3.300",
+      "url": "https://www.justice.gov/jm/jm-7-3000-organization-division#7-3.300"
+    },
+    {
+      "text": "7-3.400",
+      "url": "https://www.justice.gov/jm/jm-7-3000-organization-division#7-3.400"
+    },
+    {
+      "text": "7-3.500",
+      "url": "https://www.justice.gov/jm/jm-7-3000-organization-division#7-3.500"
+    },
+    {
+      "text": "7-3.600",
+      "url": "https://www.justice.gov/jm/jm-7-3000-organization-division#7-3.600"
+    },
+    {
+      "text": "7-3.700",
+      "url": "https://www.justice.gov/jm/jm-7-3000-organization-division#7-3.700"
+    },
+    {
+      "text": "JM 9-11.153",
+      "url": "https://www.justice.gov/jm/jm-9-11000-grand-jury#9-11.153"
+    },
+    {
+      "text": "JM 9-11.151",
+      "url": "https://www.justice.gov/jm/jm-9-11000-grand-jury#9-11.151"
+    },
+    {
+      "text": "9-11.152",
+      "url": "https://www.justice.gov/jm/jm-9-11000-grand-jury#9-11.152"
+    },
+    {
+      "text": "JM 9-11.153",
+      "url": "https://www.justice.gov/jm/jm-9-11000-grand-jury#9-11.153"
+    },
+    {
+      "text": "7-3.310",
+      "url": "https://www.justice.gov/jm/jm-7-3000-organization-division#7-3.310"
+    },
+    {
+      "text": "7-3.320",
+      "url": "https://www.justice.gov/jm/jm-7-3000-organization-division#7-3.320"
+    },
+    {
+      "text": "7-3.330",
+      "url": "https://www.justice.gov/jm/jm-7-3000-organization-division#7-3.330"
+    },
+    {
+      "text": "7-3.340",
+      "url": "https://www.justice.gov/jm/jm-7-3000-organization-division#7-3.340"
+    },
+    {
+      "text": "JM 7-3.310",
+      "url": "https://www.justice.gov/jm/jm-7-3000-organization-division#7-3.310"
+    },
+    {
+      "text": "JM 7-3.320",
+      "url": "https://www.justice.gov/jm/jm-7-3000-organization-division#7-3.320"
+    },
+    {
+      "text": "JM 9-28.900",
+      "url": "https://www.justice.gov/jm/jm-9-28000-principles-federal-prosecution-business-organizations#9-28.900"
+    },
+    {
+      "text": "JM 9-28.900",
+      "url": "https://www.justice.gov/jm/jm-9-28000-principles-federal-prosecution-business-organizations#9-28.900"
+    },
+    {
+      "text": "JM 9-28.900",
+      "url": "https://www.justice.gov/jm/jm-9-28000-principles-federal-prosecution-business-organizations#9-28.900"
+    },
+    {
+      "text": "JM 7-3.340",
+      "url": "https://www.justice.gov/jm/jm-7-3000-organization-division#73340"
+    },
+    {
+      "text": "https://www.justice.gov/atr/leniency-program",
+      "url": "https://www.justice.gov/atr/leniency-program"
+    },
+    {
+      "text": "https://www.justice.gov/atr/leniency-program",
+      "url": "https://www.justice.gov/atr/leniency-program"
+    },
+    {
+      "text": "https://www.justice.gov/atr/leniency-program",
+      "url": "https://www.justice.gov/atr/leniency-program"
+    },
+    {
+      "text": "https://www.justice.gov/atr/leniency-program",
+      "url": "https://www.justice.gov/atr/leniency-program"
+    },
+    {
+      "text": "7-3.410",
+      "url": "https://www.justice.gov/jm/jm-7-3000-organization-division#7-3.410"
+    },
+    {
+      "text": "7-3.420",
+      "url": "https://www.justice.gov/jm/jm-7-3000-organization-division#7-3.420"
+    },
+    {
+      "text": "7-3.430",
+      "url": "https://www.justice.gov/jm/jm-7-3000-organization-division#7-3.430"
+    },
+    {
+      "text": "JM 9-28.300",
+      "url": "https://www.justice.gov/jm/jm-9-28000-principles-federal-prosecution-business-organizations#9-28.300"
+    },
+    {
+      "text": "JM 9-28.400",
+      "url": "https://www.justice.gov/jm/jm-9-28000-principles-federal-prosecution-business-organizations#9-28.400"
+    },
+    {
+      "text": "JM 9-28.210",
+      "url": "https://www.justice.gov/jm/jm-9-28000-principles-federal-prosecution-business-organizations#9-28.210"
+    },
+    {
+      "text": "JM 7-3.500",
+      "url": "https://www.justice.gov/jm/jm-7-3000-organization-division#7-3.500"
+    },
+    {
+      "text": "JM 9-28.210",
+      "url": "https://www.justice.gov/jm/jm-9-28000-principles-federal-prosecution-business-organizations#9-28.210"
+    },
+    {
+      "text": "9-28.1600",
+      "url": "https://www.justice.gov/jm/jm-9-28000-principles-federal-prosecution-business-organizations#9-28.1600"
+    },
+    {
+      "text": "JM 7-3.310",
+      "url": "https://www.justice.gov/jm/jm-7-3000-organization-division#7-3.310"
+    },
+    {
+      "text": "JM 9-27.000",
+      "url": "https://www.justice.gov/jm/jm-9-27000-principles-federal-prosecution"
+    },
+    {
+      "text": "JM 9-27.600",
+      "url": "https://www.justice.gov/jm/jm-9-27000-principles-federal-prosecution#9-27.600"
+    },
+    {
+      "text": "JM 9-27.650",
+      "url": "https://www.justice.gov/jm/jm-9-27000-principles-federal-prosecution#9-27.650"
+    },
+    {
+      "text": "JM 9-27.600",
+      "url": "https://www.justice.gov/jm/jm-9-27000-principles-federal-prosecution#9-27.600"
+    },
+    {
+      "text": "JM 9-27.730",
+      "url": "https://www.justice.gov/jm/jm-9-27000-principles-federal-prosecution#9-27.730"
+    },
+    {
+      "text": "JM 9-27.730",
+      "url": "https://www.justice.gov/jm/jm-9-27000-principles-federal-prosecution#9-27.730"
+    },
+    {
+      "text": "JM 9-27.730",
+      "url": "https://www.justice.gov/jm/jm-9-27000-principles-federal-prosecution#9-27.730"
+    },
+    {
+      "text": "7-3.610",
+      "url": "https://www.justice.gov/jm/jm-7-3000-organization-division#7-3.610"
+    },
+    {
+      "text": "7-3.620",
+      "url": "https://www.justice.gov/jm/jm-7-3000-organization-division#7-3.620"
+    },
+    {
+      "text": "JM 7-1.400",
+      "url": "https://www.justice.gov/jm/jm-7-1000-policy#7-1.400"
+    },
+    {
+      "text": "https://www.justice.gov/atr/criminal-enforcement",
+      "url": "https://www.justice.gov/atr/criminal-enforcement"
+    },
+    {
+      "text": "JM 1-1.200",
+      "url": "https://www.justice.gov/jm/jm-1-1000-introduction#1-1.200"
+    }
+  ],
+  "text": "7-3.000 - Criminal Enforcement\n\n7-3.100\tStandards for Initiating a Criminal Investigation\n7-3.200\tNotifying a Target and Pre-Indictment Meetings\n7-3.300\tAntitrust Division Leniency Policy and Procedures\n7-3.400\tCorporate Enforcement and Individual Accountability\n7-3.500\tSentencing\n7-3.600\tCriminal Antitrust Cases Handled by United States Attorney\n7-3.700\tSources of Policy, Guidance, and Resources\n\n7-3.100 - Standards for Initiating a Criminal Investigation\n\nA criminal antitrust investigation can be opened as a preliminary inquiry or as a grand jury investigation.\n\nWhen presented with a request to open a preliminary inquiry, the Antitrust Division considers: (a) whether there is reason to believe that an antitrust violation may have been committed; (b) what amount of commerce is affected; (c) if the investigation will duplicate or interfere with other efforts of the Division, the Federal Trade Commission, a United States Attorney, or a state attorney general; and (d) whether allocating resources to the matter fits within the needs and priorities of the Division.  If additional evidence of an antitrust violation is gathered through the preliminary inquiry phase, then a request for grand jury authority can be made.\n\nWhen presented with a request to open a grand jury investigation, the Antitrust Division considers the prior factors along with whether it is likely that if sufficient evidence confirming the alleged anticompetitive conduct is developed, the Antitrust Division would proceed (or approve proceeding) with a criminal prosecution.\n\nWhen a significant amount of evidence is available at the inception of a case, a request can be made to seek grand jury authority without going through the preliminary inquiry phase.\n\n[updated April 2022]\n\n7-3.200 - Notifying a Target and Pre-Indictment Meetings\n\nThe Antitrust Division follows the Department’s practice of notifying targets, under certain circumstances, in a reasonable time before seeking an indictment. See JM 9-11.153 ; see also JM 9-11.151 (defining “target”) and 9-11.152 (discussing requests by targets to testify in the grand jury).  Following the Department’s practice, notifying targets in antitrust cases is not appropriate in routine clear cases or when notification would be inconsistent with the ends of justice, for example if the indictment is to be sealed or for the reasons enumerated in JM 9-11.153 .\n\nTargets of antitrust investigations often request pre-indictment meetings between their counsel and the Antitrust Division. A target does not have a right to pre-indictment meetings.  The Division considers these requests on a case-by-case basis, assessing whether a meeting will assist the Division in efficiently evaluating a putative defendant’s evidentiary, legal, and policy arguments against prosecution.  If afforded a meeting, counsel is encouraged to present all good-faith factual, legal, and policy arguments against indictment.\n\nA meeting with staff and their direct management will generally be afforded unless, in the staff’s assessment, the target has, through counsel, refused to engage productively with staff throughout the investigation.  A meeting would be unwarranted if, for example, the target and counsel have declined to engage with staff or it is otherwise apparent to the Division that further engagement will not be productive.\n\nIf a target’s counsel is afforded a pre-indictment meeting with staff and their direct management, counsel’s arguments will be considered when the Antitrust Division’s Front Office evaluates the case recommendation.  The Deputy Assistant Attorney General for Criminal Enforcement and the Director of Criminal Enforcement may also give counsel an opportunity to be heard before recommending an indictment to the AAG, particularly if the case raises a significant issue with policy or legal implications.  Only in very unusual circumstances is a target’s counsel granted a meeting with the AAG.  A target must request a meeting with staff and their direct management before requesting a meeting with the Antitrust Division’s Front Office, and all requests by targets to meet with the Antitrust Division’s Front Office must be made through staff.\n\nBy requiring adherence to these procedures, the Antitrust Division ensures that all putative defendants are treated equitably and that their factual, legal, and policy positions are given appropriate consideration based on neutral principles.\n\n[updated November 2022]\n\n7-3.300 - Antitrust Division Leniency Policy and Procedures\n\n7-3.310\tType A Corporate Leniency\n7-3.320\tType B Corporate Leniency\n7-3.330\tIndividual Leniency\n7-3.340\tApplication Process\n\nThe Antitrust Division has a policy of according leniency to organizations or individuals that self-report their participation in a criminal conspiracy in violation of Section 1 or 3(a) of the Sherman Antitrust Act, 15 U.S.C. §§ 1, 3(a) (“illegal activity”), and meet certain conditions.  As used in this policy, an organization or individual that meets the criteria for leniency will not be charged criminally for the illegal activity.\n\nThe corporate leniency policy, JM 7-3.310 to JM 7-3.320 , is the Antitrust Division’s voluntary self-disclosure policy. It incentivizes timely corporate self-reporting that facilitates prosecution of individuals responsible for the misconduct. An organization that seeks to self-report illegal activity to the Antitrust Division, but does not meet the conditions of the corporate leniency policy, will not be eligible for a declination.\n\nPursuant to JM 9-28.900 (A)(3)(c), when an acquiror discloses illegal activity by the acquired entity, the prosecution team should apply a presumption of declination to the acquiror only if the parties (i) satisfy all relevant requirements of the Antitrust Division’s leniency policy; (ii) voluntarily disclose the misconduct to the Antitrust Division (and the Federal Trade Commission, if the Commission is reviewing the transaction) before the merger or acquisition closes; and (iii) enter into an agreement, to the satisfaction of the Antitrust Division (and, when relevant, Federal Trade Commission), that (a) suspends any review period until a conditional leniency letter is issued or the marker lapses, and/or (b) otherwise commits to not close the merger or acquisition for a specified period of time, in the discretion of the Antitrust Division (and, when relevant Federal Trade Commission), after a conditional leniency letter is issued or the leniency marker expires. For the purposes of JM 9-28.900 (A)(3)(c), in situations where the Antitrust Division concludes that the parties have satisfied the requirements of JM 9-28.900 (A)(3)(c)(i) – (iii), the prosecution team may effectuate this “presumption of declination” by issuing a conditional leniency letter or its functional equivalent. See JM 7-3.340 (B)-(C).\n\nAdditional information and current contact information to make an application can be found in the Antitrust Division’s Leniency Program FAQs, available at: https://www.justice.gov/atr/leniency-program\n\nWhenever used in this policy, “current directors, officers, and employees” and “timely, truthful, continuing, and complete cooperation” are defined in the model conditional leniency letters available at: https://www.justice.gov/atr/leniency-program\n\n[updated March 2024]\n\n7-3.310 - Type A Corporate Leniency\n\nLeniency will be granted to an organization that reports its participation in illegal activity before the Antitrust Division has begun an investigation if:\n\n1. At the time the applicant reports the illegal activity, the Antitrust Division has not received information about the illegal activity from any other source;\n\n1. The applicant, upon its discovery of the illegal activity, promptly reports it to the Antitrust Division;\n\n1. The applicant reports its participation in the illegal activity with candor and completeness and makes a confession of wrongdoing that is truly a corporate act, as opposed to isolated confessions of directors, officers, and employees;\n2. The applicant provides timely, truthful, continuing, and complete cooperation to the Antitrust Division throughout its investigation;\n3. The applicant uses best efforts to make restitution to injured parties, to remediate the harm caused by the illegal activity, and to improve its compliance program to mitigate the risk of engaging in future illegal activity; and\n4. The applicant did not coerce another party to participate in the illegal activity and clearly was not the leader or originator of that activity.\n\nIf Type A leniency is granted, the applicant’s current directors, officers, and employees will not be charged criminally for the illegal activity if they provide timely, truthful, continuing, and complete cooperation to the Division throughout its investigation of the illegal activity.\n\n[updated June 2022]\n\n7-3.320 - Type B Corporate Leniency\n\nLeniency will be granted to an organization that reports its participation in illegal activity but does not meet the criteria for Type A Corporate Leniency if:\n\n1. At the time the applicant reports the illegal activity, the Antitrust Division does not yet have evidence against the applicant that, in the Antitrust Division’s sole discretion, is likely to result in a sustainable conviction against the applicant;\n2. The applicant, upon its discovery of the illegal activity, promptly reports it to the Antitrust Division;\n3. The applicant reports its participation in the illegal activity with candor and completeness and makes a confession of wrongdoing that is truly a corporate act, as opposed to isolated confessions of directors, officers, and employees;\n4. The applicant provides timely, truthful, continuing, and complete cooperation that advances the Antitrust Division’s investigation;\n5. The applicant uses best efforts to make restitution to injured parties, to remediate the harm caused by the illegal activity, and to improve its compliance program to mitigate the risk of engaging in future illegal activity;\n6. The applicant did not coerce another party to participate in the illegal activity and clearly was not the leader or originator of that activity; and\n7. The applicant is the first to qualify for leniency for the illegal activity reported and the Antitrust Division determines that granting leniency to the applicant would not be unfair to others.\n\nIn evaluating whether granting leniency to the applicant would be unfair to others, the Antitrust Division will consider the nature of the illegal activity, the applicant’s role in it, the applicant’s criminal history, and the timing of the leniency application.\n\nThe Antitrust Division will consider including non-prosecution protection for current directors, officers, and employees of a Type B corporate leniency applicant, for the illegal activity.  Such protection is not guaranteed and is at the Antitrust Division’s sole discretion.  Individuals seeking non-prosecution protection as part of a Type B application must admit their wrongdoing with candor and completeness and provide timely, truthful, continuing, and complete cooperation that advances the Antitrust Division’s investigation.\n\n[updated June 2022]\n\n7-3.330 - Individual Leniency\n\nLeniency will be granted to an individual reporting their participation in illegal activity before the Antitrust Division has begun an investigation if:\n\n1. At the time the individual reports the illegal activity, the Antitrust Division has not received information about the illegal activity from any other source;\n\n1. The individual reports the wrongdoing with candor and completeness and provides timely, truthful, continuing, and complete cooperation to the Antitrust Division throughout its investigation; and\n\n1. The individual did not coerce another party to participate in the illegal activity and clearly was not the leader or originator of that activity.\n\nAny individual who does not qualify for leniency under the Individual Leniency Policy will be considered for statutory or informal immunity or a non-prosecution agreement.  The Antitrust Division will make such decisions on a case-by-case basis consistent with the Principles of Federal Prosecution.\n\n[updated June 2022]\n\n7-3.340 - Application Process\n\n1. Step One: Leniency Marker\n\nA “marker” is the confirmation the Division gives a leniency applicant to hold its place in line. While one applicant has a marker, no other applicant can obtain a marker for the same conspiracy.\n\nMarkers must be requested using the contact information available at: https://www.justice.gov/atr/leniency-program\n\nTo obtain a marker, an applicant must: (1) report that they have uncovered some information or evidence indicating that the applicant has engaged in a criminal antitrust violation and disclose the general nature of the conduct discovered; (2) identify the industry, product, or service involved in terms that are specific enough to allow the Antitrust Division to determine whether leniency is still available and to protect the marker for the applicant; and (3) identify the client.\n\nIf the Antitrust Division determines a marker is available and the applicant qualifies for one, it will inform the applicant. While the applicant holds the marker, the Antitrust Division and the applicant will take steps to confirm that the applicant meets the Leniency Policy’s requirements.\n\nA marker is deemed “perfected” when the leniency applicant has provided sufficient information to move from the marker stage to the conditional leniency letter stage.\n\n1. Step Two: Conditional Leniency Letter\n\nThe second stage is the conditional leniency letter.  This is the initial, conditional grant of leniency to the applicant.  An applicant will remain in this stage until it has demonstrated that it can meet the criteria to qualify for leniency, including through providing evidence of the self-disclosed violation.\n\nThe Antitrust Division’s model corporate and individual conditional leniency letters are available at: https://www.justice.gov/atr/leniency-program\n\n1. Step Three: Final Leniency Letter\n\nThe third stage is the final leniency letter.  An applicant will receive a final leniency letter after it satisfies its obligations under the conditional leniency letter and the Division verifies the applicant’s representations regarding eligibility.  Normally, the Division issues the final leniency letter after the completion of the investigation and any resulting prosecutions.\n\n[updated June 2022]\n\n7-3.400 - Corporate Enforcement and Individual Accountability\n\n7-3.410\tCorporate Enforcement\n7-3.420\tIndividual Accountability\n7-3.430\tIndividual Releases of Criminal Liability in Corporate Resolutions\n\n7-3.410 - Corporate Enforcement\n\nThe Antitrust Division considers its Leniency Policy, the Principles of Federal Prosecution, and the Principles of Federal Prosecution of Business Organizations when conducting an antitrust investigation, determining whether to bring charges, and deciding how to resolve criminal charges against an organization. JM 9-28.300 .  If a culpable organization declines to resolve pretrial in a form appropriate under departmental policy, the nature and seriousness of antitrust offenses typically warrant indictment, regardless of the organization’s pre-indictment conduct, e.g. , voluntary disclosure, cooperation, remediation or restitution. JM 9-28.400 .\n\n[updated June 2022]\n\n7-3.420 - Individual Accountability\n\nIndividual criminal sanctions, including prison sentences, are the single most effective deterrent to antitrust offenses.  The Antitrust Division therefore prioritizes holding culpable executives and employees accountable, particularly high-level corporate officers responsible for corporate misconduct. See JM 9-28.210 .  The Antitrust Division typically seeks terms of imprisonment for those convicted of antitrust crimes. See JM 7-3.500 .\n\n[updated June 2022]\n\n7-3.430 - Individual Releases of Criminal Liability in Corporate Resolutions\n\nOutside of its Leniency Policy the Antitrust Division enters into corporate resolutions that include individual non-prosecution protections only in extraordinary circumstances, and any such releases must be personally approved in writing by the AAG. JM 9-28.210 , 9-28.1600 .\n\nOutside of Type A Corporate Leniency, JM 7-3.310 , decisions to include individual releases in a corporate resolution are made on an individualized basis in accord with the Principles of Federal Prosecution, JM 9-27.000 , and under the standard for individual non-prosecution agreements, JM 9-27.600 .  Any individuals included in a corporate resolution’s non-prosecution protections shall also be included in the resolution’s cooperation requirements, and the resolution may obligate the corporate defendant to secure those individuals’ cooperation.\n\nConsistent with JM 9-27.650 , if individuals receive non-prosecution protection as part of a corporate resolution, the attorney for the government should ensure that the case file or court record contains a written record identifying the covered individuals.  Those records should be signed or initialed by the individuals or their counsel.  The government will move to seal any such records filed with the court as appropriate.\n\nIf additional individuals cooperate after the corporate resolution is entered, the Antitrust Division may consider entering into separate cooperation and non-prosecution agreements with them.\n\nIndividual releases are considered only for individuals who might otherwise be prosecuted.  If the person reasonably is viewed only as a potential witness rather than a potential defendant, and the person is willing to cooperate, there is no need to consult JM 9-27.600 et seq.\n\n[updated June 2022]\n\n7-3.500 - Sentencing\n\nSentencing recommendations in antitrust cases are based on an individualized assessment under the Principles of Federal Prosecution, JM 9-27.730 , and any other applicable Department policies.\n\nIn antitrust cases, sentencing recommendations that are consistent with the U.S. Sentencing Commission Guidelines for antitrust violations, U.S.S.G. § 2R1.1, generally reflect an appropriate balance of the factors in JM 9-27.730 , though an individualized assessment in a particular case may lead to the conclusion that a sentence above or below the advisory guidelines range would be more appropriate.  Prosecutors may make such recommendations with supervisory approval, JM 9-27.730 .\n\nAn individualized assessment usually counsels in favor of incarceration for individual defendants because of the importance of general deterrence in criminal antitrust cases and because these crimes typically cause serious economic harm.  The United States Sentencing Guidelines state that “in very few cases will the guidelines not require that some confinement be imposed,” U.S.S.G. § 2R.1.1 (background), and that “[i]t is the intent of the Commission that alternatives such as community confinement not be used to avoid imprisonment of antitrust offenders,” id. , Application Note 5.\n\n[updated June 2022]\n\n7-3.600 - Criminal Antitrust Cases Handled by US Attorneys\n\n7-3.610\tStandards for Initiating a Criminal Investigation\n7-3.620\tApprovals for Case Recommendations\n\n7-3.610 - Approvals\n\nWhen a USAO has sought and received the approval of the AAG or the AAG’s designee to independently investigate antitrust violations, see JM 7-1.400 , the United States Attorney is responsible for assessing the weight of the evidentiary support and litigation strategy in recommending charges or other final dispositions to the Antitrust Division.  The Antitrust Division’s review in that case is limited to an analysis of whether the facts presented meet the legal and policy requirements for an antitrust violation.\n\n[updated June 2022]\n\n7-3.620 - Appeals\n\nThe Antitrust Division’s Appellate Section is responsible for handling all appeals in antitrust cases.  In a criminal antitrust case handled by a USAO, at the conclusion of a case that may involve an appeal, the USAO should consult with the Antitrust Division’s Appellate Section through the Deputy Assistant Attorney General for Criminal Enforcement.\n\n[updated June 2022]\n\n7-3.700 - Sources of Policy, Guidance, and Resources\n\nFurther guidance and resource materials on the Antitrust Division’s Criminal Program are available at: https://www.justice.gov/atr/criminal-enforcement . See JM 1-1.200 (“When the Justice Manual conflicts with earlier DOJ statements, the Justice Manual controls.”).\n\n[updated June 2022]"
+}

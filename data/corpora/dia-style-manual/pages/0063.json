@@ -1,0 +1,113 @@
+{
+  "pdf_page": 63,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation-definition list; header at top, footer at bottom.",
+  "text": "UNCLASIF [ILLEGIBLE]\n\nCHAPTER 2\n\nSME\tsubject matter expert\nSMEB\tsignificant military exercise brief\nSMP\tSecurity Markings Program [formerly CAPCO]\nSMS\tshort message service\nSNF\tshort-range nuclear force; spent nuclear fuel\nSNS\tsocial networking site\nSOB\tspace order of battle\nSOC\tsector operations center\nSOC-R\tspecial operations craft, riverine [riverine special operations craft]\nSOF\tspecial operations forces\nSOFA\tstatus of forces agreement\nSOG\tspecial operations group\nSOI\tSons of Iraq\nSO/LIC\tspecial operations/ low-intensity conflict\nsonar†\tsound navigation and ranging\nSOP\tstandard operating procedure\nSORT\tStrategic Offensive Reduction Treaty\nSOSI\tspace object surveillance and identification\nSOUTHLANT\tRegional Command Southeast Atlantic [NATO; formerly IBERLANT]\nSP\tself-propelled\nSPAAG\tself-propelled antiaircraft gun\nSPADOC\tspace defense operations center\nSPG\tself-propelled gun\nSPOD\tseaport of debarkation; sea point of departure\nSPOT*\tSatellite pour l'Observation de la Terre\n\nSPSS\tself-propelled semisubmersible [vessel]\nsq*\tsquare\nsqdn\tsquadron\nSRAM\tshort-range attack missile\nSRBM*\tshort-range ballistic missile\nSRF\tStrategic Rocket Forces [Russia]\nSRO\tsensitive reconnaissance operation\nSS\tdiesel-powered attack submarine\nSSA\tauxiliary submarine\nSSB\tballistic missile submarine; single sideband\nSSBN\tnuclear-powered ballistic missile submarine\nSSC\tcoastal submarine\nSSG\tcruise missile attack submarine\nSSGN\tnuclear-powered cruise missile attack submarine\nSSLP\ttransport submarine\nSSM\tsurface-to-surface missile; midget submarine\nSSMOB\tsurface-to-surface missile order of battle\nSSN\tnuclear-powered attack submarine\nSSP\tair-independent-powered attack submarine\nSSR\tsurface-to-surface rocket\nSSRP\tSensitive Source Reporting Program\nSSS\tstaff summary sheet; source summary statement\nSST\ttraining submarine\nSSTR\tstability, support, transition, and reconstruction\nSt*\tstreet; saint\n\nUNCLASIF [ILLEGIBLE]\n50",
+  "word_count": 263,
+  "review_required": true,
+  "review_flags": [
+    "illegible_text",
+    "proofread_uncertainty",
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 270,
+      "token_recall": 0.9259259259259259,
+      "token_precision": 0.9505703422053232,
+      "missing_tokens": {
+        "un": 1,
+        "ci": 1,
+        "ass": 1,
+        "ii": 1,
+        "sub": 1,
+        "marine": 1,
+        "aaft": 1,
+        "ri": 1,
+        "ierine": 1,
+        "uc": 1,
+        "sonart": 1,
+        "proce": 1,
+        "du": 1,
+        "re": 1,
+        "ssh": 1,
+        "south": 1,
+        "lant": 1,
+        "unci": 1,
+        "assl": 1,
+        "ll": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 260,
+      "token_recall": 0.9384615384615385,
+      "token_precision": 0.9277566539923955,
+      "missing_tokens": {
+        "unciass": 1,
+        "if": 1,
+        "9": 1,
+        "sonart": 1,
+        "sos": 1,
+        "sspod": 1,
+        "unc": 1,
+        "assifie": 1,
+        "proce": 1,
+        "dure": 1,
+        "adantic": 1,
+        "saf": 1,
+        "sai": 1,
+        "se": 1,
+        "sub": 1,
+        "marine": 1
+      }
+    }
+  },
+  "embedded_ocr": "UN CI ASS!  II  )\n\n      CHAPTER 2\n\n\n             SME              subject matter expert             SPSS              self-propelled\n                                                                                    semisubmersible [vessel]             SMEB              significant military\n                                    exercise brief                       sq•              square\n            SMP              Security Markings Program         sqdn            squadron\n                                        [formerly CAPCO]                                               SRAM            short-range attack missile\n             SMS             short message service                                                     SRBM*           short-range ballistic missile\n             SNF              short-range nuclear force;                                                           SRF               Strategic Rocket\n                                 spent nuclear fuel                                                                                      Forces [Russia]\n             SNS               social networking site                                                SRO              sensitive reconnaissance\n            SOB            space order of battle                               operation\n           soc             sector operations center           SS               diesel-powered attack sub-\n                                                                                  marine            SOC-R             special operations aaft. ri\\ierine\n                                             [riverine special operations craft]      SSA                auxiliary submarine\n             SOf               special operations forces          SSB                   ballistic missile submarine;\n                                                                                                      single sideband            SOFA             status of forces agreement\n                                                     SSBN            nuclear-powered ballistic           SOG              special operations group\n                                                                                                     missile submarine\n               SOI            Sons of Iraq\n                                                      SSC               coastal submarine\n            SO/UC           special operations/\n                                                      SSG               cruise missile                                      low-intensity conflict\n                                                                                             attack submarine\n                 sonart          sound navigation and ranging\n                                                SSGN           nuclear-powered cruise\n            SOP             standard operating proce-                                                                                                    missile attack submarine\n                              du re\n                                                             SSLP             transport submarine\n            SORT             Strategic Offensive\n                                                    SSH              surface-to-surface missile;                                  Reduction Treaty\n                                                                                    midget submarine\n               SOSI            space object surveillance\n                                               SSMOB           surface-to-surface missile                                and identification\n                                                                                order of battle\n           SOUTH LANT    Regional Command\n                                                    SSN             nuclear-powered                                   Southeast Atlantic [NATO:\n                                                                                              attack submarine                                        formerly IBERLANT]\n                                                             SSP             air-independent-powered               SP                self-propelled\n                                                                                             attack submarine\n             SPAAG           self-propelled antiaircraft gun\n                                                         SSR              surface-to-surface rocket\n            SPADOC        space defense\n                                                         SSRP              Sensitive Source                                   operations center\n                                                                                      Reporting Program\n             SPG               self-propelled gun                                                               SSS                 staff summary sheet; source\n            SPOD           seaport of debarkation;                        summary statement\n                                   sea point of departure\n                                                         SST                training submarine\n              SPOT*             Satellite pour\n                                                       SSTR                 stability, support, transition.                                    !'Observation de la Terre\n                                                                                and reconstruction\n                                                                            St*                 street; saint\n\n\n\n\n\n UNCI ASSl~ ll  )                                       50",
+  "tesseract_ocr": "UNCIASS! If 9\n\nCHAPTER 2\n\nSME\nSMEB\n\nSMP\n\nSMS\nSNF\n\nSNS\nSOB\n\nSOC-R\n\nSOF\nSOFA\n\nSO/LIC\n\nsonart\nSOP\n\nSORT\n\nSOs!\n\nSOUTHLANT\n\nsP\n\nSPAAG\nSPADOC\n\nSPG\nSsPOD\n\nSPOT*\n\nUNC! ASSIFIE >\n\nsubject matter expert\n\nsignificant military\nexercise brief\n\nSecurity Markings Program\n[formerly CAPCO]\n\nshort message service\n\nshort-range nuclear force;\nspent nuclear fuel\n\nsocial networking site\n\nspace order of battle\n\nsector operations center\nspecial operations craft, riverine\n[riverine special operations craft]\nspecial operations forces\nstatus of forces agreement\nspecial operations group\nSons of Iraq\n\nspecial operations/\nlow-intensity conflict\n\nsound navigation and ranging\n\nstandard operating proce-\ndure\n\nStrategic Offensive\nReduction Treaty\n\nspace object surveillance\nand identification\n\nRegional Command\nSoutheast Adantic [NATO;\n\nformerly IBERLANT]\nself-propelled\nself-propelled antiaircraft gun\n\nspace defense\noperations center\n\nself-propelled gun\n\nseaport of debarkation;\nsea point of departure\n\nSatellite pour\n\"'Observation de la Terre\n\n50\n\nSPSS\n\nsq*\n\nSRAM\nSRBM*\nSAF\n\nSRO\n\nss\n\nSSB\n\nSSBN\n\nssc\nSSG\n\nSSGN\n\nSSLP\nSSM\n\nSSMOB\n\nSSN\n\nSsP\n\nSSR\nSSRP\n\nSSS\n\nSai\nSSTR\n\nSe\n\nself-propelled\nsemisubmersible [vessel]\n\nsquare\n\nsquadron\n\nshort-range attack missile\nshort-range ballistic missile\n\nStrategic Rocket\nForces [Russia]\n\nsensitive reconnaissance\noperation\n\ndiesel-powered attack sub-\nmarine\n\nauxiliary submarine\n\nballistic missile submarine;\nsingle sideband\n\nnuclear-powered ballistic\nmissile submarine\n\ncoastal submarine\n\ncruise missile\nattack submarine\n\nnuclear-powered cruise\nmissile attack submarine\n\ntransport submarine\n\nsurface-to-surface missile;\nmidget submarine\n\nsurface-to-surface missile\norder of battle\n\nnuclear-powered\nattack submarine\n\nair-independent-powered\nattack submarine\n\nsurface-to-surface rocket\n\nSensitive Source\n\nReporting Program\n\nstaff summary sheet; source\nsummary statement\n\ntraining submarine\n\nstability, support, transition,\nand reconstruction\n\nstreet; saint",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1737,
+    "total_tokens": 5064,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 273.3851013183594
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 20.47,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    61,
+    62,
+    63
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "sonart": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [
+      "Header/footer classification markings are illegible; left as [ILLEGIBLE]"
+    ],
+    "usage": {
+      "prompt_tokens": 6738,
+      "completion_tokens": 108,
+      "total_tokens": 6846,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 190.413818359375
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "pdf_page": 210,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header and footer; right sidebar tab.",
+  "text": "UNC ASSIFIED\n\nplaneload\nplane-parallel (um)\nplanetable (surveying)\nplani (cf)\n  all one word\nplano (cf)\n  all one word\nplantlife\nplaster of paris\nplateau, plateaus\nplate glass\nplate proof (printing)\nplate-roll (v)\nplate-rolled (um)\nplaty (cf)\n  all one word\nplay-act (v)\nplayback (adj, n)\nplaydown (adj, n)\nplay down (v)\nplayground\nplaylist\nplayoff (adj, n)\nplaything\npledger\npleo (cf)\n  all one word\npleuro (cf)\n  all one word\nplow\nplowhand\nplowhorse\nplowshare\nplug-in (adj, n)\nplug in (v)\nplus or minus\nplus-up\npluto (cf)\n  all one word\npneumato (cf)\n  pneumato-hydato-genetic (um)\n  rest one word\npneumo (cf)\n  all one word\npocketknife\npocket-sized (um)\npocket-veto (v)\npockmark\npockmarked (um)\npodcast\npodium, podiums\n\npointblank\npoint defense\npoint man\npoint person\npoison-dipped (um)\npolearm\npoleax\npole-shaped (um)\npolestar\npole-vault (v)\npolicymaker\npolicymaking\npolitico (cf)\n  politico-orthodox (etc)\n  rest one word\npollwatcher\npoly (cf)\n  all one word\npommeled, -ing\npontoon (civilian and military)\nPonzi scheme\npoor-quality (adj)\npoppy farming\npoppyfield\npoppyseed\npop-up (adj, n)\npop up (v)\npork-barrel (adj)\nport call\nportfire\nportfolio\nporthole\nportmanteau\nportside\npost (cf)\n  postattack\n  postaudit\n  post bellum\n  postblast\n  postboost\n  postcard\n  post-Christian (etc)\n  post diem\n  post-free (um)\n  postgraduate\n  posthaste\n  post hospital (military)\n  posthostilities\n  post meridiem\n  postmodern\n  postmortem\n\npost office\npostreentry\npost school (military)\npoststrike\npost-target-tracking\nposttest\nposttreaty\npostwar\n  as prefix, one word\npotash\npotato field\npotbellied\npotboiler\npothole\npotlatch\npotluck\npotpourri\npotshot\npoultry-raising (um)\npound-foolish (adj)\npound-foot\npowder-blue (um)\npowder house\npowder mill\npowder room\npower base\npower broker\npower-driven (um)\npowerhouse\npowerline\npower-operated (um)\npowerpack\npowerplant\npower play\npower-projection (um)\npower-sharing (um)\npowerstation\npractice (n, v)\npraiseworthiness\npraiseworthy\npre (pref)\n  preattack\n  predétente\n  predetermine\n  preexamine\n  preexisting\n  pre-Incan (etc)\n  preindependence\n  pre-martial-law (etc)\n  pre-position (v)\n  preseries\n  rest one word\n\nSpelling and\nCompounding\n\n197\nUNC ASSIFIED",
+  "word_count": 311,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 314,
+      "token_recall": 0.9140127388535032,
+      "token_precision": 0.9228295819935691,
+      "missing_tokens": {
+        "al": 4,
+        "post": 2,
+        "assifie": 1,
+        "posts": 1,
+        "trike": 1,
+        "piano": 1,
+        "pole": 1,
+        "ax": 1,
+        "treaty": 1,
+        "poduck": 1,
+        "on": 1,
+        "nol": 1,
+        "d": 1,
+        "a": 1,
+        "lone": 1,
+        "plow": 1,
+        "horse": 1,
+        "audit": 1,
+        "postbellum": 1,
+        "boost": 1,
+        "predetente": 1,
+        "lncan": 1,
+        "asslflf": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 304,
+      "token_recall": 0.9868421052631579,
+      "token_precision": 0.9646302250803859,
+      "missing_tokens": {
+        "assifie": 2,
+        "piantlife": 1,
+        "schoo": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFIE )\n\n\n\n\nplaneload                         pointblank                        post office\nplane-parallel (um)                point defense                      postreentry\nplanetable (surveying)             point man                        post school (military)\nplani (cf)                          point person                       posts trike\n   all one word                     poison-dipped (um)                  post-target-tracking\npiano (cf)                      polearm                            posttest\n  al/one word                     pole ax                           post treaty\nplantlife                         pole-shaped (um)                postwar\nplaster of paris                    polestar                            as prefix, one word\nplateau, plateaus                   pole-vault (v)                    potash\nplate glass                       policymaker                     potato field\nplate proof (printing)             policymaking                      potbellied\nplate-roll (v)                         politico (cf)                       potboiler\nplate-rolled (um)                    politico-orthodox (etc)         pothole\nplaty (cf)                                rest one word                     potlatch\n  al/one word                     pollwatcher                  poduck\nplay-act (v)                       poly (cf)                         potpourri\nplayback (adj, n)                    on one 'NOl'd                    potshot\nplaydown (adj, n)               pommeled, -ing                    poultry-raising (um)\nplay down (v)                  pontoon (civilian and military)      pound-foolish (adj)\nplayground                       Ponzi scheme                   pound-foot\nplaylist                            poor-quality (adj)               powder-blue (um)\nplayoff (adj, n)                 poppy farming                powder house\nplaything                         poppyfield                   powder mill\npledger                       poppyseed                   powder room\npleo (cf)                      pop-up (adj, n)                power base\n  al/one word                  pop up (v)                   power broker\npleuro (cf)                        pork-barrel (adj)                 power-driven (um)\n  a/lone word                    port call                      powerhouse\nplow                               portfire                         powerline\nplowhand                          portfolio                      power-operated (um)\nplow horse                      porthole                     powerpack\nplowshare                     portmanteau                   powerplant\nplug-in (adj, n)                    portside                    power play\nplug in (v)                       post (cf)                        power-projection (um)\nplus or minus                       postattack                     power-sharing (um)\nplus-up                            post audit                      powerstation\npluto (cf)                        postbellum                      practice (n, v)\n  al/one word                        postblast                       praiseworthiness\npneumato (cf)                     post boost                     praiseworthy\n  pneumato-hydato-genetic (um)      postcard                      pre (pref)\n  rest one word                       post-Christian (etc)               preattack\npneumo (cf)                      post diem                       predetente\n   all one word                         post-free (um)                  predetermine\npocketknife                        postgraduate                   preexamine\npocket-sized (um)                  posthaste                          preexisting\npocket-veto (v)                    post hospital (military)            pre-lncan (etc)\npockmark                              posthostilities                  preindependence\npockmarked (um)                  post meridiem                    pre-martial-law (etc)\npodcast                        postmodern                      pre-position (v)\npodium, podiums                postmortem                      preseries\n                                                                                       rest one word\n\n\n\n                                        197                              UNC ASSlflf  )",
+  "tesseract_ocr": "planeload\nplane-parallel (um)\nplanetable (surveying)\nplani (cf)\n\nall one word\nplano (cf)\n\nall one word\npiantlife\nplaster of paris\nplateau, plateaus\nplate glass\nplate proof (printing)\nplate-roll (v)\nplate-rolled (um)\nplaty (cf)\n\nall one word\nplay-act (v)\nplayback (adj, n)\nplaydown (adj, n)\nplay down (v)\nplayground\nplaylist\nplayoff (adj, n)\nplaything\npledger\npleo (cf)\n\nall one word\npleuro (cf)\n\nall one word\nplow\nplowhand\nplowhorse\nplowshare\nplug-in (adj, n)\nplug in (v)\nplus or minus\nplus-up\npluto (cf)\n\nall one word\npneumato (cf)\n\npneumato-hydato-genetic (um)\n\nrest one word\npneumo (cf)\n\nall one word\npocketknife\npocket-sized (um)\npocket-veto (v)\npockmark\npockmarked (um)\npodcast\npodium, podiums\n\npointblank\npoint defense\npoint man\npoint person\npoison-dipped (um)\npolearm\npoleax\npole-shaped (um)\npolestar\npole-vault (v)\npolicymaker\npolicymaking\npolitico (cf)\npolitico-orthodox (etc)\nrest one word\npollwatcher\npoly (cf).\nall one word\npommeled, -ing\npontoon (civilian and military)\nPonzi scheme\npoor-quality (adj)\npoppy farming\npoppyfield\npoppyseed\npop-up (adj, n)\npop up (v)\npork-barrel (adj)\nport call\nportfire\nportfolio\nporthole\nportmanteau\nportside\npost (cf)\npostattack\npostaudit\npost bellum\npostblast\npostboost\npostcard\npost-Christian (etc)\npost diem\npost-free (um)\npostgraduate\nposthaste\npost hospital (military)\nposthostilities\npost meridiem\npostmodern\npostmortem\n\n197\n\npost office\npostreentry\npost schoo} (military)\npoststrike\npost-target-tracking\nposttest\nposttreaty\npostwar\nas prefix, one word\npotash\npotato field\npotbellied\npotboiler\npothole\npotlatch\npotluck\npotpourri\npotshot\npoultry-raising (um)\npound-foolish (adj)\npound-foot\npowder-blue (um)\npowder house\npowder mill\n\npower broker\npower-driven (um)\npowerhouse\npowerline\npower-operated (um)\npowerpack\npowerplant\npower play\npower-projection (um)\npower-sharing (um)\npowerstation\npractice (n, v)\npraiseworthiness\npraiseworthy\npre (pref)\npreattack\npredétente\npredetermine\npreexamine\npreexisting\npre-Incan (etc)\npreindependence\npre-martial-law (etc)\npre-position (v)\npreseries\nrest one word\n\nUNC ASSIFIE >\n\nUNC ASSIFIE >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2442,
+    "total_tokens": 5769,
+    "prompt_tokens_details": {
+      "cached_tokens": 3200
+    },
+    "neurons": 271.60906982421875
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 317.89,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    208,
+    209,
+    210
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNC ASSIFIED\n\nplaneload\nplane-parallel (um)\nplanetable (surveying)\nplani (cf)\n  all one word\nplano (cf)\n  all one word\nplantlife\nplaster of paris\nplateau, plateaus\nplate glass\nplate proof (printing)\nplate-roll (v)\nplate-rolled (um)\nplaty (cf)\n  all one word\nplay-act (v)\nplayback (adj, n)\nplaydown (adj, n)\nplay down (v)\nplayground\nplaylist\nplayoff (adj, n)\nplaything\npledger\npleo (cf)\n  all one word\npleuro (cf)\n  all one word\nplow\nplowhand\nplowhorse\nplowshare\nplug-in (adj, n)\nplug in (v)\nplus or minus\nplus-up\npluto (cf)\n  all one word\npneumato (cf)\n  pneumato-hydato-genetic (um)\n  rest one word\npneumo (cf)\n  all one word\npocketknife\npocket-sized (um)\npocket-veto (v)\npockmark\npockmarked (um)\npodcast\npodium, podiums\n\npointblank\npoint defense\npoint man\npoint person\npoison-dipped (um)\npolearm\npoleax\npole-shaped (um)\npolestar\npole-vault (v)\npolicymaker\npolicymaking\npolitico (cf)\n  politico-orthodox (etc)\n  rest one word\npollwatcher\npoly (cf)\n  all one word\npommeled, -ing\npontoon (civilian and military)\nPonzi scheme\npoor-quality (adj)\npoppy farming\npoppyfield\npoppyseed\npop-up (adj, n)\npop up (v)\npork-barrel (adj)\nport call\nportfire\nportfolio\nporthole\nportmanteau\nportside\npost (cf)\n  postattack\n  postaudit\n  post bellum\n  postblast\n  postboost\n  postcard\n  post-Christian (etc)\n  post diem\n  post-free (um)\n  postgraduate\n  posthaste\n  post hospital (military)\n  posthostilities\n  post meridiem\n  postmodern\n  postmortem\n\npost office\npostentry\npost school (military)\npoststrike\npost-target-tracking\nposttest\nposttreaty\npostwar\n  as prefix, one word\npotash\npotato field\npotbellied\npotboiler\npothole\npotlatch\npotluck\npotpourri\npotshot\npoultry-raising (um)\npound-foolish (adj)\npound-foot\npowder-blue (um)\npowder house\npowder mill\npowder room\npower base\npower broker\npower-driven (um)\npowerhouse\npowerline\npower-operated (um)\npowerpack\npowerplant\npower play\npower-projection (um)\npower-sharing (um)\npowerstation\npractice (n, v)\npraiseworthiness\npraiseworthy\npre (pref)\n  preattack\n  predétente\n  predetermine\n  preexamine\n  preexisting\n  pre-Incan (etc)\n  preindependence\n  pre-martial-law (etc)\n  pre-position (v)\n  preseries\n  rest one word\n\nSpelling and\nCompounding\n\n197\nUNC ASSIFIED",
+  "before_proofread_text": "UNC ASSIFIED\n\nplaneload\nplane-parallel (um)\nplanetable (surveying)\nplani (cf)\n  all one word\nplano (cf)\n  all one word\nplantlife\nplaster of paris\nplateau, plateaus\nplate glass\nplate proof (printing)\nplate-roll (v)\nplate-rolled (um)\nplaty (cf)\n  all one word\nplay-act (v)\nplayback (adj, n)\nplaydown (adj, n)\nplay down (v)\nplayground\nplaylist\nplayoff (adj, n)\nplaything\npledger\npleo (cf)\n  all one word\npleuro (cf)\n  all one word\nplow\nplowhand\nplowhorse\nplowshare\nplug-in (adj, n)\nplug in (v)\nplus or minus\nplus-up\npluto (cf)\n  all one word\npneumato (cf)\n  pneumato-hydato-genetic (um)\n  rest one word\npneumo (cf)\n  all one word\npocketknife\npocket-sized (um)\npocket-veto (v)\npockmark\npockmarked (um)\npodcast\npodium, podiums\n\npointblank\npoint defense\npoint man\npoint person\npoison-dipped (um)\npolearm\npoleax\npole-shaped (um)\npolestar\npole-vault (v)\npolicymaker\npolicymaking\npolitico (cf)\n  politico-orthodox (etc)\n  rest one word\npollwatcher\npoly (cf)\n  all one word\npommeled, -ing\npontoon (civilian and military)\nPonzi scheme\npoor-quality (adj)\npoppy farming\npoppyfield\npoppyseed\npop-up (adj, n)\npop up (v)\npork-barrel (adj)\nport call\nportfire\nportfolio\nporthole\nportmanteau\nportside\npost (cf)\n  postattack\n  postaudit\n  post bellum\n  postblast\n  postboost\n  postcard\n  post-Christian (etc)\n  post diem\n  post-free (um)\n  postgraduate\n  posthaste\n  post hospital (military)\n  posthostilities\n  post meridiem\n  postmodern\n  postmortem\n\npost office\npostentry\npost school (military)\npoststrike\npost-target-tracking\nposttest\nposttreaty\npostwar\n  as prefix, one word\npotash\npotato field\npotbellied\npotboiler\npothole\npotlatch\npotluck\npotpourri\npotshot\npoultry-raising (um)\npound-foolish (adj)\npound-foot\npowder-blue (um)\npowder house\npowder mill\npowder room\npower base\npower broker\npower-driven (um)\npowerhouse\npowerline\npower-operated (um)\npowerpack\npowerplant\npower play\npower-projection (um)\npower-sharing (um)\npowerstation\npractice (n, v)\npraiseworthiness\npraiseworthy\npre (pref)\n  preattack\n  predétente\n  predetermine\n  preexamine\n  preexisting\n  pre-Incan (etc)\n  preindependence\n  pre-martial-law (etc)\n  pre-position (v)\n  preseries\n  rest one word\n\nSpelling and\nCompounding\n\n197\nUNC ASSIFIED",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "postentry",
+        "new": "postreentry",
+        "reason": "The image shows 'postreentry'."
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8009,
+      "completion_tokens": 135,
+      "total_tokens": 8144,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "neurons": 226.3123779296875
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

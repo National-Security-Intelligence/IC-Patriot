@@ -1,0 +1,128 @@
+{
+  "id": "jm-6-2000-prior-approvals",
+  "title": "6-2.000 - Prior Approvals",
+  "source_url": "https://www.justice.gov/jm/jm-6-2000-prior-approvals",
+  "retrieved_at_utc": "2026-11-10T00:54:15.386050+00:00",
+  "source_type": "doj_policy",
+  "jurisdiction": "United States federal",
+  "source_sha256": "a12caaf5830cd96726d3cc56b78db0a7a724905a15d8ff29c892689c4d99e530",
+  "raw_file": "raw/jm-6-2000-prior-approvals.html",
+  "http_last_modified": "Mon, 09 Nov 2026 01:50:33 GMT",
+  "sections": [
+    {
+      "heading": "6-2.000 - Prior Approvals",
+      "section_id": "6-2.000",
+      "source_url": "https://www.justice.gov/jm/jm-6-2000-prior-approvals",
+      "blocks": [
+        "JM SECTION\tTYPE & SCOPE OF APPROVAL\tWHO MUST APPROVE\tCOMMENTS\n6-4.120\tGrand Jury investigations limited to tax violations. Exceptions, see section.\tChief, Criminal Enf. Section or higher official, Tax Division\t28 C.F.R. § 0.70; IRC § 6103(h); Tax Directive No. 96 (12/31/91).\n6-4.123\tExpansion of Title 26 grand jury investigations to include targets not authorized by the Tax Division.\tSee above\tWritten request and written approval required.\n6-4.130\tAny search warrant directed at the office, structure, or premises of a target or subject who is an accountant, a lawyer, a physician, a public official/political candidate, a member of the clergy, a news media representative, a labor union official, or an official of an organization exempt from tax under 26 U.S.C. § 501(c)(3), and any search warrant directed at the office, structure, or premises of a third party, i.e., a person who is not a target or subject of the investigation.\tTax Division\tWritten request and written approval required.\n6-4.200 ; .210 ; .211 ; .218 ; .242\tProsecutions of Title 26 cases resulting from grand jury investigations including those charging mail fraud counts, either independently or as predicate acts to a RICO charge: 1) when the only mailing charged is a tax return or other internal revenue form or document; or 2) when the mailing charged is a mailing used to promote or facilitate a scheme which is essentially only a tax fraud scheme.\tSee above\tWritten request and written approval required. See JM 9-105.750 .\n6-4.245\tDeclination of tax prosecutions.\tAssistant Attorney General, Tax Division\tWritten request and written approval required. See JM 6-4.245 , Subpart A.\n6-4.245\tPresenting the same Title 26 matter to another grand jury or the same grand jury after a no bill.\tAssistant Attorney General, Tax Division\tWritten request and written approval required. See JM 6-4.245 , Subpart B.\n6-4.246\tDismissal of indictments, informations, and complaints\tAssistant Attorney General, Tax Division\tWritten request and written approval required.\n6-4.310\tPlea to a lesser charge than Tax Division's designated major count.\tChief, Criminal Enf. Sec. or higher official Tax Division\tWritten request and written approval required.\n6-4.320 ; 6-4.330\tTaking a nolo contendere or Alford plea in a criminal tax prosecution.\tAssistant Attorney General, Tax Division\tWritten request and written approval required. See JM 9-16.010 ; 9-27.500 .\n6-5.110\tInitiate a suit to collect taxes.\tChief, Civil Trial Sec., Tax Division\t\n6-5.130\tIntervention in a civil action to assert a federal tax lien on property which is the subject of the action.\tChief, Civil Trial Sec., Tax Division\t\n6-5.200\tUtilize the attachment procedure on enforcement applications.\tChief, Civil Trial Sec., Tax Division\t\n6-6.300 ; 6-6.600 ; 6-8.300\tAgreements to compromise, sell property, stipulate for judgment in favor of the taxpayer, or make any other administrative disposition of any case under the cognizance of the Tax Division except to the extent to the extent authority has been delegated to the United States Attorney.\tTax Division\tWritten approval required.\n[updated June 2020]"
+      ],
+      "parent_section_heading": "6-2.000 - Prior Approvals",
+      "source_update_notes": [
+        "[updated June 2020]"
+      ]
+    }
+  ],
+  "outgoing_references": [
+    {
+      "text": "6-4.120",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.120#6-4.120"
+    },
+    {
+      "text": "6-4.123",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.123#6-4.123"
+    },
+    {
+      "text": "6-4.130",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.130#6-4.130"
+    },
+    {
+      "text": "6-4.200",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.200#6-4.200"
+    },
+    {
+      "text": ".210",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.210#6-4.210"
+    },
+    {
+      "text": ".211",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.211#6-4.211"
+    },
+    {
+      "text": ".218",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.218#6-4.218"
+    },
+    {
+      "text": ".242",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.242#6-4.242"
+    },
+    {
+      "text": "JM 9-105.750",
+      "url": "https://www.justice.gov/jm/jm-9-105000-money-laundering#9-105.750#9-105.750"
+    },
+    {
+      "text": "6-4.245",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.245#6-4.245"
+    },
+    {
+      "text": "JM 6-4.245",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.245#6-4.245"
+    },
+    {
+      "text": "6-4.245",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.245#6-4.245"
+    },
+    {
+      "text": "JM 6-4.245",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.245#6-4.245"
+    },
+    {
+      "text": "6-4.246",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.246#6-4.246"
+    },
+    {
+      "text": "6-4.310",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.310#6-4.310"
+    },
+    {
+      "text": "6-4.320",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.320#6-4.320"
+    },
+    {
+      "text": "6-4.330",
+      "url": "https://www.justice.gov/jm/jm-6-4000-criminal-tax-case-procedures#6-4.330#6-4.330"
+    },
+    {
+      "text": "JM 9-16.010",
+      "url": "https://www.justice.gov/jm/jm-9-16000-pleas-federal-rule-criminal-procedure-11#9-16.010#9-16.010"
+    },
+    {
+      "text": "9-27.500",
+      "url": "https://www.justice.gov/jm/jm-9-27000-principles-federal-prosecution#9-27.500#9-27.500"
+    },
+    {
+      "text": "6-5.110",
+      "url": "https://www.justice.gov/jm/jm-6-5000-civil-tax-case-responsibility#6-5.110#6-5.110"
+    },
+    {
+      "text": "6-5.130",
+      "url": "https://www.justice.gov/jm/jm-6-5000-civil-tax-case-responsibility#6-5.130#6-5.130"
+    },
+    {
+      "text": "6-5.200",
+      "url": "https://www.justice.gov/jm/jm-6-5000-civil-tax-case-responsibility#6-5.200#6-5.200"
+    },
+    {
+      "text": "6-6.300",
+      "url": "https://www.justice.gov/jm/jm-6-6000-compromises-and-concessions#6-6.300#6-6.300"
+    },
+    {
+      "text": "6-6.600",
+      "url": "https://www.justice.gov/jm/jm-6-6000-compromises-and-concessions#6-6.600#6-6.600"
+    },
+    {
+      "text": "6-8.300",
+      "url": "https://www.justice.gov/archives/opa/pr/two-more-banks-reach-resolutions-under-justice-departments-swiss-bank-program-1#6-8.300#6-8.300"
+    }
+  ],
+  "text": "6-2.000 - Prior Approvals\n\nJM SECTION\tTYPE & SCOPE OF APPROVAL\tWHO MUST APPROVE\tCOMMENTS\n6-4.120\tGrand Jury investigations limited to tax violations. Exceptions, see section.\tChief, Criminal Enf. Section or higher official, Tax Division\t28 C.F.R. § 0.70; IRC § 6103(h); Tax Directive No. 96 (12/31/91).\n6-4.123\tExpansion of Title 26 grand jury investigations to include targets not authorized by the Tax Division.\tSee above\tWritten request and written approval required.\n6-4.130\tAny search warrant directed at the office, structure, or premises of a target or subject who is an accountant, a lawyer, a physician, a public official/political candidate, a member of the clergy, a news media representative, a labor union official, or an official of an organization exempt from tax under 26 U.S.C. § 501(c)(3), and any search warrant directed at the office, structure, or premises of a third party, i.e., a person who is not a target or subject of the investigation.\tTax Division\tWritten request and written approval required.\n6-4.200 ; .210 ; .211 ; .218 ; .242\tProsecutions of Title 26 cases resulting from grand jury investigations including those charging mail fraud counts, either independently or as predicate acts to a RICO charge: 1) when the only mailing charged is a tax return or other internal revenue form or document; or 2) when the mailing charged is a mailing used to promote or facilitate a scheme which is essentially only a tax fraud scheme.\tSee above\tWritten request and written approval required. See JM 9-105.750 .\n6-4.245\tDeclination of tax prosecutions.\tAssistant Attorney General, Tax Division\tWritten request and written approval required. See JM 6-4.245 , Subpart A.\n6-4.245\tPresenting the same Title 26 matter to another grand jury or the same grand jury after a no bill.\tAssistant Attorney General, Tax Division\tWritten request and written approval required. See JM 6-4.245 , Subpart B.\n6-4.246\tDismissal of indictments, informations, and complaints\tAssistant Attorney General, Tax Division\tWritten request and written approval required.\n6-4.310\tPlea to a lesser charge than Tax Division's designated major count.\tChief, Criminal Enf. Sec. or higher official Tax Division\tWritten request and written approval required.\n6-4.320 ; 6-4.330\tTaking a nolo contendere or Alford plea in a criminal tax prosecution.\tAssistant Attorney General, Tax Division\tWritten request and written approval required. See JM 9-16.010 ; 9-27.500 .\n6-5.110\tInitiate a suit to collect taxes.\tChief, Civil Trial Sec., Tax Division\t\n6-5.130\tIntervention in a civil action to assert a federal tax lien on property which is the subject of the action.\tChief, Civil Trial Sec., Tax Division\t\n6-5.200\tUtilize the attachment procedure on enforcement applications.\tChief, Civil Trial Sec., Tax Division\t\n6-6.300 ; 6-6.600 ; 6-8.300\tAgreements to compromise, sell property, stipulate for judgment in favor of the taxpayer, or make any other administrative disposition of any case under the cognizance of the Tax Division except to the extent to the extent authority has been delegated to the United States Attorney.\tTax Division\tWritten approval required.\n[updated June 2020]"
+}

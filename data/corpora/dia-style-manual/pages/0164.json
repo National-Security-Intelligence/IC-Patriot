@@ -1,0 +1,87 @@
+{
+  "pdf_page": 164,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with header, body text, subheadings, indented example lists, a shaded sidebar box, and a vertical sidebar tab on the right; footer with page number.",
+  "text": "UNC ASSIFI D\n\nSolid Compounds\nWhen two nouns form a compound that has only one primary accent, the compound is written solid, especially when the prefixed noun has only one syllable or when one of the elements loses its original accent.\n\nbathroom\tbut\tbomb bay\nbookseller\t\tcoal mine\npipeline\t\tnight shift\n\nParts of Speech and Compounding\nA noun formed from a short verb and an adverb usually is written solid, but it is hyphenated when the solid compound would interfere with comprehension. The verb form usually remains two words.\nbreakdown (verb: break down)\tcut-in (verb: cut in)\nbuildup (verb: build up)\trun-in (verb: run in)\nsetup (verb: set up)\ttie-in (verb: tie in)\n\nCompounds beginning with the following nouns usually are solid.\n\nbook (bookstore)\tschool (schoolteacher)\neye (eyeglasses)\tshop (shopworn)\nhorse (horseplay)\tsnow (snowbank)\nhouse (housekeeping)\tway (wayside)\nmill (millcourse)\twood (woodland)\nplay (plaything)\twork (workday)\n\nCompound terms beginning with cyber may be written either solid or as multiple separate words, depending on meaning. When cyber terms began appearing in English-language dictionaries, the dictionaries showed solid terms, treating cyber as a combining form requiring solid compound words. The Yahoo! Style Guide, published in July 2010, treats the terms similarly, indicating that cyber usually would be combined with root words except when the root word begins with a capital letter. Typical early dictionary and Yahoo! entries included cyberattack, cybercrime, cybernetics, cyberphobia, cyberpunk, cyberspace, and cyberterrorism.\n\n• Because of the growing importance of cyber terms for U.S. security operations, Defense Intelligence has a need to consider a multitude of terms dealing with infrastructure, funding, resources, and other aspects of managing intelligence operations related to the cyber realm. Most likely many of these terms will never appear in English-language dictionaries. Consider just one of these terms—how to label intelligence analysts dedicated to cyberintelligence. Should such an analyst be a cyberanalyst or a cyber analyst? Showing cyberanalyst as a solid word would seem to suggest that the analyst exists in cyberspace, an ethereal analyst, like an avatar, rather than a flesh-and-blood analyst. For things or concepts such as this, multiple separate words are more appropriate.\n\n• For this reason, we make a distinction for cyber terms based on meaning:\n\n– Cyber terms related predominantly to things inside or integral to the cyber realm—for which we join cyber with the root word to form a solid term: for example, cyberactivity, cyberattack, cybercrime, cyberoperation, cybersecurity, cyberterrorism, cyberthreat.\n\n– Cyber terms related predominantly to things about the cyber realm or managing it—for which we keep cyber separate, resulting in multiple separate words: for example, cyber analyst, cyber collection, cyber community, cyber doctrine, cyber offensive and defensive operations.\n\nSpelling and Compounding\n\n151\tUNC ASSIFI D",
+  "word_count": 454,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 456,
+      "token_recall": 0.9539473684210527,
+      "token_precision": 0.9581497797356828,
+      "missing_tokens": {
+        "cyberona": 2,
+        "yst": 2,
+        "espe": 1,
+        "cially": 1,
+        "shopwom": 1,
+        "20": 1,
+        "i": 1,
+        "0": 1,
+        "cyberottack": 1,
+        "cyberrrime": 1,
+        "cyberphobio": 1,
+        "infrastn": 1,
+        "1cture": 1,
+        "intrgrol": 1,
+        "cyberoctivity": 1,
+        "cyberattock": 1,
+        "cyberoperotion": 1,
+        "open": 1,
+        "jtions": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 461,
+      "token_recall": 0.9631236442516269,
+      "token_precision": 0.9779735682819384,
+      "missing_tokens": {
+        "assife": 1,
+        "a": 1,
+        "is": 1,
+        "espe": 1,
+        "cially": 1,
+        "cybemetics": 1,
+        "reaim": 1,
+        "pue": 1,
+        "gujjads": 1,
+        "oo": 1,
+        "9": 1,
+        "sj": 1,
+        "2": 1,
+        "3": 1,
+        "ep": 1,
+        "cy": 1,
+        "si": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFI  )\n\n\n\nSolid Compounds\nWhen two nouns form a compound that has only one primary accent. the compound is written solid, espe-\ncially when the prefixed noun has only one syllable or when one of the elements loses its original accent.\n   bathroom                                      but  bomb bay\n    bookseller                                           coal mine\n    pipeline                                              night shift\n\n\n   Parts of Speech and Compounding\n  A noun formed from a short verb and an adverb usually is written solid, but it is hyphenated when the\n    solid compound would interfere with comprehension. The verb form usually remains two words.\n       breakdown (verb: break down)                   cut-In (verb: cut In)\n        buildup (verb: build up)                          run-in (verb: run in)\n        setup (verb: set up)                                   tie-In (verb: tie In)\n\n\nCompounds beginning with the following nouns usually are solid.\n\n   book (bookstore)                           school (schoolteacher)\n    eye (eyeglasses)                          shop (shopwom)\n    horse (horseplay)                      snow (snowbank)\n   house (housekeeping}                   way (wayside)\n     mill (millcourse)                      wood (woodland)\n    play (plaything)                         work (workday)\nCompound terms beginning with cyber may be written either solid or as multiple separate words,\ndepending on meaning. When cyber terms began appearing in English-language dictionaries, the\ndictionaries showed solid terms, treating cyber as a combining form requiring solid compound words.\nThe Yahoo! Style Guide, published in July 20 I 0, treats the terms similarly, indicating that cyber usually\nwould be combined with root words except when the root word begins with a capital letter. Typical\nearly dictionary and Yahoo! entries included cyberottack, cyberrrime. cybernetics, cyberphobio, cyberpunk,\ncyberspace, and cyberterrorism.\n• Because of the growing importance of cyber terms for U.S. security operations, Defense Intelligence\n  has a need to consider a multitude of terms dealing with infrastn.1cture, funding, resources, and other\n  aspects of managing intelligence operations related to the cyber realm. Most likely many of these\n  terms will never appear in English-language dictionaries. Consider just one of these terms-how to\n  label intelligence analysts dedicated to cyberintelligence. Should such an analyst be a cyberona/yst or\n  a cyber analyst? Showing cyberona/yst as a solid word would seem to suggest that the analyst exists in\n  cyberspace, an ethereal analyst, like an avatar, rather than a flesh-and-blood analyst. For things or\n  concepts such as this, multiple separate words are more appropriate.\n\n• For this reason, we make a distinction for cyber terms based on meaning:\n  - Cyber terms related predominantly to things inside or intrgrol to the cyber realm-for which we join\n    cyber with the root word to form a solid term: for example, cyberoctivity. cyberattock, cybercrime,\n     cyberoperotion. cybersecurity. cyberterrorism. cyberthreat.\n  - Cyber terms related predominantly to things about the cyber realm or managing it-for which we keep\n    cyber separate, resulting in multiple separate words: for example, cyber analyst, cyber collection, cyber\n    community, cyber doctrine. cyber offensive and defensive open:Jtions.\n\n\n\n\n                                              151                               UNC ASSIFI   )",
+  "tesseract_ocr": "UNC ASSIFE D\n\nSolid Compounds\nWhen two nouns form a compound that has only one primary accent, the compound is written solid, espe-\ncially when the prefixed noun has only one syllable or when one of the elements loses its original accent.\n\nbathroom but bomb bay\n\nbookseller coal mine\n\nPipeline night shift\nParts of Speech and Compounding\n\nA noun formed from a short verb and an adverb usually is written solid, but it is hyphenated when the\nsolid compound would interfere with comprehension. The verb form usually remains two words.\n\nbreakdown (verb: break down) cut-in (verb: cut in)\nbuildup (verb: build up) run-in (verb: run in)\nsetup (verb; set up) tie-in (verb: tie in)\n\nCompounds beginning with the following nouns usually are solid.\n\nbook (bookstore) school (schoolteacher)\neye (eyeglasses) shop (shopworn)\nhorse (horseplay) snow (snowbank)\nhouse (housekeeping) way (wayside)\n\nmill (millcourse) wood (woodland)\n\nplay (plaything) work (workday)\n\nCompound terms beginning with cyber may be written either solid or as multiple separate words,\ndepending on meaning. When cyber terms began appearing in English-language dictionaries, the\ndictionaries showed solid terms, treating cyber as a combining form requiring solid compound words.\nThe Yahoo! Style Guide, published in July 2010, treats the terms similarly, indicating that cyber usually\nwould be combined with root words except when the root word begins with a capital letter. Typical\n\nearly dictionary and Yahoo! entries included cyberattack, cybercrime, cybemetics, cyberphobia, ~—™\ncyberspace, and cyberterrorism.\n\n* Because of the growing importance of cyber terms for U.S, security operations, Defense Intelligence\nhas a need to consider a multitude of terms dealing with infrastructure, funding, resources, and other\naspects of managing intelligence operations related to the cyber realm. Most likely many of these\nterms will never appear in English-language dictionaries. Consider just one of these terms—how to\nlabel intelligence analysts dedicated to cyberintelligence. Should such an analyst be a cyberanalyst or\na cyber analyst? Showing cyberanalyst as a solid word would seem to suggest that the analyst exists in\ncyberspace, an ethereal analyst, like an avatar, rather than a flesh-and-blood analyst. For things or\nconcepts such as this, multiple separate words are more appropriate.\n\n* For this reason, we make a distinction for cyber terms based on meaning:\n\n— Cyber terms related predominantly to things inside or integral to the cyber reaim—for which we join\n\ncyber with the root word to form a solid term: for example, cyberactivity, cyberattack, cybercrime,\ncyberoperation, cybersecurity, cyberterrorism, cyberthreat.\n\n— Cyber terms related predominantly to things about the cyber realm or managing it—for which we keep\ncyber separate, resulting in multiple separate words: for example, cyber analyst, cyber collection, cyber\ncommunity, cyber doctrine, cyber offensive and defensive operations.\n\npue gujjads\n\nOo\n9\nsj\n2\n°\niS\n3\nEp\na\nCy\n\n(SI UNC ASSIFI) >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2009,
+    "total_tokens": 5336,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 303.0578308105469
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 25.29,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    163,
+    164,
+    165
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

@@ -1,0 +1,127 @@
+{
+  "pdf_page": 176,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header, footer, and a vertical sidebar at right; reading order: header, left column, middle column, right column, sidebar, footer.",
+  "text": "UNCLASSIFIED\n\narchenemy\narcheo (cf)\n  all one word\narchi (pref)\n  all one word\narcho (cf)\n  all one word\narch-Protestant (etc)\narchrival\narc-over (adj, n)\narctic clothing (etc)\narc-weld (v)\nareo (cf)\n  all one word\naristo (cf)\n  all one word\narithmo (cf)\n  all one word\narmband\narmchair\narmor-clad (um)\narmor-heavy (um)\narmor officer\n  armored brigade\n  armored unit\narmor-piercing (um)\narmorplate\narmor-plated (um)\narmpit\narmrest\narms control\narm's length (adj)\narm-twisting\narmy-group-level (um)\narmywide\n  Army-wide\naround-the-clock (um)\narrester\narrowhead\narrow-shaped (um)\narseno (cf)\n  all one word\narterio (cf)\n  all one word\nartesian well\narthro (cf)\n  all one word\nartilleryman\nartwork\nascendance, -ant\n\nascent (rise)\n  assent (consent)\nashcan\nash-colored (um)\nash-gray (um)\nashtray\nassembly line\nassemblyman\nassembly room\nassociate's degree\nastro (cf)\n  all one word\nattaché\natomic energy (adj, n)\nat-large (um)\nat-sea (um)\nattorney at law\nattrit\n  attritted, -ting\naudio (cf)\n  audiofrequency\n  audiogram\n  audiosurveillance\n  audiotape\n  audiovisual\n  all one word\nauri (cf)\n  auri-iodide\n  rest one word\nauthorship\nauto (cf)\n  auto-objective\n  autogiro\n  automaton,\n    automatons\n  autopilot\n  rest one word\nautomaker\nautoworker\navante garde\navatar\nawe-inspiring (um)\nawhile (adv)\n  a while (n)\nax\naxis, axes\naxo (cf)\n  all one word\n\nB\nBaathist\nbaby boomer\nbabyface\nbabysit\nbachelor's degree\nbackache\nbackbencher\nbackbite (v)\nbackbone\nbackbreaker\nback-brief (v)\nback burner\nback channel (n)\nback-channel (adj, v)\nback-country (um)\nbackdate\nbackdoor (adj)\nbackdown (adj, n)\nbackdrop\nbackface\nbackfill\nbackfire\nbackfit\nbackflow\nbackground\nbackhand\nbackhoe\nback-in (adj, n)\nbacklash\nbacklist (v)\nbacklog\nbackpacker\nbackpay\nbackpayment\nbackpedal (v)\nbackrest\nbackroom (adj)\nbackroad (adj)\nbackscatter\nbackseat\nbackslide\nbackspace\nbackspin\nbackstage\nbackstop\nbackstory\nbackstroke\nbackswept\nbackswing\nbacktalk\n\nSpelling and\nCompounding\n\n163\n\nUNCLASSIFIED",
+  "word_count": 286,
+  "review_required": true,
+  "review_flags": [
+    "embedded_disagreement"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 263,
+      "token_recall": 0.7832699619771863,
+      "token_precision": 0.7202797202797203,
+      "missing_tokens": {
+        "a": 4,
+        "lone": 4,
+        "oil": 4,
+        "back": 3,
+        "unc": 2,
+        "al": 2,
+        "ollone": 2,
+        "assifh": 1,
+        "boomerarchi": 1,
+        "babysitarcho": 1,
+        "backachearch": 1,
+        "backbencherarchrival": 1,
+        "backbonearctic": 1,
+        "c": 1,
+        "lothing": 1,
+        "backbreakerarc": 1,
+        "attache": 1,
+        "backbumer": 1,
+        "backdroparmor": 1,
+        "dad": 1,
+        "facearmor": 1,
+        "backfillarmor": 1,
+        "fit": 1,
+        "flowarmor": 1,
+        "backgroundarmorplate": 1,
+        "backhandarmor": 1,
+        "backhoearmpit": 1,
+        "backlasharms": 1,
+        "backllst": 1,
+        "backlogarm": 1,
+        "backpackerarmy": 1,
+        "payarmywide": 1,
+        "dock": 1,
+        "backrestarrester": 1,
+        "backscatterarseno": 1,
+        "backslidearterio": 1,
+        "backspinartesian": 1,
+        "backstagearthro": 1,
+        "backstoryartilleryman": 1,
+        "backstrokeartwork": 1,
+        "backs": 1,
+        "weptascendance": 1,
+        "assifi": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 286,
+      "token_recall": 0.9790209790209791,
+      "token_precision": 0.9790209790209791,
+      "missing_tokens": {
+        "unc": 2,
+        "ail": 1,
+        "assified": 1,
+        "assifi": 1,
+        "2": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFH)\n\n\n\n\narchenemy                                ascent                                                  (rise)\narcheo (cf)                                   assent                                          (consent)      B\n                                                                     Baathist  a/lone word                   ashcan\n                                                          baby boomerarchi (pref)                     ash-colored (um)\n                                                               babyface  al/one word                     ash-gray (um)\n                                                                     babysitarcho (cf)                        ashtray\n                                                                    bachelor's degree  a/lone word                   assembly line\n                                                            backachearch-Protestant (etc)           assemblyman\n                                                          backbencherarchrival                       assembly room\n                                                                 backbite (v)arc-over (adj, n)                    associate's degree\n                                                        backbonearctic c:lothing (etc)               astro (cf)\n                                                            backbreakerarc-weld (v)                                   oil one word\n                                                                    back-brief (v)areo (cf)                         attache\n                                                   backbumer   oil one word                   atomic energy (adj, n)\n                                                            back channel (n)aristo (cf)                          at-large (um)\n                                                               back-channel (adj, v)  ollone word                      at-sea (um)\n                                                              back-country (um)arithmo (cf)                     attorney at law\n                                                              backdate  a/lone word                          attrit\n                                                          backdoor (adj)armband                               attritted, -ting\n                                                      backdown (adj, n)armchair                       audio (cf)\n                                                           backdroparmor-dad (um)                  audiofrequency\n                                                             back facearmor-heavy (um)               audiogram\n                                                                                backfillarmor officer                       audiosurveillance\n                                                                     backfire  armored brigade                audiotape\n                                                            back fit  armored unit                     audiovisual\n                                                             back flowarmor-piercing (um)                ollone word\n                                                           backgroundarmorplate                         auri (cf)\n                                                          backhandarmor-plated (um)                  auri-iodide\n                                                         backhoearmpit                                    rest one word                                                                     back-in (adj, n)armrest                        authorship\n                                                                 backlasharms control                   auto (cf)\n                                                                         backllst (v)arm's length (adj)                  auto-objective\n                                                                backlogarm-twisting                      autogiro\n                                                            backpackerarmy-group-level (um)            automaton,\n                                                              back payarmywide                        automatons                                                         backpayment  Army-wide                       autopilot\n                                                              backpedal (v)around-the-dock (um)                 rest one word\n                                                                backrestarrester                      automaker\n                                                      backroom (adj)arrowhead                   autoworker\n                                                            backroad (adj)arrow-shaped (um)              avante garde\n                                                                 backscatterarseno (cf)                       avatar\n                                                               backseat   oil one word                     awe-inspiring (um)\n                                                                    backslidearterio (cf)                      awhile (adv)\n                                                             backspace  al/one word                      a while (n)\n                                                                backspinartesian well                    ax\n                                                                backstagearthro (cf)                            axis, axes\n                                                              backstop  a/lone word                  axo (cf)\n                                                               backstoryartilleryman                                    oil one word\n                                                               backstrokeartwork                                                              backs weptascendance, -ant\n                                                            backswing\n                                                                  backtalk\n\n\n\n\n                                          163                               UNC ASSIFI   )",
+  "tesseract_ocr": "archenemy\narcheo (cf)\n\nall one word\narchi (pref)\n\nall one word\narcho (cf)\n\nall one word\narch-Protestant (etc)\narchrival\narc-over (adj, n)\narctic clothing (etc)\narc-weld (v)\nareo (cf)\n\nail one word\naristo (cf)\n\nall one word\narithmo (cf)\n\nall one word\narmband\narmchair\narmor-clad (um)\narmor-heavy (um)\narmor officer\n\narmored brigade\n\narmored unit\narmor-piercing (um)\narmorplate\narmor-plated (um)\narmpit\narmrest\narms control\narm's length (adj)\narm-twisting\narmy-group-level (um)\narmywide\n\nArmy-wide\naround-the-clock (um)\narrester\narrowhead\narrow-shaped (um)\narseno (cf)\n\nall one word\narterio (cf)\n\nall one word\nartesian well\narthro (cf)\n\nall one word\nartilleryman\nartwork\nascendance, -ant\n\nascent (rise)\nassent (consent)\nashcan\nash-colored (um)\nash-gray (um)\nashtray\nassembly line\nassemblyman\nassembly room\nassociate's degree\nastro (cf)\nall one word\nattaché\natomic energy (adj, n)\nat-large (um)\nat-sea (um)\nattorney at law\nattrit\nattritted, -ting\naudio (cf)\naudiofrequency\naudiogram\naudiosurveillance\naudiotape\naudiovisual\nall one word\nauri (cf)\nauri-iodide\nrest one word\nauthorship\nauto (cf)\nauto-objective\nautogiro\nautomaton,\nautomatons\nautopilot\nrest one word\nautomaker\nautoworker\navante garde\navatar\nawe-inspiring (um)\nawhile (adv)\na while (n)\nax\naxis, axes\n\naxo (cf)\nall one word\n\n163\n\nB\n\nBaathist\n\nbaby boomer\nbabyface\nbabysit\nbachelor’s degree\nbackache\nbackbencher\nbackbite (v)\nbackbone\nbackbreaker\nback-brief (v)\nback burner\nback channel (n)\nback-channel (adj, v)\nback-country (um)\nbackdate\nbackdoor (adj)\nbackdown (adj, n)\nbackdrop\nbackface\nbackfill\n\nbackfire\n\nbackfit\nbackflow\nbackground\nbackhand\nbackhoe\nback-in (adj, n)\nbacklash\nbacklist (v)\nbacklog\nbackpacker\nbackpay\nbackpayment\nbackpedal (v)\nbackrest\nbackroom (adj)\nbackroad (adj)\nbackscatter\nbackseat\nbackslide\nbackspace\nbackspin\nbackstage\nbackstop\nbackstory\nbackstroke\nbackswept\nbackswing\nbacktalk\n\nUNC ASSIFIED\n\nUNC ASSIFI\n\n2",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2377,
+    "total_tokens": 5704,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 344.913818359375
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 25.97,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    175,
+    176,
+    177
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNCLASSIFIED\n\narchenemy\narcheo (cf)\n  all one word\narchi (pref)\n  all one word\narcho (cf)\n  all one word\narch-Protestant (etc)\narchrival\narc-over (adj, n)\narctic clothing (etc)\narc-weld (v)\nareo (cf)\n  all one word\naristo (cf)\n  all one word\narithmo (cf)\n  all one word\narmband\narmchair\narmor-clad (um)\narmor-heavy (um)\narmor officer\n  armored brigade\n  armored unit\narmor-piercing (um)\narmorplate\narmor-plated (um)\narmpit\narmrest\narms control\narm's length (adj)\narm-twisting\narmy-group-level (um)\narmywide\n  Army-wide\naround-the-clock (um)\narrester\narrowhead\narrow-shaped (um)\narseno (cf)\n  all one word\narterio (cf)\n  all one word\nartesian well\narthro (cf)\n  all one word\nartilleryman\nartwork\nascendance, -ant\n\nascent (rise)\n  assent (consent)\nashcan\nash-colored (um)\nash-gray (um)\nashtray\nassembly line\nassemblyman\nassembly room\nassociate's degree\nastro (cf)\n  all one word\nattaché\natomic energy (adj, n)\nat-large (um)\nat-sea (um)\nattorney at law\nattrit\n  attrited, -ting\naudio (cf)\n  audiofrequency\n  audiogram\n  audiosurveillance\n  audiotape\n  audiovisual\n  all one word\nauri (cf)\n  auri-iodide\n  rest one word\nauthorship\nauto (cf)\n  auto-objective\n  autogiro\n  automaton,\n    automatons\n  autopilot\n  rest one word\nautomaker\nautoworker\navante garde\navatar\nawe-inspiring (um)\nawhile (adv)\n  a while (n)\nax\naxis, axes\naxo (cf)\n  all one word\n\nB\nBaathist\nbaby boomer\nbabyface\nbabysit\nbachelor's degree\nbackache\nbackbencher\nbackbite (v)\nbackbone\nbackbreaker\nback-brief (v)\nback burner\nback channel (n)\nback-channel (adj, v)\nback-country (um)\nbackdate\nbackdoor (adj)\nbackdown (adj, n)\nbackdrop\nbackface\nbackfill\nbackfire\nbackfit\nbackflow\nbackground\nbackhand\nbackhoe\nback-in (adj, n)\nbacklash\nbacklist (v)\nbacklog\nbackpacker\nbackpay\nbackpayment\nbackpedal (v)\nbackrest\nbackroom (adj)\nbackroad (adj)\nbackscatter\nbackseat\nbackslide\nbackspace\nbackspin\nbackstage\nbackstop\nbackstory\nbackstroke\nbackswept\nbackswing\nbacktalk\n\nSpelling and\nCompounding\n\n163\n\nUNCLASSIFIED",
+  "before_proofread_text": "UNCLASSIFIED\n\narchenemy\narcheo (cf)\n  all one word\narchi (pref)\n  all one word\narcho (cf)\n  all one word\narch-Protestant (etc)\narchrival\narc-over (adj, n)\narctic clothing (etc)\narc-weld (v)\nareo (cf)\n  all one word\naristo (cf)\n  all one word\narithmo (cf)\n  all one word\narmband\narmchair\narmor-clad (um)\narmor-heavy (um)\narmor officer\n  armored brigade\n  armored unit\narmor-piercing (um)\narmorplate\narmor-plated (um)\narmpit\narmrest\narms control\narm's length (adj)\narm-twisting\narmy-group-level (um)\narmywide\n  Army-wide\naround-the-clock (um)\narrester\narrowhead\narrow-shaped (um)\narseno (cf)\n  all one word\narterio (cf)\n  all one word\nartesian well\narthro (cf)\n  all one word\nartilleryman\nartwork\nascendance, -ant\n\nascent (rise)\n  assent (consent)\nashcan\nash-colored (um)\nash-gray (um)\nashtray\nassembly line\nassemblyman\nassembly room\nassociate's degree\nastro (cf)\n  all one word\nattaché\natomic energy (adj, n)\nat-large (um)\nat-sea (um)\nattorney at law\nattrit\n  attrited, -ting\naudio (cf)\n  audiofrequency\n  audiogram\n  audiosurveillance\n  audiotape\n  audiovisual\n  all one word\nauri (cf)\n  auri-iodide\n  rest one word\nauthorship\nauto (cf)\n  auto-objective\n  autogiro\n  automaton,\n    automatons\n  autopilot\n  rest one word\nautomaker\nautoworker\navante garde\navatar\nawe-inspiring (um)\nawhile (adv)\n  a while (n)\nax\naxis, axes\naxo (cf)\n  all one word\n\nB\nBaathist\nbaby boomer\nbabyface\nbabysit\nbachelor's degree\nbackache\nbackbencher\nbackbite (v)\nbackbone\nbackbreaker\nback-brief (v)\nback burner\nback channel (n)\nback-channel (adj, v)\nback-country (um)\nbackdate\nbackdoor (adj)\nbackdown (adj, n)\nbackdrop\nbackface\nbackfill\nbackfire\nbackfit\nbackflow\nbackground\nbackhand\nbackhoe\nback-in (adj, n)\nbacklash\nbacklist (v)\nbacklog\nbackpacker\nbackpay\nbackpayment\nbackpedal (v)\nbackrest\nbackroom (adj)\nbackroad (adj)\nbackscatter\nbackseat\nbackslide\nbackspace\nbackspin\nbackstage\nbackstop\nbackstory\nbackstroke\nbackswept\nbackswing\nbacktalk\n\nSpelling and\nCompounding\n\n163\n\nUNCLASSIFIED",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "attrited, -ting",
+        "new": "attritted, -ting",
+        "reason": "Image shows 'attritted' with double t."
+      }
+    ],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 7756,
+      "completion_tokens": 162,
+      "total_tokens": 7918,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 224.06837463378906
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

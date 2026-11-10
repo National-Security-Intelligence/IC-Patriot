@@ -1,0 +1,56 @@
+{
+  "pdf_page": 14,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "1. Centered chapter heading: \"CHAPTER 1: Practical Advice for Writers and Editors\"\n2. Centered page number at the bottom: \"1\"",
+  "text": "CHAPTER 1: Practical Advice for Writers and Editors\n\n1",
+  "word_count": 9,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 12,
+      "token_recall": 0.5833333333333334,
+      "token_precision": 0.7777777777777778,
+      "missing_tokens": {
+        "ljnc": 1,
+        "asslr": 1,
+        "i": 1,
+        "unc": 1,
+        "as51r": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 7,
+      "token_recall": 1.0,
+      "token_precision": 0.7777777777777778,
+      "missing_tokens": {}
+    }
+  },
+  "embedded_ocr": "lJNC ASSlr    )\n\n\n\n\n\nCHAPTER  I : Practical Advice for Writers and Editors\n\n\n\n\n\n                                                        UNC  , AS51r    )",
+  "tesseract_ocr": "CHAPTER |: Practical Advice for Writers and Editors",
+  "layout_usage": {
+    "prompt_tokens": 1103,
+    "completion_tokens": 33,
+    "total_tokens": 1136,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "neurons": 33.681819915771484
+  },
+  "transcription_usage": {
+    "prompt_tokens": 1279,
+    "completion_tokens": 13,
+    "total_tokens": 1292,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 31.168365478515625
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 7.03,
+  "ocr_consensus_missing_tokens": {}
+}

@@ -1,0 +1,97 @@
+{
+  "pdf_page": 45,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Two-column abbreviation-definition list. Header at top left, page number at bottom center, footer at bottom left. Left column runs from ERP to EXCOM; right column runs from F to FFT.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 2\n\nERP\teffective radiated power\nERPAC\tPopular Antiterrorist Revolutionary Army of Colombia\nERS\tearly release of submunitions\nERW\tenhanced radiation weapon\nES\telectronic warfare support [formerly ESM—electronic support measures]\nESA\tEuropean Space Agency\nESDP\tEuropean security and defense policy\nESM\telectronic support measures [now ES—electronic warfare support]\nest*\testimate; estimated\nETA\testimated time of arrival; Basque Fatherland and Liberty\nETF\tenhanced tactical fighter\nETIM\tEast Turkestan Islamic Movement [also called ETIP]\nETIP\tEast Turkestan Islamic Party [also called ETIM]\nETL\televate to launch\nEU*\tEuropean Union\nEUFOR\tEuropean Union Force\nEULEX\tEuropean Union Rule of Law Mission\nEUTELSAT\tEuropean Telecommunications Satellite Organization\nEUV\textreme ultraviolet\nEW\telectronic warfare; early warning\nEW/GCI\tearly warning/ground-controlled intercept\nEXCOM\texecutive committee; Intelligence Community Executive Committee\n\nF\nF*\tFahrenheit\nFA\tfield artillery\nFAC\tforward air controller\nFAE\tfuel-air explosive\nFAI\tfuel-air incendiary\nFAPSI\tFederal Agency for Government Communications and Information [Russia]\nFARC\tRevolutionary Armed Forces of Colombia\nFARDC\tArmed Forces of the Democratic Republic of the Congo\nFATA\tFederally Administered Tribal Areas [Pakistan]\nFBI*\tFederal Bureau of Investigation\nFBIS\tForeign Broadcast Information Service [see OSC]\nFC\tfire control\nFCC\tfunctional combatant command\nFCIP\tForeign Counterintelligence Program\nFDA\tFood and Drug Administration\nFDO\tforeign disclosure officer\nFEBA\tforward edge of the battle area\nFEMA\tFederal Emergency Management Agency\nFEP\tfuel enrichment plant\nFF\tfrigate\nFFAR\tfolding-fin aerial rocket\nFFG\tguided-missile frigate\nFFL\tcorvette\nFFT\tfrigate (reserve training)\n\nUNCLASSIFIED\t32",
+  "word_count": 244,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 253,
+      "token_recall": 0.932806324110672,
+      "token_precision": 0.9672131147540983,
+      "missing_tokens": {
+        "eu": 2,
+        "ul": 1,
+        "ci": 1,
+        "ass": 1,
+        "ii": 1,
+        "er": 1,
+        "pac": 1,
+        "for": 1,
+        "govemment": 1,
+        "lex": 1,
+        "foo": 1,
+        "waming": 1,
+        "l": 1,
+        "nci": 1,
+        "asslfll": 1,
+        "i": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 242,
+      "token_recall": 0.9669421487603306,
+      "token_precision": 0.9590163934426229,
+      "missing_tokens": {
+        "unciasst": 1,
+        "il": 1,
+        "eur": 1,
+        "unci": 1,
+        "assifieid": 1,
+        "fe": 1,
+        "faps": 1,
+        "faroc": 1
+      }
+    }
+  },
+  "embedded_ocr": "Ul\\CI ASS!   II   )\n\n      CHAPTER 2\n\n              ERP                effective radiated power     F\n              ER PAC           Popular Antiterrorist\n                                                                          F•                Fahrenheit                                   Revolutionary Army\n                                  of Colombia                  FA                   field artillery\n              ERS               early release of submunitions      FAC             forward air controller\n           ERW           enhanced radiation weapon        FAE                 fuel-air explosive\n               ES                electronic warfare support          FAI                  fuel-air incendiary\n                                         [formerly ESM-electronic                                                                 FAPSI            Federal Agency\n                                      support measures]                                                                                              for Govemment\n              ESA            European Space Agency                          Communications and\n                                                                                       Information [Russia]             ESDP           European security and\n                                  defense policy                FARC            Revolutionary Armed\n                                                                                     Forces of Colombia             ESM               electronic support measures\n                                 [now ES-electronic            FARDC        Armed Forces of the\n                                       warfare support]                                    Democratic Republic\n                   est•               estimate; estimated                                 of the Congo\n                                                      FATA             Federally Administered             ETA              estimated time of arrival;\n                                                                                                    Tribal Areas [Pakistan)                                Basque Fatherland and Liberty\n                                                                         FBI•              Federal Bureau of              ETF             enhanced tactical fighter\n                                                                                                 Investigation\n              ETIM             East Turkestan Islamic\n                                                                      FBIS              Foreign Broadcast                            Movement [also called ETIP]\n                                                                                          Information Service [see OSC]\n               ETIP              East Turkestan Islamic Party\n                                                     FC                   fire control                                               [also called ETIM]\n                                                 FCC               functional combatant              ETL              elevate to launch\n                                                                   command\n              EU•            European Union\n                                                            FCIP             Foreign Counterintelligence\n             EU FOR         European Union Force                                                                            Program\n             EU LEX          European Union Rule                                                 FDA            Food and Drug Administration\n                                   of Law Mission\n                                             FOO              foreign disclosure officer\n             EUTELSAT      European\n                                                      FEBA           forward edge of the                                 Telecommunications Satellite\n                                                                                                   battle area                                   Organization\n                                                  FEMA            Federal Emergency            EUV            extreme ultraviolet\n                                                                        Management Agency\n         EW               electronic warfare;\n                                                            FEP                 fuel enrichment plant                                      early warning\n                                                                    FF                  frigate            EW/GCI          early waming/ ground-\n                                     controlled intercept             FFAR               folding-fin aerial rocket\n           EXCOM         executive committee;            FFG              guided-missile frigate\n                                        Intelligence Community                                                               FFL              corvette\n                                   Executive Committee\n                                                           FFT                 frigate (reserve training)\n\n\n\n\n\nl NCI ASSlfll I)                                          32",
+  "tesseract_ocr": "UNCIASSt# Il >\n\nCHAPTER 2\n\nERP\nERPAC\n\nERS\nERW\nES\n\nESA\n\nESDP\n\nESM\n\nest*\nETA\n\nETIM\n\nETIP\n\nETL\nEur\nEUFOR\nEULEX\n\nEUTELSAT\n\nEUV\nEw\n\nEW/GCI\n\nEXCOM\n\nUNCI ASSIFIEID\n\neffective radiated power\n\nPopular Antiterrorist\nRevolutionary Army\nof Colombia\n\nearly release of submunitions\nenhanced radiation weapon\n\nelectronic warfare support\n[formerly ESM—electronic\nsupport measures]\n\nEuropean Space Agency\nEuropean security and\ndefense policy\n\nelectronic support measures\n[now ES—electronic\nwarfare support]\n\nestimate; estimated\n\nestimated time of arrival;\nBasque Fatherland and Liberty\n\nenhanced tactical fighter\n\nEast Turkestan Islamic\nMovement [also called ETIP]\n\nEast Turkestan Islamic Party\n[also called ETIM]\n\nelevate to launch\nEuropean Union\nEuropean Union Force\n\nEuropean Union Rule\nof Law Mission\n\nEuropean\nTelecommunications Satellite\nOrganization\n\nextreme ultraviolet\n\nelectronic warfare;\nearly warning\n\nearly warning/ground-\ncontrolled intercept\nexecutive committee;\n\nIntelligence Community\nExecutive Committee\n\n32\n\nFe\nFA\nFAC\nFAE\nFAI\nFAPS|\n\nFARC\n\nFAROC\n\nFATA\n\nFBI\"\n\nFBIS\n\nFC\nFcc\n\nFCIP\n\nFDO\nFEBA\n\nFEMA\n\nFEP\n\nFFAR\nFFG\nFFL\nFFT\n\nFahrenheit\n\nfield artillery\n\nforward air controller\nfuel-air explosive\nfuel-air incendiary\n\nFederal Agency\n\nfor Government\nCommunications and\nInformation [Russia]\n\nRevolutionary Armed\nForces of Colombia\n\nArmed Forces of the\nDemocratic Republic\nof the Congo\n\nFederally Administered\nTribal Areas [Pakistan]\n\nFederal Bureau of\nInvestigation\n\nForeign Broadcast\nInformation Service [see OSC]\n\nfire control\n\nfunctional combatant\ncommand\n\nForeign Counterintelligence\nProgram\n\nFood and Drug Administration\nforeign disclosure officer\n\nforward edge of the\nbattle area\n\nFederal Emergency\nManagement Agency\n\nfuel enrichment plant\nfrigate\n\nfolding-fin aerial rocket\nguided-missile frigate\ncorvette\n\nfrigate (reserve training)",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1631,
+    "total_tokens": 4958,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 263.5320129394531
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 24.17,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    43,
+    44,
+    45
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "groundcontrolled": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 6644,
+      "completion_tokens": 179,
+      "total_tokens": 6823,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 195.59564208984375
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

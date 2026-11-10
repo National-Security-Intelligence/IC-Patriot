@@ -1,0 +1,116 @@
+{
+  "pdf_page": 7,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "1. Top-left header: \"UNCLASSIFIED\"\n2. Page title: \"CONTENTS\"\n3. Chapter 1 heading: \"CHAPTER 1: Practical Advice for Writers and Editors\"\n4. Chapter 1 entry list, top to bottom:\n   - \"Be Aware of Grammar Rules Versus Superstitions\"\n   - \"Consider Style and Context\"\n   - \"Use Short Sentences and Paragraphs\"\n   - Indented sub-entry: \"Short Sentences\"\n   - \"Get to the Point in Topic Sentences\"\n   - \"Focus Headings\"\n   - \"Limit the Passive Voice\"\n   - \"Recognizing Passive Voice\"\n   - \"Activating the Passive\"\n   - \"Using Passive Voice Effectively\"\n   - \"Rethink Expletive Constructions\"\n   - Indented sub-entry: \"Don't Confuse Passive Voice and Past Tense\"\n   - \"Avoid Nouns That Stifle Verbs\"\n   - \"Use Qualifiers Judiciously\"\n   - \"Avoid Cliched Concepts and Jargon\"\n   - \"Keep Parallel Ideas in Parallel Form\"\n   - \"Put Modifiers in Their Place\"\n   - \"Restrictive Modifiers\"\n   - \"Danglers\"\n   - \"Avoid Illogical Shifts Within a Sentence\"\n   - \"Tense\"\n   - \"Mood\"\n   - Indented sub-entry: \"Work Toward a Common Goal: Readability\"\n   - \"Subject or Voice\"\n   - \"Person\"\n   - \"Number\"\n   - \"Tone or Style\"\n5. Chapter 2 heading: \"CHAPTER 2: Abbreviations\"\n6. Chapter 2 entry list, top to bottom:\n   - \"To Use or Not To Use\"\n   - Indented sub-entry: \"When To Introduce an Abbreviation\"\n   - \"Establishing Abbreviations\"\n   - \"Forming and Using Abbreviations\"\n   - \"Capitalization\"\n   - \"Italics With Abbreviations\"\n   - \"Periods in Abbreviations\"\n   - \"Plural and Singular Abbreviations\"\n   - Indented sub-entry: \"Forming Plurals of Abbreviations\"\n   - \"Possessives and Abbreviations\"\n7. Bottom-left footer: \"UNCLASSIFIED\"\n8. Bottom-center page number: \"iv\"",
+  "text": "UNCLASSIFIED\nCONTENTS\nCHAPTER 1: Practical Advice for Writers and Editors\nBe Aware of Grammar Rules Versus Superstitions 3\nConsider Style and Context 3\nUse Short Sentences and Paragraphs 3\nShort Sentences 3\nGet to the Point in Topic Sentences 4\nFocus Headings 4\nLimit the Passive Voice 4\nRecognizing Passive Voice 4\nActivating the Passive 5\nUsing Passive Voice Effectively 5\nRethink Expletive Constructions 5\nDon't Confuse Passive Voice and Past Tense 5\nAvoid Nouns That Stifle Verbs 6\nUse Qualifiers Judiciously 6\nAvoid Cliched Concepts and Jargon 6\nKeep Parallel Ideas in Parallel Form 6\nPut Modifiers in Their Place 7\nRestrictive Modifiers 7\nDanglers 7\nAvoid Illogical Shifts Within a Sentence 7\nTense 7\nMood 7\nWork Toward a Common Goal: Readability 8\nSubject or Voice 8\nPerson 8\nNumber 8\nTone or Style 8\nCHAPTER 2: Abbreviations\nTo Use or Not To Use 11\nWhen To Introduce an Abbreviation 11\nEstablishing Abbreviations 12\nForming and Using Abbreviations 12\nCapitalization 12\nItalics With Abbreviations 13\nPeriods in Abbreviations 13\nPlural and Singular Abbreviations 13\nForming Plurals of Abbreviations 13\nPossessives and Abbreviations 14\nUNCLASSIFIED\niv",
+  "word_count": 188,
+  "review_required": true,
+  "review_flags": [
+    "tesseract_disagreement"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 195,
+      "token_recall": 0.8974358974358975,
+      "token_precision": 0.9308510638297872,
+      "missing_tokens": {
+        "i": 3,
+        "_": 2,
+        "uncl": 1,
+        "assi": 1,
+        "ii": 1,
+        "s": 1,
+        "1": 1,
+        "readab1lity": 1,
+        "b": 1,
+        "us": 1,
+        "e": 1,
+        "w": 1,
+        "ith": 1,
+        "f": 1,
+        "unci": 1,
+        "assif": 1,
+        "if": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 241,
+      "token_recall": 0.4730290456431535,
+      "token_precision": 0.6063829787234043,
+      "missing_tokens": {
+        "if": 2,
+        "9": 2,
+        "cases": 2,
+        "ce": 2,
+        "ee": 2,
+        "unclass": 1,
+        "unci": 1,
+        "assifif": 1,
+        "for": 1,
+        "snus": 1,
+        "sbinon": 1,
+        "ne": 1,
+        "ssuveseszserssttre": 1,
+        "ti": 1,
+        "arrarn": 1,
+        "steerer": 1,
+        "ie": 1,
+        "seoinpet": 1,
+        "cheer": 1,
+        "selec": 1,
+        "ami": 1,
+        "rrr": 1,
+        "ek": 1,
+        "ccczen": 1,
+        "acewa": 1,
+        "esac": 1,
+        "tsnaearesccastatai": 1,
+        "amas": 1,
+        "bacs": 1,
+        "saban": 1,
+        "eats": 1,
+        "cssegs": 1,
+        "a3": 1,
+        "scccsscsssssssssosssssnsseserscarseteccesnecsnerscussencenanreemnectineeeanecsusane": 1,
+        "d": 1,
+        "sve": 1,
+        "ess": 1,
+        "tvtesta": 1,
+        "ces": 1,
+        "csanszazsasooonnnp": 1,
+        "pt": 1,
+        "tassanenvsvacnesrotssuracasyovnnsanolgqaestest": 1,
+        "sabri": 1,
+        "jaoensosttreor": 1,
+        "ou": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCL ASSI   II  )\n\n      CONTENTS\n\n        CHAPTER I : Practical Advice for Writers and Editors\n              Be Aware of Grammar Rules Versus Superstitions ........................................................................... 3\n               Consider Style and Context ................................................................................................................. 3\n             Use Short Sentences and Paragraphs  ···································-···········-····················--··············-······)\n                    Short Sentences ........................................................................................................................................................... .3\n              Get to the Point in Topic Sentences ···- ··········-··························-······················································•\n                Focus Headings  ...................................................................................... -  ..............................................4\n                 Limit the Passive Voice  .................................................................................................................-......4\n                 Recognizing Passive Voice  ........................................................................................................... 4\n                  Activating the Passive .................................................................................................................. 5\n                Using Passive Voice Effectively .................................................................................................... 5\n                Rethink Expletive Constructions  ........................................................................................................ 5\n                     Don't Confuse Passive Voice and Past Tense ...................................................................................................S\n               Avoid Nouns That Stifle Verbs  ............................................................................................................ 6\n              Use Qualifiers Judiciously ...................................................................................................................... 6\n               Avoid Cliched Concepts and Jargon ····-··············································-·····-························ ..·····-···-·6\n              Keep Parallel Ideas in Parallel Form .................................................................................................... ,\n                Put Modifiers In Their Place .................................................................................................................7\n                   Restrictive Modifiers  ................................................................................................................... 1\n                Danglers  ...................................................................................................................................... 7\n               Avoid Illogical Shifts Within a Sentence  ............................................................................................ 7\n               Tense  ........................................................................................................................................... 1\n            Mood  ........................................................................................................................................... 7\n               Work Toward a Common Goal: Readab1lity .....................................................................................................8\n                 Subject or Voice  .......................................................................................................................... 8\n                Person ........................................................................................................................................... 8\n             Number ........................................................................................................................................ B\n              Tone or Style  ............................................................................................................................... 8\n         CHAPTER 2: Abbreviations\n             To Use or Not To Us.e ......................................_ .•....... _ ....................-  ............................................ 11\n               When To Introduce an Abbreviation ............................................................................................................... 11\n                  Establishing Abbreviations  .................................................................................................................. 12\n               Forming and Using Abbreviations  ..................................................................................................... 12\n                   Capitalization ............................................................................................................................. 12\n                       Italics W ith Abbreviations .......................................................................................................... 13\n                  Periods in Abbreviations ............................................................................................................ 13\n                   Plural and Singular Abbreviations ............................................................................................... 13\n                    Forming Plurals of Abbreviations ....................................................................................................................... I 3\n                  Possessives and Abbreviations ................................................................................................... I 'f\n\n\n\n UNCI ASSIF IF  )                                                             iv",
+  "tesseract_ocr": "UNCLASS! IF 9\n\nCONTENTS\n\nUNCI ASSIFIF 9\n\nCHAPTER |: Practical Advice for Writers and Editors\n\nBe Aware of Grammar Rules Versus Superstitions............. snus sbinon ne ssuveseSZSeRSSTTRE TI aRRARN STEERER\niE-seoinpeT cheer? “Selec: ami RRR ek cases ccczen cases acewa esac tSnaeareScCaStaTai amas bacs Ce Saban eats cSSEGS a3\nUse Short Sentences and Paragraphs ........scccsscsssssssssosssssnsseserscarseteccesnecsnerscussencenanreemnectineeeanecsusane D\n\nSVE ESS TVTESTA CES a csanszazsasooonnnp pT Tassanenvsvacnesrotssuracasyovnnsanolgqaestest Sabri jaoeNSOSTTREOR\n\nGet to the Point in Topic Sentences...\n\nee)\n\nOU cca cece\n\nLimit the Passive Voice .....ccsseccnessees\n\nPREGORN Ising FaSSIMEI VOICED... si .icsan000-nscssassensernesetaTissyosansstsO5¥ inasncocdsevevigiasuensneouessaseitETWesideetaasast ened\n\nAgtivatinnntthie apsi wen ercetemsss warseseecsonesecnsseeesrersensseenstoeasteemereneearsea emeaate nao eae coer 5\nUsing Passive VeicelEHectvely: «.s1ca0:sxesesznsoatnexsssextsrsonsnsssacssvatzoeseeanttaons (osc cavewaesssvsvencvoveusavessuagges™ 5\n\nDon't Confuse Passive Voice and Past Temsesssssssessssssecsccesesssstsescsaperensneee ———— — 3s\nAvoid Nouns That Stifle Verbs ......cc-ssssessesorecssecessenscoterevesecetepeenesssasseseocetseensessveseen |\nUse Qualifiers Judiciously ..........ccsssceccaresnsencssnuesaceneetees Pc Ce er rr\n\nAvoid Cliched Concepts amd Jargor ..nccsccccsescscsssevsssansesssnssncerereussasessanssoneeacaesseceeesesqnsersureenevenuecasnereane\nKeep Parallel Ideas in Parallel FOr ....0.-csscccsssssressseceneeteeseccoreersenaseceeceeceesensnueteeceetesentsennecceneeeceeensaneee\nPut Modifiers in Their Place 2... c.cescssssscnsscesneceneescenscenteessescenaseensseneeceneneenecensmannetecereeneertneenseeetseeree\n\nRestrictive Modifiers\n\nWork Toward a Common Goal: Readability,\nSUBJECT OT NGICE) Sic.cscaseesvisssosnsesessiseanestesncesersseenes eet sewer eia ons Tovev Tiaras TORSTCTT Ca czaoTecaTeaTITiESTa sea TTTaNeEEA 8\n\nPerson........ aspuia ateasasieel e\n\nCHAPTER 2: Abbreviations\nTo Use or Not To Use... cccscssccersee\n\nWhen To Introduce an Abbreviation .ssseuseesssssscssssssssossssnscessteseessensuesenniss sssaaveapraavonase iz aguamearars if]\nsaps Wace lnage: AMMAR: nse ssc carssrouvcssonoosnesivscovsemuusdestseviesectestaeszznesbnendtanin siasnnssacmescamvonmaraoescss 12\nForming and Using Abbreviations ..........cssscsserseeree\n\nCapitalization\nItalics With Abbreviations....\nPeriods in Abbreviations\nPlural and Singular Abbreviations.\n\nForming Plurals of Abbreviations\nPossessives and Abbreviations.............:1s:sseerssores eepaTeaTETCTeS ee 14\n\niv",
+  "layout_usage": {
+    "prompt_tokens": 1103,
+    "completion_tokens": 464,
+    "total_tokens": 1567,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "neurons": 80.70000457763672
+  },
+  "transcription_usage": {
+    "prompt_tokens": 1710,
+    "completion_tokens": 333,
+    "total_tokens": 2043,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 76.1214599609375
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 8.11,
+  "ocr_consensus_missing_tokens": {}
+}

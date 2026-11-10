@@ -1,0 +1,72 @@
+{
+  "pdf_page": 215,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with chapter heading, header, and footer.",
+  "text": "UNCLASSIFI D\n\nCHAPTER 7\n\nsarco (cf)\n  all one word\nsatellite-borne (um)\nsavable\nsavanna\nsave-all (adj, n)\nsavior\nsawdust\nsawmill\nsawtooth\nsaw-toothed (um)\nsay-nothing (adj, n)\nsay-so (n)\nS-bend\nS-brake\nscaleback (adj, n)\nscaledown (adj, n)\nscaleup (n)\nscale up (v)\nscalloped, -ing\nscandalmongering\nscapegoat\nscarecrow\nscaremonger\nscar-faced (um)\nscenesetter\nschizo (cf)\n  all one word\nschool-age (um)\nschoolbag\nschool board\nschoolbook\nschoolboy\nschoolbus\nschoolchildren\nschoolday\nschoolgirl\nschoolroom\nschoolteacher\n  but high school teacher\nschool-trained (um)\nschoolwork\nschoolyard\nschool year\nscientifico (cf)\n  all one word\nscoreboard\nscorecard\nscorekeeping\nscoresheet\nscout car\n\nscrapbook\nscrap heap\nscrap iron\nscrap paper\nscratch pad\nscratch test\nscreen name\nscreenplay\nscreensaver\nscreenshot\nscreenwriter\nscrewcap\nscrew-driven (um)\nscrewdriver\nscrewhead\nscrewjack\nscrew propeller\nscrew-threaded (um)\nscrew-turned (um)\nscrew wheel\nscroll bar\nscrollwheel\nscrubland\nscuttlebutt\nsea base\nsea-based (um)\nseabeach\nseabed\nseaboard\nseaborne\nseacoast\nseacraft\nseadrome\nseafaring\nseafloor\nseafood\nseafront\nseagoing\nseakeeping\nsea lane\nsea level\nsealift\nsea lines of\n  communication\nsea lion\nseam-welded (um)\nseance\nseaplane\nseaport\nseapower\nseaquake\n\nsearch and rescue\nsearchlight\nsearchplane\nseascape\nseashell\nseashore\nseasick\nseaside\nseatbelt\nsea test\nsea time (clock)\nseawall\nseaward\nseawater\nseaway\nsea wing\nseaworthiness\nseaworthy\nsecond-best\nsecond-class (um)\nsecond-degree (um)\nsecond-generation (um)\nsecond-guess (v)\nsecond-half (adj)\nsecondhand (adj, adv)\nsecond in command\nsecond-largest (adj)\nsecondline (adj)\nsecondmost\nsecond-most-powerful\nsecond-quarter (adj)\nsecond-ranking (um)\nsecond-rate (um)\nsecond-rater\nsecretary general\nsecretary-generalship\nsecretaryship\nsecretary-treasurer\nsecret service\nsecret society\nseedbed\nseesaw\nseismo (cf)\n  all one word\nself (cf)\n  self-centered\n    as reflexive pref,\n    use hyphen\n  self-defense\nselfhood\nselfless\n\nUNCLASSIFI D\n202",
+  "word_count": 275,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 281,
+      "token_recall": 0.9252669039145908,
+      "token_precision": 0.9454545454545454,
+      "missing_tokens": {
+        "a": 3,
+        "lone": 3,
+        "uncl": 1,
+        "ass": 1,
+        "f": 1,
+        "lf": 1,
+        "screen": 1,
+        "saver": 1,
+        "scrub": 1,
+        "land": 1,
+        "school": 1,
+        "bus": 1,
+        "scientiflco": 1,
+        "os": 1,
+        "pre": 1,
+        "unci": 1,
+        "assifif": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 275,
+      "token_recall": 0.9854545454545455,
+      "token_precision": 0.9854545454545455,
+      "missing_tokens": {
+        "unclassifie": 1,
+        "3": 1,
+        "uncl": 1,
+        "assififd": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASS!F lf  )\n\n      CHAPTER 7\n\n\n                 sarco (cf}                      scrapbook                       search and rescue\n                     a/lone word                     scrap heap                         searchlight\n                   satellite-borne (um)               scrap iron                       searchplane\n                 savable                          scrap paper                     seascape\n                savanna                           scratch pad                         seashell\n                    save-all (adj, n)                     scratch test                     seashore\n                  savior                           screen name                       seasick\n                sawdust                          screenplay                       seaside\n                 sawmill                          screen saver                       seatbelt\n               sawtooth                        screenshot                      sea test\n                saw-toothed (um)                screenwriter                    sea time (clock)\n                  say-nothing (adj, n)              screwcap                         seawall\n                  say-so (n)                        screw-driven (um)              seaward\n               S-bend                          screwdriver                    seawater\n                S-brake                       screwhead                    seaway\n                 scaleback (adj, n)                 screwjack                       sea wing\n                scaledown (adj, n)               screw propeller                  seaworthiness\n                 scaleup (n)                      screw-threaded (um)            seaworthy\n                  scale up (v)                      screw-turned (um)               second-best\n                  scalloped, -ing                  screw wheel                      second-class (um)\n                scandalmongering                    scroll bar                       second-degree (um)\n                scapegoat                         scrollwheel                      second-generation (um)\n                scarecrow                       scrub land                       second-guess (v)\n               scaremonger                      scuttlebutt                       second-half (adj)\n                  scar-faced (um)                  sea base                      secondhand (adj, adv)\n                 scenesetter                      sea-based (um)                 second in command\n                  schizo (cf)                      seabeach                         second-largest (adj)\n                            all one word                   seabed                          secondline (adj)\n                 school-age (um)                 seaboard                     secondmost\n                schoolbag                      seaborne                       second-most-powerful\n                 school board                     seacoast                        second-quarter (adj)\n               schoolbook                        seacraft                         second-ranking (um)\n                schoolboy                    seadrome                       second-rate (um)\n                 school bus                          seafaring                        second-rater\n                  schoolchildren                    seafloor                          secretary general\n                schoolday                       seafood                          secretary-generalship\n                   schoolgirl                         seafront                          secretaryship\n               schoolroom                      seagoing                          secretary-treasurer\n                 schoolteacher                   seakeeping                       secret service\n                    but high school teacher         sea lane                          secret society\n                  school-trained (um)              sea level                      seedbed\n               schoolwork                            sealift                        seesaw\n                 schoolyard                       sea lines of                     seismo (cf)\n                school year                      communication                    a/lone word\n                    scientiflco (cf}                    sea lion                               self (cf)\n                     a/lone word                   seam-welded (um)                   self-centered\n                scoreboard                     seance                                 OS reflexive pre(.\n                 scorecard                        seaplane                             use hyphen\n                scorekeeping                    seaport                              self-defense\n                 scoresheet                    seapower                         selfhood\n                scout car                       seaquake                                selfless\n\n\n\n\nUNCI ASSIFIF D                                       202",
+  "tesseract_ocr": "UNCLASSIFIE 3\n\nCHAPTER 7\n\nUNCL ASSIFIFD\n\nsarco (cf)\nall one word\n\nsatellite-borne (um)\nsavable\nsavanna\nsave-all (adj, n)\nsavior\nsawdust\nsawmill\nsawtooth\nsaw-toothed (um)\nsay-nothing (adj, n)\nsay-so (n)\nS-bend\nS-brake\nscaleback (adj, n)\nscaledown (adj, n)\nscaleup (n)\nscale up (v)\nscalloped, -ing\nscandalmongering\nscapegoat\nscarecrow\nscaremonger\nscar-faced (um)\nscenesetter\nschizo (cf)\n\nall one word\nschool-age (um)\nschoolbag\nschool board\nschoolbook\nschoolboy\nschoolbus\nschoolchildren\nschoolday\nschoolgirl\nschoolroom\nschoolteacher\n\nbut high school teacher\nschool-trained (um)\nschoolwork\nschoolyard\nschool year\nscientifico (cf)\n\nall one word\nscoreboard\nscorecard\nscorekeeping\nscoresheet\nscout Car\n\nscrapbook\nscrap heap\nscrap iron\nScrap paper\nscratch pad\nscratch test\nscreen name\nscreenplay\nscreensaver\nscreenshot\nscreenwriter\nscrewcap\n\nscrew-driven (um)\n\nscrewdriver\nscrewhead\nscrewjack\n\nscrew propeller\n\nscrew-threaded (um)\nscrew-turned (um)\n\nscrew wheel\nscroll bar\nscrollwheel\nscrubland\nscuttlebutt\nsea base\n\nsea-based (um)\n\nseabeach\nseabed\nseaboard\nseaborne\nseacoast\nseacraft\nseadrome\nseafaring\nseafloor\nseafood\nseafront\nseagoing\nseakeeping\nsea lane\nsea level\nsealift\n\nsea lines of\n\ncommunication\n\nsea lion\n\nseam-welded (um)\n\nseance\nseaplane\nseaport\nseapower\nseaquake\n\nsearch and rescue\nsearchlight\nsearchplane\nseascape\nseashell\nseashore\nseasick\nseaside\nseatbelt\nsea test\nsea time (clock)\nseawall\nseaward\nseawater\nseaway\nsea wing\nseaworthiness\nseaworthy\nsecond-best\nsecond-class (um)\nsecond-degree (um)\nsecond-generation (um)\nsecond-guess (v)\nsecond-half (adj)\nsecondhand (adj, adv)\nsecond in command\nsecond-largest (adj)\nsecondline (adj)\nsecondmost\nsecond-most-powerful\nsecond-quarter (adj)\nsecond-ranking (um)\nsecond-rate (um)\nsecond-rater\nsecretary general\nsecretary-generalship\nsecretaryship\nsecretary-treasurer\nsecret service\nsecret society\nseedbed\nseesaw\nseismo (cf)\nall one word\nself (cf)\nself-centered\nas reflexive pref,\nuse hyphen\nself-defense\nselfhood\nselfless\n\n202",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2410,
+    "total_tokens": 5737,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 346.80328369140625
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 42.34,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    214,
+    215,
+    216
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

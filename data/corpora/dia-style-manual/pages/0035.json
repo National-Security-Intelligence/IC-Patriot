@@ -1,0 +1,99 @@
+{
+  "pdf_page": 35,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single main text column with header and footer.",
+  "text": "UNC ASSIFI O\n\nCHAPTER 2\n\nAbbreviation List\nThe list that follows contains abbreviations for use in DIA intelligence products. This list is included for standardization of preferred usage, to show uppercase and lowercase forms, and to permit marking abbreviations that may be used without being introduced in the text of a product. This list does not preclude use of the Department of Defense Dictionary of Military and Associated Terms and Intellipedia’s “Acronyms” page, which present many abbreviations not covered here.\n\nThe following abbreviation list sometimes shows multiple uses for the same abbreviation, and all of them can be considered “preferred” abbreviations. Common sense, however, indicates that you cannot use the same abbreviation for multiple purposes in the same paper. For example, even though BW can stand for either “biological warfare” or “biological weapon,” it must not stand for both things in the same piece of writing.\n\nThe abbreviation list employs two symbols:\n\n• A superscript dagger symbol (†) marks an abbreviation that should be used instead of the words the abbreviation stands for. Very few abbreviations show this marking.\n• An asterisk (*) after an abbreviation indicates that you can use the abbreviation without introducing it if you can be certain that intended users of a product will understand the abbreviation. When you have any doubt about whether your consumers will understand an abbreviation, spell out the term on first use in your publication, even if the abbreviation is marked with an asterisk in the following list.\n\nCaution: Because a production element has been reading numerous bits of information that use an abbreviation and analysts from that element are writing a number of papers using an abbreviation, analysts frequently believe that surely everyone else must be familiar with the abbreviations they commonly see and use. However, for perspective, consider the following: The Free Dictionary, on the Internet at <http://www.thefreedictionary.com>, has an “Acronym Finder” that lists expansions for letter sets, and it includes military expansions among the many possible “translations” for an abbreviation. As of 1 December 2015, this website produced 43 expansions for “PTG,” one of which equated to the expansion in our listing; 191 expansions for “SSP,” none of them matching the one in our listing; and 105 for “ADA,” one of which was the one in our listing. For this reason, we need to be careful when deciding whether to establish an abbreviation. Do not consider an asterisk with an abbreviation to be a license to never establish the abbreviation.\n\n• Correspondence going to high-level customers normally will need to have all abbreviations established. For example, the personnel directly supporting the DIA Command Element usually require that all abbreviations be established for papers going to or through members of the Command Element. High-level customers receive large numbers of documents and have little time to review any of them. They are generalists for many subjects, not subject matter experts. Even though they may have been exposed to abbreviations Defense Intelligence analysts commonly see and use, expecting these high-level customers to remember all the abbreviations analysts are capable of using simply is not realistic.\n• As an experienced editor in one of the Agency’s scientific and technical intelligence production centers has noted, basic documents produced in the centers frequently go to inexperienced customers as well as to those who might be familiar with abbreviations. Establishing most abbreviations in basic intelligence products, therefore, is both a courtesy and a wise course of action.\n• You can never go wrong by establishing an abbreviation, whereas not establishing it may cause problems.\n\nUNC ASSIFI O\n22",
+  "word_count": 594,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 602,
+      "token_recall": 0.9568106312292359,
+      "token_precision": 0.9696969696969697,
+      "missing_tokens": {
+        "i": 3,
+        "abbre": 2,
+        "frequendy": 2,
+        "uncl": 1,
+        "assi": 1,
+        "if": 1,
+        "mark": 1,
+        "ing": 1,
+        "associared": 1,
+        "lntellipedia": 1,
+        "t": 1,
+        "viation": 1,
+        "05": 1,
+        "abbrevi": 1,
+        "ation": 1,
+        "viations": 1,
+        "linle": 1,
+        "intelli": 1,
+        "gence": 1,
+        "unci": 1,
+        "assif": 1,
+        "ll": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 598,
+      "token_recall": 0.9698996655518395,
+      "token_precision": 0.9764309764309764,
+      "missing_tokens": {
+        "abbre": 2,
+        "unclass": 1,
+        "tf": 1,
+        "unci": 1,
+        "assifii": 1,
+        "id": 1,
+        "mark": 1,
+        "ing": 1,
+        "8w": 1,
+        "t": 1,
+        "viation": 1,
+        "19": 1,
+        "abbrevi": 1,
+        "ation": 1,
+        "viations": 1,
+        "intelli": 1,
+        "gence": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCL ASSI   If  )\n\n      CHAPTER 2\n\n\n            Abbreviation List\n              The list that follows contains abbreviations for use in DIA intelligence products. This list is included\n                  for standardization of preferred usage, to show uppercase and lowercase forms, and to permit mark-\n                    ing abbreviations that may be used without being introduced in the text of a product. This list does\n                not preclude use of the Department of Defense Dictionary of Military and Associared Terms and lntellipedia's\n                \"Acronyms\" page, which present many abbreviations not covered here.\n\n              The following abbreviation list sometimes shows multiple uses for the same abbreviation, and all\n                 of them can be considered \"preferred\" abbreviations. Common sense, however, indicates that you\n                cannot use the same abbreviation for multiple purposes In the same paper. For example, even though\n          BW can stand for either \"biological warfare\" or \"biological weapon,\" it must not stand for both things\n                      in the same piece of writing.\n\n              The abbreviation list employs two symbols:\n                         • A superscript dagger symbol (t) marks an abbreviation that should be used instead of the words the\n                    abbreviation stands for. Very few abbreviations show this marking.\n                         • An asterisk (•) after an abbreviation indicates that you can use the abbreviation without introducing it if\n                  you can be certain that intended users of a product will understand the abbreviation. When you have\n                  any doubt about whether your consumers will understand an abbreviation, spell out the term on first\n                   use in your publication, even if the abbreviation is marked with an asterisk in the following list.\n                    Caution: Because a production element has been reading numerous bits of information that use an abbre-\n                     viation and analysts from that element are writing a number of papers using an abbreviation, analysts\n                 frequendy believe that surely everyone else must be familiar with the abbreviations they commonly see and\n                    use. However. for perspective. consider the following: The Free Dictionary. on the Internet at <http://\n                 www.thefreedictionary.com>, has an \"Acronym Finder\" that lists expansions for letter sets, and it includes\n                     military expansions among the many possible \"translations\" for an abbreviation. As of  I December 2015,\n                      this website produced 43 expansions for \"PTG,\" one of which equated to the expansion in our listing; 191\n                 expansions for \"SSP.\" none of them matching the one in our listing; and  I 05 for \"ADA.\" one of which was\n                  the one in our listing. For this reason, we need to be careful when deciding whether to establish an abbrevi-\n                     ation. Do not consider an asterisk with an abbreviation to be a license to never establish the abbreviation.\n\n                         • Correspondence going to high-level customers normally will need to have all abbreviations established.\n                   For example, the personnel directly supporting the DIA Command Element usually require that all abbre-\n                       viations be established for papers going to or through members of the Command Element. High-level\n                   customers receive large numbers of documents and have linle time to review any of them. They are\n                       generalists for many subjects, not subject matter experts. Even though they may have been exposed to\n                     abbreviations Defense Intelligence analysts commonly see and use, expecting these high-level customers\n                     to remember all the abbreviations analysts are capable of using simply is not realistic.\n                     • As an experienced editor in one of the Agency's scientific and technical intelligence production centers\n                   has noted, basic documents produced in the centers frequendy go to inexperienced customers as well\n                     as to those who might be familiar with abbreviations. Establishing most abbreviations in basic intelli-\n                  gence products, therefore, is both a courtesy and a wise course of action.\n                         • You can never go wrong by establishing an abbreviation, whereas not establishing it may cause problems.\n\n\n\n\n\nUNCI ASSIF ll I)                                         22",
+  "tesseract_ocr": "UNCLASS! tf\n\nCHAPTER 2\n\nUNCI ASSIFII ID\n\nAbbreviation List\n\nThe list that follows contains abbreviations for use in DIA intelligence products. This list is included\nfor standardization of preferred usage, to show uppercase and lowercase forms, and to permit mark-\ning abbreviations that may be used without being introduced in the text of a product. This list does\nnot preclude use of the Department of Defense Dictionary of Military and Associated Terms and Intellipedia’s\n“Acronyms” page, which present many abbreviations not covered here.\n\nThe following abbreviation list sometimes shows multiple uses for the same abbreviation, and all\n\nof them can be considered “preferred” abbreviations. Common sense, however, indicates that you\ncannot use the same abbreviation for multiple purposes in the same paper. For example, even though\n8W can stand for either “biological warfare” or “biological weapon,” it must not stand for both things\nin the same piece of writing.\n\nThe abbreviation list employs two symbols:\n\n* A superscript dagger symbol (t) marks an abbreviation that should be used instead of the words the\nabbreviation stands for. Very few abbreviations show this marking.\n\nAn asterisk (*) after an abbreviation indicates that you can use the abbreviation without introducing it if\nyou can be certain that intended users of a product will understand the abbreviation. When you have\nany doubt about whether your consumers will understand an abbreviation, spell out the term on first\nuse in your publication, even if the abbreviation is marked with an asterisk in the following list.\n\nCaution: Because a production element has been reading numerous bits of information that use an abbre-\nviation and analysts from that element are writing a number of papers using an abbreviation, analysts\nfrequently believe that surely everyone else must be familiar with the abbreviations they commonly see and\nuse. However, for perspective, consider the following: The Free Dictionary, on the Internet at <http://\nwww.thefreedictionary.com>, has an “Acronym Finder” that lists expansions for letter sets, and it includes\nmilitary expansions among the many possible “translations” for an abbreviation. As of | December 2015,\nthis website produced 43 expansions for \"PTG,” one of which equated to the expansion in our listing; 19!\nexpansions for “SSP.” none of them matching the one in our listing: and 105 for “ADA,” one of which was\nthe one in our listing. For this reason, we need to be careful when deciding whether to establish an abbrevi-\nation. Do not consider an asterisk with an abbreviation to be a license to never establish the abbreviation.\n\n* Correspondence going to high-level customers normally will need to have all abbreviations established.\nFor example, the personnel directly supporting the DIA Command Element usually require that all abbre-\nviations be established for papers going to or through members of the Command Element. High-level\ncustomers receive large numbers of documents and have little time to review any of them. They are\ngeneralists for many subjects, not subject matter experts. Even though they may have been exposed to\nabbreviations Defense Intelligence analysts commonly see and use, expecting these high-level customers\nto remember all the abbreviations analysts are capable of using simply is not realistic.\n\n* As an experienced editor in one of the Agency's scientific and technical intelligence production centers\nhas noted, basic documents produced in the centers frequently go to inexperienced customers as well\nas to those who might be familiar with abbreviations. Establishing most abbreviations in basic intelli-\ngence products, therefore, is both a courtesy and a wise course of action.\n\n* You can never go wrong by establishing an abbreviation, whereas not establishing it may cause problems.\n\n22",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1871,
+    "total_tokens": 5198,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 289.7138366699219
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 28.47,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    34,
+    35,
+    36
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {},
+  "original_vision_text": "UNC ASSIFI O\n\nCHAPTER 2\n\nAbbreviation List\nThe list that follows contains abbreviations for use in DIA intelligence products. This list is included for standardization of preferred usage, to show uppercase and lowercase forms, and to permit marking abbreviations that may be used without being introduced in the text of a product. This list does not preclude use of the Department of Defense Dictionary of Military and Associated Terms and Intellipedia’s “Acronyms” page, which present many abbreviations not covered here.\n\nThe following abbreviation list sometimes shows multiple uses for the same abbreviation, and all of them can be considered “preferred” abbreviations. Common sense, however, indicates that you cannot use the same abbreviation for multiple purposes in the same paper. For example, even though BW can stand for either “biological warfare” or “biological weapon,” it must not stand for both things in the same piece of writing.\n\nThe abbreviation list employs two symbols:\n\n• A superscript dagger symbol (†) marks an abbreviation that should be used instead of the words the abbreviation stands for. Very few abbreviations show this marking.\n• An asterisk (*) after an abbreviation indicates that you can use the abbreviation without introducing it if you can be certain that intended users of a product will understand the abbreviation. When you have any doubt about whether your consumers will understand an abbreviation, spell out the term on first use in your publication, even if the abbreviation is marked with an asterisk in the following list.\n\nCaution: Because a production element has been reading numerous bits of information that use an abbreviation and analysts from that element are writing a number of papers using an abbreviation, analysts frequently believe that surely everyone else must be familiar with the abbreviations they commonly see and use. However, for perspective, consider the following: The Free Dictionary, on the Internet at <http://www.thefreedictionary.com>, has an “Acronym Finder” that lists expansions for letter sets, and it includes military expansions among the many possible “translations” for an abbreviation. As of 1 December 2015, this website produced 43 expansions for “PTG,” one of which equaled to the expansion in our listing; 191 expansions for “SSP,” none of them matching the one in our listing; and 105 for “ADA,” one of which was the one in our listing. For this reason, we need to be careful when deciding whether to establish an abbreviation. Do not consider an asterisk with an abbreviation to be a license to never establish the abbreviation.\n\n• Correspondence going to high-level customers normally will need to have all abbreviations established. For example, the personnel directly supporting the DIA Command Element usually require that all abbreviations be established for papers going to or through members of the Command Element. High-level customers receive large numbers of documents and have little time to review any of them. They are generalists for many subjects, not subject matter experts. Even though they may have been exposed to abbreviations Defense Intelligence analysts commonly see and use, expecting these high-level customers to remember all the abbreviations analysts are capable of using simply is not realistic.\n• As an experienced editor in one of the Agency’s scientific and technical intelligence production centers has noted, basic documents produced in the centers frequently go to inexperienced customers as well as to those who might be familiar with abbreviations. Establishing most abbreviations in basic intelligence products, therefore, is both a courtesy and a wise course of action.\n• You can never go wrong by establishing an abbreviation, whereas not establishing it may cause problems.\n\nUNC ASSIFI O\n22",
+  "visual_corrections": [
+    {
+      "before": "one of which equaled to",
+      "after": "one of which equated to",
+      "basis": "Direct inspection of PDF page 35 at 129.6 DPI"
+    }
+  ],
+  "spot_checked": true
+}

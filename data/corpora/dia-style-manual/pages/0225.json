@@ -1,0 +1,128 @@
+{
+  "pdf_page": 225,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Three-column word list with header and footer; reading order: header, left column, middle column, right column, footer.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 7\n\ntopside (nautical)\ntopsoil\ntopsy-turvy\ntorchlight\ntorchlit\ntormenter\ntorpedo boat\ntorpedo mine\ntorpedo room\ntorpedo tube\ntorquemeter\ntorsion bar (adj, n)\ntossup (adj, n)\ntotaled, -ing\ntouch and go\ntouchback (adj, n)\ntouchdown (adj, n)\ntouchpad\ntouchscreen\ntouchup (adj, n)\ntough-minded (um)\ntough-skinned (um)\ntoward\ntowaway\ntoweled, -ing\ntowhead\nto wit\ntownhall\ntown meeting\ntownship\ntownside\ntownspeople\ntowpath\ntowrope\ntrackball\ntrack-mobile (um)\ntrackside\ntractor-trailer\ntrade board\ntradecraft\ntrade-in (adj, n)\ntrade in (v)\ntrademark\ntrade name\ntradeoff (adj, n)\ntrade off (v)\ntrade school\ntradesman\ntradespeople\ntradesperson\ntradeswoman\n\ntrade union\ntrade unionism\ntrade unionist\ntrade wind\ntrafficking\nT-rail\ntrailblazer\ntrailblazing\ntrailbreaker\ntrail-marked (um)\ntrailside\ntrainborne\ntraincrew\ntraining camp\ntraining ship\ntrainload\ntrainmaster\ntrainwreck\ntrainyard\ntramcar\ntramline\ntrammeled, -ing\ntram rail\ntramway\ntranquilize(r)\ntranquility\ntrans (pref)\n    transalpine\n    transatlantic\n    trans-Canadian (etc)\n    transcontinental\n    transisthmian\n    transpacific\n    transship\n    rest one word\ntrans fat\ntransfer, -red, -ring\ntransferable\ntransferal\ntransferor\ntransited, -ing\ntransit time\ntransmit, -ted, -ting\ntransmittal\ntransponder (electronics)\ntransporter-erector-launcher\ntransshipment\ntrapdoor\ntrapshoot\ntraveled, -ing\ntraveler\n\ntravelog\ntravel-worn (um)\ntrawlnet\ntreasure-filled (um)\ntreasure house\ntreasure-laden (um)\ntreatybound\ntreatybreaking\ntreatymaking\ntreaty-sealed (um)\ntree-clad (um)\ntree line\ntree-lined (um)\ntree-ripe (um)\ntreetop\ntree trunk\ntrellis-covered (um)\ntrenchcoat\ntrenchfoot\ntrenchmouth\ntri (cf)\n    tricolor\n    trifocal\n    tri-iodide\n    tri-ply (um)\n    tripartite\n    tripresidency\n    triservice\n    tristate\n    rest one word\ntribesman\ntribespeople\ntrim-cut (um)\ntrinitro (cf)\n    all one word\ntriphammer\ntriple-edged (um)\ntriplefold\ntriple play\ntripwire\nTrojan horse\ntrolley\ntrolley bus\ntrolley car\ntrolley line\ntroopflift\ntroopship\ntroop train\ntroop training (adj, n)\ntropo (cf)\n    all one word\n\nUNCLASSIFIED\n\n212",
+  "word_count": 272,
+  "review_required": true,
+  "review_flags": [
+    "unapplied_proofread_suggestions",
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 284,
+      "token_recall": 0.9154929577464789,
+      "token_precision": 0.9558823529411765,
+      "missing_tokens": {
+        "uncl": 1,
+        "ass": 1,
+        "if": 1,
+        "d": 1,
+        "torch": 1,
+        "lit": 1,
+        "to": 1,
+        "rm": 1,
+        "enter": 1,
+        "trail": 1,
+        "breaker": 1,
+        "dad": 1,
+        "trench": 1,
+        "mouth": 1,
+        "tow": 1,
+        "away": 1,
+        "tranquillity": 1,
+        "town": 1,
+        "hall": 1,
+        "nord": 1,
+        "troop": 1,
+        "lift": 1,
+        "unci": 1,
+        "assifie": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 276,
+      "token_recall": 0.9601449275362319,
+      "token_precision": 0.9742647058823529,
+      "missing_tokens": {
+        "uncl": 1,
+        "ass": 1,
+        "if": 1,
+        "d": 1,
+        "unc": 1,
+        "assified": 1,
+        "tranquillity": 1,
+        "trawinet": 1,
+        "f": 1,
+        "triplefoid": 1,
+        "trooplift": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASS!  If D\n\n      CHAPTER 7\n\n\n                 topside (nautical)                 trade union                       travelog\n                   topsoil                          trade unionism                   travel-worn (um)\n                 topsy-turvy                      trade unionist                    trawlnet\n                   torchlight                        trade wind                          treasure-filled (um)\n                 torch lit                               trafficking                        treasure house\n                 to rm enter                            T-rail                            treasure-laden (um)\n                torpedo boat                        trailblazer                      treatybound\n               torpedo mine                        trailblazing                       treatybreaking\n               torpedo room                           trail breaker                     treatymaking\n                torpedo tube                     trail-marked (um)                 treaty-sealed (um)\n               torquemeter                         trailside                        tree-dad (um)\n                  torsion bar (adj, n)                trainborne                       tree line\n                 tossup (adj, n)                    traincrew                          tree-lined (um)\n                   totaled, -ing                         training camp                      tree-ripe (um)\n                touch and go                        training ship                     treetop\n                touchback (adj, n)                  trainload                         tree trunk\n               touchdown (adj, n)                trainmaster                        trellis-covered (um)\n                touchpad                        trainwreck                      trenchcoat\n                touchscreen                       trainyard                        trenchfoot\n               touchup (adj, n)                 tramcar                         trench mouth\n                tough-minded (um)               tramline                                   tri (cf)\n                 tough-skinned (um)              trammeled, -ing                      tricolor\n               toward                        tram rail                                 trifocal\n              tow away                     tramway                              tri-iodide\n                 toweled, -ing                        tranquilize(r)                            tri-ply (um)\n               towhead                              tranquillity                             tripartite\n                 to wit                             trans (pref)                         tripresidency\n              town hall                            transalpine                         triservice\n              town meeting                         transatlantic                         tristate\n                township                         trans-Canadian (etc)                  rest one word\n                townside                           transcontinental               tribesman\n               townspeople                       transisthmian                   tribespeople\n               towpath                              transpacific                     trim-cut (um)\n               towrope                            transship                           trinitro (cf)\n                   trackball                                  rest one \"NOrd                                all one word\n                 track-mobile (um)                 trans fat                      triphammer\n                  trackside                             transfer, -red. -ring                triple-edged (um)\n                    tractor-trailer                     transferable                         triplefold\n                 trade board                         transferal                            triple play\n                  tradecraft                         transferor                         tripwire\n                  trade-in (adj, n)                     transited, -ing                    Trojan horse\n                 trade in (v)                          transit time                          trolley\n                trademark                         transmit, -ted, -ting                 trolley bus\n                 trade name                        transmittal                          trolley car\n                  tradeoff (adj, n)                  transponder (electronics)           trolley line\n                 trade off (v)                      transporter-erector-launcher     troop lift\n                 trade school                     transshipment                   troopship\n                tradesman                     trapdoor                      troop train\n                 tradespeople                    trapshoot                      troop training (adj, n)\n                 tradesperson                      traveled, -ing                   tropo (cf)\n               tradeswoman                      traveler                                       all one word\n\n\n\n\nUNCI ASSIFIE [)                                       212",
+  "tesseract_ocr": "UNCL ASS! If D\n\nCHAPTER 7\n\nUNC ASSIFIED\n\ntopside (nautical)\ntopsoil\ntopsy-turvy\ntorchlight\ntorchlit\ntormenter\ntorpedo boat\ntorpedo mine\ntorpedo room\ntorpedo tube\ntorquemeter\ntorsion bar (adj, n)\ntossup (adj, n)\ntotaled, -ing\ntouch and go\ntouchback (adj, n)\ntouchdown (adj, n)\ntouchpad\ntouchscreen\ntouchup (adj, n)\ntough-minded (um)\ntough-skinned (um)\ntoward\n\ntowaway\ntoweled, -ing\ntowhead\n\nto wit\n\ntownhall\n\ntown meeting\ntownship\ntownside\ntownspeople\ntowpath\ntowrope\ntrackball\ntrack-mobile (um)\ntrackside\ntractor-trailer\ntrade board\ntradecraft\ntrade-in (adj, n)\ntrade in (v)\ntrademark\n\ntrade name\ntradeoff (adj, n)\ntrade off (v)\ntrade school\ntradesman\ntradespeople\ntradesperson\ntradeswoman\n\ntrade union\ntrade unionism\ntrade unionist\ntrade wind\ntrafficking\nT-rail\ntrailblazer\ntrailblazing\ntrailbreaker\ntrail-marked (um)\ntrailside\ntrainborne\ntraincrew\ntraining camp\ntraining ship\ntrainload\ntrainmaster\ntrainwreck\ntrainyard\ntramcar\ntramline\ntrammeled, -ing\ntram rail\ntramway\ntranquilize(r)\ntranquillity\ntrans (pref)\ntransalpine\ntransatlantic\ntrans-Canadian (etc)\ntranscontinental\ntransisthmian\ntranspacific\ntransship\nrest one word\ntrans fat\ntransfer, -red, -ring\ntransferable\ntransferal\ntransferor\ntransited, -ing\ntransit time\ntransmit, -ted, -ting\ntransmittal\ntransponder (electronics)\ntransporter-erector-launcher\ntransshipment\ntrapdoor\ntrapshoot\ntraveled, -ing\ntraveler\n\n212\n\ntravelog\ntravel-worn (um)\ntrawinet\ntreasure-filled (um)\ntreasure house\ntreasure-laden (um)\ntreatybound\ntreatybreaking\ntreatymaking\ntreaty-sealed (um)\ntree-clad (um)\ntree line\ntree-lined (um)\ntree-ripe (um)\ntreetop\ntree trunk\ntrellis-covered (um)\ntrenchcoat\ntrenchfoot\ntrenchmouth\ntri (f)\ntricolor\ntrifocal\ntri-iodide\ntri-ply (um)\ntripartite\ntripresidency\ntriservice\ntristate\nrest one word\ntribesman\ntribespeople\ntrim-cut (um)\ntrinitro (cf)\nall one word\ntriphammer\ntriple-edged (um)\ntriplefoid\ntriple play\ntripwire\nTrojan horse\ntrolley\ntrolley bus\ntrolley car\ntrolley line\ntrooplift\ntroopship\ntroop train\ntroop training (adj, n)\ntropo (cf)\nall one word",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2595,
+    "total_tokens": 5922,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 368.6956481933594
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 206.06,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    223,
+    224,
+    225
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "tranquillity": 1
+  },
+  "original_vision_text": "UNCLASSIFIED\n\nCHAPTER 7\n\ntopside (nautical)\ntopsoil\ntopsy-turvy\ntorchlight\ntorchlit\ntormenter\ntorpedo boat\ntorpedo mine\ntorpedo room\ntorpedo tube\ntorquemeter\ntorsion bar (adj, n)\ntossup (adj, n)\ntotaled, -ing\ntouch and go\ntouchback (adj, n)\ntouchdown (adj, n)\ntouchpad\ntouchscreen\ntouchup (adj, n)\ntough-minded (um)\ntough-skinned (um)\ntoward\ntowaway\ntoweled, -ing\ntowhead\nto wit\ntownhall\ntown meeting\ntownship\ntownside\ntownspeople\ntowpath\ntowrope\ntrackball\ntrack-mobile (um)\ntrackside\ntractor-trailer\ntrade board\ntradecraft\ntrade-in (adj, n)\ntrade in (v)\ntrademark\ntrade name\ntradeoff (adj, n)\ntrade off (v)\ntrade school\ntradesman\ntradespeople\t[ILLEGIBLE]\ntradesperson\ntradeswoman\n\ntrade union\ntrade unionism\ntrade unionist\ntrade wind\ntrafficking\nT-rail\ntrailblazer\ntrailblazing\ntrailbreaker\ntrail-marked (um)\ntrailside\ntrainborne\ntraincrew\ntraining camp\ntraining ship\ntrainload\ntrainmaster\ntrainwreck\ntrainyard\ntramcar\ntramline\ntrammeled, -ing\ntram rail\ntramway\ntranquilize(r)\ntranquility\ntrans (pref)\n    transalpine\n    transatlantic\n    trans-Canadian (etc)\n    transcontinental\n    transisthmian\n    transpacific\n    transship\n    rest one word\ntrans fat\ntransfer, -red, -ring\ntransferable\ntransferal\ntransferor\ntransited, -ing\ntransit time\ntransmit, -ted, -ting\ntransmittal\ntransponder (electronics)\ntransporter-erector-launcher\ntransshipment\ntrapdoor\ntrapshoot\ntraveled, -ing\ntraveler\n\ntravelog\ntravel-worn (um)\ntrawlnet\ntreasure-filled (um)\ntreasure house\ntreasure-laden (um)\ntreatybound\ntreatybreaking\ntreatymaking\ntreaty-sealed (um)\ntree-clad (um)\ntree line\ntree-lined (um)\ntree-ripe (um)\ntreetop\ntree trunk\ntrellis-covered (um)\ntrenchcoat\ntrenchfoot\t[ILLEGIBLE]\ntrenchmouth\ntri (cf)\n    tricolor\n    trifocal\n    tri-iodide\n    tri-ply (um)\n    tripartite\n    tripresidency\n    triservice\n    tristate\n    rest one word\ntribesman\ntribespeople\ntrim-cut (um)\ntrinitro (cf)\n    all one word\ntriphammer\ntriple-edged (um)\ntriplefold\ntriple play\ntripwire\nTrojan horse\ntrolley\ntrolley bus\ntrolley car\ntrolley line\ntroopflift\ntroopship\ntroop train\ntroop training (adj, n)\ntropo (cf)\n    all one word\n\nUNCLASSIFIED\n\n212",
+  "before_proofread_text": "UNCLASSIFIED\n\nCHAPTER 7\n\ntopside (nautical)\ntopsoil\ntopsy-turvy\ntorchlight\ntorchlit\ntormenter\ntorpedo boat\ntorpedo mine\ntorpedo room\ntorpedo tube\ntorquemeter\ntorsion bar (adj, n)\ntossup (adj, n)\ntotaled, -ing\ntouch and go\ntouchback (adj, n)\ntouchdown (adj, n)\ntouchpad\ntouchscreen\ntouchup (adj, n)\ntough-minded (um)\ntough-skinned (um)\ntoward\ntowaway\ntoweled, -ing\ntowhead\nto wit\ntownhall\ntown meeting\ntownship\ntownside\ntownspeople\ntowpath\ntowrope\ntrackball\ntrack-mobile (um)\ntrackside\ntractor-trailer\ntrade board\ntradecraft\ntrade-in (adj, n)\ntrade in (v)\ntrademark\ntrade name\ntradeoff (adj, n)\ntrade off (v)\ntrade school\ntradesman\ntradespeople\t[ILLEGIBLE]\ntradesperson\ntradeswoman\n\ntrade union\ntrade unionism\ntrade unionist\ntrade wind\ntrafficking\nT-rail\ntrailblazer\ntrailblazing\ntrailbreaker\ntrail-marked (um)\ntrailside\ntrainborne\ntraincrew\ntraining camp\ntraining ship\ntrainload\ntrainmaster\ntrainwreck\ntrainyard\ntramcar\ntramline\ntrammeled, -ing\ntram rail\ntramway\ntranquilize(r)\ntranquility\ntrans (pref)\n    transalpine\n    transatlantic\n    trans-Canadian (etc)\n    transcontinental\n    transisthmian\n    transpacific\n    transship\n    rest one word\ntrans fat\ntransfer, -red, -ring\ntransferable\ntransferal\ntransferor\ntransited, -ing\ntransit time\ntransmit, -ted, -ting\ntransmittal\ntransponder (electronics)\ntransporter-erector-launcher\ntransshipment\ntrapdoor\ntrapshoot\ntraveled, -ing\ntraveler\n\ntravelog\ntravel-worn (um)\ntrawlnet\ntreasure-filled (um)\ntreasure house\ntreasure-laden (um)\ntreatybound\ntreatybreaking\ntreatymaking\ntreaty-sealed (um)\ntree-clad (um)\ntree line\ntree-lined (um)\ntree-ripe (um)\ntreetop\ntree trunk\ntrellis-covered (um)\ntrenchcoat\ntrenchfoot\t[ILLEGIBLE]\ntrenchmouth\ntri (cf)\n    tricolor\n    trifocal\n    tri-iodide\n    tri-ply (um)\n    tripartite\n    tripresidency\n    triservice\n    tristate\n    rest one word\ntribesman\ntribespeople\ntrim-cut (um)\ntrinitro (cf)\n    all one word\ntriphammer\ntriple-edged (um)\ntriplefold\ntriple play\ntripwire\nTrojan horse\ntrolley\ntrolley bus\ntrolley car\ntrolley line\ntroopflift\ntroopship\ntroop train\ntroop training (adj, n)\ntropo (cf)\n    all one word\n\nUNCLASSIFIED\n\n212",
+  "vision_proofread": {
+    "applied": [
+      {
+        "old": "tradespeople\t[ILLEGIBLE]",
+        "new": "tradespeople",
+        "reason": "Image shows 'tradespeople' with no illegible text."
+      },
+      {
+        "old": "trenchfoot\t[ILLEGIBLE]",
+        "new": "trenchfoot",
+        "reason": "Image shows 'trenchfoot' with no illegible text."
+      }
+    ],
+    "rejected": [
+      {
+        "old": "trolley",
+        "new": "trolley",
+        "reason": "Image shows 'trolley'."
+      }
+    ],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8141,
+      "completion_tokens": 4286,
+      "total_tokens": 12427,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "neurons": 682.748779296875
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

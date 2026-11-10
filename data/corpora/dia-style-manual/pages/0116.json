@@ -1,0 +1,103 @@
+{
+  "pdf_page": 116,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single-column reference page with a header, a main body of alphabetically ordered usage entries, a shaded sidebar box on the right, a vertical tab on the right margin, and a footer.",
+  "text": "UNCLASSIFIED\n\ninstead of, rather than, vice, versus. [See tone box.]\n\ninsure. See assure, ensure, insure.\n\nInteragency. This term is a problem because an \"Interagency\" does not exist. When Interagency is used as a noun, the passage frequently is something like \"interaction among DIA, CIA, NGA, and the Interagency\"; in this context Interagency means, roughly, \"other U.S. Government organizations.\" When the term is used in relation to liaison or coordination, writers generally mean liaison or coordination with DIA's counterparts throughout the Federal Government. No matter how it is used, Interagency, as the proper name for some sort of body, lacks a clear definition and should not be used. However, interagency—without the initial capitalization—is an acceptable adjective associated with something involving two or more agencies, so \"interagency coordination\" is fine, but \"Interagency coordination\" is not. The bottom line: whereas interagency is acceptable as an adjective, do not use Interagency as a noun.\n\nin which. See where, in which, for which.\n\nin, within. These terms are generally synonymous, but within emphasizes being \"inside\" or \"in the inner part of.\" For this reason, write the more general \"an incident in Georgia\" rather than \"an incident within Georgia\" unless you need to emphasize that something is occurring well inside the country.\n\nIslamist, Islamicist, Moslem, Muslim. An Islamist is a person following Islamic beliefs, especially one who has Islamic fundamentalist beliefs and holds that they apply to politics as well as to religion; the term applies especially to followers of Islamic revivalist movements. Of Islamist and Islamicist, Islamist is the simpler and preferred term for such a follower of Islam. Of Moslem and Muslim, Moslem is the older spelling but today is considered outdated and possibly offensive; Muslim is preferred for an adherent of Islam.\n\nit is, there are (and similar expressions). Avoid beginning a sentence with one of these phrases. They are indirect, delaying the point; are inherently wordy; usually invert the sentence structure; and frequently are connected with passive voice. \"It is clear that. . . .\" just adds words to \"Clearly. . . .\" We can change \"There are several conclusions that can be drawn from these hypothetical scenarios\" to \"Several conclusions can be drawn from these hypothetical scenarios\" just by deleting There are and that. Then we can improve the sentence further by correcting the passive voice that the writer used with the inverted sentence structure: \"We can draw several conclusions from these hypothetical scenarios.\"\n\nits. Its is the possessive form of it. It's is the contraction for \"it is\" or \"it has.\"\n\n-ize. Use caution with words that end in -ize, which can be trendy but not widely accepted. Some of these terms, such as economize, jeopardize, and terrorize, are well established and fine to use in formal writing, but avoid new words with the -ize suffix, such as incentivize and Afghanize.\n\njoint. See combined, joint.\n\njust. See only.\n\nLeaders, Leadership\nUsing leadership as a collective noun for the leaders of a nation or organization implies that the leaders act as a unit. If the people at the top are not in agreement or are acting independently, especially against each other, leaders is the better choice. Change a passage such as \"supporting other national leadership\" to \"supporting other national leaders.\" In addition, beware of a sentence such as this: \"The leadership has shown interest in arms deals that produce kickbacks to line their pockets\"; leadership cannot take both a singular verb (has shown) and a plural pronoun reference (their).\n\nCurrent Usage\n\n103\n\nUNCLASSIFIED",
+  "word_count": 581,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 589,
+      "token_recall": 0.9303904923599321,
+      "token_precision": 0.9432013769363167,
+      "missing_tokens": {
+        "nterogency": 4,
+        "lnteragency": 3,
+        "unc": 2,
+        "inter": 2,
+        "nit": 2,
+        "asslf": 1,
+        "if": 1,
+        "j": 1,
+        "lnterasency": 1,
+        "interactio": 1,
+        "n": 1,
+        "organiza": 1,
+        "tions": 1,
+        "mat": 1,
+        "ter": 1,
+        "leadets": 1,
+        "defi": 1,
+        "nition": 1,
+        "ogency": 1,
+        "hasagency": 1,
+        "interogency": 1,
+        "lslamlst": 1,
+        "lslamlclst": 1,
+        "lslomist": 1,
+        "lslamist": 1,
+        "lslamicist": 1,
+        "skmist": 1,
+        "sen": 1,
+        "tence": 1,
+        "isn": 1,
+        "lze": 1,
+        "aflhonize": 1,
+        "assifie": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 588,
+      "token_recall": 0.9625850340136054,
+      "token_precision": 0.9741824440619621,
+      "missing_tokens": {
+        "inter": 2,
+        "agency": 2,
+        "unc": 2,
+        "organiza": 1,
+        "tions": 1,
+        "mat": 1,
+        "ter": 1,
+        "defi": 1,
+        "nition": 1,
+        "isiamist": 1,
+        "ishamicist": 1,
+        "musiim": 1,
+        "sen": 1,
+        "tence": 1,
+        "condusions": 1,
+        "hs": 1,
+        "assifif": 1,
+        "assifie": 1,
+        "2": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSlf If J\n\n\n\nInstead of, rather than, vice, versus. [See tone box.]\nInsure. See assure, ensure, insure.\nlnterasency. This term is a problem because an \"lnteragency\" does not exist. When /nterogency is\nused as a noun, the passage frequently is something like \"interactio n among DIA, CIA, NGA, and the\nlnteragency\"; in this context /nterogency means,\nroughly, \"other U.S. Government organiza-                                                   Leaders. Leadership\ntions.\" When the term is used in relation to\n                                                     Using leadership as a collective noun for the leaders\nliaison or coordination, writers generally mean                                                    of a nation or organization implies that the leaders\nliaison or coordination with DIA's counterparts                                                          act as a unit. If the people at the top are not in\nthroughout the Federal Government. No mat-       agreement or are acting independently. especially\nter how it is used, /nterogency, as the proper           against each other, leadets is the better choice.\nname for some sort of body, lacks a clear defi-      Change a passage such as \"supporting other\nnition and should not be used. However, inter-         national leadership\" to \"supporting other national\nogency-  without the initial capitalization-   is an        leaders.• In addition, beware of a sentence such\nacceptable adjective associated with something        as this: \"The leadership has shown interest in arms\n                                                           deals that produce kickbacks to line their pockets\";involving two or more agencies. so \"inter-\n                                                              leadership cannot take both a singular verb (hasagency coordination\" is fine, but \"lnteragency\n                                                    shown) and a plural pronoun reference (their).coordination\" is not. The bottom line: whereas\ninterogency is acceptable as an adjective, do not\nuse /nterogency as a noun.\nIn which. See where, in which, for which.\nin, within. These terms are generally synonymous. but within emphasizes being \"inside\" or \"in the inner\npart of.\" For this reason, write the more general \"an incident in Georgia\" rather than \"an incident within\nGeorgia\" unless you need to emphasize that something is occurring well inside the country.\nlslamlst, lslamlclst, Moslem, Muslim. An lslomist is a person following Islamic beliefs, especially\none who has Islamic fundamentalist beliefs and holds that they apply to politics as well as to religion;\nthe term applies especially to followers of Islamic revivalist movements. Of lslamist and lslamicist,\n/skmist is the simpler and preferred term for such a follower of Islam. Of Moslem and Muslim, Moslem\nis the older spelling but today is considered outdated and possibly offensive; Muslim is preferred for\nan adherent of Islam.\nit is, there are (and similar expressions). Avoid beginning a sentence with one of these phrases. They\nare indirect, delaying the point; are inherently wordy: usually invert the sentence structure; and frequently\nare connected with passive voice. \"It is clear that .... \" just adds words to \"Clearly.... \" We can change \"There\nare several conclusions that can be drawn from these hypothetical scenarios\" to \"Several conclusions can be\ndrawn from these hypothetical scenarios\" just by deleting There are and that Then we can improve the sen-\ntence further by correcting the passive voice that the writer used with the inverted sentence structure: 'We\ncan draw several conclusions from these hypothetical scenarios.\"\nIts. Its is the possessive form of it. It's is the contraction for Nit isN or Nit has.\"\n-lze. Use caution with words that end in -ize, which can be trendy but not widely accepted. Some of\nthese terms, such as economize, jeopardize, and terrorize, are well established and fine to use in formal\nwriting, but avoid new words with the -ize suffix. such as incentivize and Aflhonize.\nJoint. See combined, joint\nJust. See only.\n\n\n\n\n\n                                         103                              UNC ASSIFIE  )",
+  "tesseract_ocr": "instead of, rather than, vice, versus. [See tone box.]\n\ninsure. See assure, ensure, insure.\n\nInteragency. This term is a problem because an “Interagency” does not exist. When Interagency is\nused as a noun, the passage frequently is something like “interaction among DIA, CIA, NGA, and the\n\nInteragency”; in this context interagency means,\nroughly, “other U.S. Government organiza-\ntions.” When the term is used in relation to\nliaison or coordination, writers generally mean\nliaison or coordination with DIA’s counterparts\nthroughout the Federal Government. No mat-\nter how it is used, Interagency, as the proper\nname for some sort of body, lacks a clear defi-\nnition and should not be used. However, inter-\nagency—without the initial capitalization—is an\nacceptable adjective associated with something\ninvolving two or more agencies, so “inter-\nagency coordination” is fine, but “Interagency\ncoordination” is not. The bottom line: whereas\ninteragency is acceptable as an adjective, do not\nuse Interagency as a noun.\n\nin which. See where, in which, for which.\n\nLeaders, Leadership\n\nUsing leadership as a collective noun for the leaders\nof a nation or organization implies that the leaders\nact as a unit. If the people at the top are not in\nagreement or are acting independently, especially\nagainst each other, leaders is the better choice.\nChange a passage such as “supporting other\nnational leadership” to “supporting other national\nleaders.” In addition, beware of a sentence such\nas this: “The leadership has shown interest in arms\ndeals that produce kickbacks to line their pockets”;\nleadership cannot take both a singular verb (has\nshown) and a plural pronoun reference (their).\n\nin, within. These terms are generally synonymous, but within emphasizes being “inside” or “in the inner\n\npart of.” For this reason, write the more general “an incident in Georgia” rather than “an incident within\nGeorgia” unless you need to emphasize that something is occurring well inside the country.\n\nIslamist, Islamicist, Moslem, Muslim. An isiamist is a person following Islamic beliefs, especially\none who has Islamic fundamentalist beliefs and holds that they apply to politics as well as to religion;\nthe term applies especially to followers of Islamic revivalist movements. Of Islamist and Ishamicist,\nIslamist is the simpler and preferred term for such a follower of Islam. Of Moslem and Muslim, Moslem\nis the older spelling but today is considered outdated and possibly offensive; Musiim is preferred for\nan adherent of Islam.\n\nit is, there are (and similar expressions). Avoid beginning a sentence with one of these phrases. They\nare indirect, delaying the point; are inherently wordy; usually invert the sentence structure; and frequently\n\nare connected with passive voice. “It is clear that...” just adds words to “Clearly...” We can change “There\nare several conclusions that can be drawn from these hypothetical scenarios” to “Several conclusions can be\ndrawn from these hypothetical scenarios” just by deleting There are and that. Then we can improve the sen-\ntence further by correcting the passive voice that the writer used with the inverted sentence structure: “We\ncan draw several condusions from these hypothetical scenarios.”\n\nits. Hs is the possessive form of it, It’s is the contraction for “it is” or “it has.”\n\n-Ize. Use caution with words that end in -ize, which can be trendy but not widely accepted. Some of\nthese terms, such as economize, jeopardize, and terrorize, are well established and fine to use in formal\nwriting, but avoid new words with the -ize suffix, such as incentivize and Afghanize.\n\nJoint. See combined, joint.\nJust. See only.\n\n103\n\nUNC ASSIFIF >\n\nUNC ASSIFIE 2",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2558,
+    "total_tokens": 5885,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 362.94873046875
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 27.0,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    115,
+    116,
+    117
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

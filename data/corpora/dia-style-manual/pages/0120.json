@@ -1,0 +1,101 @@
+{
+  "pdf_page": 120,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Reference page with a main left column of alphabetical usage entries, a light-blue sidebar box in the middle right, a vertical dark-blue tab on the right edge, and header/footer text.",
+  "text": "UNC ASSIFI D\n\nmean to limit the meaning of the verb; usually we intend to limit the meaning of the verb's direct\nobject (as in the fourth sample above).\n\nSimilarly, take care with placing almost, every, just, merely, most, nearly, primarily, principally, and scarcely.\n\nopportune. See accidental, fortuitous, contingent, incidental, opportune.\n\noral, verbal. Oral refers to spoken words; verbal, to either spoken or written words.\n\nordinance, ordnance. An ordinance is an order, a command, a regulation, or a statute. Ordnance is\nmilitary materiel, cannon or artillery, supplies (particularly explosives) used with the military materiel,\nor the department responsible for weapons and their supplies. An EOD team is an explosive ord-\nnance disposal team, not an \"explosive ordinance disposal\" team.\n\nout of. See off of, out of.\n\noutside of, inside of. When outside is a\npreposition, of is unnecessary: \"outside the\nbuilding,\" \"outside the realm of possibility.\"\nThe same is true of inside.\n\nover. See during, over.\n\npair, pairs. For more than one pair, pairs is\npreferable: \"two pairs of antennas.\"\n\nparliamentarian. [See tone box.]\n\npart. See all, any, half (and other fractions), more,\nmost, none, part, percent, percentage, some.\n\nparticiples. The chief usage problem connected with participles is with participial phrases that open\nsentences. Readers expect a modifier that begins a sentence to refer to the subject of the sentence.\nWhen a participial phrase cannot logically modify the subject of the sentence, we say the modifier\n\"dangles\"—a dangling participle or dangling modifier. In \"Popping up from behind the hill, the tank\nwas fired upon by the helicopter,\" the participial phrase dangles because it cannot modify the subject\ntank. The sentence should read \"Popping up from behind the hill, the helicopter fired on the tank.\"\n\npast. See last, latest, past.\n\npending, impending. Pending means \"yet to come\" or \"not yet settled.\" Impending has a similar basic\nmeaning but also connotes a sense of threat or menace.\n\npeople, persons, personnel. Persons is applicable to a specific, relatively small number: \"He killed\n10 persons.\" People is acceptable in this sense as well and is the word of choice for a large number of\nindividuals, whether collectively or individually. Personnel is a collective noun referring to employees of\nan organization or members of a group. It should be avoided as a substitute for people or persons: \"six\npersons\" or \"six people\" rather than \"six personnel exited the building.\" See also populace, population\nfor related usage issues.\n\npercent, percentage. See all, any, half (and other fractions), more, most, none, part, percent, percentage,\nsome.\n\nperhaps. See qualifiers.\n\nperiod of time. Period almost always conveys a sense of time, so of time generally is unnecessary.\n\npersuade. See convince, persuade.\n\npopulace, population. Population refers to all the people in a specific area or to the number of people in\na group, class, or race in a specific area. Populace refers particularly to the masses—the general public—and\n\nPredominant, Predominate,\nPredominantly, Predominately\nPredominant is an adjective meaning having the\ngreatest importance, influence, or authority, espe-\ncially for a particular period: \"the predominant\nweapon during the early days of the insurgency.\"\nPredominate is a verb meaning to prevail, to gain\npower or authority: \"His views predominate in\nall government decisions.\" Predominantly is the\npreferred adverb.\n\nCurrent Usage\n\n107\n\nUNC ASSIFI D",
+  "word_count": 544,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 543,
+      "token_recall": 0.9742173112338858,
+      "token_precision": 0.9724264705882353,
+      "missing_tokens": {
+        "oc": 1,
+        "ddental": 1,
+        "orruitoos": 1,
+        "o": 1,
+        "e": 1,
+        "arly": 1,
+        "gainpreferable": 1,
+        "govemment": 1,
+        "roajons": 1,
+        "i": 1,
+        "0": 1,
+        "ah": 1,
+        "assifl": 1,
+        "l": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 548,
+      "token_recall": 0.9744525547445255,
+      "token_precision": 0.9816176470588235,
+      "missing_tokens": {
+        "s": 1,
+        "a": 1,
+        "bax": 1,
+        "modifter": 1,
+        "fast": 1,
+        "personne": 1,
+        "assifif": 1,
+        "assifie": 1,
+        "0": 1,
+        "3": 1,
+        "g": 1,
+        "5": 1,
+        "4": 1,
+        "oa": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFI  )\n\n\n\n\nmean to limit the meaning of the verb; usually we intend to limit the meaning of the verb's direct\nobject (as in the fourth sample above).\nSimilarly, take care with placing almost, every, just, merely. most, nearly. primarily. principally, and scarcely.\nopportune. See oc.ddental, (orruitoos, contingent, incidental, opportune.\noral, verbal. Oral refers to spoken words; verbal, to either spoken or written words.\nordinance, ordnance. An ordinance is an order, a command, a regulation, or a statute. Ordnance is\nmilitary materiel, cannon or artillery. supplies (particularly explosives) used with the military materiel,\nor the department responsible for weapons and their supplies. An EOD team is an explosive ord-\nnance disposal team, not an \"explosive ordinance disposal\" team.\nout of. See off of. out of.\noutside of, inside of. When outside is a\npreposition, o(is unnecessary: \"outside the         Predominant, Predominate,\nbuilding.\" \"outside the realm of possibility.\"         Predominantly. Predominately\nThe same is true of inside.                             Predominant is an adjective meaning having the\n                                                       greatest importance. influence, or authority. espe-\nover. See during. over.                                          cially for a particular period: \"the predominant\npair, pairs. For more than one pair, pairs is       weapon during the e.arly days of the insurgency.\"\n                                                        Predominate is a verb meaning to prevail, to gainpreferable: \"two pairs of antennas.\"\n                                            power or authority: \"His views predominate in\nparliamentarian. [See tone box.)                                all govemment decisions.\" Predominantly Is the\npart. See all, any. half (and other (roajons), more,       preferred adverb.\nmost. none, part. percent, percentage, some.\nparticiples. The chief usage problem connected with participles is with participial phrases that open\nsentences. Readers expect a modifier that begins a sentence to refer to the subject of the sentence.\nWhen a participial phrase cannot logically modify the subject of the sentence, we say the modifier\n\"dangles\"-a dangling participle or dangling modifier. In \"Popping up from behind the hill, the tank\nwas fired upon by the helicopter,\" the participial phrase dangles because it cannot modify the subject\ntank. The sentence should read \"Popping up from behind the hill, the helicopter fired on the tank.\"\npast. See last. latest, past\npending, Impending. Pending means \"yet to come\" or \"not yet settled.\" Impending has a similar basic\nmeaning but also connotes a sense of threat or menace.\npeople, persons, personnel. Persons is applicable to a specific, relatively small number: \"He killed\n I 0 persons.\" People is acceptable in this sense as well and is the word of choice for a large number of\nindividuals, whether collectively or individually. Personnel is a collective noun referring to employees of\nan organization or members of a group. It should be avoided as a substitute for people or persons: \"six\npersons\" or \"six people\" rather than \"six personnel exited the building.\" See also populace. population\nfor related usage issues.\npercent, percentage. See aH, any. half (and other fractions), more, most, none, part, percent, percentage,\nsome.\nperhaps. See qualifiers.\nperiod of time. Period almost always conveys a sense of time, so of time generally is unnecessary.\npersuade. See convince, persuade.\npopulace, population. Population refers to all the people in a specific area or to the number of people in\na group. class, or race in a specific area. Populace refers particularly to the masses-the general public-and\n\n\n\n                                        107                              UNC ASSIFl l  )",
+  "tesseract_ocr": "mean to limit the meaning of the verb; usually we intend to limit the meaning of the verb's direct\nobject (as in the fourth sample above).\n\nSimilarly, take care with placing almost, every, just, merely, most, nearly, primarily, principally, and scarcely.\nopportune. See accidental, fortuitous, contingent, incidental, opportune.\noral, verbal. Oral refers to spoken words; verbal, to either spoken or written words.\n\nordinance, ordnance. An ordinance is an order, a command, a regulation, or a statute. Ordnance is\nmilitary materiel, cannon or artillery, supplies (particularly explosives) used with the military materiel,\nor the department responsible for weapons and their supplies. An EOD team is an explosive ord-\nnance disposal team, not an “explosive ordinance disposal” team.\n\nout of. See off of, out of.\n\noutside of, inside of. When outside is a\n\npreposition, of is unnecessary: “outside the Predominant, Predominate,\n\nbuilding,” “outside the realm of possibility.” Predominantly, Predominately\n\nThe same is true of inside. Predominant is an adjective meaning having the\ngreatest importance, influence, or authority, espe-\n\nover. See during, over. cially for a particular period: “the predominant\n\npair, pairs. For more than one pair, pairs is weapon during the early days of the insurgency.”\n\nPredominate is a verb meaning to prevail, to gain\npower or authority: “His views predominate in\nparliamentarian. [See tone bax} all government decisions.” Predominantly is the\npart. See all, any, half (and other fractions), more, preferred adverb.\n\nmost, none, part, percent, percentage, some.\n\nparticiples. The chief usage problem connected with participles is with participial phrases that open\nsentences. Readers expect a modifier that begins a sentence to refer to the subject of the sentence.\nWhen a participial phrase cannot logically modify the subject of the sentence, we say the modifter\n“dangles\"—a dangling participle or dangling modifier. In “Popping up from behind the hill, the tank\nwas fired upon by the helicopter,” the participial phrase dangles because it cannot modify the subject\ntank. The sentence should read “Popping up from behind the hill, the helicopter fired on the tank.”\n\npast. See fast, latest, past.\n\npending, impending. Pending means “yet to come” or “not yet settled.” Impending has a similar basic\nmeaning but also connotes a sense of threat or menace.\n\npreferable: “two pairs of antennas.”\n\npeople, persons, personnel. Persons is applicable to a specific, relatively small number: “He killed\n10 persons.” People is acceptable in this sense as well and is the word of choice for a large number of\nindividuals, whether collectively or individually. Personne! is a collective noun referring to employees of\nan organization or members of a group. It should be avoided as a substitute for people or persons: “six\npersons” or “six people” rather than “six personnel exited the building.” See also populace, population\nfor related usage issues.\n\npercent, percentage. See all, any, half (and other fractions), more, most, none, part, percent, percentage,\nsome.\n\nperhaps. See qualifiers.\nperiod of time. Period almost always conveys a sense of time, so of time generally is unnecessary.\n\npersuade. See convince, persuade.\n\npopulace, population. Population refers to all the people in a specific area or to the number of people in\na group, class, or race in a specific area. Populace refers particularly to the masses—the general public—and\n\n107\n\nUNC ASSIFIF >\n\nUNC ASSIFIE\n\n0\ns\n3\ng\n5\n(<\n*\n4\noa\na",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2730,
+    "total_tokens": 6057,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 383.42291259765625
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 25.88,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    118,
+    119,
+    120
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "espeover": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8122,
+      "completion_tokens": 157,
+      "total_tokens": 8279,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 233.50473022460938
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "pdf_page": 156,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column body text with a boxed sidebar near the top; right-margin vertical sidebar label; header and footer present.",
+  "text": "UNC ASSIFIED\n\nSpacing Between Colocated Single and Double Quotation Marks\nOccasionally material will require single and double quotation marks to appear in a line together—for example, \"a quotation that includes a 'quoted word' \"—which looks strange. You can modify this spacing to improve readability by inserting a thin space between the single and double quotation marks. Two ways are available to add the thin space in Word 2007:\nUsing the Insert Symbol Function\n1. Place the cursor where you want the thin space added—between the single and double quotation marks.\n2. On Word 2007's Insert ribbon, at the far right side, select Symbol.\n3. In the drop box, select More Symbols.\n4. In the box that opens, change the font to Arial Unicode MS.\n5. In the Character code box type 2009.\n6. Choose the Insert button, followed by the Close button.\nUsing a Keyboard Shortcut\n1. Place the cursor where you want the thin space added—between the single and double quotation marks.\n2. Type 2009, followed immediately by Alt+x; the 2009 will change into the thin space.\nThe result should look like this: \"a quotation that includes a 'quoted word' \"—with a thin space between the single and double quotation marks.\n\n• To set off a word or phrase used in a special sense (a meaning different from the normal sense) or to indicate the standard meaning of a word or phrase.\n\nThe refugees were offered \"voluntary\" repatriation.\nHe invited me for a \"working lunch,\" but I did all the work and he ate all the lunch.\nDo not confuse its (the possessive of it) with it's (a contraction for \"it is\" or \"it has\").\n\nUse caution when presenting a word or phrase in a special sense. The quotation marks with the term indicate something is unusual about it, but readers must easily understand the special sense of the material. Using this device to be clever may result instead in a failure to communicate.\n\n• To set off words or phrases following terms such as entitled, named, endorsed, signed, cited as, or referred to as (unless rules for using italics call for italic type instead).\n\nThe document was signed \"G. Washington.\"\nRome's Leonardo da Vinci International Airport also is referred to as \"Fiumicino,\" the suburb of Rome where the airport is located; failure to know both names can get a driver lost, as road signs for the airport sometimes show one name and sometimes the other.\n\nHowever, quotation marks usually are not necessary for expressions following terms such as known as, called, or so-called.\n\nThe change is not likely to affect the so-called extremist Islamic states.\nBeryllium is known as glucinium in some European countries.\nThe system is called profit and loss, but the profits may not be apparent.\n\nEven after these terms, however, quotation marks may be used to give special emphasis to the quoted or verbatim nature of an expression, especially if irony, sarcasm, or bad grammar is involved.\n\nThe government's antiterrorism battalion nearly eliminated the village with an operation staged under its so-called \"pacification\" program.\n\n143\nUNC ASSIFIED\n\nPunctuation",
+  "word_count": 522,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 529,
+      "token_recall": 0.945179584120983,
+      "token_precision": 0.9578544061302682,
+      "missing_tokens": {
+        "assifi": 2,
+        "j": 2,
+        "marl": 2,
+        "s": 2,
+        "i": 2,
+        "hit": 2,
+        "sln": 1,
+        "le": 1,
+        "anor": 1,
+        "arsor": 1,
+        "betw": 1,
+        "een": 1,
+        "immediatl": 1,
+        "ly": 1,
+        "wiu": 1,
+        "hvoluntary": 1,
+        "re": 1,
+        "etred": 1,
+        "os": 1,
+        "hg": 1,
+        "dlled": 1,
+        "gluclnium": 1,
+        "proftt": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 520,
+      "token_recall": 0.9903846153846154,
+      "token_precision": 0.9865900383141762,
+      "missing_tokens": {
+        "assifi": 1,
+        "3": 1,
+        "inthe": 1,
+        "indudes": 1,
+        "assifie": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFI  J\n\n\n\n\n\n   Spacing Between Colocated Single and Double Quotation Marl<s\n   Occasionally material will require sln&le and double quotation marks to appear In a line together-for\n   example, •a quotation that includes a 'quoted word'\" -which looks strange. You can modify this spacing\n   to improve readability by inserting a thin space between the single and double quotation marl<S. Two\n  ways are available to add the thin space in Word 2007:\n   Using the Insert Symbol Function\n     I.   Place the anor where you want the thin space added--between the single and double quotation marks.\n   2.  On Word 2007's Insert ribbon, at the far right side, select Symbol.\n   3.   In the drop box, select More Symbols.\n   4.   In the box that opens. change the font to Arial Unicode MS.\n   5.    In the Character code box type 2009.\n   6.  Choose the Insert button. followed by the Close button.\n   Using a Keyboard Shortcut\n     I.   Place the arsor where you want the thin space added-betw\"een the single and double quotation marks.\n   2.  Type 2009, followed immediatl!ly by Alt+x; the 2009 wiU change Into the thin space.\n  The result should look like this: •a quotation that includes a 'quoted word'\"-with a thin space between\n   the single and double quotation marks.\n\n\n• To set off a word or phrase used in a special sense (a meaning different from the normal sense) or to\n  indicate the standard meaning of a word or phrase.\n   The refugees were offered Hvoluntary\" repatriation.\n   He invited me for a \"working lunch,\" but I did all the work and he ate all the lunch.\n  Do not confuse its (the possessive of it) with it's (a contraction for Hit is\" or Hit has\").\n Use caution when presenting a word or phrase in a special sense. The quotation marks with the term\n  indicate something is unusual about it, but readers must easily understand the special sense of the\n  material. Using this device to be clever may result instead in a failure to communicate.\n• To set off words or phrases following terms such as entitled, named, endorsed, signed, cited as, or re(etred\n  to os (unless rules for using italics call for italic type instead).\n   The document was signed HG. Washington.\"\n   Rome's Leonardo da Vinci International Airport also is referred to as \"Fiumicino,\" the suburb of Rome\n       where the airport is located; failure to know both names can get a driver loSt, as road signs for\n        the airport sometimes show one name and sometimes the other.\n  However, quotation marks usually are not necessary for expressions following terms such as known as.\n  called, or SO<Dlled.\n   The change Is not likely to affect the so-called extremist Islamic states.\n    Beryllium is known as gluclnium in some European countries.\n   The system is called proftt and loss, but the profits may not be apparent.\n  Even after these terms, however, quotation marks may be used to give special emphasis to the\n  quoted or verbatim nature of an expression, especially if irony, sarcasm, or bad grammar is involved.\n   The government's antiterrorism battalion nearly eliminated the village with an\n    operation staged under its so-called \"pacification\" program.\n\n\n\n\n\n                                          143                              UNC ASSIFI  J",
+  "tesseract_ocr": "UNC ASSIFI 3\n\nSpacing Between Colocated Single and Double Quotation Marks\n\nOccasionally material will require single and double quotation marks to appear in a line together—for\nexample, “a quotation that includes a ‘quoted word'\"—which looks strange. You can modify this spacing\nto improve readability by inserting a thin space between the single and double quotation marks. Two\nways are available to add the thin space In Word 2007:\n\nUsing the Insert Symbol Function\n\nPlace the cursor where you want the thin space added——between the single and double quotation marks.\n\nI\n\n2 On Word 2007's insert ribbon, at the far right side, select Symbol.\n3. Inthe drop box, select More Symbols.\n\n4. In the box that opens, change the font to Arial Unicode MS.\n\n5. In the Character code box type 2009.\n\n6. Choose the Insert button, followed by the Close button.\nUsing a Keyboard Shortcut\n\n1. Place the cursor where you want the thin space added—between the single and double quotation marks.\n2 Type 2009, followed immediately by Alt+x; the 2009 will change into the thin space.\n\nThe result should look like this: “a quotation that indudes a ‘quoted word’ \"—with a thin space between\nthe single and double quotation marks.\n\n* To set off a word or phrase used in a special sense (a meaning different from the normal sense) or to\nindicate the standard meaning of a word or phrase.\n\nThe refugees were offered “voluntary” repatriation.\nHe invited me for a “working lunch,” but | did all the work and he ate all the lunch.\nDo not confuse its (the possessive of it) with it’s (a contraction for “it is” or “it has”).\n\nUse caution when presenting a word or phrase in a special sense, The quotation marks with the term\nindicate something is unusual about it, but readers must easily understand the special sense of the\nmaterial. Using this device to be clever may result instead in a failure to communicate.\n\n* To set off words or phrases following terms such as entitled, named, endorsed, signed, cited as, or referred\nto as (unless rules for using italics call for italic type instead).\n\nThe document was signed “G. Washington.”\n\nRome's Leonardo da Vinci International Airport also is referred to as “Fiumicino,” the suburb of Rome\nwhere the airport is located; failure to know both names can get a driver lost, as road signs for\nthe airport sometimes show one name and sometimes the other.\n\nHowever, quotation marks usually are not necessary for expressions following terms such as known as,\ncalled, or so-called.\n\nThe change Is not likely to affect the so-called extremist Islamic states.\nBeryllium is known as glucinium in some European countries.\nThe system is called profit and loss, but the profits may not be apparent.\n\nEven after these terms, however, quotation marks may be used to give special emphasis to the\nquoted or verbatim nature of an expression, especially if irony, sarcasm, or bad grammar is involved.\n\nThe government's antiterrorism battalion nearly eliminated the village with an\noperation staged under its so-called “pacification” program.\n\n143 UNC ASSIFIE >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2181,
+    "total_tokens": 5508,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 323.5320129394531
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 25.16,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    154,
+    155,
+    156
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

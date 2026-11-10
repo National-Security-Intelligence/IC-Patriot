@@ -1,0 +1,60 @@
+{
+  "pdf_page": 158,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with header, section heading, body paragraphs, bulleted list, indented examples, and footer; vertical sidebar on right edge.",
+  "text": "UNCLASSIFIED\n\nSlash\nUse a forward slash (/)—also called a virgule—for the following:\n\n• To indicate a period occurring partially in one year and partially in another.\n\nFY 2010/11\nHe flew three illegal flights in 2008/09.\n\n• For two special commonly used representations.\n\n9/11\t24/7\n\n• To represent per in an abbreviation.\n\nkm/h\trd/min\n\n• To separate alternatives.\n\nMany factors need to be considered in program/budget decisions.\n\nNote: In this application the slash is intended to mean \"and/or.\" Thus, the sample above refers to \"program decisions or budget decisions or program and budget decisions.\" However, a caution is necessary here: some writers use this punctuation device to avoid making a decision about what term is correct. In \"our goal/objective is,\" no useful distinction exists between the alternatives, so the writer should pick one rather than demonstrating indecision.\n\n• To indicate a word combination when one or both of the elements in the combination already contain a hyphen.\n\nThe insurgents were armed with Cuban-/Russian-supplied weapons.\n\nAgain the slash equates to \"and/or\"; thus, the sample refers to \"Cuban-supplied and/or Russian-supplied weapons.\" If the writer wants only an \"or\" or an \"and\" relationship, then the sentence should be recast:\n\nThe insurgents were armed with Cuban- or Russian-supplied weapons.\nThe insurgents were armed with Cuban- and Russian-supplied weapons.\n\n• To indicate azimuthal direction.\n\nENE/WSW runway\n\nPunctuation\n\n145\n\nUNCLASSIFIED",
+  "word_count": 236,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 239,
+      "token_recall": 0.9748953974895398,
+      "token_precision": 0.9872881355932204,
+      "missing_tokens": {
+        "unc": 2,
+        "assifi": 1,
+        "j": 1,
+        "assifie": 1,
+        "d": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 238,
+      "token_recall": 0.9789915966386554,
+      "token_precision": 0.9872881355932204,
+      "missing_tokens": {
+        "unc": 2,
+        "assift": 1,
+        "9": 1,
+        "assified": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFI  J\n\n\n\nSlash\nUse a forward slash (/)-  also called a virgule-for the following:\n• To indicate a period occurring partially in one year and partially in another.\n   FY 2010/11\n   He flew three illegal flights in 2008/09.\n\n• For two special commonly used representations.\n   9/11                                  24/7\n• To represent per in an abbreviation.\n   km/h                                   rd/min\n\n• To separate alternatives.\n\n   Many factors need to be considered in program/budget decisions.\n  Note: In this application the slash is intended to mean \"and/or.\" Thus, the sample above refers to\n  \"program decisions or budget decisions or program and budget decisions.\" However. a caution is\n  necessary here: some writerS use this punctuation device to avoid making a decision about what term\n  is correct. In \"our goal/ objective is,\" no useful distinction exists between the alternatives, so the\n  writer should pick one rather than demonstrating indecision.\n• To indicate a word combination when one or both of the elements in the combination already contain\n  a hyphen.\n\n   The insurgents were armed with Cuban-/Russian-supplied weapons.\n\n  Again the slash equates to \"and/or\": thus, the sample refers to \"Cuban-supplied and/or Russian-supplied\n  weapons.\" If the writer wants only an \"or\" or an \"and\" relationship, then the sentence should be recast\n   The insurgents were armed with Cuban- or Russian-supplied weapons.\n   The insurgents were armed with Cuban- and Russian-supplied weapons.\n\n• To indicate azimuthal direction.\n\n  ENE/WSW runway\n\n\n\n\n\n                                         145                              UNC ASSiFIE D",
+  "tesseract_ocr": "UNC ASSIFt} 9\n\nSlash\nUse a forward slash (/)—also called a virgule—for the following:\n\n* To indicate a period occurring partially in one year and partially in another.\n\nFY 2010/11\nHe flew three illegal flights in 2008/09.\n\n* For two special commonly used representations.\n9/11 24/7\n\n* To represent per in an abbreviation.\nkm/h rd/min\n\n* To separate alternatives.\nMany factors need to be considered in program/budget decisions.\n\nNote: In this application the slash is intended to mean “and/or.” Thus, the sample above refers to\n“program decisions or budget decisions or program and budget decisions.” However, a caution is\nnecessary here: some writers use this punctuation device to avoid making a decision about what term\nis correct. In “our goal/objective is,” no useful distinction exists between the alternatives, so the\nwriter should pick one rather than demonstrating indecision.\n\n* To indicate a word combination when one or both of the elements in the combination already contain\na hyphen.\n\nThe insurgents were armed with Cuban-/Russian-supplied weapons.\n\nAgain the slash equates to “and/or”: thus, the sample refers to “Cuban-supplied and/or Russian-supplied\nweapons.” If the writer wants only an “or” or an “and” relationship, then the sentence should be recast:\n\nThe insurgents were armed with Cuban- or Russian-supplied weapons.\nThe insurgents were armed with Cuban- and Russian-supplied weapons.\n\n* To indicate azimuthal direction.\nENE/WSW runway\n\n145 UNC ASSIFIED",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1220,
+    "total_tokens": 4547,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 216.98509216308594
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 15.64,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    157,
+    158,
+    159
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}

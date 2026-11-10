@@ -1,0 +1,107 @@
+{
+  "pdf_page": 104,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with header and footer; body text in paragraphs with bold headwords; sidebar on right margin.",
+  "text": "UNC ASSIFI D\n\nadverse, averse. Both adjectives mean \"opposed,\" but their points of view differ: something adverse is opposed or hostile to a subject's will or interests (\"The prime minister has been subjected to adverse criticism\"); averse is opposition or reluctance on the subject's part (\"The prime minister is averse to believing his critics\").\n\naffect, effect. Except in psychology, affect is always a verb and usually means \"to influence,\" \"to cause a response,\" or \"to cause a change\" in a person or thing. As a verb, effect means \"to bring about or accomplish\" or \"to cause to occur.\"\n\nThe government's policy change will affect worker productivity. [The change will influence the workers in a way that will change their productivity.]\nThe government's policy change is a means to effect increased worker productivity. [The change is a means to bring about increased productivity.]\n\nEffect as a noun refers to a result or consequence—\"something brought about by a cause or agent\": \"Increased productivity was one effect of the government's policy change.\"\n\nafterward, afterwards. Afterward is preferred.\n\nall, all of. Except when a personal pronoun follows, of usually is unnecessary: \"The change affected all the production facilities\" rather than \"... all of the production facilities.\" Beware of sentences that say \"all of something did not do something,\" as such sentences are ambiguous. For example, in \"All the regiments did not move forward,\" does the writer mean that none of the regiments moved forward or that only some did?\n\nall, any, half (and other fractions), more, most, none, part, percent, percentage, some. Each of these words can take either a singular or a plural verb, depending on the sense of the rest of the sentence (or of surrounding sentences). Frequently that sense includes either quantity or number. A reference with a quantity of something requires a singular verb: \"Some of the water was leaking.\" A reference with a number of things requires a plural verb: \"Some of the plants are poisonous.\" In other cases (particularly with any and none) the verb determination depends on whether the writer has in mind one person or thing (requiring a singular verb) or two or more (requiring a plural verb): \"None of the protesters was willing to risk arrest\" (not one was willing). \"None of the protesters were willing to risk arrest\" (not any were willing).\n\nallegedly, reportedly, reputedly. The three mean \"supposedly,\" but they have slightly different shades of meaning: Allegedly carries the sense of \"claimed or charged but not proved.\" Reportedly implies that the information has been reported formally. Reputedly means \"generally considered or estimated but not necessarily claimed openly.\" See also qualifiers.\n\nall ready, already. All ready means that everyone or everything is ready; already means \"before\" or \"previously.\"\n\nall right, alright. All right is the correct term; alright is substandard.\n\nall together, altogether. All together means \"collectively\" or \"in unison.\" Altogether means \"entirely, completely.\" Note: When all together is appropriate, the words in the sentence can be rearranged so that all and together are separated by other words: \"The workers arrived all together\" can be changed to \"All the workers arrived together.\"\n\nalmost. See most, mostly and only.\n\nalongside, alongside of. Alongside is adequate without of.\n\nalong with. This phrase (and others such as as well as, in addition to, like, and together with) frequently follows immediately after a subject of a sentence. The prepositional phrase and its object(s) do not affect whether the verb in the sentence is singular or plural. For example, in \"The governor, along with members of his staff, is traveling to the coast,\" the verb is singular (is) because the subject\n\nCurrent Usage\n\n91\n\nUNC ASSIFI D",
+  "word_count": 614,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 614,
+      "token_recall": 0.9527687296416938,
+      "token_precision": 0.9527687296416938,
+      "missing_tokens": {
+        "woricer": 2,
+        "assifie": 1,
+        "aff": 1,
+        "t": 1,
+        "effe": 1,
+        "ct": 1,
+        "wth": 1,
+        "infkjence": 1,
+        "wortcers": 1,
+        "afterword": 1,
+        "perwnal": 1,
+        "au": 1,
+        "fac": 1,
+        "ities": 1,
+        "frequendy": 1,
+        "particular1y": 1,
+        "wilhng": 1,
+        "fl": 1,
+        "eportedly": 1,
+        "rep": 1,
+        "qualifrers": 1,
+        "rl1ht": 1,
+        "ajtogerher": 1,
+        "tdgefher": 1,
+        "woricers": 1,
+        "alon1": 1,
+        "we": 1,
+        "likl": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 610,
+      "token_recall": 0.9901639344262295,
+      "token_precision": 0.9837133550488599,
+      "missing_tokens": {
+        "ail": 2,
+        "assifie": 1,
+        "afterword": 1,
+        "al": 1,
+        "aif": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNC ASSIFIE  )\n\n\n\nadverse, averse. Both adjectives mean \"opposed,\" but their points of view differ: something\nadverse is opposed or hostile to a subject's will or Interests (\"The prime minister has been subjected\nto adverse criticism\"); averse is opposition or reluctance on the subject's part (\"The prime minister is\naverse to believing his critics\").\naffect, effect. Except in psychology. aff«t is always a verb and usually means \"to influence,\" \"to\ncause a response,\" or \"to cause a change\" in a person or thing. As a verb, effe!ct means \"to bring\nabout or accomplish\" or \"to cause to occur.\"\n   The government's policy change will affect woricer productivity. [The change wtH infkJence the wortcers in\n        a way that will change their productivity.]\n   The government's policy change is a means to effect increased woricer productivity. [The change is a\n        means to bring about increased productivity.]\nEffect as a noun refers to a.result or consequence-\"something brought about by a cause or agent\":\n\"Increased productivity was one effect of the government's policy change.\"\nafterward, afterwards. Afterword is preferred.\nall, all of. Except when a perwnal pronoun follows, of usually is unnecessary: \"The change affected all the\nproduction facilities\" rather than \" .•• aU of the production fac~ities.\" Beware of sentences that say \"all of\nsomething did not do something,\" as such sentences are ambiguous. For example, in \"All the regiments did not\nmove forward,\" does the writer mean that none of the regiments moved forward or that only some did?\nall, any, half (and other fractions), more, most, none, part, percent, percentage, some. Each\nof these words can take either a singular or a plural verb, depending on the sense of the rest of the sentence\n(or of surrounding sentences). Frequendy that sense includes either quantity or number. A reference with a\nquantity of something requires a singular verb: \"Some of the water was leaking.\" A reference with a number\nof things requires a plural verb: \"Some of the plants are poisonous.\" In other cases (particular1y with any and\nnone) the verb determination depends on whether the writer has in mind one person or thing (requiring a\nsingular verb) or two or more (requiring a plural verb): \"None of the protesters was willing to risk arrest\" (not\none was wilHng). \"None d the protesters were willing to risk arrest\" {not any were willing).\nallegedly, reportedly, reputedly. The three mean \"supposedly.\" but they have slightly different\nshades of meaning: Allegedly carries the sense of \"claimed or charged but not proved.\" Fl.eportedly\nimplies that the information has been reported formally. Rep~ means \"generally considered or\nestimated but not necessarily claimed openly.\" See also qualifrers.\nall ready, already. All ready means that everyone or everything is ready; already means\n\"before\" or \"previously.\"\nall rl1ht, alright. All right is the correct term; alright is substandard.\nall together, altogether. All together means \"collectively\" or \"In unison.\" AJtogerher means \"entirely.\ncompletely.\" Note: When all tDgefher is appropriate, the words in the sentence can be rearranged so\nthat all and together are separated by other words: \"The workers arrived all together\" can be changed\nto \"All the woricers arrived together.\"\nalmost. See most, mostly and only.\nalongside, alongside of. Alongside is adequate without of.\nalon1 with. This phrase (and others such as as we// as, in addition to. likl!, and together with) frequently\nfollows immediately after a subject of a sentence. The prepositional phrase and its object(s) do not\naffect whether the verb in the sentence is singular or plural. For example, in •The governor, along\nwith members of his staff. is traveling to the coast.\" the verb Is singular (IS) because the subject\n\n\n\n\n                                             91                              UNC ASSIFI   )",
+  "tesseract_ocr": "UNC ASSIFIE >\n\nadverse, averse, Both adjectives mean “opposed,” but their points of view differ: something\nadverse is opposed or hostile to a subject's will or interests (“The prime minister has been subjected\nto adverse criticism”); averse is opposition or reluctance on the subject's part (“The prime minister is\naverse to believing his critics”).\n\naffect, effect. Except in psychology, affect is always a verb and usually means “to influence,” “to\ncause a response,” or “to cause a change” in a person or thing. As a verb, effect means “to bring\nabout or accomplish” or “to cause to occur.”\n\nThe government's policy change will affect worker productivity. [The change will influence the workers in\na way that will change their productivity.]\n\nThe government's policy change is a means to effect increased worker productivity. [The change is a\nmeans to bring about increased productivity.]\n\nEffect as a noun refers to a result or consequence—\"“something brought about by a cause or agent”:\n“Increased productivity was one effect of the government's policy change.”\n\nafterward, afterwards. Afterword is preferred.\n\nall, all of. Except when a personal pronoun follows, of usually is unnecessary: “The change affected all the\nproduction facilities” rather than “... all of the production facilities.” Beware of sentences that say “all of\nsomething did not do something,” as such sentences are ambiguous. For example, in “All the regiments did not\nmove forward,” does the writer mean that none of the regiments moved forward or that only some did?\n\nall, any, half (and other fractions), more, most, none, part, percent, percentage, some. Each\nof these words can take either a singular or a plural verb, depending on the sense of the rest of the sentence\n(or of surrounding sentences). Frequently that sense includes either quantity or number. A reference with a\nquantity of something requires a singular verb: “Some of the water was leaking.” A reference with a number\nof things requires a plural verb: “Some of the plants are poisonous.” In other cases (particularly with any and\nnone) the verb determination depends on whether the writer has in mind one person or thing (requiring a\nsingular verb) or two or more (requiring a plural verb): “None of the protesters was willing to risk arrest” (not\none was willing). \"None of the protesters were willing to risk arrest” (not any were willing).\n\nallegedly, reportedly, reputedly. The three mean “supposedly,” but they have slightly different\nshades of meaning: Allegedly carries the sense of “claimed or charged but not proved.” Reportedly\nimplies that the information has been reported formally. Reputedly means “generally considered or\n\nestimated but not necessarily claimed openly.” See also qualifiers.\n\nall ready, already. Ail ready means that everyone or everything is ready; already means\n“before” or “previously.”\n\nall right, alright. Al right is the correct term; alright is substandard.\n\nall together, altogether. Ail together means “collectively” or “in unison.” Altogether means “entirely,\ncompletely.” Note: When aif together is appropriate, the words in the sentence can be rearranged so\nthat all and together are separated by other words: “The workers arrived all together” can be changed\nto “All the workers arrived together.”\n\nalmost. See most, mostly and only.\nalongside, alongside of. Alongside is adequate without of.\n\nalong with. This phrase (and others such as as well as, in addition to, like, and together with) frequently\nfollows immediately after a subject of a sentence. The prepositional phrase and its object(s) do not\naffect whether the verb in the sentence is singular or plural. For example, in “The governor, along\nwith members of his staff, is traveling to the coast,” the verb is singular (is) because the subject\n\n91 UNC ASSIFI >",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 2883,
+    "total_tokens": 6210,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 400.11383056640625
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 25.92,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    103,
+    104,
+    105
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "assifie": 1,
+    "afterword": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 8807,
+      "completion_tokens": 373,
+      "total_tokens": 9180,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 275.7502136230469
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 180,
+    "human_verified": false
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "pdf_page": 26,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with header, body paragraphs, headings, indented examples, and a sidebar box on the right; footer at bottom.",
+  "text": "UNCLASSIFIED\n\nNevertheless, well-established legacy abbreviations with some lowercase letters, such as DoD for the U.S. Department of Defense, are still in use today while similar abbreviations, such as DOE for Department of Energy, have all uppercase letters.\n\nItalics With Abbreviations\nAn abbreviation formed from a foreign term is not italicized, though the foreign term may be. Normally you will not italicize the original language or English translation of names of foreign organizations, institutes, governmental bodies, political parties, educational institutes, corporations, Internet service providers, and the like, because our business—assessing intelligence information dealing with foreign governments and their defense and security organizations—uses numerous foreign terms as a part of our writing. However, if you are providing the original language words to explain the formation of an abbreviation, italics are appropriate for the foreign words.\n    Russia's Spetsnaz (from voiska spetsialnogo naznacheniya, or \"troops of special designation\") had special missions.\n    Subordinate to Algeria's Ministry of National Defense is its Department of Intelligence and Security, or DRS (Departement de Renseignement et de Securite).\n\nPeriods in Abbreviations\nVery few abbreviations require periods. The exceptions are the traditional nonmilitary ranks or titles (Mr., Mrs., Ms., Dr., Prof.) and no. (for \"number,\" to distinguish it from the answer or command no). In addition, use periods with U.S. The abbreviations i.e. (\"that is\") and e.g. (\"for example\") also require periods; however, many people confuse these abbreviations, so using them is discouraged.\n\nPlural and Singular Abbreviations\nMost abbreviations are established in the singular form. Therefore, when you introduce (or use) an abbreviation, pay attention to whether the term is singular or plural. If the term is singular, the abbreviation should be as well; if the term is plural, the abbreviation usually will have to be changed to make it plural.\n    ... earth-penetrator weapons (EPWs).\n    ... within the military regions (MRs).\n    SA-7 and SA-14 surface-to-air missiles (SAMs) are among the world inventory of shoulder-fired SAMs.\nParticularly for military forces, an abbreviation often equates to a plural thing—for example, \"ANDSF\" for \"Afghan national defense and security forces.\" However, usually the abbreviation itself, after it is established, is singular and requires a singular verb.\n    Afghan national defense and security forces (ANDSF) continue to improve their ability....\nHere the subject Afghan national defense and security forces requires a plural verb (continue) and a plural pronoun (their). Thus, \"ANDSF\" represents a plural entity. Nevertheless, when ANDSF itself is used as a subject, the abbreviation is singular and requires a singular verb and singular pronoun:\n    However, the ANDSF is not yet prepared to hold its own in....\n\nForming Plurals of Abbreviations\nWhen an abbreviation ends in an uppercase letter, form the plural by adding a lowercase s, without an apostrophe.\n    ICBMs    SAMs    MiGs    INSs\nHowever, if the abbreviation ends in lowercase letters, form the plural by adding 's (apostrophe + lowercase s).\n    cy's\nThese are rare in general military intelligence writing but sometimes occur in scientific or technical publications. Do not confuse them with plurals of lowercase abbreviations for units of measure, which are not changed to plural form.\n    not 500 km's or 500 kms but 500 km\n\nAbbreviations\n\n13\nUNCLASSIFIED",
+  "word_count": 531,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 535,
+      "token_recall": 0.9551401869158879,
+      "token_precision": 0.9623352165725048,
+      "missing_tokens": {
+        "sin": 2,
+        "gular": 2,
+        "l": 1,
+        "n": 1,
+        "assll": 1,
+        "1": 1,
+        "rfor": 1,
+        "siniular": 1,
+        "abbrev": 1,
+        "ations": 1,
+        "uppercasethe": 1,
+        "inssto": 1,
+        "militart": 1,
+        "writ": 1,
+        "ing": 1,
+        "pluralsparticularly": 1,
+        "abbrevi": 1,
+        "d": 1,
+        "ation": 1,
+        "kmdefense": 1,
+        "vk": 1,
+        "assih": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 545,
+      "token_recall": 0.9504587155963303,
+      "token_precision": 0.975517890772128,
+      "missing_tokens": {
+        "a": 2,
+        "sin": 2,
+        "gular": 2,
+        "unc": 2,
+        "spetsiainogo": 1,
+        "securit": 1,
+        "mc": 1,
+        "ie": 1,
+        "by": 1,
+        "_": 1,
+        "5": 1,
+        "o": 1,
+        "writ": 1,
+        "ing": 1,
+        "abbrevi": 1,
+        "ation": 1,
+        "assii": 1,
+        "assifi": 1,
+        "2": 1,
+        "co": 1,
+        "ee": 1,
+        "re": 1,
+        "3": 1
+      }
+    }
+  },
+  "embedded_ocr": "l,N(  ASSll  1      )\n\n\n\n\nNevertheless, well-established legacy abbreviations with some lowercase letters, such as DoD for\nthe U.S. Department of Defense. are still in use today while similar abbreviations, such as DOE for\nDepartment of Energy, have all uppercase letters.\n\nItalics With Abbreviations\nAn abbreviation formed from a foreign term is not italicized, though the foreign term may be.\nNormally you will not italicize the original language or English translation of names of foreign\norganizations, institutes, governmental bodies, political parties. educational institutes, corporations,\nInternet service providers, and the like, because our business-assessing intelligence information\ndealing with foreign governments and their defense and security organizations-  uses numerous\nforeign terms as a part of our writing. However, if you are providing the original language words to\nexplain the formation of an abbreviation, italics are appropriate for the foreign words.\n    Russia's Spetsnaz (from voiska spetsialnogo naznacheniya, or \"troops of special designation\")\n       had special missions.\n   Subordinate to Algeria's Ministry of National Defense is its Department of Intelligence and Security,\n       or DRS (Departement de Renseignement et de Securite).\n\nPeriods in Abbreviations\nVery few abbreviations require periods. The exceptions are the traditional nonmilitary ranks or titles\n(Mr., Mrs., Ms., Dr., Prof.) and no. (for \"number.\" to distinguish it from the answer or command no). In\naddition, use periods with U.S. The abbreviations i.e. (\"that is\") and e.g. rfor example\") also require\nperiods; however. many people confuse these abbreviations. so using them is discouraged.\n\nPlural and Siniular Abbrev;ations\nMost abbreviations are established in the sin·\ngular form. Therefore. when you introduce (or                                             Forming Plurals of Abbreviations\nuse) an abbreviation. pay attention to whether\n                                    When an abbreviation ends in an uppercasethe term is singular or plural. If the term is sin-\n                                                                   letter, form the plural by adding a lowercase s,gular. the abbreviation should be as well; if the                                                 without an apostrophe.\nterm is plural. the abbreviation usually will have\n                                             ICBMs   SAMs   MiGs    INSsto be changed to make it plural.\n                                                However. if the abbreviation ends in lowercase\n      ... earth-penetrator weapons (EPWs).                                                                   letters, form the plural by adding 's\n      ... within the military regions (MRs).             (apostrophe + lowercase s).\n    SA-7 and SA-14 surface-to-air missiles             cy's\n    (SAMs) are among the world inventory        These are rare in general militart intelligence writ-\n     of shoulder-fired SAMs.                            ing but sometimes occur in scientific or technical\n                                                             publications. Do not confuse them with pluralsParticularly for military forces, an abbrevi-\n                                                   of lowercase abbreviations for units d measure,\nation often equates to a plural thing-for                                                 which are not changed to plural form.\nexample, \"ANDSF\" for \"Afghan national\n                                                             not 500 km's Of' 500 kms but 500 kmdefense and security forces.\" However,\n usually the abbreviation itself. after it is\n established. is singular and requires a singular verb.\n    Afghan national defense and security forces (ANDSF) continue to improve their ability ....\nHere the subject Afghan national defense and security forces requires a plural verb (continue) and a plural\npronoun (their). Thus, \"ANDSF\" represents a plural entity. Nevertheless, when ANDSf itself is used as\n a subject, the abbreviation is singular and requires a singular verb and singular pronoun:\n    However. the ANDSF is not yet prepared to hold its own in ....\n\n\n\n                                           13                    VK ASSIH   )",
+  "tesseract_ocr": "Nevertheless, well-established legacy abbreviations with some lowercase letters, such as DoD for\nthe U.S. Department of Defense, are still in use today while similar abbreviations, such as DOE for\nDepartment of Energy, have all uppercase letters.\n\nItalics With Abbreviations\n\nAn abbreviation formed from a foreign term is not italicized, though the foreign term may be.\nNormally you will not italicize the original language or English translation of names of foreign\norganizations, institutes, governmental bodies, political parties, educational institutes, corporations,\nInternet service providers, and the like, because our business—assessing intelligence information\ndealing with foreign governments and their defense and security organizations—uses numerous\nforeign terms as a part of our writing. However, if you are providing the original language words to\nexplain the formation of an abbreviation, italics are appropriate for the foreign words.\n\nRussia's Spetsnaz (from voiska spetsiainogo naznacheniya, or “troops of special designation”)\nhad special missions.\nSubordinate to Algeria’s Ministry of National Defense is its Department of Intelligence and Security,\n\nor DRS (Departement de Renseignement et de Securit).\n\nPeriods in Abbreviations\n\nVery few abbreviations require periods. The exceptions are the traditional nonmilitary ranks or titles\n(Mc, Mrs., Ms., Dr, Prof.) and no. (for “number,” to distinguish it from the answer or command no). In\naddition, use periods with U.S. The abbreviations ie. (“that is”) and e.g. (“for example”) also require\nperiods; however, many people confuse these abbreviations, so using them is discouraged.\n\nPlural and Singular Abbreviations\n\nMost abbreviations are established in the sin-\ngular form. Therefore, when you introduce (or\nuse) an abbreviation, pay attention to whether\nthe term is singular or plural. If the term is sin-\ngular, the abbreviation should be as well; if the\nterm is plural, the abbreviation usually will have\nto be changed to make it plural.\n\nForming Plurals of Abbreviations\n\nWhen an abbreviation ends in an uppercase\nletter, form the plural by adding a lowercase s,\nwithout an apostrophe.\n\nICBMs SAMs MiGs _ INSs\nHowever, if the abbreviation ends in lowercase\n\n..- earth-penetrator weapons (EPWs). letters, form the plural by adding 's\n\n... within the military regions (MRs). (apostrophe + lowercase 5).\nSA-7 and SA-14 surface-to-air missiles o's\n(SAMs) are among the world inventory These are rare in general military intelligence writ-\nof shoulder-fired SAMs. ing but sometimes occur in scientific or technical\n\npublications. Do not confuse them with plurals\nof lowercase abbreviations for units of measure,\nwhich are not changed to plural form.\n\nnot 500 km's or 500 kms but 500 km\n\nParticularly for military forces, an abbrevi-\n\nation often equates to a plural thing—for\nexample, “ANDSF” for “Afghan national\n\ndefense and security forces.” However,\n\nusually the abbreviation itself, after it is\nestablished, is singular and requires a singular verb.\n\nAfghan national defense and security forces (ANDSF) continue to improve their ability....\n\nHere the subject Afghan national defense and security forces requires a plural verb (continue) and a plural\npronoun (their). Thus, “ANDSF” represents a plural entity. Nevertheless, when ANDSF itself is used as\na subject, the abbreviation is singular and requires a singular verb and singular pronoun:\n\nHowever, the ANDSF is not yet prepared to hold its own in....\n\n13\n\nUNC ASSII!\n\nUNC ASSIFI\n\n2)\n\n>\ns\nco\nBY\na\n=\n>\nee\nre\n3\na",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 2336,
+    "completion_tokens": 1501,
+    "total_tokens": 3837,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 222.32290649414062
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 28.23,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    25,
+    26
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {
+    "writof": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 7364,
+      "completion_tokens": 57,
+      "total_tokens": 7421,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 201.9229278564453
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 288,
+    "human_verified": false
+  }
+}

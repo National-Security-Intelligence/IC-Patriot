@@ -1,0 +1,131 @@
+{
+  "pdf_page": 16,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "1. Top-right vertical sidebar: \"Practical Advice for Writers and Editors\"\n2. Top-right header: \"UNC ASSIFIED\"\n3. Main title: \"CHAPTER 1: Practical Advice for Writers and Editors\"\n4. Introductory paragraph\n5. Section heading: \"Be Aware of Grammar Rules Versus Superstitions\"\n6. Paragraph under section heading\n7. Indented example sentence\n8. Paragraph following example\n9. Section heading: \"Consider Style and Context\"\n10. Paragraph under section heading\n11. Bulleted list (three items)\n12. Paragraph following bulleted list\n13. Section heading: \"Use Short Sentences and Paragraphs\"\n14. Paragraph under section heading\n15. Left column paragraph: \"Traditionally, writers have used a paragraph...\"\n16. Right sidebar box: \"Short Sentences\" with body text\n17. Footer center: \"3\"\n18. Footer right: \"UNC, ASSIFIED\"",
+  "text": "Practical Advice for\nWriters and Editors\nUNC ASSIFIED\nCHAPTER 1: Practical Advice for Writers and Editors\nUnlike the rest of this style manual, which focuses on \"house style\" issues, this chapter presents practical advice for authors and editors to consider in intelligence-related writing.\nBe Aware of Grammar Rules Versus Superstitions\nGood writers and editors need to be familiar with foundational grammar rules, such as subject-verb agreement, but they also need to recognize what is and is not a hard-and-fast rule. Many people remember learning that they should not split infinitives or end a sentence with a preposition, but both are \"rules\" modern usage references largely dismiss.\nThe organizers decided to immediately address parking for employees and guests.\nMoving the adverb \"immediately\" anywhere else in this sentence would make the meaning less clear. The natural place for an adverb is directly in front of the word it describes. Bottom line: avoid split infinitives if you prefer, but don't make a sentence awkward or confusing by doing so. The same guidance applies to ending a sentence with a preposition.\nConsider Style and Context\nSimilarly, writers and editors need to recognize an error as opposed to a style or context decision.\n• Failing to capitalize a word at the beginning of a sentence is an error, but not capitalizing a person's title when it is separated from the name is a style choice (see Chapter 3).\n• Spelling out numbers less than 10 in some cases but using numerals for them in others may appear to be a consistency error, but a closer look may show the presentation is in keeping with style guidance to use numerals for all numbers in a sentence when any are equal to or greater than 10 (see Chapter 4).\n• Treating words such as none and majority as plural may appear to be a subject-verb agreement error, but these words can be treated as either singular or plural, depending on the context (see Chapter 5).\nThis guide offers numerous examples of preferred presentation and answers many questions that come up in intelligence writing, but it does not cover every situation. For additional guidance, use a good all-around reference on the mechanics of writing, such as The Gregg Reference Manual. It contains detailed guidance, with numerous examples, on punctuation, grammar, and usage. However, keep in mind that the DIA Style Manual for Intelligence Production takes precedence on style issues, such as capitalization and compounding.\nUse Short Sentences and Paragraphs\nStudies of writing today advise authors to keep both sentences and paragraphs short—not necessarily because readers can't deal with more complex writing, but because shorter sentences and paragraphs are easier to read and can be understood more quickly.\nTraditionally, writers have used a paragraph to show the development of a single thought. For a complex thought, though, the paragraph's length could become quite imposing. Moreover, for a publication with type in columns, paragraphs seem even longer because fewer words fit on a line. There's a real risk, then, that several long paragraphs will resemble a solid block of type.\nShort Sentences\nShort sentences—fewer than 20 words—make your readers' task easier. Use caution, though; too many short sentences can make your writing choppy. Good writers mix long and short sentences for variety. Just wrap it up when those longer sentences reach about 30 words.\n3\nUNC, ASSIF",
+  "word_count": 568,
+  "review_required": true,
+  "review_flags": [
+    "ocr_consensus_difference"
+  ],
+  "comparisons": {
+    "embedded": {
+      "word_count": 574,
+      "token_recall": 0.9477351916376306,
+      "token_precision": 0.9577464788732394,
+      "missing_tokens": {
+        "i": 4,
+        "ass": 2,
+        "0": 2,
+        "l": 1,
+        "inc": 1,
+        "or": 1,
+        "parl": 1,
+        "ing": 1,
+        "word": 1,
+        "guid": 1,
+        "ance": 1,
+        "s": 1,
+        "capital": 1,
+        "ization": 1,
+        "neces": 1,
+        "sarily": 1,
+        "para": 1,
+        "e": 1,
+        "graph": 1,
+        "col": 1,
+        "umns": 1,
+        "sen": 1,
+        "tences": 1,
+        "resem": 1,
+        "ble": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 583,
+      "token_recall": 0.9382504288164666,
+      "token_precision": 0.9630281690140845,
+      "missing_tokens": {
+        "a": 3,
+        "5": 2,
+        "py": 2,
+        "assif": 1,
+        "guid": 1,
+        "ance": 1,
+        "s": 1,
+        "0": 1,
+        "4": 1,
+        "capital": 1,
+        "ization": 1,
+        "neces": 1,
+        "sarily": 1,
+        "gentanaes": 1,
+        "para": 1,
+        "graph": 1,
+        "col": 1,
+        "umns": 1,
+        "sen": 1,
+        "tences": 1,
+        "resem": 1,
+        "ble": 1,
+        "ay": 1,
+        "ls": 1,
+        "6": 1,
+        "im": 1,
+        "q": 1,
+        "2": 1,
+        "br": 1,
+        "fay": 1,
+        "rj": 1,
+        "oe": 1
+      }
+    }
+  },
+  "embedded_ocr": "l INC ASS I ~    )\n\n\nCHAPTER  I : Practical Advice for Writers and Editors\nUnlike the rest of this style manual, which focuses on \"house style\" issues. this chapter presents\npractical advice for authors and editors to consider in intelligence-related writing.\n\nBe Aware of Grammar Rules Versus Superstitions\nGood writers and editors need to be familiar with foundational grammar rules, such as subject-verb\nagreement, but they also need to recognize what is and is not a hard-and-fast rule. Many people\nremember learning that they should not split infinitives or end a sentence with a preposition, but\nboth are \"rules\" modern usage references largely dismiss.\n   The organizers decided to immediately address parl<ing for employees and guests.\nMoving the adverb \"immediately\" anywhere else in this sentence would make the meaning less clear.\nThe natural place for an adverb is directly in front of the word it describes. Bottom line: avoid split\ninfinitives if you prefer, but don't make a sentence awkward or confusing by doing so. The same guid-\nance applies to ending a sentence with a preposition.\n\nConsider Style and Context\nSimilarly, writers and editors need to recognize an error as opposed to a style or context decision.\n• Failing to capitalize a word at the beginning of a sentence is an error, but not capitalizing a person's title\n  when it is separated from the name is a style choice (see Chapter 3).\n• Spelling out numbers less than I 0 in some cases but using numerals for them in others may appear to be\n  a consistency error. but a closer look may show the presentation is in keeping with style guidance to use\n  numerals for all numbers in a sentence when any are equal to or greater than I 0 (see Chapter 4).\n• Treating words such as none and majority as plural may appear to be a subject-verb agreement error.\n  but these words can be treated as either singular or plural. depending on the context (see Chapter S).\n\nThis guide offers numerous examples of preferred presentation and answers many questions that\ncome up in intelligence writing, but it does not cover every situation. For additional guidance, use a\ngood all-around reference on the mechanics of writing, such as The Gregg Reference Manual. It contains\ndetailed guidance, with numerous examples, on punctuation, grammar, and usage. However, keep in\nmind that the DIA Style Manual (or Intelligence Production takes precedence on style issues, such as capital-\nization and compounding.\n\nUse Short Sentences and Paragraphs\nStudies of writing today advise authors to keep both sentences and paragraphs short-not neces-\nsarily because readers can't deal with more complex writing, but because shorter sentences and\nparagraphs are easier to read and can be understood more quickly.\n\nTraditionally, writers have used a paragraph\nto show the development of a single thought.                                              Short Sentences\nfor a complex thought, though. the para-                                                   Short sentences- fewer than 20 word~e\ngraph's length could become quite imposing.                                                  your readers' task easier. Use caution, though;\nMoreover, for a publication with type in col-        too many short sentences can make your writing\numns, paragraphs seem even longer because        choppy. Good writers mix long and short sen-\nfewer words fit on a line. There's a real risk,        tences for variety. just wrap it up when those\nthen, that several long paragraphs will resem-       longer sentences reach about 30 words.\nble a solid block of type.\n\n\n\n\n                                      3                           UNC ASS!~    )",
+  "tesseract_ocr": "UNC ASSIF\n\nCHAPTER |: Practical Advice for Writers and Editors\n\nUnlike the rest of this style manual, which focuses on “house style” issues, this chapter presents\npractical advice for authors and editors to consider in intelligence-related writing.\n\nBe Aware of Grammar Rules Versus Superstitions\n\nGood writers and editors need to be familiar with foundational grammar rules, such as subject-verb\nagreement, but they also need to recognize what is and is not a hard-and-fast rule. Many people\nremember learning that they should not split infinitives or end a sentence with a preposition, but\nboth are “rules” modern usage references largely dismiss.\n\nThe organizers decided to immediately address parking for employees and guests.\n\nMoving the adverb “immediately” anywhere else in this sentence would make the meaning less clear.\nThe natural place for an adverb is directly in front of the word it describes. Bottom line: avoid split\ninfinitives if you prefer, but don’t make a sentence awkward or confusing by doing so. The same guid-\nance applies to ending a sentence with a preposition.\n\nConsider Style and Context\n\nSimilarly, writers and editors need to recognize an error as opposed to a style or context decision.\n\n* Failing to capitalize a word at the beginning of a sentence is an error, but not capitalizing a person’s title\nwhen it is separated from the name is a style choice (see Chapter 3).\n\n* Spelling out numbers less than 10 in some cases but using numerals for them in others may appear to be\na consistency error, but a closer look may show the presentation is in keeping with style guidance to use\nnumerals for all numbers in a sentence when any are equal to or greater than !0 (see Chapter 4).\n\n¢ Treating words such as none and majority as plural may appear to be a subject-verb agreement error,\nbut these words can be treated as either singular or plural, depending on the context (see Chapter 5).\n\nThis guide offers numerous examples of preferred presentation and answers many questions that\ncome up in intelligence writing, but it does not cover every situation. For additional guidance, use a\ngood all-around reference on the mechanics of writing, such as The Gregg Reference Manual. It contains\ndetailed guidance, with numerous examples, on punctuation, grammar, and usage. However, keep in\nmind that the DIA Style Manual for intelligence Production takes precedence on style issues, such as capital-\nization and compounding.\n\nUse Short Sentences and Paragraphs\n\nStudies of writing today advise authors to keep both sentences and paragraphs short—not neces-\nsarily because readers can't deal with more complex writing, but because shorter sentences and\nParagraphs are easier to read and can be understood more quickly.\n\nTraditionally, writers have used a paragraph\n\nto show the development of a single thought. Short Gentanaes\n\nFor a complex thought, though, the para- Short , than 20\n\ngraph’s length could become quite imposing. your readers’ task easier. Use caution, though;\nMoreover, for a publication with type in col- too many short sentences can make your writing\numns, paragraphs seem even longer because choppy. Good writers mix long and short sen-\nfewer words fit on a line. There's a real risk, tences for variety. Just wrap it up when those\nthen, that several long paragraphs will resem- longer sentences reach about 30 words.\n\nble a solid block of type.\n\n3 UNC. ASSIF\n\nay\nLs\nPy\n4\n6\nim\n&\n=\nQ\n5\na\n\n2\nBR\nPy\na\n=\nfay\n&\n>\n5\nrj\na\noe\n*\nS\n$",
+  "layout_usage": {
+    "prompt_tokens": 1103,
+    "completion_tokens": 189,
+    "total_tokens": 1292,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "neurons": 50.70000076293945
+  },
+  "transcription_usage": {
+    "prompt_tokens": 1435,
+    "completion_tokens": 678,
+    "total_tokens": 2113,
+    "prompt_tokens_details": {
+      "cached_tokens": 192
+    },
+    "neurons": 107.96836853027344
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 11.69,
+  "ocr_consensus_missing_tokens": {
+    "senfewer": 1
+  },
+  "vision_proofread": {
+    "applied": [],
+    "rejected": [],
+    "unresolved": [],
+    "usage": {
+      "prompt_tokens": 6999,
+      "completion_tokens": 178,
+      "total_tokens": 7177,
+      "prompt_tokens_details": {
+        "cached_tokens": 192
+      },
+      "neurons": 205.16836547851562
+    },
+    "usage_shared_across_batch": true,
+    "finish_reason": "stop",
+    "dpi": 288,
+    "human_verified": false
+  }
+}

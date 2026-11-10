@@ -1,0 +1,77 @@
+{
+  "pdf_page": 173,
+  "source_file": "DIAstyleManualIntelProd_2016.pdf",
+  "source_sha256": "c1284cc1b2def963c866e148be268289256475565629ea4dfcdc1fe31e10decb",
+  "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "dpi": 240,
+  "layout": "Single column with header, footer, and a sidebar box on the right. Bulleted list with indented examples.",
+  "text": "UNCLASSIFIED\n\nCHAPTER 7\n\n• fire-resistant (um) means that the compound is hyphenated as a unit modifier but not, for instance, as a predicate adjective:\n    We chose a fire-resistant material.\n    The material we chose was fire resistant.\n\n• low-key (adj) means that the compound is hyphenated both as an adjective preceding the word modified (like a unit modifier) and as an adjective following the word modified:\n    She gave a low-key speech.\n    Her speech was low-key.\n\nGender Neutrality\nBe aware that modern publishing standards call for gender-neutral terms. Even though many terms containing man are part of the military lexicon, these terms are not always the best choice. For such terms shown in the following list, consider using them in reference to specific individuals but choosing gender-neutral terms for general reference.\n\n• human rights (adj, n) means the compound is written as separate words in both adjective and noun functions:\n    It was a human rights issue.\n    Human rights was the issue of the moment.\n\n• anti-American (etc) means that the same compounding structure applies to similar compounds, such as anti-British or anti-German in this case.\n\n• counter (cf) means that the compounding structure applies when forming a compound but not when the terms are simply juxtaposed in a sentence:\n    The team focused on counterrebel operations.\n    The team dug in to counter rebel advances.\n\nUNCL ASSIFIF D    160",
+  "word_count": 230,
+  "review_required": true,
+  "review_flags": [],
+  "comparisons": {
+    "embedded": {
+      "word_count": 235,
+      "token_recall": 0.9276595744680851,
+      "token_precision": 0.9478260869565217,
+      "missing_tokens": {
+        "uncl": 1,
+        "ass": 1,
+        "if": 1,
+        "resist": 1,
+        "ant": 1,
+        "ow": 1,
+        "lice": 1,
+        "modem": 1,
+        "mllit": 1,
+        "ary": 1,
+        "usifll": 1,
+        "lxjman": 1,
+        "chooqlg": 1,
+        "et": 1,
+        "c": 1,
+        "germon": 1,
+        "eotnter": 1
+      }
+    },
+    "tesseract": {
+      "word_count": 221,
+      "token_recall": 0.9592760180995475,
+      "token_precision": 0.9217391304347826,
+      "missing_tokens": {
+        "unclass": 1,
+        "ifo": 1,
+        "unclassifif": 1,
+        "neucrality": 1,
+        "f": 1,
+        "pila": 1,
+        "wl": 1,
+        "lei": 1,
+        "counterrebe": 1
+      }
+    }
+  },
+  "embedded_ocr": "UNCl ASS   If D\n\n      CHAPTER 7\n\n\n                     •  fire-resist.ant (um) means that the compound is hyphenated as a unit modifier but not, for instance, as a\n                    predicate adjective:\n            We chose a fire-resistant material.\n                 The material we chose was fire resistant.\n                     • /ow-key (adj) means that the compound is\n                   hyphenated both as an adjective preceding the\n                                                       Gender Neutrality                word modified (lice a unit modifier) and as an\n                      adjective following the word modified:             Be aware that modem publishing standards call for\n                                                                            gender-neutral terms. Even though many terms\n                  She gave a low-key speech.                                                                               containing man are part of the mllit.ary lexicon, these\n                 Her speech was low-key.                        terms are not always the best choice. For such terms\n                                                            shown in the following list, consider usifll them In                     • lxJman rights (adj, n) means the compound is\n                                                                            reference to specific individuals but chooQlg gender-                     written as separate words in both adjective and\n                                                                                 neutral terms for general reference.                 noun functions:\n                               It was a human rights issue.\n                Human rights was the issue of the moment.\n                    • anti-American (et.c) means that the same compounding structure applies to similar compounds, such as\n                           anti-British or anti-Germon in this case.\n                     • eotnter (cf) means that the compounding structure applies when forming a compound but not when\n                   the terms are simply juxtaposed in a sentence:\n                  The team focused on counterrebel operations.\n                 The team dug in to counter rebel advances.\n\n\n\n\n\nUNCl ASSIFIF  )                                           160",
+  "tesseract_ocr": "UNCLASS IFO\n\nCHAPTER 7\n\nUNCLASSIFIF >\n\n* fire-resistant (um) means that the compound is hyphenated as a unit modifier but not, for instance, as a\npredicate adjective:\nWe chose a fire-resistant material.\nThe material we chose was fire resistant.\n\n° low-key (adj) means that the compound is\nhyphenated both as an adjective preceding the\n\nword modified (like a unit modifier) and as an Gender Neucrality\nadjective following the word modified: Be aware that modern publishing standards call for\ngender-neutral terms. Even though many terms\nShe gave a low-key speech. containing man are part of the military lexicon, these\nHer speech was low-key. terms are not always the best choice. For such terms\n“ F shown in the following list, consider using them in\n* human rights (adj, n) means the compound is ~ ;\nwritten as separate words in both adjective and pila: wl lei\nnoun functions: ~~.\n\nIt was a human rights issue.\nHuman rights was the issue of the moment.\n\n© anti-American (etc) means that the same compounding structure applies to similar compounds, such as\nanti-British or anti-German in this case.\n\n* counter (cf) means that the compounding structure applies when forming a compound but not when\nthe terms are simply juxtaposed in a sentence:\n\nThe team focused on counterrebe! operations.\nThe team dug in to counter rebel advances.\n\n160",
+  "layout_usage": {},
+  "transcription_usage": {
+    "prompt_tokens": 3327,
+    "completion_tokens": 1720,
+    "total_tokens": 5047,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "neurons": 271.53057861328125
+  },
+  "finish_reason": "stop",
+  "layout_finish_reason": "stop",
+  "elapsed_seconds": 22.45,
+  "method": "vision_layout_and_transcription_batch",
+  "request_pages": [
+    172,
+    173,
+    174
+  ],
+  "usage_shared_across_batch": true,
+  "ocr_consensus_missing_tokens": {}
+}
