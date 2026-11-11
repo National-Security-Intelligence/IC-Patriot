@@ -30,24 +30,51 @@ export async function retrieve(db, query, reportId) {
           .all()
       ).results
     : [];
-  const local = (
-    await db
-      .prepare(
-        "SELECT id, content, scope, reviewed_at FROM feedback WHERE report_id=? AND scope='report' AND status='approved' ORDER BY reviewed_at",
+  const local = await db.openMany(
+    "feedback",
+    (
+      await db
+        .prepare(
+          "SELECT * FROM feedback WHERE report_id=? AND scope='report' AND status='approved' ORDER BY reviewed_at",
+        )
+        .bind(reportId)
+        .all()
+    ).results,
+  );
+  const sharedRows = match
+    ? await db.openMany(
+        "feedback",
+        (
+          await db
+            .prepare(
+              "SELECT f.* FROM feedback f JOIN reports r ON r.id=f.report_id WHERE f.scope='shared' AND f.status='approved' AND r.owner_id=(SELECT owner_id FROM reports WHERE id=?) ORDER BY f.reviewed_at DESC",
+            )
+            .bind(reportId)
+            .all()
+        ).results,
       )
-      .bind(reportId)
-      .all()
-  ).results;
-  const shared = match
-    ? (
-        await db
-          .prepare(
-            `SELECT f.id,f.content,f.scope,f.reviewed_at FROM feedback_fts JOIN feedback f ON f.id=feedback_fts.id
-    WHERE feedback_fts MATCH ? AND f.scope='shared' AND f.status='approved' ORDER BY bm25(feedback_fts) LIMIT 5`,
-          )
-          .bind(match)
-          .all()
-      ).results
     : [];
-  return { sources, feedback: [...local, ...shared] };
+  const terms = searchTerms(query);
+  const shared = sharedRows
+    .map((row) => ({
+      row,
+      score: terms.reduce(
+        (score, term) =>
+          score + (row.content.toLowerCase().includes(term) ? 1 : 0),
+        0,
+      ),
+    }))
+    .filter((item) => item.score > 0)
+    .sort((a, b) => b.score - a.score)
+    .slice(0, 5)
+    .map((item) => item.row);
+  const feedback = [...local, ...shared].map(
+    ({ id, content, scope, reviewed_at }) => ({
+      id,
+      content,
+      scope,
+      reviewed_at,
+    }),
+  );
+  return { sources, feedback };
 }

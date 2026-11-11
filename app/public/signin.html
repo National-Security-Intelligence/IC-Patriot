@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>theintel.report · Account security</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/security.css" />
+    <script type="module" src="/account.js"></script>
+  </head>
+  <body>
+    <main class="security-workspace">
+      <header class="topbar">
+        <a href="/">theintel.report</a
+        ><span class="local-tag">PRIVATE BY DEFAULT</span>
+      </header>
+      <section class="report-heading">
+        <div>
+          <div class="eyebrow">YOUR ACCOUNT. YOUR REPORTS.</div>
+          <h1>Sign in securely.</h1>
+          <p>
+            Use your device’s passkey. Face and fingerprint data stay on your
+            device.
+          </p>
+        </div>
+      </section>
+      <div id="notice" role="alert" hidden></div>
+      <p id="account-status" role="status">Checking account…</p>
+      <section id="signed-out" class="security-grid" hidden>
+        <section class="primary-panel security-card">
+          <h2>Welcome back</h2>
+          <p>Choose a saved passkey on this device or a nearby device.</p>
+          <button id="sign-in" class="primary">Sign in with a passkey</button>
+          <details>
+            <summary>Lost access to your passkeys?</summary>
+            <form id="recover-form">
+              <p>
+                Use one saved recovery code to register a new passkey.
+                Completing recovery replaces all previous passkeys, sessions,
+                and recovery codes.
+              </p>
+              <label for="recovery-code">Recovery code</label
+              ><input
+                id="recovery-code"
+                type="password"
+                autocomplete="off"
+                spellcheck="false"
+                required
+              /><button class="secondary" type="submit">
+                Recover with a new passkey
+              </button>
+            </form>
+          </details>
+        </section>
+        <section class="primary-panel security-card">
+          <h2>Create an account</h2>
+          <p>
+            Your reports are visible only to your account until you share a
+            selected snapshot.
+          </p>
+          <form id="register-form">
+            <label for="display-name">Display name or pseudonym</label
+            ><input
+              id="display-name"
+              maxlength="80"
+              autocomplete="nickname"
+              required
+            />
+            <p class="small-note">
+              A display name is not a verified legal identity.
+            </p>
+            <button class="primary" type="submit">
+              Create account with a passkey
+            </button>
+          </form>
+        </section>
+      </section>
+      <section id="signed-in" hidden>
+        <section class="primary-panel security-card">
+          <h2 id="account-name"></h2>
+          <p>
+            Your account ID lets another person address a read-only share to
+            you. It is not a recovery secret.
+          </p>
+          <code id="account-id"></code>
+          <div class="security-actions">
+            <a class="secondary" href="/">Open my reports</a
+            ><a class="secondary" href="/sharing">Sharing & received reports</a
+            ><button id="logout" class="secondary">Sign out</button>
+          </div>
+        </section>
+        <div class="security-grid">
+          <section class="primary-panel security-card">
+            <h2>Passkeys</h2>
+            <p>Add a backup passkey on another device or a security key.</p>
+            <div id="passkeys"></div>
+            <div class="security-actions">
+              <button id="reauthenticate" class="secondary">
+                Confirm my passkey again</button
+              ><button id="add-passkey" class="primary">
+                Add a backup passkey
+              </button>
+            </div>
+          </section>
+          <section class="primary-panel security-card">
+            <h2>Recovery & sessions</h2>
+            <p id="recovery-count"></p>
+            <p>
+              Save recovery codes somewhere safe outside this device. Each code
+              gives access to account recovery. We cannot recover an account if
+              every passkey and recovery code is lost.
+            </p>
+            <button id="rotate-codes" class="secondary">
+              Replace recovery codes</button
+            ><button id="revoke-sessions" class="secondary">
+              Sign out other sessions
+            </button>
+          </section>
+        </div>
+      </section>
+      <section id="recovery-kit" class="primary-panel security-card" hidden>
+        <h2>Save your recovery codes</h2>
+        <p>
+          These codes are shown once. Keep them in a password manager or another
+          safe place. Do not put them in your report or share them with anyone.
+        </p>
+        <pre id="codes"></pre>
+        <button id="download-codes" class="secondary">
+          Download recovery codes</button
+        ><label class="checkbox-label"
+          ><input id="saved-codes" type="checkbox" /> I have saved these codes
+          somewhere safe</label
+        ><button id="finish-codes" class="primary" disabled>
+          Continue to my account
+        </button>
+      </section>
+      <p class="security-footer">
+        Reports use ML-KEM-768 and AES-256-GCM encryption in storage. The
+        service can decrypt authorized reports; this is not end-to-end
+        encryption. Passkeys use browser-supported algorithms and are not
+        claimed to be post-quantum.
+      </p>
+    </main>
+  </body>
+</html>

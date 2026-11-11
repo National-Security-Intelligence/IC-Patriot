@@ -71,8 +71,9 @@ export async function timelineDetail(db, reportId) {
     )
     .bind(reportId)
     .all();
+  const opened = await db.openMany("timeline_versions", results);
   const latest = new Map();
-  for (const version of results) {
+  for (const version of opened) {
     if (
       !latest.has(version.event_id) ||
       latest.get(version.event_id).revision < version.revision
@@ -85,7 +86,7 @@ export async function timelineDetail(db, reportId) {
       a.saved_at.localeCompare(b.saved_at) ||
       a.event_id.localeCompare(b.event_id),
   );
-  return { entries, versions: results };
+  return { entries, versions: opened };
 }
 
 export async function saveEntry(db, reportId, input, editingId) {
@@ -93,12 +94,15 @@ export async function saveEntry(db, reportId, input, editingId) {
   const eventId = editingId ?? input.event_id;
   if (typeof eventId !== "string" || !/^[a-zA-Z0-9-]{1,80}$/.test(eventId))
     throw new AppError(400, "A valid event ID is required.");
-  const previous = await db
-    .prepare(
-      "SELECT * FROM timeline_versions WHERE report_id=? AND event_id=? ORDER BY revision DESC LIMIT 1",
-    )
-    .bind(reportId, eventId)
-    .first();
+  const previous = await db.open(
+    "timeline_versions",
+    await db
+      .prepare(
+        "SELECT * FROM timeline_versions WHERE report_id=? AND event_id=? ORDER BY revision DESC LIMIT 1",
+      )
+      .bind(reportId, eventId)
+      .first(),
+  );
   if (!editingId && previous) {
     if (
       previous.revision === 1 &&
@@ -120,6 +124,13 @@ export async function saveEntry(db, reportId, input, editingId) {
   const note = editingId
     ? field(input.correction_note, "Correction reason", true)
     : "";
+  const row = await db.seal("timeline_versions", {
+    report_id: reportId,
+    event_id: eventId,
+    revision: (previous?.revision ?? 0) + 1,
+    ...entry,
+    correction_note: note,
+  });
   await db
     .prepare(
       "INSERT INTO timeline_versions(report_id,event_id,revision,date_precision,event_date,approximate,account,records,interpretation,correction_note,saved_at) VALUES (?,?,?,?,?,?,?,?,?,?,?)",
@@ -131,10 +142,10 @@ export async function saveEntry(db, reportId, input, editingId) {
       entry.date_precision,
       entry.event_date,
       entry.approximate,
-      entry.account,
-      entry.records,
-      entry.interpretation,
-      note,
+      row.account,
+      row.records,
+      row.interpretation,
+      row.correction_note,
       new Date().toISOString(),
     )
     .run();

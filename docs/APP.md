@@ -2,7 +2,7 @@
 
 ## Run and verify
 
-From the repository root, use Node.js 24+ and run `npm ci`, `npm run setup`, and `npm run dev`. The local URL is http://127.0.0.1:8791. Wrangler reads `GROQ_API_KEY` from the root `.env` file. The key is not included in browser assets or tracked repository files.
+From the repository root, use Node.js 24+ and run `npm ci`, `npm run setup`, and `npm run dev`. The local URL is http://localhost:8791. Wrangler reads `GROQ_API_KEY` from the root `.env` file. The key is not included in browser assets or tracked repository files.
 
 `npm test` runs the Worker route and retrieval code against real in-memory SQLite with deterministic inference doubles. It covers report isolation, feedback state transitions, stale writes, concurrent generations, idempotent retries, provider failures, context limits, and citation IDs. `npm run check` validates syntax and whitespace. `npm run build` performs a Worker dry run without deployment.
 
@@ -14,7 +14,7 @@ The browser calls the local Worker; the Worker sends the current report context 
 2. Interview the assistant. Each successful turn saves both messages atomically. Failed inference saves neither, so the browser retains the input for retry. A request ID prevents duplicate turns on retry.
 3. Inspect the passages used by any assistant response. Each response retains full passage snapshots, source URL/hash/date, cited IDs, approved feedback used, token usage, and measured latency.
 4. Generate a draft from this report's interview. Each generation creates a new revision; prior revisions remain available.
-5. Edit the draft and save a correction with a self-declared reviewer name and reason. Stale revisions cannot overwrite newer versions.
+5. Edit the draft and save a correction with a reason attributed to the signed-in account. Stale revisions cannot overwrite newer versions.
 6. Mark the saved draft reviewed. New interview turns or draft changes reset the status to draft. Review means a human reviewed the text; it is not legal authorization.
 7. Export a JSON record containing the report, interview, draft revisions, feedback decisions, and source provenance.
 
@@ -30,20 +30,20 @@ Corrections append a version with a required reason. Earlier wording remains ava
 
 Timeline entries remain outside model prompts, retrieval, shared feedback, and the report draft. Saving a timeline entry does not alter the draft's review status. The existing interview can still help with writing when the participant deliberately submits text there. Interview instructions now explicitly accept rough notes, keep questions short, preserve uncertainty, and avoid adding identities, motives, or causal links. Prompt instructions are not a guarantee of model behavior; generated wording still needs review.
 
-Apply migration `0002_timeline.sql` with `npm run db:migrate` before running this version. Local data remains under ignored `.wrangler/state/`; it is not encrypted by this feature. Production authentication and security remain deferred.
+Run `npm run setup` to generate local encryption keys and apply all migrations before running this version. New chronology content is encrypted at rest. Existing unowned reports remain preserved but inaccessible to new accounts. See [security and recovery](SECURITY.md).
 
 ## Feedback lifecycle
 
 Feedback always begins as `pending`. A person can approve or reject it. Approved feedback can later be revoked; rejected/revoked entries remain in the audit history. To change rejected guidance, submit a new proposal.
 
 - **This report:** Approved corrections are supplied only to this report. Treat corrections as attributed statements, not independently verified facts.
-- **Reusable guidance:** A reviewer explicitly confirms that the text contains no report-specific facts or personal information. Approved guidance is ranked by full-text relevance for future reports. This is reusable writing/interview guidance, not a shared evidence database.
+- **Reusable guidance:** A reviewer explicitly confirms that the text contains no report-specific facts or personal information. Approved guidance is ranked by keyword relevance for future reports within the same account. This is reusable writing/interview guidance, not a shared evidence database.
 
 Pending, rejected, and revoked entries never enter new retrieval results. Revocation changes future requests; previously saved responses retain their historical context snapshots. Review decisions are atomic and version checked. The model cannot approve feedback or promote its own output into source evidence. Feedback does not change model weights.
 
 ## Retrieval and context
 
-This version uses SQLite/D1 FTS5 with BM25 ranking, not embeddings. Six relevant Justice Manual passages and up to five approved reusable feedback entries are retrieved using the current question and the last two user turns. All approved report-local feedback is included for that report. Public policy and feedback stay distinct in the model's context packet.
+Public references use SQLite/D1 FTS5 with BM25 ranking, not embeddings. Account-scoped approved feedback is decrypted and ranked in memory; it has no plaintext FTS index. Six relevant Justice Manual passages and up to five approved reusable feedback entries are retrieved using the current question and the last two user turns. All approved report-local feedback is included for that report. Public policy and feedback stay distinct in the model's context packet.
 
 Exact section identifiers are searchable. Interview messages receive stable labels such as S1 and S2, with their full database IDs retained in each response's metadata. Reference citations and statement labels are checked against the current context; this checks identity, not whether every claim is supported. Reviewers must still compare the wording to its source. Document text is treated as reference data, never tool instructions.
 
@@ -69,9 +69,9 @@ Personal profile import is not implemented. The participant's chosen sources and
 
 The local database persists under `.wrangler/state/` and is ignored by Git. Do not delete that directory to clear a build cache: it contains report data. Use JSON exports for portable records. The seed command replaces only public reference rows, not interviews or feedback.
 
-This is a single-operator local prototype. Reviewer names are not authenticated identities. Report scoping is application-level context separation, not multi-user authorization. The Worker rejects non-loopback hosts and public Worker previews are disabled. The D1 ID is a local placeholder, so no production database has been provisioned.
+This local prototype uses passkey accounts and server-enforced report ownership. Display names remain user-chosen; passkey verification does not establish a real-world identity or agency role. The Worker rejects non-loopback hosts and public Worker previews are disabled. The D1 ID is a local placeholder, so no production database has been provisioned.
 
-Future deployment requires an actual D1 binding, production authentication and authorization, authenticated reviewer attribution, operational audit/storage controls, and provisioning `GROQ_API_KEY` as a Worker secret. Never put the key in Wrangler `vars`, client-side code, repository files, or logs. Security architecture and production deployment will be handled in their own milestone.
+Future deployment requires an actual D1 binding, exact HTTPS origin configuration, operational audit/storage controls, and provisioning `GROQ_API_KEY` and `REPORT_KEM_KEYS` as Worker secrets. See [security and recovery](SECURITY.md) for current protections, encryption coverage, and remaining production work. Never put the key in Wrangler `vars`, client-side code, repository files, or logs. Security architecture and production deployment will be handled in their own milestone.
 
 ## Source documentation
 

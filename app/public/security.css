@@ -1,0 +1,110 @@
+.security-workspace {
+  max-width: 1100px;
+  margin: auto;
+}
+.security-workspace h1 {
+  font-size: clamp(28px, 4vw, 40px);
+}
+.security-workspace p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #506354;
+}
+.security-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin: 24px 38px;
+}
+.security-card {
+  padding: 28px;
+}
+.security-card h2 {
+  font-size: 23px;
+  font-weight: 500;
+}
+.security-card input:not([type="checkbox"]),
+.security-card select {
+  width: 100%;
+  font-size: 17px;
+}
+.security-card label {
+  font-size: 15px;
+  line-height: 1.7;
+}
+.security-card button {
+  margin: 12px 8px 0 0;
+  min-height: 44px;
+  font-size: 14px;
+}
+.security-card details {
+  margin-top: 28px;
+  line-height: 1.8;
+}
+.security-card summary {
+  cursor: pointer;
+}
+.security-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+.security-actions a {
+  text-decoration: none;
+}
+#signed-in > .security-card,
+#recovery-kit {
+  margin: 24px 38px;
+}
+#account-status,
+.security-footer {
+  margin: 20px 38px;
+}
+#codes,
+.share-preview {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-family: inherit;
+  line-height: 1.8;
+  font-size: 15px;
+  max-height: 450px;
+  overflow: auto;
+  background: #f5f7f1;
+  padding: 18px;
+  border-radius: 6px;
+}
+#account-id {
+  overflow-wrap: anywhere;
+}
+.security-item {
+  border-top: 1px solid var(--line);
+  padding: 15px 0;
+  overflow-wrap: anywhere;
+  line-height: 1.7;
+}
+.security-item small {
+  display: block;
+  color: #647562;
+}
+.security-footer {
+  font-size: 12px !important;
+}
+@media (max-width: 700px) {
+  .security-grid {
+    grid-template-columns: 1fr;
+    margin: 18px;
+  }
+  #signed-in > .security-card,
+  #recovery-kit {
+    margin: 18px;
+  }
+  .security-card {
+    padding: 22px;
+  }
+  #account-status,
+  .security-footer {
+    margin: 18px;
+  }
+}

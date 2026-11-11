@@ -34,7 +34,8 @@
           <span>Workspace <span class="slash">/</span> Reports</span
           ><a href="/timeline.html">Report chronology</a
           ><a href="/research.html">Research standards ↗</a
-          ><span class="local-tag">LOCAL · SINGLE OPERATOR</span>
+          ><a href="/signin">Account</a><a href="/sharing">Sharing</a
+          ><span class="local-tag">PRIVATE ACCOUNT</span>
         </header>
         <div id="notice" role="alert" hidden></div>
         <section class="report-heading">
@@ -159,7 +160,7 @@
                 ><select id="feedback-scope">
                   <option value="report">This report only</option>
                   <option value="shared">
-                    Reusable writing / interview guidance
+                    Reusable guidance for my reports
                   </option></select
                 ><label for="feedback-text">Proposed feedback</label
                 ><textarea
@@ -219,7 +220,7 @@
         <h2 id="review-title">Review</h2>
         <p id="review-description"></p>
         <label for="reviewer">Reviewer name</label
-        ><input id="reviewer" maxlength="100" required /><label
+        ><input id="reviewer" maxlength="100" readonly required /><label
           for="review-note"
           >Decision / correction note</label
         ><textarea
@@ -234,7 +235,7 @@
           information.</label
         >
         <p class="small-note">
-          Reviewer names are self-declared in this local prototype.
+          Review decisions are attributed to your signed-in account.
         </p>
         <div class="dialog-actions">
           <button type="button" data-close="review-dialog" class="secondary">

@@ -1,3 +1,5 @@
+import { requireAccount, authFetch } from "./auth-client.js";
+const authenticatedUser = await requireAccount();
 const $ = (id) => document.getElementById(id);
 const make = (tag, text, className = "") => {
   const element = document.createElement(tag);
@@ -36,7 +38,7 @@ function notice(text = "") {
   $("notice").hidden = !text;
 }
 async function api(path, method = "GET", body) {
-  const response = await fetch(path, {
+  const response = await authFetch(path, {
     method,
     headers: { "Content-Type": "application/json" },
     body: body === undefined ? undefined : JSON.stringify(body),

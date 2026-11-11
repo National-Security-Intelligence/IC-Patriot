@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>theintel.report · Sharing</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/security.css" />
+    <script type="module" src="/sharing.js"></script>
+  </head>
+  <body>
+    <main class="security-workspace">
+      <header class="topbar">
+        <a href="/">← My reports</a><a href="/signin">Account security</a>
+      </header>
+      <section class="report-heading">
+        <div>
+          <div class="eyebrow">YOU CHOOSE WHO CAN READ</div>
+          <h1>Share a reviewed snapshot.</h1>
+          <p>Your reports remain private until you explicitly grant access.</p>
+        </div>
+      </section>
+      <div id="notice" role="alert" hidden></div>
+      <p id="sharing-status" role="status"></p>
+      <div class="security-grid">
+        <section class="primary-panel security-card">
+          <h2>Share one of my reports</h2>
+          <label for="share-report">Report</label
+          ><select id="share-report"></select
+          ><button id="preview-share" class="secondary">
+            Preview exactly what will be shared
+          </button>
+          <section id="preview-panel" hidden>
+            <h3>Snapshot preview</h3>
+            <p>
+              Includes the saved draft and latest timeline entries. Interview
+              messages, feedback, and earlier versions are excluded. Future
+              edits are not added to this snapshot.
+            </p>
+            <pre id="share-preview" class="share-preview"></pre>
+            <form id="share-form">
+              <label for="recipient-id">Recipient’s account ID</label
+              ><input
+                id="recipient-id"
+                maxlength="80"
+                required
+                autocomplete="off"
+              />
+              <p>
+                Ask the recipient for the ID shown on their Account security
+                page. Check it with them before sharing.
+              </p>
+              <label class="checkbox-label"
+                ><input id="confirm-share" type="checkbox" required /> I
+                reviewed this snapshot and want this account to read it.</label
+              >
+              <p>
+                Recipients may keep a copy. Revoking access cannot erase copies
+                already obtained.
+              </p>
+              <button class="primary" type="submit">
+                Grant read-only access
+              </button>
+            </form>
+          </section>
+          <h3>Access granted for this report</h3>
+          <div id="grants"></div>
+        </section>
+        <section class="primary-panel security-card">
+          <h2>Shared with me</h2>
+          <p>Only snapshots addressed to your signed-in account appear here.</p>
+          <div id="incoming-shares"></div>
+          <section id="received-panel" hidden>
+            <h3>Read-only snapshot</h3>
+            <pre id="received-preview" class="share-preview"></pre>
+          </section>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

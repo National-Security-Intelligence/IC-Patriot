@@ -18,5 +18,9 @@
       "migrations_dir": "app/migrations",
     },
   ],
-  "vars": { "GROQ_MODEL": "openai/gpt-oss-120b" },
+  "vars": {
+    "GROQ_MODEL": "openai/gpt-oss-120b",
+    "APP_ORIGIN": "http://localhost:8791",
+    "DEPLOYMENT_MODE": "local",
+  },
 }

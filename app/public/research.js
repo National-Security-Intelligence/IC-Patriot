@@ -1,3 +1,5 @@
+import { requireAccount, authFetch } from "./auth-client.js";
+const authenticatedUser = await requireAccount();
 const $ = (id) => document.getElementById(id);
 const el = (tag, text) => {
   const e = document.createElement(tag);
@@ -7,7 +9,7 @@ const el = (tag, text) => {
 let result = null,
   busy = false;
 async function api(path, body) {
-  const r = await fetch(
+  const r = await authFetch(
     path,
     body
       ? {
@@ -37,7 +39,7 @@ function render() {
   $("research-summary").textContent = result.summary;
   $("research-limitations").textContent = result.limitations;
   $("research-questions").replaceChildren(
-    ...result.questions.map((q) => el("li", q.replace(/^\d+[.)]\s*/,''))),
+    ...result.questions.map((q) => el("li", q.replace(/^\d+[.)]\s*/, ""))),
   );
   $("research-sources").replaceChildren();
   for (const s of result.sources) {

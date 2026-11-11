@@ -2,6 +2,9 @@ import { AppError, generate, validateOutput } from "./model.js";
 import { retrieve } from "./retrieval.js";
 import { RESEARCH_TOPICS, runResearch } from "./research.js";
 import { timelineDetail, saveEntry } from "./timeline.js";
+import { authConfig, authRoute, getSession } from "./auth.js";
+import { shareRoute } from "./sharing.js";
+import { protectedDB } from "./encryption.js";
 
 const now = () => new Date().toISOString();
 const id = () => crypto.randomUUID();
@@ -29,7 +32,7 @@ async function getReport(db, reportId) {
     .bind(reportId)
     .first();
   if (!report) throw new AppError(404, "Report not found.");
-  return report;
+  return db.open("reports", report);
 }
 function publicReport(report) {
   const { lock_token, lock_until, ...rest } = report;
@@ -63,19 +66,21 @@ async function detail(db, reportId) {
       .bind(reportId)
       .all(),
   ]);
+  const openedMessages = await db.openMany("messages", messages.results);
+  const openedRevisions = await db.openMany("revisions", revisions.results);
   return {
     report: publicReport(report),
-    messages: messages.results.map((m) => ({
+    messages: openedMessages.map((m) => ({
       ...m,
       sources: JSON.parse(m.sources),
       metadata: JSON.parse(m.metadata),
     })),
-    feedback: feedback.results,
-    revisions: revisions.results.map((r) => ({
+    feedback: await db.openMany("feedback", feedback.results),
+    revisions: openedRevisions.map((r) => ({
       ...r,
       sources: JSON.parse(r.sources),
     })),
-    review_events: events.results,
+    review_events: await db.openMany("review_events", events.results),
     timeline: await timelineDetail(db, reportId),
   };
 }
@@ -108,19 +113,37 @@ async function locked(db, reportId, fn) {
 export function createApp(model = generate, researcher = runResearch) {
   return {
     async fetch(request, env) {
+      env = { ...env, DB: protectedDB(env.DB, env) };
       let response;
       try {
         const url = new URL(request.url);
-        // This first milestone is a loopback-only, single-operator prototype.
-        // Replace this deployment gate only when authentication/authorization is implemented.
-        if (!["localhost", "127.0.0.1", "[::1]"].includes(url.hostname))
+        const config = authConfig(env);
+        if (
+          env.DEPLOYMENT_MODE !== "production" &&
+          !["localhost", "127.0.0.1", "[::1]"].includes(url.hostname)
+        )
           throw new AppError(
             503,
             "IC Patriot is configured for local development only.",
           );
+        if (url.origin !== config.origin) {
+          if (
+            env.DEPLOYMENT_MODE !== "production" &&
+            ["GET", "HEAD"].includes(request.method) &&
+            !url.pathname.startsWith("/api/")
+          )
+            return Response.redirect(
+              config.origin + url.pathname + url.search,
+              302,
+            );
+          throw new AppError(403, "Use the configured application origin.");
+        }
         if (
-          request.headers.get("Origin") &&
-          request.headers.get("Origin") !== url.origin
+          (request.headers.get("Origin") &&
+            request.headers.get("Origin") !== config.origin) ||
+          (!["GET", "HEAD"].includes(request.method) &&
+            request.headers.get("Origin") !== config.origin) ||
+          request.headers.get("Sec-Fetch-Site") === "cross-site"
         )
           throw new AppError(403, "Cross-origin requests are not accepted.");
         if (
@@ -128,7 +151,42 @@ export function createApp(model = generate, researcher = runResearch) {
           !request.headers.get("Content-Type")?.startsWith("application/json")
         )
           throw new AppError(415, "Use application/json.");
-        response = await route(request, env, url, model, researcher);
+        if (url.pathname.startsWith("/api/auth/"))
+          response = await authRoute(request, env, url.pathname);
+        else {
+          const session = await getSession(
+            request,
+            env,
+            url.pathname.startsWith("/api/"),
+          );
+          const privatePage =
+            /^\/(?:|timeline|research|account|sharing|shared)(?:\.html)?$/.test(
+              url.pathname,
+            );
+          if (!session && privatePage)
+            response = Response.redirect(config.origin + "/signin", 302);
+          else {
+            const reportPath = url.pathname.match(
+              /^\/api\/reports\/([a-zA-Z0-9-]+)(?:\/|$)/,
+            );
+            if (reportPath) {
+              const owned = await env.DB.prepare(
+                "SELECT id FROM reports WHERE id=? AND owner_id=?",
+              )
+                .bind(reportPath[1], session.account_id)
+                .first();
+              if (!owned) throw new AppError(404, "Report not found.");
+            }
+            response = await route(
+              request,
+              env,
+              url,
+              model,
+              researcher,
+              session,
+            );
+          }
+        }
       } catch (error) {
         response = json(
           {
@@ -148,6 +206,10 @@ export function createApp(model = generate, researcher = runResearch) {
       headers.set("X-Content-Type-Options", "nosniff");
       headers.set("Referrer-Policy", "no-referrer");
       headers.set(
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()",
+      );
+      headers.set(
         "Content-Security-Policy",
         "default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
       );
@@ -156,10 +218,15 @@ export function createApp(model = generate, researcher = runResearch) {
   };
 }
 
-async function route(request, env, url, model, researcher) {
+async function route(request, env, url, model, researcher, session) {
   const db = env.DB;
   const path = url.pathname;
   const method = request.method;
+  if (
+    path.startsWith("/api/shares") ||
+    /^\/api\/reports\/[^/]+\/(?:shares|share-preview)$/.test(path)
+  )
+    return shareRoute(request, env, path, session, detail);
   if (path === "/api/research" && method === "GET")
     return json({
       topics: Object.entries(RESEARCH_TOPICS).map(([id, topic]) => ({
@@ -192,25 +259,39 @@ async function route(request, env, url, model, researcher) {
       configured: Boolean(env.GROQ_API_KEY),
       source_count: count.n,
       retrieval: "FTS5 ranked full-text",
-      mode: "local single-operator prototype",
+      mode: "authenticated private reports",
     });
   }
   if (path === "/api/reports" && method === "GET") {
     return json({
       reports: (
-        await db.prepare("SELECT * FROM reports ORDER BY updated_at DESC").all()
-      ).results.map(publicReport),
+        await db.openMany(
+          "reports",
+          (
+            await db
+              .prepare(
+                "SELECT * FROM reports WHERE owner_id=? ORDER BY updated_at DESC",
+              )
+              .bind(session.account_id)
+              .all()
+          ).results,
+        )
+      ).map(publicReport),
     });
   }
   if (path === "/api/reports" && method === "POST") {
     const input = await body(request),
       reportId = id(),
       timestamp = now();
+    const sealed = await db.seal("reports", {
+      id: reportId,
+      title: text(input.title, "Title", 120),
+    });
     await db
       .prepare(
-        "INSERT INTO reports(id,title,created_at,updated_at) VALUES (?,?,?,?)",
+        "INSERT INTO reports(id,title,created_at,updated_at,owner_id) VALUES (?,?,?,?,?)",
       )
-      .bind(reportId, text(input.title, "Title", 120), timestamp, timestamp)
+      .bind(reportId, sealed.title, timestamp, timestamp, session.account_id)
       .run();
     return json(await detail(db, reportId), 201);
   }
@@ -251,12 +332,13 @@ async function route(request, env, url, model, researcher) {
       const userId = `${reportId}:${requestId}:user`,
         assistantId = `${reportId}:${requestId}:assistant`;
       await locked(db, reportId, async (report, token) => {
-        const existing = await db
-          .prepare(
-            "SELECT content,metadata FROM messages WHERE id=? AND report_id=?",
-          )
-          .bind(userId, reportId)
-          .first();
+        const existing = await db.open(
+          "messages",
+          await db
+            .prepare("SELECT * FROM messages WHERE id=? AND report_id=?")
+            .bind(userId, reportId)
+            .first(),
+        );
         if (existing) {
           if (
             existing.content !== content ||
@@ -268,14 +350,17 @@ async function route(request, env, url, model, researcher) {
             );
           return;
         }
-        const history = (
-          await db
-            .prepare(
-              "SELECT id,role,content FROM messages WHERE report_id=? ORDER BY created_at,rowid",
-            )
-            .bind(reportId)
-            .all()
-        ).results;
+        const history = await db.openMany(
+          "messages",
+          (
+            await db
+              .prepare(
+                "SELECT id,report_id,role,content FROM messages WHERE report_id=? ORDER BY created_at,rowid",
+              )
+              .bind(reportId)
+              .all()
+          ).results,
+        );
         const started = Date.now();
         // Recent user turns improve follow-up retrieval without consulting another report.
         const query = [
@@ -325,6 +410,19 @@ async function route(request, env, url, model, researcher) {
           applied_feedback: context.feedback,
         });
         const sources = JSON.stringify(context.sources);
+        const userRow = await db.seal("messages", {
+          id: userId,
+          report_id: reportId,
+          content,
+          metadata: JSON.stringify({ mode }),
+        });
+        const assistantRow = await db.seal("messages", {
+          id: assistantId,
+          report_id: reportId,
+          content: checked.answer,
+          sources,
+          metadata,
+        });
         const statements = [
           db
             .prepare(
@@ -334,8 +432,8 @@ async function route(request, env, url, model, researcher) {
               userId,
               reportId,
               "user",
-              content,
-              JSON.stringify({ mode }),
+              userRow.content,
+              userRow.metadata,
               timestamp,
               reportId,
               token,
@@ -348,28 +446,41 @@ async function route(request, env, url, model, researcher) {
               assistantId,
               reportId,
               "assistant",
-              checked.answer,
-              sources,
-              metadata,
+              assistantRow.content,
+              assistantRow.sources,
+              assistantRow.metadata,
               timestamp,
               reportId,
               token,
             ),
         ];
         if (mode === "draft") {
+          const revisionId = id();
+          const revisionRow = await db.seal("revisions", {
+            id: revisionId,
+            report_id: reportId,
+            content: checked.draft,
+            author: "model",
+            note: "Generated draft",
+            sources,
+          });
+          const reportRow = await db.seal("reports", {
+            id: reportId,
+            draft: checked.draft,
+          });
           statements.push(
             db
               .prepare(
                 "INSERT INTO revisions(id,report_id,revision,content,author,note,sources,created_at) SELECT ?,?,?,?,?,?,?,? FROM reports WHERE id=? AND lock_token=?",
               )
               .bind(
-                id(),
+                revisionId,
                 reportId,
                 report.revision + 1,
-                checked.draft,
-                "model",
-                "Generated draft",
-                sources,
+                revisionRow.content,
+                revisionRow.author,
+                revisionRow.note,
+                revisionRow.sources,
                 timestamp,
                 reportId,
                 token,
@@ -380,7 +491,7 @@ async function route(request, env, url, model, researcher) {
               .prepare(
                 "UPDATE reports SET draft=?,revision=revision+1,status='draft',updated_at=? WHERE id=? AND lock_token=?",
               )
-              .bind(checked.draft, timestamp, reportId, token),
+              .bind(reportRow.draft, timestamp, reportId, token),
           );
         } else
           statements.push(
@@ -402,7 +513,7 @@ async function route(request, env, url, model, researcher) {
     if (action === "draft" && method === "PATCH") {
       const input = await body(request);
       const content = text(input.content, "Draft", 40_000),
-        author = text(input.reviewer, "Reviewer", 100),
+        author = `${session.display_name} [${session.account_id}]`,
         note = text(input.note, "Correction reason", 2000);
       await locked(db, reportId, async (report, token) => {
         if (input.revision !== report.revision)
@@ -410,39 +521,55 @@ async function route(request, env, url, model, researcher) {
             409,
             "A newer revision exists. Reload before editing.",
           );
-        const previous = await db
-          .prepare(
-            "SELECT sources FROM revisions WHERE report_id=? ORDER BY revision DESC LIMIT 1",
-          )
-          .bind(reportId)
-          .first();
+        const previous = await db.open(
+          "revisions",
+          await db
+            .prepare(
+              "SELECT id,report_id,sources FROM revisions WHERE report_id=? ORDER BY revision DESC LIMIT 1",
+            )
+            .bind(reportId)
+            .first(),
+        );
+        const revisionId = id();
+        const revisionRow = await db.seal("revisions", {
+          id: revisionId,
+          report_id: reportId,
+          content,
+          author,
+          note,
+          sources: previous?.sources ?? "[]",
+        });
+        const reportRow = await db.seal("reports", {
+          id: reportId,
+          draft: content,
+        });
         await db.batch([
           db
             .prepare(
               "INSERT INTO revisions(id,report_id,revision,content,author,note,sources,created_at) VALUES (?,?,?,?,?,?,?,?)",
             )
             .bind(
-              id(),
+              revisionId,
               reportId,
               report.revision + 1,
-              content,
-              author,
-              note,
-              previous?.sources ?? "[]",
+              revisionRow.content,
+              revisionRow.author,
+              revisionRow.note,
+              revisionRow.sources,
               now(),
             ),
           db
             .prepare(
               "UPDATE reports SET draft=?,revision=revision+1,status='draft',updated_at=? WHERE id=? AND lock_token=?",
             )
-            .bind(content, now(), reportId, token),
+            .bind(reportRow.draft, now(), reportId, token),
         ]);
       });
       return json(await detail(db, reportId));
     }
     if (action === "review" && method === "POST") {
       const input = await body(request);
-      const reviewer = text(input.reviewer, "Reviewer", 100),
+      const reviewer = `${session.display_name} [${session.account_id}]`,
         note = text(input.note, "Review note", 2000);
       await locked(db, reportId, async (report, token) => {
         if (!report.draft)
@@ -452,6 +579,13 @@ async function route(request, env, url, model, researcher) {
             409,
             "The draft changed. Review the latest revision.",
           );
+        const eventId = id(),
+          eventRow = await db.seal("review_events", {
+            id: eventId,
+            report_id: reportId,
+            reviewer,
+            note,
+          });
         await db.batch([
           db
             .prepare(
@@ -461,12 +595,12 @@ async function route(request, env, url, model, researcher) {
           db
             .prepare("INSERT INTO review_events VALUES (?,?,?,?,?,?,?)")
             .bind(
-              id(),
+              eventId,
               reportId,
               `revision:${report.revision}`,
               "reviewed",
-              reviewer,
-              note,
+              eventRow.reviewer,
+              eventRow.note,
               now(),
             ),
         ]);
@@ -478,16 +612,23 @@ async function route(request, env, url, model, researcher) {
       const input = await body(request);
       if (!["report", "shared"].includes(input.scope))
         throw new AppError(400, "Choose a valid feedback scope.");
+      const feedbackId = id(),
+        feedbackRow = await db.seal("feedback", {
+          id: feedbackId,
+          report_id: reportId,
+          content: text(input.content, "Feedback", 2000),
+          reason: text(input.reason, "Reason", 2000),
+        });
       await db
         .prepare(
           "INSERT INTO feedback(id,report_id,scope,content,reason,created_at) VALUES (?,?,?,?,?,?)",
         )
         .bind(
-          id(),
+          feedbackId,
           reportId,
           input.scope,
-          text(input.content, "Feedback", 2000),
-          text(input.reason, "Reason", 2000),
+          feedbackRow.content,
+          feedbackRow.reason,
           now(),
         )
         .run();
@@ -498,10 +639,15 @@ async function route(request, env, url, model, researcher) {
   if (feedbackRoute && method === "PATCH") {
     const input = await body(request),
       feedbackId = feedbackRoute[1];
-    const existing = await db
-      .prepare("SELECT * FROM feedback WHERE id=?")
-      .bind(feedbackId)
-      .first();
+    const existing = await db.open(
+      "feedback",
+      await db
+        .prepare(
+          "SELECT f.* FROM feedback f JOIN reports r ON r.id=f.report_id WHERE f.id=? AND r.owner_id=?",
+        )
+        .bind(feedbackId, session.account_id)
+        .first(),
+    );
     if (!existing) throw new AppError(404, "Feedback not found.");
     const allowed =
       existing.status === "pending"
@@ -520,10 +666,21 @@ async function route(request, env, url, model, researcher) {
         400,
         "Confirm that shared guidance contains no report-specific facts or personal information.",
       );
-    const reviewer = text(input.reviewer, "Reviewer", 100),
+    const reviewer = `${session.display_name} [${session.account_id}]`,
       note = text(input.note, "Review note", 2000),
       eventId = id(),
       timestamp = now();
+    const eventRow = await db.seal("review_events", {
+      id: eventId,
+      report_id: existing.report_id,
+      reviewer,
+      note,
+    });
+    const feedbackRow = await db.seal("feedback", {
+      id: feedbackId,
+      report_id: existing.report_id,
+      reviewer,
+    });
     // Event and status change share a transaction, conditional on the same version.
     const result = await db.batch([
       db
@@ -533,8 +690,8 @@ async function route(request, env, url, model, researcher) {
         .bind(
           eventId,
           input.decision,
-          reviewer,
-          note,
+          eventRow.reviewer,
+          eventRow.note,
           timestamp,
           feedbackId,
           input.revision,
@@ -546,7 +703,7 @@ async function route(request, env, url, model, researcher) {
         )
         .bind(
           input.decision,
-          reviewer,
+          feedbackRow.reviewer,
           timestamp,
           feedbackId,
           input.revision,

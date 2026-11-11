@@ -1,3 +1,5 @@
+import { requireAccount, authFetch } from "./auth-client.js";
+const authenticatedUser = await requireAccount();
 const $ = (id) => document.getElementById(id);
 let current = null,
   reports = [],
@@ -38,7 +40,7 @@ function clearReportInputs() {
   $("feedback-scope").value = "report";
 }
 async function api(path, options = {}) {
-  const response = await fetch(path, {
+  const response = await authFetch(path, {
     ...options,
     headers: { "Content-Type": "application/json" },
     body: options.body ? JSON.stringify(options.body) : undefined,
@@ -386,7 +388,7 @@ function openReview(title, description, fn, shared = false) {
   reviewAction = fn;
   $("review-title").textContent = title;
   $("review-description").textContent = description;
-  $("reviewer").value = localStorage.getItem("ic-patriot-reviewer") || "";
+  $("reviewer").value = authenticatedUser.display_name;
   $("review-note").value = "";
   $("shared-confirm").checked = false;
   $("shared-confirm-label").hidden = !shared;

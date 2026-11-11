@@ -1,3 +1,4 @@
+import { database, testEnv, seedSession } from "./helpers.js";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { createApp } from "../server/index.js";
@@ -9,7 +10,7 @@ import {
 } from "../server/research.js";
 import { INTERVIEW_QUESTIONS, INTERVIEW_PROMPT } from "../server/interview.js";
 
-test("research accepts only fixed topics and cannot receive report history, names, or arbitrary URLs", async () => {
+test("research accepts only fixed topics and cannot receive report history, names, or arbitrary URLs", async (t) => {
   const calls = [];
   const app = createApp(
     () => {
@@ -20,19 +21,19 @@ test("research accepts only fixed topics and cannot receive report history, name
       return { topic, status: "unreviewed" };
     },
   );
-  const env = {
-    GROQ_API_KEY: "test-secret",
-    DB: {
-      prepare() {
-        throw new Error("Research must not read report storage");
-      },
-    },
-  };
+  const db = database();
+  t.after(() => db.close());
+  const env = testEnv(db);
+  const owner = await seedSession(db);
   async function post(body) {
     return app.fetch(
-      new Request("http://localhost/api/research", {
+      new Request("http://localhost:8787/api/research", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: {
+          "Content-Type": "application/json",
+          Origin: env.APP_ORIGIN,
+          Cookie: owner.cookie,
+        },
         body: JSON.stringify(body),
       }),
       env,

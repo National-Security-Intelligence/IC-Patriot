@@ -2,7 +2,7 @@
 
 Source-cited incident documentation, policy research, and human-reviewed report drafting.
 
-**Status: working local prototype.** A browser chatbot uses Groq GPT-OSS-120B, ranked full-text retrieval over 1,718 Justice Manual passages, separate report histories, versioned drafts, and human-reviewed feedback. Production hosting, authentication, semantic retrieval, agency templates, and LoRA training remain future work.
+**Status: working local prototype.** A browser chatbot uses Groq GPT-OSS-120B, ranked full-text retrieval over 1,718 Justice Manual passages, separate report histories, versioned drafts, and human-reviewed feedback. Passkey accounts, recovery codes, private ownership, explicit snapshot sharing, and ML-KEM-768 report encryption are implemented locally. Production hosting, independent security review, semantic retrieval, agency templates, and LoRA training remain future work.
 
 ## Run the chatbot
 
@@ -14,16 +14,20 @@ npm run setup
 npm run dev
 ```
 
-Open **http://127.0.0.1:8791**. Create a report, interview the assistant, inspect retrieved passages, and generate a draft. Save corrections with a reviewer name and reason. Proposed feedback must be approved before retrieval can use it; reusable guidance requires an explicit confirmation and can be revoked. Reviewer names are self-declared in this single-operator prototype.
+Open **http://localhost:8791/signin**. Create a passkey account and save its recovery codes outside the repository. Then create a report, interview the assistant, inspect retrieved passages, and generate a draft. Review actions are attributed to the signed-in account. Proposed feedback must be approved before retrieval can use it; reusable guidance stays within your account. Sharing requires an explicit recipient and snapshot preview.
 
 Use **Research standards** in the header for a separate GPT-OSS research route. It researches fixed documentation topics using public references, shows live-versus-snapshot provenance, and can submit suggested questions to a report's pending feedback queue. It does not receive report histories or personal profiles.
 
-`npm run setup` migrates and indexes the local database; rerunning it refreshes public reference passages without changing reports or feedback. Local records live in ignored `.wrangler/state/`. Export records from the app to preserve their interviews, revisions, source snapshots, and review decisions.
+`npm run setup` generates local encryption keys, migrates, and indexes the local database; rerunning it refreshes public reference passages without changing reports or feedback. Local records live in ignored `.wrangler/state/`. Export records from the app to preserve their interviews, revisions, source snapshots, and review decisions.
 
-See the [application guide](docs/APP.md) for behavior, limits, testing, and the future deployment path. The Worker currently rejects non-loopback hosts; this is not a deployed or multi-user application.
+Back up the generated `REPORT_KEM_KEYS` keyring securely: losing it makes encrypted reports unreadable. Older local reports remain preserved but unassigned; they are not automatically claimed by new accounts. See [security and recovery](docs/SECURITY.md).
+
+See the [application guide](docs/APP.md) for behavior, limits, testing, and the future deployment path. The Worker currently rejects non-loopback hosts; this is a local account-based prototype, not a production deployment.
 
 ## Start here
 
+- [OpenCode development setup](docs/OPENCODE.md)
+- [Account privacy and security](docs/SECURITY.md)
 - [Development roadmap](docs/ROADMAP.md)
 - [Proposed architecture](docs/ARCHITECTURE.md)
 - [Data sources and quality](docs/DATA_SOURCES.md)
@@ -32,11 +36,11 @@ See the [application guide](docs/APP.md) for behavior, limits, testing, and the 
 
 ## Available data
 
-| Collection | Coverage | Status |
-| --- | --- | --- |
-| DIA style manual | 237 source PDF pages; 234 manual pages; 77,966 words | Candidate transcription, with per-page audit and correction history |
-| Manual training corpus | 233 nonblank manual-page records | Review required; no records approved for training |
-| DOJ Justice Manual | 134 index-linked chapters; 1,718 retrieval chunks | Public-source snapshot with section references, source URLs, HTML, and SHA-256 hashes |
+| Collection             | Coverage                                             | Status                                                                                |
+| ---------------------- | ---------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| DIA style manual       | 237 source PDF pages; 234 manual pages; 77,966 words | Candidate transcription, with per-page audit and correction history                   |
+| Manual training corpus | 233 nonblank manual-page records                     | Review required; no records approved for training                                     |
+| DOJ Justice Manual     | 134 index-linked chapters; 1,718 retrieval chunks    | Public-source snapshot with section references, source URLs, HTML, and SHA-256 hashes |
 
 The Justice Manual is DOJ policy guidance, not a complete collection of national-security statutes, regulations, or court decisions. The snapshot is indexed locally for full-text retrieval; it is not a hosted vector index. See [data limitations](docs/DATA_SOURCES.md).
 
