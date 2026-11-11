@@ -1,0 +1,30 @@
+#presence-check:not([hidden]) {
+  position: fixed;
+  bottom: 16px;
+  right: 16px;
+  z-index: 10000;
+  max-width: 420px;
+  width: calc(100% - 32px);
+  box-sizing: border-box;
+  background: #fff;
+  color: #253d35;
+  border: 2px solid #325f50;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 30px #0002;
+}
+#presence-check p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+#presence-check strong {
+  font-size: 18px;
+}
+#presence-check button {
+  min-height: 44px;
+}
+#presence-check span {
+  display: block;
+  font-size: 13px;
+  margin-top: 8px;
+}

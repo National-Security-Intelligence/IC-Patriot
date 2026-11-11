@@ -1,6 +1,6 @@
 # Development instructions
 
-IC Patriot / theintel.report is a local prototype for source-attributed reporting.
+IC Patriot / theintel.report is an initial reporting application for source-attributed reporting.
 Work in the existing checkout and preserve unrelated changes. Keep tasks small and
 reviewable. Do not deploy, publish reports, or send communications as a side effect
 of development. Follow the user's explicit scope for Git operations.
@@ -51,3 +51,12 @@ of development. Follow the user's explicit scope for Git operations.
   executing it. Use concise commits and update documentation when behavior changes.
 - Keep credentials local. OpenCode uses the direct Cloudflare Workers AI provider;
   read `docs/OPENCODE.md` for launch and approval behavior.
+
+## Production and API
+
+- Deployment is explicit: use the production environment only when requested. See
+  `docs/DEPLOYMENT.md`. Keep the default local config and production bindings separate.
+- Maintain `app/public/openapi.json` and `docs/API.md` when the versioned API changes.
+  Machine tokens never stand in for a human review or a periodic presence check.
+- Biometric enrollment is disabled pending a licensed provider and validation; see
+  `docs/decisions/biometric-enrollment.md`. Never mark an uploaded image verified.

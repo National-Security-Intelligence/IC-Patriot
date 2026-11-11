@@ -23,4 +23,34 @@
     "APP_ORIGIN": "http://localhost:8791",
     "DEPLOYMENT_MODE": "local",
   },
+  "env": {
+    "production": {
+      "name": "theintel-report",
+      "account_id": "0fc41c21a6be19f1c763c87e03a4ae0b",
+      "workers_dev": false,
+      "preview_urls": false,
+      "routes": [
+        {
+          "pattern": "https://theintel.report/*",
+          "zone_name": "theintel.report",
+        },
+      ],
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "theintel-report-production",
+          "database_id": "3423f9bc-d6f3-4011-84f9-be41665b309e",
+          "migrations_dir": "app/migrations",
+        },
+      ],
+      "vars": {
+        "GROQ_MODEL": "openai/gpt-oss-120b",
+        "APP_ORIGIN": "https://theintel.report",
+        "DEPLOYMENT_MODE": "production",
+        "NETWORK_POLICY": "cloudflare-tor",
+      },
+      "triggers": { "crons": ["17 * * * *"] },
+      "observability": { "enabled": false },
+    },
+  },
 }

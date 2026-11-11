@@ -17,7 +17,11 @@
     "build": "wrangler deploy --dry-run --outdir dist/worker",
     "build:client": "node scripts/build-client.mjs",
     "predev": "npm run build:client",
-    "prebuild": "npm run build:client"
+    "prebuild": "npm run build:client",
+    "db:migrate:production": "wrangler d1 migrations apply theintel-report-production --remote --env production",
+    "db:seed:production": "node scripts/seed-rag.mjs --production",
+    "build:production": "npm run build:client && wrangler deploy --env production --dry-run --outdir dist/production",
+    "deploy:production": "npm run build:client && wrangler deploy --env production"
   },
   "devDependencies": {
     "esbuild": "0.28.2",

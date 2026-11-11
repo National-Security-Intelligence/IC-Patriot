@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>theintel.report · API access</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/security.css" />
+    <script type="module" src="/tokens.js"></script>
+  </head>
+  <body>
+    <main class="security-workspace">
+      <header class="topbar">
+        <a href="/signin">← Account</a><a href="/api-docs">API documentation</a>
+      </header>
+      <h1>Connect your tools.</h1>
+      <p>
+        API tokens access only your account. They do not identify a person or
+        perform periodic passkey checks. Keep tokens in your server’s secret
+        store, never in a browser app or AI prompt.
+      </p>
+      <p id="notice" role="status"></p>
+      <section class="primary-panel security-card">
+        <h2>Create a token</h2>
+        <form id="token-form">
+          <label for="token-label">Name this integration</label
+          ><input id="token-label" maxlength="80" required />
+          <p>
+            Report read access is included. Add only what this integration
+            needs:
+          </p>
+          <label
+            ><input id="token-write" type="checkbox" /> Create and update my
+            reports</label
+          ><label
+            ><input id="token-ai" type="checkbox" /> Run AI requests (provider
+            usage applies)</label
+          ><label for="token-days">Expires after this many days (1–90)</label
+          ><input
+            id="token-days"
+            type="number"
+            min="1"
+            max="90"
+            value="30"
+            required
+          /><button class="primary">Create API token</button>
+        </form>
+        <section id="new-token" hidden>
+          <h3>Save this token now</h3>
+          <p>
+            It is shown once. Anyone with it can use its granted access until it
+            expires or you revoke it.
+          </p>
+          <pre id="token-value"></pre>
+          <button id="dismiss-token" class="secondary">
+            I saved it — hide token
+          </button>
+        </section>
+      </section>
+      <section class="primary-panel security-card">
+        <h2>Your API tokens</h2>
+        <div id="token-list"></div>
+      </section>
+    </main>
+  </body>
+</html>

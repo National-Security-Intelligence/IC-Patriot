@@ -3,6 +3,18 @@ import {
   startAuthentication,
   browserSupportsWebAuthn,
 } from "./vendor/passkeys.js";
+import {
+  requireAccount,
+  announceSessionChange,
+  refreshAccountCheck,
+} from "./auth-client.js";
+let presenceStarted = false;
+async function startChecks() {
+  if (!presenceStarted) {
+    await requireAccount();
+    presenceStarted = true;
+  } else await refreshAccountCheck();
+}
 const $ = (id) => document.getElementById(id);
 let busy = false,
   codes = [],
@@ -53,11 +65,7 @@ function sessionChanged() {
     "intel-account",
   ])
     localStorage.removeItem(key);
-  if (typeof BroadcastChannel !== "undefined") {
-    const channel = new BroadcastChannel("intel-session");
-    channel.postMessage("changed");
-    channel.close();
-  }
+  announceSessionChange();
 }
 function showCodes(values) {
   codes = values;
@@ -77,6 +85,7 @@ async function refresh() {
   }
   if (!result.ok) throw new Error("Account verification is unavailable.");
   user = (await result.json()).user;
+  await startChecks();
   $("signed-in").hidden = false;
   $("signed-out").hidden = true;
   $("account-name").textContent = user.display_name;
@@ -122,6 +131,7 @@ async function register(purpose, input) {
   if (purpose !== "passkeys") sessionChanged();
   if (result.recovery_codes) {
     user = (await api("me")).user;
+    await startChecks();
     showCodes(result.recovery_codes);
   } else await refresh();
 }
@@ -153,7 +163,7 @@ $("logout").onclick = () =>
   task(async () => {
     await api("logout", "POST", {});
     sessionChanged();
-    await refresh();
+    location.replace("/signin");
   });
 $("rotate-codes").onclick = () =>
   task(async () => {
@@ -202,17 +212,6 @@ window.addEventListener("beforeunload", (e) => {
     e.returnValue = "";
   }
 });
-const sessionChannel =
-  typeof BroadcastChannel !== "undefined"
-    ? new BroadcastChannel("intel-session")
-    : null;
-if (sessionChannel)
-  sessionChannel.onmessage = () => {
-    codes = [];
-    busy = false;
-    document.body.replaceChildren();
-    location.replace("/signin");
-  };
 async function verifyVisibleAccount() {
   if (busy || document.visibilityState === "hidden") return;
   const result = await fetch("/api/auth/me", { credentials: "same-origin" });

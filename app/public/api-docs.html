@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>theintel.report API</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/security.css" />
+  </head>
+  <body>
+    <main class="security-workspace">
+      <header class="topbar">
+        <a href="/signin">Account</a><a href="/tokens">API access</a
+        ><a href="/openapi.json">OpenAPI specification ↓</a>
+      </header>
+      <h1>Your reports. Your integrations.</h1>
+      <p>Base URL: <code>https://theintel.report/api/v1</code></p>
+      <section class="primary-panel security-card">
+        <h2>Start with a scoped token</h2>
+        <p>
+          Create a passkey account, then open API access. Tokens expire in 1–90
+          days, can be revoked, and are shown once. Store a token in your
+          backend’s secret store. Send
+          <code>Authorization: Bearer YOUR_TOKEN</code> over HTTPS. Never put
+          tokens in URLs, browser code, or AI prompts.
+        </p>
+        <pre>
+const response = await fetch(
+  'https://theintel.report/api/v1/reports',
+  {headers: {Authorization: `Bearer ${process.env.INTEL_REPORT_TOKEN}`}}
+);
+if (!response.ok) throw new Error(`HTTP ${response.status}`);
+const {reports} = await response.json();</pre
+        >
+        <p>
+          Use <code>reports:read</code> to read/export your reports,
+          <code>reports:write</code> to create/update them, and
+          <code>ai:run</code> for model requests. Write responses include the
+          updated report, so write tokens also need read access. AI report turns
+          require all three scopes.
+        </p>
+      </section>
+      <section class="primary-panel security-card">
+        <h2>Privacy and human review</h2>
+        <p>
+          Tokens act only for their owner. Sharing, approving feedback,
+          reviewing a report, and account/security changes require an
+          interactive browser session. API tokens are machine credentials; they
+          do not perform the browser’s periodic passkey checks or establish a
+          verified legal identity.
+        </p>
+        <p>
+          Browser apps should call their own backend, which holds the token.
+          Cross-origin browser access and cookie-plus-token requests are
+          rejected. No OAuth delegation or public report links are offered in
+          this release.
+        </p>
+      </section>
+      <section class="primary-panel security-card">
+        <h2>Requests and retries</h2>
+        <p>
+          Use JSON for mutations. AI turns require a stable UUID
+          <code>request_id</code>; keep it unchanged when retrying the same
+          input. Chronology inserts use a stable <code>event_id</code>. Updates
+          require the current revision. Other create operations are not
+          idempotent: confirm their outcome before retrying.
+        </p>
+        <p>
+          Limits: 120 authenticated API requests and 10 AI requests per account
+          per minute, shared across tokens and browser sessions. HTTP 429
+          includes Retry-After. Errors include <code>code</code>,
+          <code>error</code>, and <code>request_id</code>. Responses include
+          X-Request-ID. Consult the OpenAPI file for routes and request fields.
+        </p>
+        <p>
+          Report content is encrypted in storage, but the service can decrypt
+          it. AI requests send the selected interview/draft context to Groq.
+          Saved chronology is not automatically included. This is an initial
+          release, not an independently certified security product.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

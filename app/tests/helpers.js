@@ -70,7 +70,7 @@ export async function seedSession(db, name = "Test reviewer") {
     .bind(id, name, now)
     .run();
   await db
-    .prepare("INSERT INTO auth_sessions VALUES (?,?,?,?,?,?,?)")
+    .prepare("INSERT INTO auth_sessions VALUES (?,?,?,?,?,?,?,?)")
     .bind(
       await hash(token),
       id,
@@ -79,6 +79,7 @@ export async function seedSession(db, name = "Test reviewer") {
       now,
       now + 3600000,
       now,
+      now + 75000,
     )
     .run();
   return { id, token, cookie: "intel_session=" + token };

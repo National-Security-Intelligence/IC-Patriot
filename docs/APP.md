@@ -1,4 +1,4 @@
-# Local chatbot guide
+# Chatbot and reporting guide
 
 ## Run and verify
 
@@ -6,7 +6,7 @@ From the repository root, use Node.js 24+ and run `npm ci`, `npm run setup`, and
 
 `npm test` runs the Worker route and retrieval code against real in-memory SQLite with deterministic inference doubles. It covers report isolation, feedback state transitions, stale writes, concurrent generations, idempotent retries, provider failures, context limits, and citation IDs. `npm run check` validates syntax and whitespace. `npm run build` performs a Worker dry run without deployment.
 
-The browser calls the local Worker; the Worker sends the current report context and retrieved public passages to Groq. Inference is real and incurs the account's normal API usage. There is no fake-response fallback.
+The browser calls the Worker; the Worker sends the current report context and retrieved public passages to Groq. Inference is real and incurs the account's normal API usage. There is no fake-response fallback.
 
 ## Report lifecycle
 
@@ -69,9 +69,22 @@ Personal profile import is not implemented. The participant's chosen sources and
 
 The local database persists under `.wrangler/state/` and is ignored by Git. Do not delete that directory to clear a build cache: it contains report data. Use JSON exports for portable records. The seed command replaces only public reference rows, not interviews or feedback.
 
-This local prototype uses passkey accounts and server-enforced report ownership. Display names remain user-chosen; passkey verification does not establish a real-world identity or agency role. The Worker rejects non-loopback hosts and public Worker previews are disabled. The D1 ID is a local placeholder, so no production database has been provisioned.
+The application uses passkey accounts and server-enforced report ownership. Display
+names remain user-chosen; passkeys do not establish a real-world identity or agency
+role. Production runs at https://theintel.report with a separate D1 database and
+exact HTTPS origin. Default local configuration remains loopback-only; public Worker
+previews are disabled. Local reports have not been uploaded to production.
 
-Future deployment requires an actual D1 binding, exact HTTPS origin configuration, operational audit/storage controls, and provisioning `GROQ_API_KEY` and `REPORT_KEM_KEYS` as Worker secrets. See [security and recovery](SECURITY.md) for current protections, encryption coverage, and remaining production work. Never put the key in Wrangler `vars`, client-side code, repository files, or logs. Security architecture and production deployment will be handled in their own milestone.
+Random passkey checks appear 45–75 seconds after verification. The report stays
+visible during the 30-second response window; failed, cancelled, or missed checks
+end the session. Save unfinished entries regularly. These are device verification
+checks, not continuous facial recognition. See [network restrictions](NETWORK-ACCESS.md)
+for the currently limited Tor policy.
+
+Production credentials are Worker secrets. See [deployment](DEPLOYMENT.md),
+[API v1](API.md), and [security and recovery](SECURITY.md) for release steps, current
+protections and outstanding operational work. Never put secrets in Wrangler vars,
+client-side code, repository files or logs.
 
 ## Source documentation
 

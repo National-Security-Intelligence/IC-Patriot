@@ -109,9 +109,9 @@ export async function getSession(request, env, required = true) {
   const session = tokenHash
     ? await env.DB.prepare(
         `SELECT s.*, a.display_name FROM auth_sessions s JOIN accounts a ON a.id=s.account_id
-    WHERE s.token_hash=? AND s.expires_at>? AND s.last_seen>? AND s.auth_epoch=a.auth_epoch`,
+    WHERE s.token_hash=? AND s.expires_at>? AND s.last_seen>? AND s.auth_epoch=a.auth_epoch AND s.verification_due_at>?`,
       )
-        .bind(tokenHash, time(), time() - IDLE_MAX)
+        .bind(tokenHash, time(), time() - IDLE_MAX, time())
         .first()
     : null;
   if (!session) {
@@ -131,6 +131,10 @@ export function requireFresh(session) {
       403,
       "Confirm your passkey again in Account security before this action.",
     );
+}
+export function requirePresence(session) {
+  if (!session.api_token_id && time() >= session.verification_due_at)
+    throw new AppError(401, "Verification expired. Sign in again.");
 }
 export async function atomic(db, condition, args, statements) {
   const guard = crypto.randomUUID();
@@ -256,7 +260,7 @@ async function newSession(db, accountId, credentialId, epoch) {
   return {
     token,
     statement: db
-      .prepare("INSERT INTO auth_sessions VALUES (?,?,?,?,?,?,?)")
+      .prepare("INSERT INTO auth_sessions VALUES (?,?,?,?,?,?,?,?)")
       .bind(
         await hash(token),
         accountId,
@@ -265,6 +269,9 @@ async function newSession(db, accountId, credentialId, epoch) {
         timestamp,
         timestamp + SESSION_MAX,
         timestamp,
+        timestamp +
+          75000 +
+          (crypto.getRandomValues(new Uint32Array(1))[0] % 30001),
       ),
   };
 }
@@ -281,13 +288,14 @@ function keyStatement(db, flow, credential) {
       time(),
     );
 }
-const sessionCondition = `EXISTS(SELECT 1 FROM auth_sessions s JOIN accounts a ON a.id=s.account_id WHERE s.token_hash=? AND s.account_id=? AND s.auth_epoch=a.auth_epoch AND a.auth_epoch=? AND s.expires_at>? AND s.authenticated_at>?)`;
+const sessionCondition = `EXISTS(SELECT 1 FROM auth_sessions s JOIN accounts a ON a.id=s.account_id WHERE s.token_hash=? AND s.account_id=? AND s.auth_epoch=a.auth_epoch AND a.auth_epoch=? AND s.expires_at>? AND s.authenticated_at>? AND s.verification_due_at>?)`;
 const sessionArgs = (session) => [
   session.token_hash,
   session.account_id,
   session.auth_epoch,
   time(),
   time() - 5 * MINUTE,
+  time(),
 ];
 
 export async function authRoute(request, env, path) {
@@ -300,6 +308,8 @@ export async function authRoute(request, env, path) {
       {
         user: { id: s.account_id, display_name: s.display_name },
         fresh: time() - s.authenticated_at <= 5 * MINUTE,
+        verification_due_at: s.verification_due_at,
+        server_time: time(),
       },
       config,
     );
@@ -416,64 +426,89 @@ export async function authRoute(request, env, path) {
     const input = await readBody(request),
       flow = await takeFlow(request, env, purpose);
     if (purpose === "login") {
-      const credential = await db
-        .prepare(
-          "SELECT p.*,a.auth_epoch FROM passkeys p JOIN accounts a ON a.id=p.account_id WHERE p.id=?",
-        )
-        .bind(typeof input.response?.id === "string" ? input.response.id : "")
-        .first();
-      if (
-        !credential ||
-        (flow.account_id && flow.account_id !== credential.account_id)
-      )
-        throw new AppError(400, "Passkey verification failed.");
-      if (
-        input.response.response?.userHandle !==
-        base64(new TextEncoder().encode(credential.account_id))
-      )
-        throw new AppError(400, "Passkey account does not match.");
-      let checked;
       try {
-        checked = await verifyAuthenticationResponse({
-          response: input.response,
-          expectedChallenge: flow.challenge,
-          expectedOrigin: config.origin,
-          expectedRPID: config.rpID,
-          requireUserVerification: true,
-          credential: {
-            id: credential.id,
-            publicKey: bytes(credential.public_key),
-            counter: credential.counter,
-            transports: JSON.parse(credential.transports),
-          },
-        });
-      } catch {
-        throw new AppError(400, "Passkey verification failed.");
-      }
-      if (!checked.verified)
-        throw new AppError(400, "Passkey verification failed.");
-      const session = await newSession(
-        db,
-        credential.account_id,
-        credential.id,
-        credential.auth_epoch,
-      );
-      const oldToken = readCookie(request, config.sessionName);
-      await atomic(
-        db,
-        "EXISTS(SELECT 1 FROM passkeys p JOIN accounts a ON a.id=p.account_id WHERE p.id=? AND p.counter=? AND a.auth_epoch=?)",
-        [credential.id, credential.counter, credential.auth_epoch],
-        [
-          db
-            .prepare("UPDATE passkeys SET counter=? WHERE id=?")
-            .bind(checked.authenticationInfo.newCounter, credential.id),
-          db
+        if (flow.session_hash) {
+          const current = await getSession(request, env);
+          if (current.token_hash !== flow.session_hash)
+            throw new AppError(
+              401,
+              "Verification session changed. Sign in again.",
+            );
+        }
+        const credential = await db
+          .prepare(
+            "SELECT p.*,a.auth_epoch FROM passkeys p JOIN accounts a ON a.id=p.account_id WHERE p.id=?",
+          )
+          .bind(typeof input.response?.id === "string" ? input.response.id : "")
+          .first();
+        if (
+          !credential ||
+          (flow.account_id && flow.account_id !== credential.account_id)
+        )
+          throw new AppError(400, "Passkey verification failed.");
+        if (
+          input.response.response?.userHandle !==
+          base64(new TextEncoder().encode(credential.account_id))
+        )
+          throw new AppError(400, "Passkey account does not match.");
+        let checked;
+        try {
+          checked = await verifyAuthenticationResponse({
+            response: input.response,
+            expectedChallenge: flow.challenge,
+            expectedOrigin: config.origin,
+            expectedRPID: config.rpID,
+            requireUserVerification: true,
+            credential: {
+              id: credential.id,
+              publicKey: bytes(credential.public_key),
+              counter: credential.counter,
+              transports: JSON.parse(credential.transports),
+            },
+          });
+        } catch {
+          throw new AppError(400, "Passkey verification failed.");
+        }
+        if (!checked.verified)
+          throw new AppError(400, "Passkey verification failed.");
+        const session = await newSession(
+          db,
+          credential.account_id,
+          credential.id,
+          credential.auth_epoch,
+        );
+        const oldToken = readCookie(request, config.sessionName);
+        await atomic(
+          db,
+          "EXISTS(SELECT 1 FROM passkeys p JOIN accounts a ON a.id=p.account_id WHERE p.id=? AND p.counter=? AND a.auth_epoch=?)" +
+            (flow.session_hash
+              ? " AND EXISTS(SELECT 1 FROM auth_sessions WHERE token_hash=? AND verification_due_at>?)"
+              : ""),
+          [
+            credential.id,
+            credential.counter,
+            credential.auth_epoch,
+            ...(flow.session_hash ? [flow.session_hash, time()] : []),
+          ],
+          [
+            db
+              .prepare("UPDATE passkeys SET counter=? WHERE id=?")
+              .bind(checked.authenticationInfo.newCounter, credential.id),
+            db
+              .prepare("DELETE FROM auth_sessions WHERE token_hash=?")
+              .bind(oldToken ? await hash(oldToken) : ""),
+            session.statement,
+          ],
+        );
+        return response({ ok: true }, config, session.token, "");
+      } catch (error) {
+        if (flow.session_hash)
+          await db
             .prepare("DELETE FROM auth_sessions WHERE token_hash=?")
-            .bind(oldToken ? await hash(oldToken) : ""),
-          session.statement,
-        ],
-      );
-      return response({ ok: true }, config, session.token, "");
+            .bind(flow.session_hash)
+            .run();
+        throw error;
+      }
     }
     let session;
     if (purpose === "passkeys") {

@@ -2,9 +2,16 @@ import { AppError, generate, validateOutput } from "./model.js";
 import { retrieve } from "./retrieval.js";
 import { RESEARCH_TOPICS, runResearch } from "./research.js";
 import { timelineDetail, saveEntry } from "./timeline.js";
-import { authConfig, authRoute, getSession } from "./auth.js";
+import { authConfig, authRoute, getSession, requirePresence } from "./auth.js";
 import { shareRoute } from "./sharing.js";
 import { protectedDB } from "./encryption.js";
+import { requireAllowedNetwork, NetworkAccessError } from "./network-policy.js";
+import {
+  apiPrincipal,
+  tokenManagement,
+  accountLimit,
+  cleanupAuth,
+} from "./api-access.js";
 
 const now = () => new Date().toISOString();
 const id = () => crypto.randomUUID();
@@ -112,11 +119,19 @@ async function locked(db, reportId, fn) {
 
 export function createApp(model = generate, researcher = runResearch) {
   return {
+    async scheduled(_controller, env) {
+      await cleanupAuth(env);
+    },
     async fetch(request, env) {
       env = { ...env, DB: protectedDB(env.DB, env) };
       let response;
+      const requestId = crypto.randomUUID();
       try {
         const url = new URL(request.url);
+        const versioned = url.pathname.startsWith("/api/v1/");
+        const bearer = versioned && request.headers.has("Authorization");
+        if (request.headers.has("Authorization") && !versioned)
+          throw new AppError(400, "Bearer API clients must use /api/v1/.");
         const config = authConfig(env);
         if (
           env.DEPLOYMENT_MODE !== "production" &&
@@ -141,7 +156,8 @@ export function createApp(model = generate, researcher = runResearch) {
         if (
           (request.headers.get("Origin") &&
             request.headers.get("Origin") !== config.origin) ||
-          (!["GET", "HEAD"].includes(request.method) &&
+          (!bearer &&
+            !["GET", "HEAD"].includes(request.method) &&
             request.headers.get("Origin") !== config.origin) ||
           request.headers.get("Sec-Fetch-Site") === "cross-site"
         )
@@ -151,16 +167,29 @@ export function createApp(model = generate, researcher = runResearch) {
           !request.headers.get("Content-Type")?.startsWith("application/json")
         )
           throw new AppError(415, "Use application/json.");
-        if (url.pathname.startsWith("/api/auth/"))
+        requireAllowedNetwork(request, env, url.pathname);
+        if (url.pathname.startsWith("/api/auth/tokens"))
+          response = await tokenManagement(request, env, url.pathname);
+        else if (url.pathname.startsWith("/api/auth/"))
           response = await authRoute(request, env, url.pathname);
         else {
-          const session = await getSession(
-            request,
-            env,
-            url.pathname.startsWith("/api/"),
-          );
+          if (versioned)
+            url.pathname = url.pathname.replace("/api/v1/", "/api/");
+          const session = versioned
+            ? await apiPrincipal(request, env, url.pathname)
+            : await getSession(request, env, url.pathname.startsWith("/api/"));
+          if (session && url.pathname.startsWith("/api/")) {
+            requirePresence(session);
+            await accountLimit(env, session);
+            if (
+              request.method === "POST" &&
+              (url.pathname === "/api/research" ||
+                url.pathname.endsWith("/turn"))
+            )
+              await accountLimit(env, session, true);
+          }
           const privatePage =
-            /^\/(?:|timeline|research|account|sharing|shared)(?:\.html)?$/.test(
+            /^\/(?:|index|timeline|research|account|sharing|shared|tokens)(?:\.html)?$/.test(
               url.pathname,
             );
           if (!session && privatePage)
@@ -190,6 +219,24 @@ export function createApp(model = generate, researcher = runResearch) {
       } catch (error) {
         response = json(
           {
+            code:
+              error instanceof NetworkAccessError
+                ? "network_blocked"
+                : error instanceof AppError
+                  ? {
+                      400: "invalid_request",
+                      401: "unauthenticated",
+                      403: "forbidden",
+                      404: "not_found",
+                      409: "conflict",
+                      413: "too_large",
+                      415: "unsupported_media_type",
+                      428: "verification_required",
+                      429: "rate_limited",
+                      503: "unavailable",
+                    }[error.status] || "request_failed"
+                  : "internal_error",
+            request_id: requestId,
             error:
               error instanceof AppError
                 ? error.message
@@ -202,6 +249,12 @@ export function createApp(model = generate, researcher = runResearch) {
           console.error("IC Patriot internal error:", error?.name ?? "Error");
       }
       const headers = new Headers(response.headers);
+      headers.set("X-Request-ID", requestId);
+      if (response.status === 429) headers.set("Retry-After", "60");
+      if (response.status === 401 && request.url.includes("/api/v1/"))
+        headers.set("WWW-Authenticate", 'Bearer realm="theintel.report"');
+      if (env.DEPLOYMENT_MODE === "production")
+        headers.set("Strict-Transport-Security", "max-age=86400");
       headers.set("Cache-Control", "no-store");
       headers.set("X-Content-Type-Options", "nosniff");
       headers.set("Referrer-Policy", "no-referrer");

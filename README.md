@@ -2,9 +2,18 @@
 
 Source-cited incident documentation, policy research, and human-reviewed report drafting.
 
-**Status: working local prototype.** A browser chatbot uses Groq GPT-OSS-120B, ranked full-text retrieval over 1,718 Justice Manual passages, separate report histories, versioned drafts, and human-reviewed feedback. Passkey accounts, recovery codes, private ownership, explicit snapshot sharing, and ML-KEM-768 report encryption are implemented locally. Production hosting, independent security review, semantic retrieval, agency templates, and LoRA training remain future work.
+**Status: initial Cloudflare release, with a local development environment.** A browser chatbot uses Groq GPT-OSS-120B, ranked full-text retrieval over 1,718 Justice Manual passages, separate report histories, versioned drafts, and human-reviewed feedback. Passkey accounts, recovery codes, private ownership, explicit snapshot sharing, and ML-KEM-768 report encryption are implemented. The versioned API supports scoped account tokens. Independent security review, semantic retrieval, agency templates, and LoRA training remain future work.
 
-## Run the chatbot
+## Use the application
+
+Production: [theintel.report](https://theintel.report/signin). Create a passkey account
+and save recovery codes. Browser sessions request a passkey re-check approximately
+once per minute; a failed, cancelled, or missed check signs out the session. Palm/face
+enrollment is not enabled; provider research is recorded in [the decision note](docs/decisions/biometric-enrollment.md).
+
+Integrations: [API documentation](https://theintel.report/api-docs), [OpenAPI](https://theintel.report/openapi.json), and [deployment guide](docs/DEPLOYMENT.md).
+
+## Run the chatbot locally
 
 Use Node.js 24 or newer. Keep `GROQ_API_KEY` in the ignored root `.env` file; Wrangler loads it for local development.
 
@@ -22,7 +31,7 @@ Use **Research standards** in the header for a separate GPT-OSS research route. 
 
 Back up the generated `REPORT_KEM_KEYS` keyring securely: losing it makes encrypted reports unreadable. Older local reports remain preserved but unassigned; they are not automatically claimed by new accounts. See [security and recovery](docs/SECURITY.md).
 
-See the [application guide](docs/APP.md) for behavior, limits, testing, and the future deployment path. The Worker currently rejects non-loopback hosts; this is a local account-based prototype, not a production deployment.
+See the [application guide](docs/APP.md) for behavior, limits, testing, and the deployment workflow. The default development configuration rejects non-loopback hosts; the production environment binds the exact HTTPS origin.
 
 ## Start here
 
@@ -94,7 +103,7 @@ Other processing commands and their effects are documented in [data sources](doc
 
 `GROQ_API_KEY` is configured locally in the ignored `.env` file. Keep credential values out of tracked files, logs, and browser code. `.env` variants (except a placeholder-only `.env.example`) and Wrangler `.dev.vars` files are ignored by Git.
 
-When the application Worker is configured, provision `GROQ_API_KEY` as a Cloudflare Worker secret and read it only in server-side code. It has not yet been provisioned for this project; do not put its value in Wrangler configuration or plain-text variables.
+The production Worker uses `GROQ_API_KEY` as an encrypted Cloudflare Worker secret, read only in server-side code. Do not put its value in Wrangler configuration or plain-text variables.
 
 ## Product direction
 
@@ -105,3 +114,6 @@ The application will keep allegations, direct observations, source-supported fac
 ## Contributing and licensing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). No open-source license has been selected for original IC Patriot code. Third-party software and source documents retain their own terms; the OpenCowork reference is MIT-licensed.
+
+Network access: production rejects Cloudflare-detected Tor traffic. Broader
+VPN/proxy blocking is pending provider selection; see [network policy](docs/NETWORK-ACCESS.md).

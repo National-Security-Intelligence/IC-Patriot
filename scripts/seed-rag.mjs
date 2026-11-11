@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
+const production = process.argv.includes("--production");
 const rows = (
   await readFile(
     path.join(root, "data/corpora/justice-manual/chunks.jsonl"),
@@ -39,7 +40,14 @@ const output = path.join(root, ".wrangler/rag-seed.sql");
 await writeFile(output, statements.join("\n"));
 const result = spawnSync(
   path.join(root, "node_modules/.bin/wrangler"),
-  ["d1", "execute", "ic-patriot-local", "--local", "--file", output],
+  [
+    "d1",
+    "execute",
+    production ? "theintel-report-production" : "ic-patriot-local",
+    ...(production ? ["--remote", "--env", "production"] : ["--local"]),
+    "--file",
+    output,
+  ],
   { cwd: root, encoding: "utf8", maxBuffer: 16 * 1024 * 1024 },
 );
 if (result.status !== 0) {
@@ -49,5 +57,5 @@ if (result.status !== 0) {
   process.exit(result.status ?? 1);
 }
 console.log(
-  `Indexed ${rows.length} public Justice Manual passages locally. Reports and feedback are unchanged.`,
+  `Indexed ${rows.length} public Justice Manual passages ${production ? "in production" : "locally"}. Reports and feedback are unchanged.`,
 );

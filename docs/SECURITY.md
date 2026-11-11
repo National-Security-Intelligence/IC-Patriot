@@ -1,9 +1,9 @@
-# Account and report security — local prototype
+# Account and report security
 
 This milestone implements passkeys, recovery codes, account authorization, explicit
 recipient sharing, and server-managed encryption of new report content. It has
 offline integration tests and a Worker dry-run build; it is not a production security
-certification or an independent audit. Production hosting remains unprovisioned.
+certification or an independent audit. See DEPLOYMENT.md for the production release and remaining operational work.
 
 ## Sign-in and recovery
 
@@ -19,8 +19,13 @@ Passkeys created for localhost will not work for the production domain; those ar
 separate relying parties and require separate enrollment.
 
 Sessions use random 256-bit tokens, stored hashed in D1 and in HttpOnly, SameSite
-cookies. HTTPS cookies use the `__Host-` prefix and Secure. Sessions expire after
-12 hours, with a 30-minute idle limit. Mutations require the exact Origin and JSON.
+cookies. HTTPS cookies use the `__Host-` prefix and Secure. Sessions have a 12-hour outer lifetime and 30-minute idle limit. Browser sessions
+also require randomized passkey re-verification: a nonblocking prompt appears
+45–75 seconds after successful verification, with 30 seconds to complete it. The
+server rejects the session after that deadline. Failed or cancelled checks sign out
+the session. The report stays visible during the grace period; unsaved text can be
+lost on sign-out. These are explicit passkey checks, not continuous person recognition.
+API tokens are separate machine credentials without human-presence claims. Mutations require the exact Origin and JSON.
 Key changes, recovery-code rotation, and sharing require a passkey check within five
 minutes. Other sessions can be revoked; removing a key revokes its sessions. The
 last key cannot be removed. Challenge creation has per-address rate limits in
@@ -87,10 +92,15 @@ database as a production seed. An explicit operator-reviewed ownership and encry
 migration is needed to recover these records into an account. Do not delete
 `.wrangler/state/` to reset an account or clean a build.
 
-Before production: provision a separate D1 database; configure exact
-`APP_ORIGIN=https://theintel.report` and production mode; store `GROQ_API_KEY` and
-`REPORT_KEM_KEYS` as Worker secrets; review provider retention, abuse limits, deletion,
-logging, backup/restore, key management, session cleanup, and operational monitoring;
-complete browser/device passkey tests and an independent security review. Device
+Production uses a separate D1 database, exact HTTPS origin, Worker secrets, account
+rate limits, and scheduled auth cleanup. Remaining operational work includes provider
+retention review, deletion tooling, independent key backup and restore drills,
+monitoring, and an independent security assessment. Device
 enrollment requires the user to complete the real OS prompt. Offline tests use
 synthetic authenticator keys and do not enroll a user's device.
+
+## Network restrictions
+
+Production denies Cloudflare-detected Tor traffic across authentication and private
+APIs. This does not block every VPN or proxy. Broader coverage needs a licensed
+provider or Cloudflare Enterprise; see [network policy](NETWORK-ACCESS.md).
