@@ -7,6 +7,8 @@ Source-cited incident documentation, policy research, and human-reviewed report 
 Tim Astras describes the video as **“The truth about DOJ, local courts, and the
 criminal justice system.”** It presents his personal account and opinions.
 
+- [Tim Astras on LinkedIn](https://www.linkedin.com/in/timastras)
+- [Tim Astras on X (@tim62646)](https://x.com/tim62646)
 - [Watch the video on X](https://x.com/tim62646/status/2128265813656277309)
 - [Download the 1080p video](unclassified/NatSecIntel-Upright-Studio.mp4)
   (approximately 976 MB; stored with Git LFS).
