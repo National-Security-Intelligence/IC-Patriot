@@ -2,6 +2,28 @@
 
 Source-cited incident documentation, policy research, and human-reviewed report drafting.
 
+## Owner's account and video commentary
+
+Tim Astras describes the video as **“The truth about DOJ, local courts, and the
+criminal justice system.”** It presents his personal account and opinions.
+
+- [Watch the video on X](https://x.com/tim62646/status/2128265813656277309)
+- [Download the 1080p video](unclassified/NatSecIntel-Upright-Studio.mp4)
+  (approximately 976 MB; stored with Git LFS).
+
+Astras reports filing **three whistleblower complaints with DOJ** and **25 IC3
+reports with the FBI**, and reports receiving no response. Submission receipts,
+case numbers, and agency correspondence have not been supplied here for
+independent review.
+
+He also requests investigation into his concerns about alleged CIA/FBI activity,
+his own safety, and Jeffrey Epstein's death. These are attributed concerns and
+allegations, not independently verified findings; this repository does not
+establish the existence of a secret program, his involvement in one, or a causal
+connection to Epstein's death.
+
+To download the video with a clone, install Git LFS and run `git lfs pull`.
+
 **Status: initial Cloudflare release, with a local development environment.** A browser chatbot uses Groq GPT-OSS-120B, ranked full-text retrieval over 1,718 Justice Manual passages, separate report histories, versioned drafts, and human-reviewed feedback. Passkey accounts, recovery codes, private ownership, explicit snapshot sharing, and ML-KEM-768 report encryption are implemented. The versioned API supports scoped account tokens. Independent security review, semantic retrieval, agency templates, and LoRA training remain future work.
 
 ## Use the application
